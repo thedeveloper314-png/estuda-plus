@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Estuda+ — Formando a próxima geração de quem estuda com propósito</title>
+  <meta name="description" content="Plataforma de estudos gratuita com resumos de todas as matérias, flashcards com repetição espaçada, quizzes com explicações, pomodoro, planejador e caderno. Feita para o ENEM e vestibulares.">
+  <meta name="keywords" content="site de estudos, resumos ENEM, flashcards, repetição espaçada, quiz, pomodoro, cronograma de estudos, caderno digital, estudar online, vestibular, Ensino Médio, questões com explicação, método de estudo">
+  <meta name="author" content="Estuda+">
+  <meta name="robots" content="index, follow">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" id="themeColorMeta">
+  <link rel="canonical" href="https://thedeveloper314-png.github.io/estuda-plus/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="manifest" href="manifest.json">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Estuda+">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Estuda+ — Formando a próxima geração de quem estuda com propósito">
+  <meta property="og:description" content="Resumos, flashcards com repetição espaçada, quizzes, pomodoro e planejador em um só lugar. Gratuito e offline.">
+  <meta property="og:url" content="https://thedeveloper314-png.github.io/estuda-plus/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Estuda+ — Formando a próxima geração de quem estuda com propósito">
+  <meta name="twitter:description" content="Resumos, flashcards com repetição espaçada, quizzes, pomodoro e planejador em um só lugar. Gratuito e offline.">
+  <script>
+    /* Aplica o tema salvo antes da primeira pintura para evitar flash. */
+    try {
+      var savedTheme = JSON.parse(localStorage.getItem("estuda_plus_v1") || "{}");
+      if (savedTheme && savedTheme.theme === "dark") {
+        document.documentElement.dataset.theme = "dark";
+        document.getElementById("themeColorMeta").content = "#080808";
+      }
+    } catch (e) {}
+  </script>
+  <script>
+    /* Ativa as animações de entrada apenas quando o navegador suporta e o usuário permite movimento. */
+    if ("IntersectionObserver" in window && !(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches)) {
+      document.documentElement.classList.add("js-anim");
+    }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://thedeveloper314-png.github.io/estuda-plus/#faq",
+    "url": "https://thedeveloper314-png.github.io/estuda-plus/",
+    "inLanguage": "pt-BR",
+    "mainEntity": [
+      { "@type": "Question", "name": "O Estuda+ é gratuito e precisa de cadastro?", "acceptedAnswer": { "@type": "Answer", "text": "Sim, é 100% gratuito e não exige cadastro nem instalação. Basta abrir o site no computador ou celular." } },
+      { "@type": "Question", "name": "Meus dados ficam privados?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. Tarefas, anotações e progresso são armazenados apenas no localStorage do seu navegador. Você pode exportar um backup em JSON a qualquer momento na aba Progresso." } },
+      { "@type": "Question", "name": "Quais matérias estão disponíveis?", "acceptedAnswer": { "@type": "Answer", "text": "Matemática, Física, Química, Programação, Português, História, Geografia, Biologia e Inglês, alinhadas ao Ensino Médio e ao ENEM." } },
+      { "@type": "Question", "name": "Funciona offline?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. Depois do primeiro carregamento, o service worker mantém o site disponível mesmo sem conexão." } }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "@id": "https://thedeveloper314-png.github.io/estuda-plus/#app",
+    "url": "https://thedeveloper314-png.github.io/estuda-plus/",
+    "name": "Estuda+",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Qualquer navegador moderno",
+    "browserRequirements": "Requer JavaScript",
+    "inLanguage": "pt-BR",
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" },
+    "description": "Plataforma de estudos com resumos, flashcards com repetição espaçada, quizzes com explicações, pomodoro, planejador de tarefas e caderno.",
+    "featureList": ["Resumos por matéria", "Flashcards com repetição espaçada", "Quizzes com explicações", "Pomodoro", "Planejador de tarefas", "Caderno de notas", "Estatísticas de estudo"]
+  }
+  </script>
+  <meta name="google-site-verification" content="QRmL49WwU469OKKxXFmwYcO7rjKgIPAnE9pA9XTzcTM" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Navegação minimalista estilo editorial -->
+  <div class="sidebar-backdrop" id="sidebarBackdrop" aria-hidden="true"></div>
+  <aside class="sidebar" id="sidebar" aria-label="Navegação principal" aria-hidden="true" inert>
+    <div class="brand">
+      <a href="#" class="brand-name" data-go="painel">Estuda<span class="brand-plus">+</span></a>
+      <button class="icon-btn sidebar-close" id="sidebarClose" aria-label="Fechar menu">✕</button>
+    </div>
+    <nav class="nav" id="nav">
+      <button class="nav-item active" data-view="painel" aria-current="page"><span class="nav-num" aria-hidden="true">01</span> Início</button>
+      <button class="nav-item" data-view="resumos"><span class="nav-num" aria-hidden="true">02</span> Resumos</button>
+      <button class="nav-item" data-view="flashcards"><span class="nav-num" aria-hidden="true">03</span> Flashcards</button>
+      <button class="nav-item" data-view="quiz"><span class="nav-num" aria-hidden="true">04</span> Quiz</button>
+      <button class="nav-item" data-view="pomodoro"><span class="nav-num" aria-hidden="true">05</span> Pomodoro</button>
+      <button class="nav-item" data-view="planner"><span class="nav-num" aria-hidden="true">06</span> Planejador</button>
+      <button class="nav-item" data-view="caderno"><span class="nav-num" aria-hidden="true">07</span> Caderno</button>
+      <button class="nav-item" data-view="progresso"><span class="nav-num" aria-hidden="true">08</span> Progresso</button>
+    </nav>
+    <div class="sidebar-footer">
+      <div class="goal-mini">
+        <span class="label-xs">META DIÁRIA</span>
+        <strong id="sidebarGoal">0 / 25 min</strong>
+        <div class="progress" role="progressbar" aria-label="Progresso da meta diária" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="sidebarGoalTrack"><div class="progress-bar" id="sidebarGoalBar" style="width:0%"></div></div>
+      </div>
+      <button class="btn btn-line full" id="themeToggle" aria-label="Ativar modo escuro">Modo escuro ↗</button>
+    </div>
+  </aside>
+
+  <div class="app-shell">
+    <header class="topbar">
+      <a href="#" class="topbar-brand" data-go="painel">Estuda<span>+</span></a>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="sidebar">☰</button>
+      <nav class="topbar-nav" aria-label="Seções">
+        <button data-go="resumos">Resumos</button>
+        <button data-go="flashcards">Flashcards</button>
+        <button data-go="quiz">Quiz</button>
+        <button data-go="pomodoro">Foco</button>
+        <button data-go="planner">Planner</button>
+        <button data-go="caderno">Caderno</button>
+        <button data-go="progresso">Progresso</button>
+      </nav>
+      <div class="search-wrap">
+        <span aria-hidden="true">⌕</span>
+        <input type="search" id="globalSearch" placeholder="Buscar no Estuda+..." aria-label="Busca global">
+        <kbd aria-hidden="true">/</kbd>
+      </div>
+      <div class="topbar-actions">
+        <span class="pill" id="streakPill" title="Dias seguidos estudando">0 dias</span>
+        <button class="pill pill-dark" id="xpPill" title="Pontos de experiência">0 XP</button>
+        <button class="btn btn-dark topbar-cta" data-go="pomodoro">Começar ↗</button>
+      </div>
+    </header>
+
+    <main id="conteudo" class="main" tabindex="-1">
+      <!-- PAINEL / HOME EDITORIAL -->
+      <section class="view active" id="view-painel" aria-labelledby="titulo-painel">
+        <div class="hero">
+          <p class="label-xs" id="greetingDate"></p>
+          <h1 id="titulo-painel">Formando a próxima geração de quem estuda com propósito.</h1>
+          <div class="hero-foot">
+            <button class="play-cta" data-go="pomodoro"><span class="play-dot">▶</span> Iniciar sessão de foco</button>
+            <p class="hero-caption">Resumos, memória ativa e prática em um só lugar.<br>Gratuito, sem cadastro e feito para durar.</p>
+          </div>
+        </div>
+
+        <!-- FAIXA ROLANTE EDITORIAL -->
+        <div class="ticker" aria-hidden="true">
+          <div class="ticker-track">
+            <div class="ticker-group">
+              <span>Resumos</span><i>✦</i><span>Flashcards</span><i>✦</i><span>Quiz</span><i>✦</i><span>Pomodoro</span><i>✦</i><span>Planejador</span><i>✦</i><span>Caderno</span><i>✦</i><span>Progresso</span><i>✦</i>
+            </div>
+            <div class="ticker-group">
+              <span>Resumos</span><i>✦</i><span>Flashcards</span><i>✦</i><span>Quiz</span><i>✦</i><span>Pomodoro</span><i>✦</i><span>Planejador</span><i>✦</i><span>Caderno</span><i>✦</i><span>Progresso</span><i>✦</i>
+            </div>
+          </div>
+        </div>
+
+        <!-- ABOUT -->
+        <div class="editorial-section" aria-labelledby="about-titulo">
+          <p class="label-xs">01 / SOBRE O ESTUDA+</p>
+          <div class="about-grid">
+            <h2 id="about-titulo" class="display-sm">Estudar com clareza muda tudo.</h2>
+            <div class="about-copy">
+              <p class="display-line">Método, constância e memória ativa — sem ruído, sem distração.</p>
+              <p>Reunimos <strong id="aboutSubjects">9 matérias</strong>, <strong id="aboutSummaries">26 resumos</strong>, <strong id="aboutCards">138 flashcards</strong> e <strong id="aboutQuestions">94 questões com explicação</strong> para quem prepara o ENEM, vestibulares ou simplesmente quer aprender melhor. O progresso fica no seu navegador, com backup quando você quiser.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- NÚMEROS / PAINEL FUNCIONAL -->
+        <div class="editorial-section" aria-labelledby="numeros-titulo">
+          <div class="section-head">
+            <p class="label-xs">02 / SEU PAINEL</p>
+            <h2 id="numeros-titulo" class="sr-only">Seu ritmo</h2>
+          </div>
+          <div class="stats-grid" id="dashboardStats"></div>
+
+          <div class="grid-2 panel-grid">
+            <div class="panel">
+              <div class="panel-head"><span class="label-xs">META DE HOJE</span><span class="muted" id="dailyGoalText"></span></div>
+              <div class="goal-hero">
+                <div class="ring" id="goalRing" role="img" aria-label="0% da meta diária concluída"><div class="ring-inner"><strong id="goalPercent">0%</strong><small>concluído</small></div></div>
+                <div class="goal-actions">
+                  <label class="label-xs" for="dailyGoalInput">MINUTOS POR DIA</label>
+                  <div class="inline">
+                    <input type="number" id="dailyGoalInput" min="5" max="480" step="5" value="25">
+                    <button class="btn btn-dark" id="saveGoalBtn">Salvar</button>
+                  </div>
+                  <p class="muted small">Some minutos fazendo Pomodoro, revisando cards ou respondendo quizzes.</p>
+                </div>
+              </div>
+            </div>
+            <div class="panel">
+              <div class="panel-head"><span class="label-xs">PRÓXIMAS TAREFAS</span><button class="link-btn" data-go="planner">Ver todas →</button></div>
+              <div id="dashboardTasks" class="task-list"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- MATÉRIAS EM DESTAQUE -->
+        <div class="editorial-section" aria-labelledby="materias-titulo">
+          <div class="section-head">
+            <div>
+              <p class="label-xs">03 / EXPLORE AS MATÉRIAS</p>
+              <h2 id="materias-titulo" class="display-md">Matérias em destaque</h2>
+            </div>
+            <button class="link-btn" data-go="resumos">Ver todos os resumos ↗</button>
+          </div>
+          <div class="subject-grid" id="subjectGrid"></div>
+        </div>
+
+        <!-- ACESSO RÁPIDO -->
+        <div class="editorial-section">
+          <p class="label-xs">04 / CONTINUE DE ONDE PAROU</p>
+          <div class="quick-actions">
+            <button class="quick-card" data-go="flashcards"><span class="label-xs">AÇÃO 01</span><strong>Revisar flashcards</strong><small>Repetição espaçada →</small></button>
+            <button class="quick-card" data-go="quiz"><span class="label-xs">AÇÃO 02</span><strong>Fazer um quiz</strong><small>Explicação por questão →</small></button>
+            <button class="quick-card" data-go="resumos"><span class="label-xs">AÇÃO 03</span><strong>Ler um resumo</strong><small>Conteúdo por matéria →</small></button>
+            <button class="quick-card" data-go="caderno"><span class="label-xs">AÇÃO 04</span><strong>Escrever anotações</strong><small>Salvas no navegador →</small></button>
+          </div>
+        </div>
+
+        <!-- MÉTODO / DESTAQUE EDITORIAL -->
+        <article class="editorial-section seo-about" aria-labelledby="sobre-titulo">
+          <p class="label-xs">05 / O MÉTODO</p>
+          <h2 id="sobre-titulo" class="display-md">Como estudar com o Estuda+</h2>
+          <div class="method-grid">
+            <div><span class="label-xs">01</span><h3>Resumos diretos</h3><p>Cada matéria tem resumos organizados com ideias-chave para revisar em minutos, sem perder o essencial.</p></div>
+            <div><span class="label-xs">02</span><h3>Repetição espaçada</h3><p>Classifique cada flashcard como difícil ou fácil. O algoritmo de Leitner agenda a próxima revisão em 1, 3, 7, 14 ou 30 dias.</p></div>
+            <div><span class="label-xs">03</span><h3>Prática com feedback</h3><p>Quizzes de múltipla escolha explicam cada resposta na hora, para você entender o porquê e não apenas decorar.</p></div>
+            <div><span class="label-xs">04</span><h3>Constância medível</h3><p>Pomodoro de 25 minutos, meta diária, sequência de dias e gráfico de atividade para transformar esforço em hábito.</p></div>
+          </div>
+          <div class="faq-block">
+            <h3>Perguntas frequentes</h3>
+            <details><summary>O Estuda+ é gratuito e precisa de cadastro?</summary><p>Sim, é 100% gratuito e não exige cadastro nem instalação. Basta abrir o site no computador ou celular.</p></details>
+            <details><summary>Meus dados ficam privados?</summary><p>Sim. Tarefas, anotações e progresso são armazenados apenas no <code>localStorage</code> do seu navegador. Você pode exportar um backup em JSON a qualquer momento na aba Progresso.</p></details>
+            <details><summary>Quais matérias estão disponíveis?</summary><p>Matemática, Física, Química, Programação, Português, História, Geografia, Biologia e Inglês, alinhadas ao Ensino Médio e ao ENEM.</p></details>
+            <details><summary>Funciona offline?</summary><p>Sim. Depois do primeiro carregamento, o service worker mantém o site disponível mesmo sem conexão.</p></details>
+          </div>
+        </article>
+      </section>
+
+      <!-- RESUMOS -->
+      <section class="view" id="view-resumos" aria-labelledby="titulo-resumos">
+        <div class="page-head">
+          <div><p class="label-xs">BIBLIOTECA</p><h1 id="titulo-resumos">Resumos</h1></div>
+          <p class="subtitle">Conteúdo direto ao ponto, com ideias-chave para fixar.</p>
+        </div>
+        <div class="filter-bar">
+          <div class="chips" id="resumoChips"></div>
+          <input type="search" id="resumoSearch" placeholder="Filtrar resumos..." aria-label="Filtrar resumos">
+        </div>
+        <div class="card-list" id="resumoList"></div>
+      </section>
+
+      <!-- FLASHCARDS -->
+      <section class="view" id="view-flashcards" aria-labelledby="titulo-flashcards">
+        <div class="page-head">
+          <div><p class="label-xs">MEMÓRIA ATIVA</p><h1 id="titulo-flashcards">Flashcards</h1></div>
+          <p class="subtitle">Vire o cartão e classifique: o algoritmo agenda as próximas revisões.</p>
+        </div>
+        <div class="panel">
+          <div class="filter-bar">
+            <label class="label-xs" for="deckSelect">BARALHO</label>
+            <select id="deckSelect"></select>
+            <label class="check"><input type="checkbox" id="dueOnly"> Só cartões para revisar hoje</label>
+            <button class="btn btn-line" id="shuffleDeckBtn">🔀 Embaralhar</button>
+          </div>
+          <div id="flashcardStage" class="flashcard-stage"></div>
+          <p class="muted small center">Atalhos: <kbd>Espaço</kbd> virar • <kbd>1</kbd> difícil • <kbd>2</kbd> fácil</p>
+        </div>
+      </section>
+
+      <!-- QUIZ -->
+      <section class="view" id="view-quiz" aria-labelledby="titulo-quiz">
+        <div class="page-head">
+          <div><p class="label-xs">PRÁTICA</p><h1 id="titulo-quiz">Quiz</h1></div>
+          <p class="subtitle">Teste seus conhecimentos e aprenda com a explicação de cada resposta.</p>
+        </div>
+        <div class="panel" id="quizSetup">
+          <div class="filter-bar">
+            <label class="label-xs" for="quizSelect">QUESTIONÁRIO</label>
+            <select id="quizSelect"></select>
+            <button class="btn btn-dark" id="startQuizBtn">Começar quiz ↗</button>
+          </div>
+          <div id="quizHistory" class="muted small"></div>
+        </div>
+        <div class="panel hidden" id="quizRunner"></div>
+      </section>
+
+      <!-- POMODORO -->
+      <section class="view" id="view-pomodoro" aria-labelledby="titulo-pomodoro">
+        <div class="page-head">
+          <div><p class="label-xs">FOCO</p><h1 id="titulo-pomodoro">Pomodoro</h1></div>
+          <p class="subtitle">25 minutos de atenção total, 5 minutos de pausa.</p>
+        </div>
+        <div class="grid-2">
+          <div class="panel center pomodoro-card">
+            <div class="tabs" id="pomodoroModes" role="group" aria-label="Modos do cronômetro">
+              <button class="tab active" data-minutes="25" data-label="Foco" aria-pressed="true">Foco 25m</button>
+              <button class="tab" data-minutes="5" data-label="Pausa curta" aria-pressed="false">Pausa 5m</button>
+              <button class="tab" data-minutes="15" data-label="Pausa longa" aria-pressed="false">Pausa 15m</button>
+            </div>
+            <div class="timer" id="timerDisplay" aria-live="off">25:00</div>
+            <p class="label-xs" id="timerLabel">Foco</p>
+            <div class="inline center">
+              <button class="btn btn-dark" id="timerToggle">▶ Iniciar</button>
+              <button class="btn btn-line" id="timerReset">↺ Reiniciar</button>
+            </div>
+            <p id="pomodoroMessage" class="muted small" role="status" aria-live="polite"></p>
+          </div>
+          <div class="panel">
+            <p class="label-xs">SOBRE O MÉTODO</p>
+            <ol class="steps">
+              <li><strong>Escolha uma tarefa única</strong> antes de iniciar o cronômetro.</li>
+              <li><strong>Foque sem interrupções</strong> até o alarme: nada de celular ou abas extras.</li>
+              <li><strong>Faça uma pausa curta</strong> de 5 minutos; a cada 4 ciclos, uma pausa de 15.</li>
+              <li><strong>Registre o que foi feito</strong> no Planejador e celebre o progresso.</li>
+            </ol>
+            <p class="muted small">Cada ciclo de foco completo soma minutos à sua meta diária e concede +20 XP.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- PLANNER -->
+      <section class="view" id="view-planner" aria-labelledby="titulo-planner">
+        <div class="page-head">
+          <div><p class="label-xs">ORGANIZAÇÃO</p><h1 id="titulo-planner">Planejador</h1></div>
+          <p class="subtitle">Transforme metas grandes em tarefas pequenas e concretas.</p>
+        </div>
+        <div class="panel">
+          <form id="taskForm" class="task-form">
+            <input type="text" id="taskTitle" placeholder="O que você vai estudar?" required maxlength="140" aria-label="Título da tarefa">
+            <select id="taskSubject" aria-label="Matéria"></select>
+            <input type="date" id="taskDate" aria-label="Data limite">
+            <select id="taskPriority" aria-label="Prioridade">
+              <option value="alta">Alta</option>
+              <option value="media" selected>Média</option>
+              <option value="baixa">Baixa</option>
+            </select>
+            <button class="btn btn-dark" type="submit">+ Adicionar</button>
+          </form>
+        </div>
+        <div class="filter-bar">
+          <div class="chips" id="taskFilters" role="group" aria-label="Filtrar tarefas">
+            <button class="chip active" data-filter="todas" aria-pressed="true">Todas</button>
+            <button class="chip" data-filter="abertas" aria-pressed="false">Abertas</button>
+            <button class="chip" data-filter="concluidas" aria-pressed="false">Concluídas</button>
+          </div>
+        </div>
+        <div class="panel"><div id="taskList" class="task-list" aria-live="polite"></div></div>
+      </section>
+
+      <!-- CADERNO -->
+      <section class="view" id="view-caderno" aria-labelledby="titulo-caderno">
+        <div class="page-head">
+          <div><p class="label-xs">SUAS ANOTAÇÕES</p><h1 id="titulo-caderno">Caderno</h1></div>
+          <button class="btn btn-dark" id="newNoteBtn">+ Nova nota</button>
+        </div>
+        <div class="notes-layout">
+          <div class="panel notes-list-panel">
+            <input type="search" id="noteSearch" placeholder="Buscar notas..." aria-label="Buscar notas">
+            <div id="notesList" class="notes-list"></div>
+          </div>
+          <div class="panel note-editor">
+            <input type="text" id="noteTitle" placeholder="Título da nota" aria-label="Título da nota">
+            <select id="noteSubject" aria-label="Matéria da nota"></select>
+            <textarea id="noteBody" placeholder="Escreva aqui suas anotações, fórmulas e lembranças..." aria-label="Conteúdo da nota"></textarea>
+            <div class="note-footer">
+              <span class="muted small" id="noteStatus">Salvo automaticamente</span>
+              <button class="btn btn-line-danger" id="deleteNoteBtn">Excluir nota</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROGRESSO -->
+      <section class="view" id="view-progresso" aria-labelledby="titulo-progresso">
+        <div class="page-head">
+          <div><p class="label-xs">SEU DESEMPENHO</p><h1 id="titulo-progresso">Progresso</h1></div>
+          <p class="subtitle">Acompanhe constância, revisões e resultados por matéria.</p>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><h2>Atividade dos últimos 28 dias</h2><span class="muted">Minutos estudados por dia</span></div>
+          <div id="heatmap" class="heatmap"></div>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><h2>Resumo por matéria</h2></div>
+          <div id="subjectProgress" class="progress-table"></div>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><h2>Backup dos seus dados</h2><span class="muted">Tudo fica no seu navegador (localStorage)</span></div>
+          <div class="inline">
+            <button class="btn btn-line" id="exportBtn">⬇ Exportar JSON</button>
+            <label class="btn btn-line file-btn">⬆ Importar JSON<input type="file" id="importInput" accept="application/json" hidden></label>
+            <button class="btn btn-line-danger" id="resetBtn">Apagar meu progresso</button>
+          </div>
+          <p class="muted small">Exporte antes de limpar dados do navegador ou para levar seu progresso para outro dispositivo.</p>
+        </div>
+      </section>
+
+      <!-- BUSCA -->
+      <section class="view" id="view-busca" aria-labelledby="titulo-busca">
+        <div class="page-head">
+          <div><p class="label-xs">BUSCA GLOBAL</p><h1 id="titulo-busca">Resultados</h1><p class="subtitle" id="searchSummary"></p></div>
+          <button class="btn btn-line" id="clearSearchBtn">Limpar busca</button>
+        </div>
+        <div id="searchResults" class="card-list"></div>
+      </section>
+    </main>
+
+    <!-- FOOTER EDITORIAL -->
+    <footer class="footer">
+      <p class="label-xs">ESTUDA+ · CENTRO DE ESTUDOS</p>
+      <h2>Formando a próxima<br>geração de quem estuda.</h2>
+      <div class="footer-cta">
+        <button class="btn btn-dark big" data-go="painel">Vamos começar ↗</button>
+        <span>Você também pode voltar ao <button class="link-btn" data-go="pomodoro">modo foco</button>.</span>
+      </div>
+      <div class="footer-bottom">
+        <p><strong>Estuda+</strong> — seus dados ficam apenas no seu navegador. Feito para estudar de forma consistente.</p>
+        <div class="footer-links">
+          <button class="link-btn" data-go="resumos">Resumos</button>
+          <button class="link-btn" data-go="flashcards">Flashcards</button>
+          <button class="link-btn" data-go="quiz">Quiz</button>
+          <button class="link-btn" data-go="progresso">Progresso</button>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div class="cookie-bar" id="cookieBar" role="region" aria-label="Aviso de cookies">
+    <p>Usamos apenas armazenamento local para salvar seu progresso. Nenhum dado é enviado a servidores.</p>
+    <div class="inline"><button class="btn btn-dark" id="cookieAccept">Entendi</button></div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="data/content-exatas.js" defer></script>
+  <script src="data/content-humanas.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
