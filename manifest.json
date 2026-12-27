@@ -1,0 +1,18 @@
+{
+  "id": "https://thedeveloper314-png.github.io/estuda-plus/",
+  "name": "Estuda+ — Centro de Estudos",
+  "short_name": "Estuda+",
+  "description": "Resumos, flashcards com repetição espaçada, quizzes, pomodoro e planejador de estudos para o ENEM e vestibulares.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "categories": ["education"],
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#060606",
+  "background_color": "#ffffff",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
