@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://thedeveloper314-png.github.io/estuda-plus/sitemap.xml
