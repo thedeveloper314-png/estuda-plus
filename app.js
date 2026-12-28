@@ -11,20 +11,20 @@
 
   const uid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const rich = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").split(/\n{2,}/).map((p) => `<p>${p.replace(/\n/g, "<br>")}</p>`).join("");
-  const richInline = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\n/g, "<br>");
-  const safeColor = (c) => /^#[0-9a-fA-F]{3,8}$/.test(String(c)) ? String(c) : "#5e5e5a";
-  // Escolhe texto preto ou branco conforme a luminância para garantir contraste AA.
-  const badgeText = (c) => {
-    const hex = safeColor(c).replace("#", "");
-    const full = hex.length === 3 ? hex.split("").map((x) => x + x).join("") : hex.slice(0, 6);
-    const [r, g, b] = [0, 2, 4].map((i) => {
-      const v = parseInt(full.slice(i, i + 2), 16) / 255;
-      return v <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4);
+  // Formatação inline segura: `código`, **negrito** e *itálico* (sem confundir com multiplicação).
+  const mdInline = (raw) => {
+    const codes = [];
+    let out = esc(raw).replace(/`([^`\n]+)`/g, (_, c) => {
+      codes.push(c);
+      return `\u0000${codes.length - 1}\u0000`;
     });
-    const lum = .2126 * r + .7152 * g + .0722 * b;
-    return lum > .179 ? "#060606" : "#ffffff";
+    out = out.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+    out = out.replace(/(^|[^\w*])\*([^\s*](?:[^*\n]*?[^\s*])?)\*(?!\*)/g, "$1<em>$2</em>");
+    return out.replace(/\u0000(\d+)\u0000/g, (_, i) => `<code>${codes[Number(i)]}</code>`).replace(/\n/g, "<br>");
   };
+  const rich = (s) => String(s ?? "").split(/\n{2,}/).map((p) => `<p>${mdInline(p)}</p>`).join("");
+  const richInline = (s) => mdInline(String(s ?? ""));
+  const safeColor = (c) => /^#[0-9a-fA-F]{3,8}$/.test(String(c)) ? String(c) : "#5e5e5a";
   const num = (v, fallback = 0) => { const n = Number(v); return Number.isFinite(n) ? n : fallback; };
   const isDateKey = (s) => typeof s === "string" && /^\d{4}-\d{2}-\d{2}$/.test(s);
   const isTyping = (el) => !!el && (
@@ -313,6 +313,8 @@
     document.title = VIEW_TITLES[name] || VIEW_TITLES.painel;
     setSidebar(false);
     ensureView(name);
+    // A view de Resumos pode ser aberta com matéria ou resumo pré-selecionados (Início e busca global).
+    if (name === "resumos") { renderResumoChips(); renderSummaries(); }
     if (name === "painel") { renderStats(); renderSubjects(); }
     if (name === "quiz" && !quizState) renderQuizHistory();
     if (opts.focus) {
@@ -335,7 +337,7 @@
   function applyTheme() {
     document.documentElement.dataset.theme = state.theme;
     const dark = state.theme === "dark";
-    $("#themeColorMeta").content = dark ? "#080808" : "#ffffff";
+    $("#themeColorMeta").content = dark ? "#0c0c0b" : "#f4f1ea";
     $("#themeToggle").textContent = dark ? "☀️ Modo claro" : "🌙 Modo escuro";
     $("#themeToggle").setAttribute("aria-label", dark ? "Ativar modo claro" : "Ativar modo escuro");
   }
@@ -379,20 +381,24 @@
     $("#aboutSummaries").textContent = `${DATA.summaries.length} ${DATA.summaries.length === 1 ? "resumo" : "resumos"}`;
     $("#aboutCards").textContent = `${totalCards} flashcards`;
     $("#aboutQuestions").textContent = `${totalQuestions} questões com explicação`;
+    countUp($("#heroSubjects"), DATA.subjects.length);
+    countUp($("#heroSummaries"), DATA.summaries.length);
+    countUp($("#heroCards"), totalCards);
+    countUp($("#heroQuestions"), totalQuestions);
 
     const statDefs = [
-      ["⏱️", totalMinutes, "minutos estudados"],
-      ["🔥", streak, "dias de sequência"],
-      ["🗂️", cardsReviewed, "cards agendados"],
-      ["✅", quizzesDone, "quizzes concluídos"],
+      [totalMinutes, "minutos estudados"],
+      [streak, "dias de sequência"],
+      [cardsReviewed, "cards agendados"],
+      [quizzesDone, "quizzes concluídos"],
     ];
     const statsHost = $("#dashboardStats");
     if (statsHost.children.length !== statDefs.length) {
-      statsHost.innerHTML = statDefs.map(([icon, , label], i) =>
-        `<div class="stat"><div class="stat-icon" aria-hidden="true">${icon}</div><strong data-stat="${i}">0</strong><span>${label}</span></div>`).join("");
+      statsHost.innerHTML = statDefs.map(([, label], i) =>
+        `<div class="stat"><span class="stat-index" aria-hidden="true">${String(i + 1).padStart(2, "0")} / 04</span><strong data-stat="${i}">0</strong><span class="stat-label">${label}</span></div>`).join("");
       revealAll(".stat", statsHost, 70);
     }
-    statDefs.forEach(([, val], i) => countUp(statsHost.querySelector(`[data-stat="${i}"]`), val));
+    statDefs.forEach(([val], i) => countUp(statsHost.querySelector(`[data-stat="${i}"]`), val));
 
     const now = new Date();
     const h = now.getHours();
@@ -421,7 +427,7 @@
       const cards = DATA.decks.filter((x) => x.subjectId === s.id).reduce((a, d) => a + (d.cards?.length || 0), 0);
       const questions = DATA.quizzes.filter((x) => x.subjectId === s.id).reduce((a, q) => a + (q.questions?.length || 0), 0);
       return `<button class="subject-card" data-subject-go="${esc(s.id)}" style="--subject-color:${safeColor(s.color)}" aria-label="Ver resumos de ${esc(s.name)}: ${summaries} resumos, ${cards} flashcards e ${questions} questões">
-        <span class="subject-top"><span class="subject-index" aria-hidden="true">${String(i + 1).padStart(2, "0")}</span><span class="subject-emoji" aria-hidden="true">${esc(s.icon)}</span></span>
+        <span class="subject-top"><span class="subject-index" aria-hidden="true">${String(i + 1).padStart(2, "0")}</span><span class="subject-mark subject-emoji" aria-hidden="true">${esc(s.icon)}</span></span>
         <span class="subject-title">${esc(s.name)}</span>
         <span class="subject-desc">${esc(s.description || "")}</span>
         <span class="subject-meta">${summaries} resumos<br>${cards} flashcards<br>${questions} questões</span>
@@ -470,10 +476,10 @@
       const sid = esc(s.id);
       return `<article class="summary-card ${isOpen ? "open" : ""}" id="sum-${sid}">
         <header><h2><button type="button" class="summary-toggle" id="sum-btn-${sid}" data-sum-toggle="${sid}" aria-expanded="${isOpen}" aria-controls="sum-body-${sid}">
-          <span class="summary-badge" style="background:${color};color:${badgeText(color)}"><span aria-hidden="true">${esc(sub.icon)}</span> ${esc(sub.name)}</span>
+          <span class="summary-badge" style="--subject-color:${color}"><span aria-hidden="true">${esc(sub.icon)}</span> ${esc(sub.name)}</span>
           <span class="summary-title">${esc(s.title)}</span>
-          ${studied ? `<span class="tag">✔ Estudado</span>` : ""}
-          <span class="chevron" aria-hidden="true">⌄</span>
+          ${studied ? `<span class="tag tag-done">✔ Estudado</span>` : ""}
+          <span class="chevron" aria-hidden="true">+</span>
         </button></h2></header>
         ${isOpen ? `<div class="summary-body" id="sum-body-${sid}" role="region" aria-labelledby="sum-btn-${sid}">
           ${rich(s.body)}
@@ -635,15 +641,18 @@
       ? "Melhores resultados: " + entries.map(([id, r]) => `<span class="tag">${esc(byId(DATA.quizzes, id)?.title || id)}: ${num(r.score)}/${num(r.total)}</span>`).join("")
       : "Escolha um questionário e teste seus conhecimentos.";
   }
+  const focusQuiz = (el) => { if (el) el.focus({ preventScroll: false }); };
   $("#startQuizBtn").addEventListener("click", () => {
     const quiz = byId(DATA.quizzes, $("#quizSelect").value);
     if (!quiz) return;
     quizState = { quiz, index: 0, score: 0, answered: false };
+    $("#quizFeedback").textContent = "";
     $("#quizSetup").classList.add("hidden");
     $("#quizRunner").classList.remove("hidden");
-    renderQuiz();
+    renderQuiz("question");
   });
-  function renderQuiz() {
+  // focus: "question" (nova questão), "next" (após responder), "result" (tela final).
+  function renderQuiz(focus = "none") {
     const { quiz, index, score, answered } = quizState;
     const q = quiz.questions[index];
     const sub = subjectOf(quiz.subjectId);
@@ -652,17 +661,25 @@
       const prev = state.quizBest[quiz.id];
       if (!prev || score > prev.score) state.quizBest[quiz.id] = { score, total, date: todayKey() };
       addActivity(Math.max(3, total * 2), 0, `Quiz finalizado: ${score}/${total}`);
-      $("#quizRunner").innerHTML = `<div class="center quiz-result" style="padding:1.5rem">
-        <div style="font-size:3rem" aria-hidden="true">${score / total >= .8 ? "🏆" : "📚"}</div>
-        <h2>Você acertou ${score} de ${total}!</h2>
-        <p class="muted">${score / total >= .8 ? "Excelente domínio do conteúdo." : "Revise as explicações e tente novamente para fixar."}</p>
-        <div class="inline center" style="margin-top:1rem">
+      const pct = total ? Math.round((score / total) * 100) : 0;
+      const msg = score / total >= .8
+        ? "Excelente domínio do conteúdo. Você está pronto para o próximo nível."
+        : "Revise as explicações com calma e tente novamente. Errar faz parte de fixar.";
+      $("#quizFeedback").textContent = `Quiz finalizado: ${score} de ${total} acertos, ${pct}%.`;
+      $("#quizRunner").innerHTML = `<div class="quiz-result">
+        <p class="label-xs">RESULTADO · ${esc(quiz.title)}</p>
+        <p class="sr-only">${score} de ${total} acertos.</p>
+        <strong class="quiz-score" aria-hidden="true">${score}<span>/${total}</span></strong>
+        <h2 id="quizResultTitle" tabindex="-1">${pct}% de acertos.</h2>
+        <p class="muted">${msg}</p>
+        <div class="inline center" style="margin-top:1.4rem">
           <button class="btn btn-dark" id="retryQuizBtn">Tentar de novo</button>
           <button class="btn btn-line" id="exitQuizBtn">Outro questionário</button>
         </div></div>`;
       if (total && score / total >= .8) confetti(48);
-      $("#retryQuizBtn").addEventListener("click", () => { quizState = { quiz, index: 0, score: 0, answered: false }; renderQuiz(); });
+      $("#retryQuizBtn").addEventListener("click", () => { quizState = { quiz, index: 0, score: 0, answered: false }; renderQuiz("question"); });
       $("#exitQuizBtn").addEventListener("click", exitQuiz);
+      if (focus === "result") focusQuiz($("#quizResultTitle"));
       return;
     }
     const color = safeColor(sub.color);
@@ -674,32 +691,43 @@
       runner.classList.add("question-in");
     }
     runner.innerHTML = `
-      <div class="quiz-meta"><span><span class="summary-badge" style="background:${color};color:${badgeText(color)}">${esc(sub.name)}</span> ${esc(quiz.title)}</span><span>Questão ${index + 1} de ${total} • acertos: ${score}</span></div>
-      <h2 style="margin-bottom:1rem;font-size:clamp(1.3rem,2.5vw,2rem)">${richInline(q.prompt)}</h2>
+      <div class="quiz-meta"><span><span class="summary-badge" style="--subject-color:${color}">${esc(sub.icon)} ${esc(sub.name)}</span> ${esc(quiz.title)}</span><span>Questão ${index + 1} de ${total} · acertos: ${score}</span></div>
+      <h2 class="quiz-question" tabindex="-1">${richInline(q.prompt)}</h2>
       <div id="quizOptions">${q.options.map((opt, i) => {
         const isCorrect = answered && i === q.answer;
         const isWrong = answered && quizState.chosen === i && i !== q.answer;
         return `<button class="option ${isCorrect ? "correct" : ""} ${isWrong ? "wrong" : ""}" data-opt="${i}" ${answered ? "disabled" : ""}>
           <span class="letter">${LETTERS[i]}</span><span>${richInline(opt)}</span>
-          ${answered && i === q.answer ? `<span style="margin-left:auto" aria-label="Resposta correta">✔</span>` : answered && quizState.chosen === i ? `<span style="margin-left:auto" aria-label="Sua resposta">✕</span>` : ""}
+          ${answered && i === q.answer ? `<span style="margin-left:auto" aria-hidden="true">✔</span><span class="sr-only">Resposta correta</span>` : answered && quizState.chosen === i ? `<span style="margin-left:auto" aria-hidden="true">✕</span><span class="sr-only">Sua resposta</span>` : ""}
         </button>`;
       }).join("")}</div>
       ${answered ? `<div class="explanation"><strong>${quizState.chosen === q.answer ? "✅ Correto!" : "❌ Resposta correta: " + correctLetter}</strong><br>${rich(q.explanation)}</div>
         <button class="btn btn-dark" id="nextQuestionBtn">${index + 1 === total ? "Ver resultado" : "Próxima questão →"}</button>` : ""}`;
     if (!answered) {
+      if (focus === "question") focusQuiz(runner.querySelector(".quiz-question"));
       $$("[data-opt]", runner).forEach((b) => b.addEventListener("click", () => {
         const chosen = Number(b.dataset.opt);
         quizState.chosen = chosen;
         quizState.answered = true;
         if (chosen === q.answer) { quizState.score++; state.xp += 2; save(); renderStats(); }
-        renderQuiz();
+        $("#quizFeedback").textContent = chosen === q.answer
+          ? `Questão ${index + 1}: resposta correta.`
+          : `Questão ${index + 1}: resposta incorreta. A resposta correta é ${correctLetter}.`;
+        renderQuiz("next");
       }));
     } else {
-      $("#nextQuestionBtn").addEventListener("click", () => { quizState.index++; quizState.answered = false; quizState.chosen = null; renderQuiz(); });
+      if (focus === "next") focusQuiz($("#nextQuestionBtn"));
+      $("#nextQuestionBtn").addEventListener("click", () => {
+        quizState.index++; quizState.answered = false; quizState.chosen = null;
+        const nextIndex = quizState.index;
+        const hasNext = nextIndex < total;
+        renderQuiz(hasNext ? "question" : "result");
+      });
     }
   }
   function exitQuiz() {
     quizState = null;
+    $("#quizFeedback").textContent = "";
     $("#quizRunner").classList.add("hidden");
     $("#quizSetup").classList.remove("hidden");
     renderQuizHistory();
@@ -758,7 +786,9 @@
       timer.endAt = Date.now() + timer.seconds * 1000;
       timer.running = true;
       timer.handle = setInterval(tick, 250);
-      $("#pomodoroMessage").textContent = "Foco! Evite distrações até o fim do cronômetro.";
+      $("#pomodoroMessage").textContent = timer.label === "Foco"
+        ? "Foco! Evite distrações até o fim do cronômetro."
+        : "Pausa: levante, respire e descanse os olhos até o cronômetro tocar.";
     }
     renderTimer();
   });
@@ -962,22 +992,27 @@
     if (!q) { if ($("#view-busca").classList.contains("active")) showView("painel"); return; }
     const results = [];
     DATA.summaries.forEach((s) => {
-      const hay = (s.title + " " + s.body + " " + (s.keyPoints || []).join(" ") + " " + (s.tags || []).join(" ")).toLowerCase();
+      const hay = (s.title + " " + subjectOf(s.subjectId).name + " " + s.body + " " + (s.keyPoints || []).join(" ") + " " + (s.tags || []).join(" ")).toLowerCase();
       if (hay.includes(q)) results.push({ type: "Resumo", icon: "📖", title: s.title, sub: subjectOf(s.subjectId).name, go: () => { activeSummarySubject = s.subjectId; openSummaryId = s.id; $("#resumoSearch").value = ""; showView("resumos", { focus: true }); } });
     });
     DATA.decks.forEach((d) => {
-      const hay = (d.title + " " + d.cards.map((c) => (c.front || "") + " " + (c.back || "")).join(" ")).toLowerCase();
+      const hay = (d.title + " " + subjectOf(d.subjectId).name + " " + d.cards.map((c) => (c.front || "") + " " + (c.back || "")).join(" ")).toLowerCase();
       if (hay.includes(q)) results.push({ type: "Flashcards", icon: "🗂️", title: d.title, sub: `${d.cards.length} cartões · ${subjectOf(d.subjectId).name}`, go: () => { activeDeckId = d.id; ensureView("flashcards"); $("#deckSelect").value = d.id; buildQueue(); showView("flashcards"); } });
     });
+    DATA.quizzes.forEach((qz) => {
+      const hay = (qz.title + " " + subjectOf(qz.subjectId).name + " " + qz.questions.map((x) => (x.prompt || "") + " " + (x.options || []).join(" ") + " " + (x.explanation || "")).join(" ")).toLowerCase();
+      if (hay.includes(q)) results.push({ type: "Quiz", icon: "🎯", title: qz.title, sub: `${qz.questions.length} questões · ${subjectOf(qz.subjectId).name}`, go: () => { ensureView("quiz"); $("#quizSelect").value = qz.id; exitQuiz(); showView("quiz"); } });
+    });
     state.notes.forEach((n) => {
-      if ((n.title + " " + n.body).toLowerCase().includes(q)) results.push({ type: "Nota", icon: "✍️", title: n.title || "Sem título", sub: subjectOf(n.subjectId).name, go: () => { activeNoteId = n.id; renderNotes(); showView("caderno"); } });
+      if ((n.title + " " + subjectOf(n.subjectId).name + " " + n.body).toLowerCase().includes(q)) results.push({ type: "Nota", icon: "✍️", title: n.title || "Sem título", sub: subjectOf(n.subjectId).name, go: () => { activeNoteId = n.id; renderNotes(); showView("caderno"); } });
     });
     searchResults = results;
     $("#searchSummary").textContent = `${results.length} ${results.length === 1 ? "resultado" : "resultados"} para "${raw}"`;
     $("#searchResults").innerHTML = results.length ? results.map((r, i) =>
-      `<button class="summary-card" style="padding:1rem 1.2rem;text-align:left;display:flex;align-items:center;gap:.8rem;width:100%" data-search-idx="${i}">
-        <span style="font-size:1.3rem" aria-hidden="true">${r.icon}</span><span class="tag">${r.type}</span>
-        <span style="flex:1"><strong>${esc(r.title)}</strong><br><small class="muted">${esc(r.sub)}</small></span><span aria-hidden="true">→</span>
+      `<button class="search-result" data-search-idx="${i}">
+        <span class="search-index" aria-hidden="true">${String(i + 1).padStart(2, "0")}</span>
+        <span class="search-body"><span class="tag" style="justify-self:start">${r.icon} ${r.type}</span><strong>${esc(r.title)}</strong><small>${esc(r.sub)}</small></span>
+        <span class="search-arrow" aria-hidden="true">→</span>
       </button>`).join("") : `<div class="empty">Nada encontrado. Tente outro termo.</div>`;
     $$("[data-search-idx]", $("#searchResults")).forEach((b) => b.addEventListener("click", () => searchResults[Number(b.dataset.searchIdx)]?.go()));
     showView("busca", { keepScroll: true });

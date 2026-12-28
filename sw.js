@@ -1,7 +1,20 @@
-const CACHE = "estuda-plus-v4";
+const CACHE = "estuda-plus-v6";
 const ASSETS = [
-  "./", "./index.html", "./styles.css", "./app.js", "./favicon.svg", "./manifest.json",
+  "./", "./index.html", "./styles.css", "./app.js", "./favicon.svg", "./og-image.png", "./manifest.json",
   "./data/content-exatas.js", "./data/content-humanas.js",
+  "./data/content-exatas-a-plus.js", "./data/content-exatas-b-plus.js",
+  "./data/content-humanas-a-plus.js", "./data/content-humanas-b-plus.js",
+  "./data/content-geral-plus.js",
+  "./fonts/instrument-serif-normal-400-latin.woff2",
+  "./fonts/instrument-serif-normal-400-latin-ext.woff2",
+  "./fonts/instrument-serif-italic-400-latin.woff2",
+  "./fonts/instrument-serif-italic-400-latin-ext.woff2",
+  "./fonts/manrope-normal-400-800-latin.woff2",
+  "./fonts/manrope-normal-400-800-latin-ext.woff2",
+  "./fonts/ibm-plex-mono-normal-400-latin.woff2",
+  "./fonts/ibm-plex-mono-normal-400-latin-ext.woff2",
+  "./fonts/ibm-plex-mono-normal-500-latin.woff2",
+  "./fonts/ibm-plex-mono-normal-500-latin-ext.woff2",
 ];
 
 self.addEventListener("install", (e) => {
@@ -28,29 +41,22 @@ self.addEventListener("fetch", (e) => {
 
   // HTML: network-first para receber atualizações, com fallback offline.
   if (req.mode === "navigate") {
+    // O waitUntil é registrado de forma síncrona no listener; o clone é feito uma única vez.
+    const network = fetch(req).then((res) => ({ res, copy: res.ok ? res.clone() : null }));
+    const refresh = network.then(({ copy }) => copy ? caches.open(CACHE).then((c) => c.put("./index.html", copy)) : undefined);
+    e.waitUntil(refresh.catch(() => {}));
     e.respondWith(
-      fetch(req).then((res) => {
-        if (res.ok) {
-          const copy = res.clone();
-          e.waitUntil(caches.open(CACHE).then((c) => c.put("./index.html", copy)));
-        }
-        return res;
-      }).catch(() => caches.match("./index.html").then((hit) => hit || caches.match("./")))
+      network.then(({ res }) => res)
+        .catch(() => caches.match("./index.html").then((hit) => hit || caches.match("./")))
     );
     return;
   }
 
   // Assets estáticos: cache-first com revalidação em segundo plano.
+  const network = fetch(req).then((res) => ({ res, copy: res.ok ? res.clone() : null }));
+  const refresh = network.then(({ copy }) => copy ? caches.open(CACHE).then((c) => c.put(req, copy)) : undefined);
+  e.waitUntil(refresh.catch(() => {}));
   e.respondWith(
-    caches.match(req).then((hit) => {
-      const network = fetch(req).then((res) => {
-        if (res.ok) {
-          const copy = res.clone();
-          e.waitUntil(caches.open(CACHE).then((c) => c.put(req, copy)));
-        }
-        return res;
-      }).catch(() => hit);
-      return hit || network;
-    })
+    caches.match(req).then((hit) => hit || network.then(({ res }) => res).catch(() => Response.error()))
   );
 });
