@@ -1,0 +1,91 @@
+{
+  "subjectId": "fisica",
+  "year": "6ef",
+  "modules": [
+    {
+      "id": "fis-6ef-01",
+      "title": "Movimento e velocidade: noções iniciais",
+      "summary": "Para dizer se algo está em movimento, precisamos escolher um referencial, ou seja, um corpo em relação ao qual observamos a posição dos objetos. Uma pessoa sentada em um ônibus está parada em relação ao ônibus, mas em movimento em relação à calçada: por isso dizemos que movimento e repouso são relativos. A trajetória é o caminho descrito pelo corpo em relação ao referencial escolhido e pode ser reta (movimento retilíneo) ou curva (movimento curvilíneo).\n\nA velocidade média indica a rapidez do movimento: v = Δs/Δt, em que Δs é a distância percorrida e Δt é o tempo gasto. No Sistema Internacional, a distância é medida em metros (m) e o tempo em segundos (s), então a velocidade sai em metros por segundo (m/s). No dia a dia usamos o quilômetro por hora (km/h). A conversão é simples: 1 m/s = 3,6 km/h; para passar de km/h para m/s, dividimos por 3,6. Quando a velocidade é constante, o movimento é chamado uniforme. O cálculo da velocidade média ajuda a estimar viagens, corridas e caminhadas.",
+      "formulas": [
+        "v = Δs/Δt (velocidade média)",
+        "Δs = v · Δt e Δt = Δs/v",
+        "1 m/s = 3,6 km/h: para converter km/h em m/s, divida por 3,6; no sentido contrário, multiplique por 3,6"
+      ],
+      "examples": [
+        "Um ônibus percorre 120 km em 2 h: v = Δs/Δt = 120/2 = 60 km/h. Em m/s: 60 ÷ 3,6 ≈ 16,7 m/s.",
+        "Um ciclista percorre 600 m em 40 s: v = 600/40 = 15 m/s. Convertendo para km/h: 15 × 3,6 = 54 km/h."
+      ],
+      "keyPoints": [
+        "Movimento e repouso são relativos ao referencial escolhido.",
+        "Trajetória é o caminho descrito em relação ao referencial: pode ser reta ou curva.",
+        "Velocidade média = distância percorrida ÷ tempo gasto.",
+        "1 m/s = 3,6 km/h; divida por 3,6 para passar de km/h para m/s.",
+        "No SI, a velocidade é medida em m/s."
+      ],
+      "exercises": [
+        {
+          "id": "fis-6ef-01-ex1",
+          "prompt": "Uma bicicleta anda a 18 km/h. Qual é essa velocidade em metros por segundo (m/s)?",
+          "options": ["3 m/s", "5 m/s", "18 m/s", "64,8 m/s"],
+          "answer": 1,
+          "explanation": "Para converter km/h em m/s, dividimos por 3,6: 18 ÷ 3,6 = 5 m/s. Multiplicar por 3,6 (18 × 3,6 = 64,8) faria o caminho contrário, de m/s para km/h."
+        },
+        {
+          "id": "fis-6ef-01-ex2",
+          "prompt": "Um trem percorre 240 km em 3 h. Qual é a sua velocidade média em km/h e em m/s (aproximadamente)?",
+          "options": [
+            "80 km/h e 22,2 m/s",
+            "80 km/h e 80 m/s",
+            "240 km/h e 66,7 m/s",
+            "720 km/h e 200 m/s"
+          ],
+          "answer": 0,
+          "explanation": "v = 240 ÷ 3 = 80 km/h. Convertendo: 80 ÷ 3,6 ≈ 22,2 m/s. As alternativas 240 km/h e 720 km/h vêm de multiplicar ou dividir os números em vez de calcular a velocidade."
+        }
+      ]
+    },
+    {
+      "id": "fis-6ef-02",
+      "title": "Máquinas simples: alavancas, roldanas e plano inclinado",
+      "summary": "Uma máquina simples é um dispositivo que torna mais fácil realizar um trabalho, mudando a direção, a intensidade da força ou a distância em que ela é aplicada. A alavanca é uma barra que gira em torno de um ponto de apoio. Nela atuam a força potente (a que aplicamos) e a força resistente (a que queremos vencer), cada uma a uma certa distância do apoio. No caso ideal, a lei da alavanca diz que F₁ · d₁ = F₂ · d₂: quanto maior o braço da força potente, menor força precisamos fazer.\n\nA roldana é uma roda com um sulco por onde passa uma corda. Na roldana fixa, a força aplicada tem a mesma intensidade do peso, mas muda de direção (puxamos para baixo para levantar um balde). Na roldana móvel, no caso ideal, a força necessária cai pela metade, embora a corda precise ser puxada pelo dobro da distância. O plano inclinado, como uma rampa, também reduz a força: quanto mais comprida a rampa para a mesma altura, menor a força necessária. Em nenhuma máquina ganhamos energia de graça: o que se economiza em força se paga em distância, e sempre há perdas por atrito.",
+      "formulas": [
+        "Lei da alavanca (caso ideal): F₁ · d₁ = F₂ · d₂",
+        "Roldana fixa: muda a direção da força, sem reduzir sua intensidade",
+        "Roldana móvel (caso ideal): força necessária = metade do peso",
+        "Plano inclinado (caso ideal): F · comprimento da rampa = P · altura"
+      ],
+      "examples": [
+        "Numa gangorra, uma criança de 300 N senta a 2 m do apoio. Para equilibrar uma criança de 400 N do outro lado: 400 · d = 300 · 2 → d = 600/400 = 1,5 m. A criança mais pesada fica mais perto do apoio.",
+        "Num carrinho de mão, a carga de 600 N está a 0,5 m da roda (ponto de apoio) e as mãos seguram a 1,5 m do apoio. Para equilibrar: F · 1,5 = 600 · 0,5 → F = 300/1,5 = 200 N. O esforço é um terço do peso, mas a carga se desloca menos que as mãos."
+      ],
+      "keyPoints": [
+        "Máquinas simples facilitam o trabalho mudando a direção ou a intensidade da força.",
+        "Na alavanca ideal, F₁ · d₁ = F₂ · d₂: força e braço são inversamente proporcionais.",
+        "Roldana fixa só muda a direção; roldana móvel ideal reduz a força pela metade.",
+        "No plano inclinado ideal, F · comprimento = P · altura.",
+        "Máquinas não criam energia: o que se ganha em força se paga em distância."
+      ],
+      "exercises": [
+        {
+          "id": "fis-6ef-02-ex1",
+          "prompt": "Para levantar um bloco de 900 N com uma alavanca ideal, um operário aplica força a 1,2 m do apoio e o bloco está a 0,4 m do apoio. Qual força ele precisa fazer?",
+          "options": ["150 N", "200 N", "300 N", "450 N"],
+          "answer": 2,
+          "explanation": "Pela lei da alavanca: F · 1,2 = 900 · 0,4 → F · 1,2 = 360 → F = 360/1,2 = 300 N. O braço da força aplicada é três vezes maior que o do bloco, por isso a força necessária é três vezes menor que 900 N."
+        },
+        {
+          "id": "fis-6ef-02-ex2",
+          "prompt": "Uma caixa de 500 N precisa ser colocada a 1 m de altura usando uma rampa de 4 m de comprimento, sem atrito. Qual força aproximada é necessária e qual distância é percorrida?",
+          "options": [
+            "500 N e percorre 1 m",
+            "125 N e percorre 4 m",
+            "125 N e percorre 1 m",
+            "2 000 N e percorre 1 m"
+          ],
+          "answer": 1,
+          "explanation": "No plano inclinado ideal: F · 4 = 500 · 1 → F = 500/4 = 125 N. A força cai para um quarto do peso, mas a caixa é empurrada ao longo dos 4 m da rampa, e não apenas 1 m: ganha-se força, perde-se distância."
+        }
+      ]
+    }
+  ]
+}

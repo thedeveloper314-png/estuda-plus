@@ -1,0 +1,102 @@
+{
+  "subjectId": "ed-financeira",
+  "year": "1em",
+  "modules": [
+    {
+      "id": "fin-1em-01",
+      "title": "Planejamento financeiro: metas, reserva de emergência e orçamento",
+      "summary": "**Planejamento financeiro** é organizar o dinheiro de acordo com objetivos presentes e futuros. Ele começa com o diagnóstico da situação atual: quanto se recebe, quanto se gasta, quais dívidas existem e qual é o patrimônio líquido, calculado pela diferença entre ativos (o que se tem) e passivos (o que se deve). A partir disso, definem-se metas realistas e um orçamento mensal que direcione os recursos.\n\nBoas metas são específicas, mensuráveis, alcançáveis, relevantes e têm prazo, características conhecidas pela sigla **SMART**. Em vez de 'quero juntar dinheiro', uma meta SMART seria 'guardar R$ 2.400,00 em 12 meses para um curso de inglês, depositando R$ 200,00 por mês'. Metas podem ser de curto prazo (até um ano), médio prazo (de um a cinco anos) ou longo prazo (acima de cinco anos).\n\nAntes de investir em busca de rentabilidade, é recomendável construir uma **reserva de emergência** para cobrir despesas essenciais em caso de desemprego, doença ou conserto inesperado. Em geral, recomenda-se o equivalente a três a seis meses das despesas essenciais, valor que pode variar conforme a estabilidade da renda e a quantidade de dependentes. Essa reserva deve ficar em aplicações seguras e de fácil resgate. Automatizar a poupança, separando o valor logo que a renda entra, e revisar o orçamento periodicamente são hábitos que ajudam a alcançar os objetivos.",
+      "formulas": [
+        "Patrimônio líquido = ativos − passivos (dívidas).",
+        "Meta SMART: específica, mensurável, alcançável, relevante e com prazo.",
+        "Reserva de emergência = 3 a 6 meses das despesas essenciais (referência que pode variar).",
+        "Capacidade de poupança mensal = renda líquida − despesas totais."
+      ],
+      "examples": [
+        "Uma estudante quer fazer uma viagem de formatura em 18 meses e estima o custo em R$ 3.600,00. A meta vira: guardar R$ 200,00 por mês durante 18 meses.",
+        "Uma família gasta R$ 2.000,00 por mês com despesas essenciais. Seguindo a referência de seis meses, sua reserva de emergência seria de R$ 12.000,00, guardados em aplicação segura e de resgate rápido."
+      ],
+      "keyPoints": [
+        "Planejamento financeiro parte do diagnóstico da renda, gastos, dívidas e patrimônio.",
+        "Patrimônio líquido é a diferença entre ativos e passivos.",
+        "Metas SMART são específicas, mensuráveis, alcançáveis, relevantes e temporais.",
+        "A reserva de emergência cobre despesas essenciais por três a seis meses, em geral.",
+        "Separar a poupança assim que a renda entra e revisar o orçamento são hábitos eficientes."
+      ],
+      "exercises": [
+        {
+          "id": "fin-1em-01-ex1",
+          "prompt": "Qual das metas abaixo é a mais adequada segundo os critérios SMART?",
+          "options": [
+            "Ficar rico um dia.",
+            "Economizar algum dinheiro quando sobrar.",
+            "Guardar R$ 1.800,00 em 12 meses, depositando R$ 150,00 por mês para comprar um notebook.",
+            "Comprar o celular mais caro da loja o quanto antes, sem se preocupar com o preço."
+          ],
+          "answer": 2,
+          "explanation": "A meta da terceira opção é específica (notebook), mensurável (R$ 1.800,00), alcançável (R$ 150,00 por mês durante 12 meses), relevante e tem prazo definido (12 meses). As demais são vagas, sem valor, sem prazo ou sem planejamento."
+        },
+        {
+          "id": "fin-1em-01-ex2",
+          "prompt": "Uma família tem despesas essenciais de R$ 2.000,00 por mês. Considerando a referência de seis meses de despesas essenciais, qual deve ser o tamanho aproximado de sua reserva de emergência?",
+          "options": [
+            "R$ 2.000,00",
+            "R$ 6.000,00",
+            "R$ 10.000,00",
+            "R$ 12.000,00"
+          ],
+          "answer": 3,
+          "explanation": "A referência de seis meses corresponde a 6 × R$ 2.000,00 = R$ 12.000,00. Essa reserva deve ficar em aplicação segura e de fácil resgate. O valor de R$ 6.000,00 seria suficiente para apenas três meses."
+        }
+      ]
+    },
+    {
+      "id": "fin-1em-02",
+      "title": "Juros simples e compostos: fórmulas, cálculo e comparação",
+      "summary": "Juros são a remuneração do capital ao longo do tempo. Nos **juros simples**, a taxa incide sempre sobre o capital inicial: J = C × i × t e M = C × (1 + i × t). Nos **juros compostos**, os juros de cada período são incorporados ao capital e passam a render nos períodos seguintes, o que é conhecido como juros sobre juros. A fórmula do montante é M = C × (1 + i)^t.\n\nA diferença aparece com o tempo. Aplicando R$ 1.000,00 a 10% ao mês durante 3 meses, os juros simples somam R$ 300,00 e o montante é R$ 1.300,00. Nos juros compostos, o montante é 1.000 × (1,10)^3 = R$ 1.331,00. Quanto maior o prazo e a taxa, maior a distância entre os regimes. Em dívidas, como o rotativo do cartão, os juros compostos podem fazer o valor crescer rapidamente.\n\nNas fórmulas, taxa e tempo devem estar na mesma unidade, e a taxa percentual precisa virar decimal: 10% = 0,10. Ao comparar aplicações ou empréstimos, verifique o regime de capitalização, o prazo e o custo total, não apenas a taxa anunciada.",
+      "formulas": [
+        "Juros simples: J = C × i × t e M = C × (1 + i × t).",
+        "Juros compostos: M = C × (1 + i)^t e J = M − C.",
+        "Taxa em decimal: 10% ao mês → i = 0,10 ao mês; t deve estar em meses.",
+        "Equivalência de taxas compostas: (1 + i_mensal)^12 = 1 + i_anual."
+      ],
+      "examples": [
+        "R$ 1.000,00 a 10% ao mês por 2 meses: juros simples M = 1.000 × (1 + 0,10 × 2) = R$ 1.200,00; juros compostos M = 1.000 × (1,10)^2 = R$ 1.210,00.",
+        "R$ 500,00 a 2% ao mês por 5 meses em juros simples rendem J = 500 × 0,02 × 5 = R$ 50,00, totalizando R$ 550,00."
+      ],
+      "keyPoints": [
+        "Juros simples incidem sempre sobre o capital inicial.",
+        "Juros compostos incidem sobre o capital atualizado, incluindo juros anteriores.",
+        "Fórmulas: M = C(1 + it) no simples e M = C(1 + i)^t no composto.",
+        "Taxa e tempo precisam estar na mesma unidade e a taxa em decimal.",
+        "A diferença entre os regimes cresce com o tempo e com a taxa."
+      ],
+      "exercises": [
+        {
+          "id": "fin-1em-02-ex1",
+          "prompt": "Um capital de R$ 1.000,00 é aplicado a juros compostos de 10% ao mês durante 2 meses. Qual é o montante ao final do período?",
+          "options": [
+            "R$ 1.200,00",
+            "R$ 1.210,00",
+            "R$ 1.300,00",
+            "R$ 1.331,00"
+          ],
+          "answer": 1,
+          "explanation": "Em juros compostos, M = C × (1 + i)^t = 1.000 × (1,10)^2 = 1.000 × 1,21 = R$ 1.210,00. O valor R$ 1.200,00 seria o montante em juros simples, e R$ 1.331,00 corresponderia a 3 meses."
+        },
+        {
+          "id": "fin-1em-02-ex2",
+          "prompt": "Qual é o valor dos juros simples obtidos ao aplicar R$ 500,00 à taxa de 2% ao mês durante 5 meses?",
+          "options": [
+            "R$ 25,00",
+            "R$ 45,00",
+            "R$ 50,00",
+            "R$ 550,00"
+          ],
+          "answer": 2,
+          "explanation": "J = C × i × t = 500 × 0,02 × 5 = R$ 50,00. O montante seria R$ 550,00, mas a pergunta pede apenas os juros. R$ 25,00 corresponderia a 5 meses com taxa de 1% ao mês."
+        }
+      ]
+    }
+  ]
+}

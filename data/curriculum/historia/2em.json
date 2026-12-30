@@ -1,0 +1,102 @@
+{
+  "subjectId": "historia",
+  "year": "2em",
+  "modules": [
+    {
+      "id": "his-2em-01",
+      "title": "Expansão marítima e colonização da América",
+      "summary": "Entre os séculos XV e XVI, europeus lançaram-se ao mar em busca de novas rotas para as Índias, de especiarias, metais preciosos e terras. Portugal, Espanha, França, Inglaterra e Países Baixos participaram da expansão. Portugal chegou ao Brasil em abril de 1500, com a expedição de **Pedro Álvares Cabral**, e a divisão das terras entre Portugal e Espanha foi negociada no **Tratado de Tordesilhas (1494)**.\n\nNa América, a conquista foi violenta para os povos originários: os impérios asteca e inca foram destruídos entre 1519 e 1533, com guerras, doenças trazidas pelos europeus e alianças com povos rivais. A Espanha organizou a **encomienda**, que dava aos colonizadores o direito ao tributo e ao trabalho indígena, e a **mita** colonial, usada sobretudo na mineração. No Brasil, Portugal adotou a **plantation** (grande propriedade, monocultura e trabalho escravo) com o açúcar, a partir das capitanias hereditárias (1534) e do Governo-Geral (1549).\n\nA escravidão de africanos e afrodescendentes sustentou a economia colonial por séculos e enfrentou resistências como fugas, quilombos e revoltas, a exemplo do Quilombo dos Palmares no século XVII.",
+      "formulas": [
+        "Expansão marítima: comércio + fé + busca de metais e de rotas para o Oriente",
+        "Tordesilhas (1494): linha que dividia as terras entre Portugal e Espanha",
+        "Colonização espanhola: encomienda + mita (mineração) + vice-reinos",
+        "Colonização portuguesa: plantation (açúcar) + escravidão africana + capitanias (1534)"
+      ],
+      "examples": [
+        "No Brasil, o engenho de açúcar reunia casa-grande, senzala e capela: esse modelo escravista moldou a paisagem e a sociedade da colônia.",
+        "Na mina de Potosí, na atual Bolívia, a mita espanhola recrutava indígenas por turnos de trabalho, prática que aproveitou uma instituição de origem inca."
+      ],
+      "keyPoints": [
+        "A expansão marítima europeia buscava novas rotas para o Oriente, especiarias e metais.",
+        "O Tratado de Tordesilhas (1494) dividiu as terras entre Portugal e Espanha.",
+        "A conquista da América devastou povos originários por guerras, doenças e trabalhos forçados.",
+        "Na América espanhola destacaram-se a encomienda e a mita; no Brasil, a plantation açucareira.",
+        "A escravidão africana sustentou a economia colonial e enfrentou resistências como os quilombos."
+      ],
+      "exercises": [
+        {
+          "id": "his-2em-01-ex1",
+          "prompt": "O Tratado de Tordesilhas (1494) determinou:",
+          "options": [
+            "A divisão das terras a oeste e a leste de uma linha entre Portugal e Espanha",
+            "O fim da escravidão na América",
+            "A independência do Brasil",
+            "A criação do Governo-Geral no Brasil"
+          ],
+          "answer": 0,
+          "explanation": "Tordesilhas foi um acordo entre Portugal e Espanha, com aval do papa, que traçou uma linha no Atlântico e dividiu as terras ainda a conquistar. O Governo-Geral foi criado por Portugal em 1549, e a independência do Brasil ocorreu em 1822."
+        },
+        {
+          "id": "his-2em-01-ex2",
+          "prompt": "No Brasil colonial, o sistema de plantation caracterizava-se por:",
+          "options": [
+            "Pequenas propriedades policultoras com trabalho livre",
+            "Grandes propriedades, monocultura de exportação e trabalho escravo",
+            "Mineração de ouro realizada com trabalho assalariado",
+            "Agricultura coletiva realizada apenas por indígenas"
+          ],
+          "answer": 1,
+          "explanation": "A plantation típica da colônia combinava latifúndio, monocultura voltada à exportação (açúcar) e mão de obra escravizada de africanos e afrodescendentes, formando o tripé que sustentou a economia açucareira."
+        }
+      ]
+    },
+    {
+      "id": "his-2em-02",
+      "title": "Revolução Industrial e questão social",
+      "summary": "A partir da segunda metade do século XVIII, a **Inglaterra** reuniu condições para iniciar a industrialização: capitais vindos do comércio colonial e da escravidão, cercamentos que expulsaram camponeses do campo, carvão mineral e mão de obra abundante nas cidades. A invenção da **máquina a vapor** permitiu usar carvão para mover teares e fábricas, marcando a Primeira Revolução Industrial (aproximadamente 1760–1850), concentrada em têxteis, mineração e transportes, como ferrovias e navios.\n\nA produção passou a se organizar na grande fábrica, com divisão do trabalho, disciplinamento do tempo e um exército de operários, incluindo mulheres e crianças com jornadas de 12 a 16 horas. As condições de vida eram duras, com bairros operários insalubres e acidentes com a maquinaria.\n\nTrabalhadores organizaram sindicatos, greves e movimentos como o ludismo e o cartismo. Pensadores criticaram o capitalismo, entre eles Marx e Engels, que publicaram o 'Manifesto Comunista' em 1848. A partir de 1870, a Segunda Revolução Industrial, com eletricidade, aço, petróleo e automóvel, aprofundou a concentração industrial e a expansão imperialista.",
+      "formulas": [
+        "Revolução Industrial inglesa = capitais coloniais + cercamentos + carvão + máquina a vapor",
+        "Fábrica: divisão do trabalho + disciplina + trabalho de mulheres e crianças",
+        "1ª R.I. (~1760–1850): têxtil e carvão; 2ª R.I. (a partir de 1870): aço, eletricidade, petróleo",
+        "Ludismo (contra máquinas), cartismo (Carta do Povo, 1838), sindicatos e greves"
+      ],
+      "examples": [
+        "Um tear mecânico movido a vapor produzia muito mais tecido do que um tear manual: em poucas décadas, a tecelagem artesanal perdeu espaço para as fábricas.",
+        "O cartismo levou ao Parlamento inglês a Carta do Povo (1838), que pedia voto secreto e sufrágio masculino mais amplo; o ludismo, por sua vez, destruía máquinas consideradas responsáveis pelo desemprego."
+      ],
+      "keyPoints": [
+        "A Inglaterra foi pioneira na industrialização graças a capitais coloniais, carvão, cercamentos e mão de obra.",
+        "A máquina a vapor transformou a produção e os transportes no século XVIII.",
+        "A fábrica impôs longas jornadas e trabalho de mulheres e crianças em condições duras.",
+        "Sindicatos, greves, ludismo e cartismo foram respostas dos trabalhadores à exploração.",
+        "Marx e Engels publicaram o 'Manifesto Comunista' em 1848; a Segunda Revolução Industrial começou por volta de 1870."
+      ],
+      "exercises": [
+        {
+          "id": "his-2em-02-ex1",
+          "prompt": "Uma das condições que explicam o pioneirismo industrial inglês foi:",
+          "options": [
+            "A ausência de colônias e de comércio exterior",
+            "Os cercamentos, que liberaram mão de obra ao expulsar camponeses do campo",
+            "O predomínio de um Estado absolutista centralizado",
+            "A proibição do uso do carvão mineral"
+          ],
+          "answer": 1,
+          "explanation": "Os cercamentos transformaram terras comunais em pastagens e propriedades privadas, levando camponeses a migrar para as cidades em busca de trabalho, o que formou a mão de obra das fábricas. O carvão foi justamente a base energética da industrialização."
+        },
+        {
+          "id": "his-2em-02-ex2",
+          "prompt": "O ludismo, movimento de trabalhadores ingleses do início do século XIX, caracterizava-se por:",
+          "options": [
+            "Reivindicar direitos políticos por meio da Carta do Povo",
+            "Defender a ampliação das jornadas de trabalho",
+            "Destruir máquinas consideradas responsáveis pelo desemprego e pela queda dos salários",
+            "Criar os primeiros partidos socialistas europeus"
+          ],
+          "answer": 2,
+          "explanation": "Os ludistas invadiam fábricas e quebravam máquinas, vendo-as como causa do desemprego e da redução de salários. A luta pela Carta do Povo era do cartismo, movimento posterior e mais organizado politicamente."
+        }
+      ]
+    }
+  ]
+}

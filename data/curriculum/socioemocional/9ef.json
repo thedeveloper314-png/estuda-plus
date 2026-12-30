@@ -1,0 +1,100 @@
+{
+  "subjectId": "socioemocional",
+  "year": "9ef",
+  "modules": [
+    {
+      "id": "soc-9ef-01",
+      "title": "Escolhas e transição para o Ensino Médio",
+      "summary": "O 9º ano é um ano de transição. Além das mudanças do corpo e das amizades, os estudantes precisam escolher onde e como vão cursar o Ensino Médio, que pode ser regular, técnico integrado ou noturno, entre outras possibilidades. Na nova etapa vêm mais disciplinas, professores diferentes e mais autonomia: ninguém mais lembra você de entregar o trabalho, e saber se organizar passa a contar muito.\n\nEssa escolha não precisa ser feita no escuro. Vale conhecer as escolas disponíveis, visitar as que puder, conversar com alunos do Ensino Médio, perguntar sobre cursos técnicos e avaliar seus interesses, suas dificuldades e as condições de sua família. Não existe uma escolha certa para todo mundo: existe a escolha mais coerente com os seus objetivos e possibilidades naquele momento, e ela pode ser revista depois.\n\nAlgumas habilidades ajudam muito nessa passagem: organizar a rotina de estudo, pedir ajuda quando tiver dúvida, aprender com os erros e manter hábitos que já funcionam. Sentir ansiedade ou nostalgia diante do novo é normal. Converse sobre isso com pessoas de confiança e comece o ano com expectativas realistas.",
+      "formulas": [
+        "Transição = mudança de etapa: conheça o novo, mantenha bons hábitos e prepare a rotina",
+        "Escolha de escola: informe-se + visite + converse com estudantes + avalie seus objetivos e condições",
+        "Não existe escolha certa para todos: existe a mais coerente com seus objetivos agora",
+        "Habilidades para o Ensino Médio: autonomia, organização, pedir ajuda e estudar com método"
+      ],
+      "examples": [
+        "Um estudante que gosta de eletrônica visita uma escola com curso técnico integrado e conversa com alunos para entender como são as aulas práticas e a carga de estudos.",
+        "Antes de o ano começar, outra estudante monta uma planilha simples com os horários da nova escola, os trajetos de ônibus e os horários de estudo em casa."
+      ],
+      "keyPoints": [
+        "O 9º ano é um período de transição e escolhas.",
+        "Informação e visita ajudam a escolher o Ensino Médio.",
+        "Autonomia e organização são essenciais na nova etapa.",
+        "A escolha pode ser revista e não precisa ser igual para todos."
+      ],
+      "exercises": [
+        {
+          "id": "soc-9ef-01-ex1",
+          "prompt": "Ao escolher o Ensino Médio, qual atitude é mais proveitosa?",
+          "options": [
+            "Escolher apenas porque um famoso estudou lá.",
+            "Decidir sem se informar sobre as opções disponíveis.",
+            "Deixar a decisão para a sorte.",
+            "Conhecer as opções, visitar escolas, conversar com estudantes e avaliar seus interesses e condições."
+          ],
+          "answer": 3,
+          "explanation": "Decidir bem envolve se informar, conhecer de perto as possibilidades e relacioná-las aos próprios objetivos e à realidade da família. Escolher por fama, sem informação ou por sorte pode levar a uma experiência pouco adequada."
+        },
+        {
+          "id": "soc-9ef-01-ex2",
+          "prompt": "Qual hábito ajuda na transição para o Ensino Médio?",
+          "options": [
+            "Organizar a rotina de estudo e pedir ajuda quando tiver dúvidas.",
+            "Esperar que tudo seja exatamente igual ao 9º ano.",
+            "Abandonar os hábitos que já funcionavam.",
+            "Evitar fazer novas amizades."
+          ],
+          "answer": 0,
+          "explanation": "Se organizar e pedir ajuda quando necessário fortalece a autonomia que o Ensino Médio exige. Esperar que nada mude, largar bons hábitos e evitar novas amizades aumenta a dificuldade de adaptação."
+        }
+      ]
+    },
+    {
+      "id": "soc-9ef-02",
+      "title": "Saúde mental e equilíbrio na adolescência",
+      "summary": "Saúde mental é um estado de bem-estar emocional que permite lidar com os desafios do dia a dia, aprender, conviver e pedir ajuda quando precisa. Ela não significa estar sempre de bom humor: todos sentem tristeza, raiva ou medo às vezes. Na adolescência, as mudanças no corpo, na escola e nas amizades podem deixar as emoções mais intensas, e isso é esperado.\n\nCuidar da saúde mental no cotidiano envolve hábitos simples: dormir bem, mexer o corpo, alimentar-se de forma equilibrada, ter momentos de lazer, manter contato com pessoas de confiança e reservar tempo longe das telas. Também ajuda observar como as redes sociais afetam sua autoestima: comparar sua vida real com o recorte perfeito que os outros mostram costuma ser injusto.\n\nFique atento a sinais que duram semanas, como tristeza ou irritação constantes, perda de interesse, alterações no sono, isolamento ou queda no rendimento. Se você ou alguém próximo estiver assim, converse com um adulto de confiança e procure um profissional de saúde. No Brasil, o CVV atende gratuitamente pelo telefone 188, e as UBS e os CAPS oferecem apoio pelo SUS.\n\nCom um amigo, escute sem julgar e sem dizer que 'é frescura', e incentive-o a buscar ajuda.",
+      "formulas": [
+        "Saúde mental não é estar sempre feliz: é poder sentir, compreender e buscar apoio",
+        "Cuidados cotidianos: sono, movimento, alimento, lazer, pessoas de confiança e tempo offline",
+        "Sinal de atenção: sofrimento intenso ou prolongado que atrapalha estudo, sono e convivência",
+        "Pedir ajuda: adulto de confiança, UBS, CAPS ou CVV (188, gratuito, 24h)"
+      ],
+      "examples": [
+        "Um estudante percebe que, depois de duas horas nas redes sociais, sempre se sente pior consigo mesmo: reduzir esse tempo e conversar com um amigo é uma forma de autocuidado.",
+        "Uma aluna que se sente triste e sem sono há várias semanas conta para a professora de confiança, que a orienta a conversar com a família e procurar a UBS do bairro."
+      ],
+      "keyPoints": [
+        "Saúde mental é bem-estar emocional, não ausência de emoções difíceis.",
+        "Hábitos de sono, lazer e convivência protegem a saúde mental.",
+        "Sofrimento prolongado pede apoio de adultos e profissionais.",
+        "CVV: 188, atendimento gratuito e sigiloso, 24 horas."
+      ],
+      "exercises": [
+        {
+          "id": "soc-9ef-02-ex1",
+          "prompt": "Qual afirmação sobre saúde mental é correta?",
+          "options": [
+            "Saúde mental é nunca sentir emoções negativas.",
+            "Pedir ajuda emocional só é necessário em situações sem saída.",
+            "Saúde mental envolve reconhecer emoções, lidar com desafios e buscar apoio quando necessário.",
+            "Adolescentes não podem sentir ansiedade ou tristeza."
+          ],
+          "answer": 2,
+          "explanation": "Saúde mental não é ausência de emoções difíceis, e sim capacidade de reconhecê-las, lidar com desafios e buscar apoio quando preciso. Sentir ansiedade ou tristeza faz parte da vida de qualquer pessoa, inclusive dos adolescentes."
+        },
+        {
+          "id": "soc-9ef-02-ex2",
+          "prompt": "Um amigo está isolado, sem vontade de fazer coisas que gostava e com o sono alterado há várias semanas. Qual atitude é mais adequada?",
+          "options": [
+            "Dizer que é frescura e que vai passar sozinho.",
+            "Ouvir com respeito, sem julgar, e incentivá-lo a procurar um adulto de confiança e um profissional de saúde.",
+            "Espalhar para a escola toda que ele está estranho.",
+            "Ignorá-lo até que ele melhore por conta própria."
+          ],
+          "answer": 1,
+          "explanation": "Sofrimento que dura semanas e atrapalha a rotina merece atenção. Escutar sem julgar e incentivar a busca de um adulto de confiança e de um profissional de saúde é a atitude mais cuidadosa. Minimizar, expor ou ignorar podem agravar o sofrimento."
+        }
+      ]
+    }
+  ]
+}

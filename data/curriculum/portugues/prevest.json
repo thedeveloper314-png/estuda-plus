@@ -1,0 +1,100 @@
+{
+  "subjectId": "portugues",
+  "year": "prevest",
+  "modules": [
+    {
+      "id": "por-prevest-01",
+      "title": "Interpretação de texto no ENEM: estratégias, gêneros e leitura multimodal",
+      "summary": "A prova de Linguagens do ENEM cobra interpretação de gêneros muito variados: crônicas, tirinhas, charges, artigos de opinião, propagandas, infográficos, letras de música, poemas, textos digitais e científicos. Em comum, todos exigem que o leitor compreenda não só o que está escrito, mas também a intenção, o efeito de sentido e a relação entre imagem, palavras e contexto.\n\nUma boa estratégia tem etapas. Primeiro, leia o comando da questão para saber o que se pede. Depois, identifique o gênero e seu objetivo (informar, criticar, divertir, persuadir) e localize a ideia central do trecho. Só então compare as alternativas, sempre voltando ao texto para confirmar cada uma. Alternativas que extrapolam o que o texto diz, que restringem demais o sentido ou que contradizem o trecho são comuns.\n\nAtenção especial a ironia, humor, ambiguidade, figuras de linguagem e intertextualidade, pois a resposta costuma depender do sentido figurado. Em textos multimodais, leia a imagem, as cores, o layout e as palavras em conjunto: o sentido nasce dessa relação. Também observe o sentido das palavras no contexto, que pode ser diferente do dicionário.\n\nResumo prático: entenda o comando, reconheça o gênero, volte ao texto para conferir e desconfie de respostas que trazem informações que o texto não sustenta.",
+      "formulas": [
+        "Passos: leia o comando → identifique o gênero → localize a ideia central → confira cada alternativa no texto.",
+        "A resposta correta se sustenta em pistas do texto, não em informações externas.",
+        "Texto multimodal: leia imagem, cores, layout e palavras em conjunto.",
+        "Sentido de palavra e expressão depende do contexto; ironia e humor alteram o sentido literal."
+      ],
+      "examples": [
+        "'Doe sangue. Salve vidas. Procure o hemocentro mais próximo.' O anúncio usa verbos no imperativo e se dirige ao receptor, características da função apelativa (conativa), típica da propaganda.",
+        "Em uma charge, um político discursa em um púlpito enquanto um cartaz ao fundo diz 'Tudo vai melhorar' e, na plateia, alguém segura outro cartaz: 'Quando?'. O humor e a crítica surgem do contraste entre o discurso otimista e a dúvida do público."
+      ],
+      "keyPoints": [
+        "Leia o comando da questão antes de interpretar o texto.",
+        "Volte ao texto para conferir cada alternativa e elimine extrapolações.",
+        "Ironia, humor, intertextualidade e sentido contextual das palavras são muito cobrados.",
+        "Em textos multimodais, imagem e palavra se completam na construção do sentido."
+      ],
+      "exercises": [
+        {
+          "id": "por-prevest-01-ex1",
+          "prompt": "Leia o anúncio: 'Doe sangue. Salve vidas. Procure o hemocentro mais próximo.' Qual função da linguagem predomina e qual recurso reforça o apelo?",
+          "options": [
+            "Referencial, com dados estatísticos que comprovam a necessidade de doações.",
+            "Metalinguística, pois explica o funcionamento de um hemocentro.",
+            "Apelativa (conativa), com verbos no imperativo que se dirigem ao receptor para levá-lo a agir.",
+            "Emotiva, pois prioriza os sentimentos de quem escreve o anúncio."
+          ],
+          "answer": 2,
+          "explanation": "O anúncio usa verbos no imperativo ('Doe', 'Salve', 'Procure') e fala diretamente com o leitor, tentando convencê-lo a doar sangue: é a função apelativa ou conativa. Não há dados estatísticos (referencial), explicação do código (metalinguística) nem foco nas emoções do emissor (emotiva)."
+        },
+        {
+          "id": "por-prevest-01-ex2",
+          "prompt": "Em uma charge, um político discursa em um púlpito enquanto, atrás dele, um cartaz diz 'Tudo vai melhorar'. Na plateia, uma única pessoa segura um cartaz com a pergunta 'Quando?'. A crítica da charge baseia-se principalmente:",
+          "options": [
+            "no uso de linguagem científica e de dados objetivos.",
+            "no contraste entre o discurso otimista do político e a dúvida da plateia, construído pelo humor e pela ironia.",
+            "na descrição detalhada de uma paisagem rural.",
+            "na narrativa em primeira pessoa feita por um eleitor."
+          ],
+          "answer": 1,
+          "explanation": "A charge é um gênero multimodal e crítico: o sentido nasce da relação entre a promessa do cartaz ('Tudo vai melhorar') e a pergunta desconfiada da plateia ('Quando?'). Esse contraste, com humor e ironia, critica a distância entre o discurso político e a realidade. Não há linguagem científica, descrição de paisagem nem narrador em primeira pessoa."
+        }
+      ]
+    },
+    {
+      "id": "por-prevest-02",
+      "title": "Norma culta, variação linguística e preconceito linguístico",
+      "summary": "A língua é viva e varia. Existem variedades regionais (o modo de falar de cada região), sociais (de acordo com grupo, idade e escolaridade), históricas (mudanças ao longo do tempo) e estilísticas (registro formal ou informal, conforme a situação). O português falado no Brasil, portanto, não é único: há muitas formas de dizer a mesma coisa, todas sistemáticas e compreensíveis dentro de sua comunidade.\n\nA norma culta, ou variedade padrão, é o conjunto de regras e usos valorizados socialmente, exigido em textos formais, na escola, no jornalismo e em situações públicas. Ela não é a única variedade correta, mas a mais adequada a determinados contextos. O conceito de adequação é central: não existe texto bom ou ruim em abstrato, mas uso adequado ou inadequado ao contexto, ao interlocutor e ao objetivo.\n\nO preconceito linguístico, tema estudado pelo linguista Marcos Bagno, ocorre quando se julga uma variedade como inferior ou errada por ser diferente da norma culta. Todas as variedades têm regras próprias; o papel da escola é ensinar a norma de prestígio sem desprezar a fala do estudante, ampliando sua competência linguística.\n\nNo ENEM, isso aparece em questões sobre construções como 'nós vai', gírias, regionalismos e internetês, cobrando o reconhecimento da diversidade e da adequação, não a ridicularização de quem fala diferente.",
+      "formulas": [
+        "Variação: geográfica (região), social (grupo/idade), histórica (época), estilística (situação).",
+        "Norma culta = variedade de prestígio exigida na escrita formal; não é a única variedade existente.",
+        "Adequação = escolher o registro conforme o interlocutor, o contexto e o objetivo.",
+        "Preconceito linguístico = julgar uma variedade como inferior por diferir da norma culta."
+      ],
+      "examples": [
+        "'Nós vai pra praia' é uma construção frequente na fala de certos grupos, com regras próprias de concordância. Ela é compreensível e cumpre sua função na conversa, mas não atende à norma culta exigida em textos formais, em que se escreve 'Nós vamos à praia'.",
+        "A mudança de 'vossa mercê' para 'você', depois 'cê' e 'ocê' mostra a variação histórica da língua: as formas mudam com o tempo e com o uso."
+      ],
+      "keyPoints": [
+        "A língua apresenta variação geográfica, social, histórica e estilística.",
+        "A norma culta é a variedade de prestígio para contextos formais, não a única correta.",
+        "Cada situação comunicativa pede um registro adequado.",
+        "Preconceito linguístico é julgar uma variedade inferior por ser diferente da norma culta."
+      ],
+      "exercises": [
+        {
+          "id": "por-prevest-02-ex1",
+          "prompt": "Leia o trecho de uma canção popular: 'Nós vai pra praia, vamos namorar.' Sobre a construção 'Nós vai', usada em uma variedade da língua portuguesa, é correto afirmar que:",
+          "options": [
+            "é um erro que demonstra incapacidade de quem fala, pois não existe variação no português.",
+            "é uma construção da norma culta, adequada a qualquer contexto formal.",
+            "é uma variação linguística compreensível e sistemática, típica da fala de alguns grupos, mas inadequada à norma culta exigida em textos formais.",
+            "não pertence ao português, pois mistura regras de duas línguas diferentes."
+          ],
+          "answer": 2,
+          "explanation": "A construção pertence a uma variedade da língua, tem regras próprias e é plenamente compreensível na fala de seu grupo. No entanto, não segue a concordância da norma culta, que exigiria 'Nós vamos à praia'. Trata-se, portanto, de uma questão de variação e adequação ao contexto, e não de erro de raciocínio ou de incapacidade."
+        },
+        {
+          "id": "por-prevest-02-ex2",
+          "prompt": "Em um texto jornalístico formal, qual alternativa está de acordo com a norma culta?",
+          "options": [
+            "Os alunos têm acesso a bons livros.",
+            "Os alunos tem acesso a bons livros.",
+            "Os aluno têm acesso a bons livros.",
+            "Os alunos tem acesso a bons livro."
+          ],
+          "answer": 0,
+          "explanation": "Na norma culta, o verbo 'ter' concorda com o sujeito 'os alunos' na 3ª pessoa do plural, com acento diferencial: 'têm'. O substantivo 'livros' vai ao plural. As outras alternativas trazem erros de concordância verbal ('tem') e nominal ('os aluno', 'bons livro')."
+        }
+      ]
+    }
+  ]
+}

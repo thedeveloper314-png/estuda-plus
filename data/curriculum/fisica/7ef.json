@@ -1,0 +1,92 @@
+{
+  "subjectId": "fisica",
+  "year": "7ef",
+  "modules": [
+    {
+      "id": "fis-7ef-01",
+      "title": "Energia: formas, transformações e conservação",
+      "summary": "Energia é a capacidade de provocar mudanças: mover objetos, aquecer materiais, emitir luz ou som. Ela aparece em várias formas. A energia cinética está ligada ao movimento: depende da massa e da velocidade (dobrar a velocidade quadruplica a energia cinética). A energia potencial gravitacional depende da altura em relação a um nível de referência: um vaso na prateleira tem mais energia do que no chão. Há ainda a energia elástica (mola esticada), térmica (agitação das partículas), luminosa, sonora, química (alimentos e combustíveis), elétrica e nuclear.\n\nAs formas de energia se transformam umas nas outras o tempo todo. Numa usina hidrelétrica, a energia potencial da água represada vira energia cinética, que movimenta as turbinas e se converte em energia elétrica. Em uma lâmpada, a energia elétrica vira luz e calor. Em uma bicicleta descendo uma ladeira, a energia potencial gravitacional se transforma em energia cinética. O princípio da conservação da energia afirma que a energia total não é criada nem destruída, apenas transformada; em processos reais, parte dela se dissipa como calor, mas o balanço total permanece. A unidade de energia no SI é o joule (J).",
+      "formulas": [
+        "Energia potencial gravitacional: Ep = m · g · h (g ≈ 10 m/s² na superfície da Terra)",
+        "Energia cinética: Ec = (m · v²)/2",
+        "1 caloria ≈ 4,2 joules",
+        "1 kWh = 1 000 W × 3 600 s = 3 600 000 J"
+      ],
+      "examples": [
+        "Uma caixa de 2 kg está apoiada a 3 m do chão: Ep = m · g · h = 2 · 10 · 3 = 60 J. Ao cair, essa energia potencial se transforma em cinética; desprezando o ar, ao chegar ao chão a energia cinética é de 60 J.",
+        "Um ciclista de 60 kg anda a 5 m/s: Ec = 60 · 5²/2 = 60 · 25/2 = 750 J. Se pedalar ao dobro da velocidade (10 m/s), Ec = 60 · 100/2 = 3 000 J, quatro vezes maior."
+      ],
+      "keyPoints": [
+        "Energia não se cria nem se destrói: transforma-se e conserva-se no total.",
+        "Energia cinética depende da massa e do quadrado da velocidade.",
+        "Energia potencial gravitacional: Ep = m · g · h.",
+        "Em processos reais, parte da energia se dissipa como calor.",
+        "A unidade de energia no SI é o joule (J)."
+      ],
+      "exercises": [
+        {
+          "id": "fis-7ef-01-ex1",
+          "prompt": "Uma bola de 0,5 kg está apoiada numa prateleira a 2 m do chão (g = 10 m/s²). Qual é a sua energia potencial gravitacional em relação ao chão?",
+          "options": ["1 J", "2,5 J", "10 J", "20 J"],
+          "answer": 2,
+          "explanation": "Ep = m · g · h = 0,5 · 10 · 2 = 10 J. As alternativas 1 J e 2,5 J surgem de multiplicações incompletas (como 0,5 · 2 ou 0,5 · 10 ÷ 2), esquecendo a altura ou a gravidade."
+        },
+        {
+          "id": "fis-7ef-01-ex2",
+          "prompt": "Em uma usina hidrelétrica, a água desce pelos tubos e movimenta as turbinas. Qual sequência de transformações de energia acontece nesse processo?",
+          "options": [
+            "Elétrica → química",
+            "Cinética → química",
+            "Térmica → luminosa",
+            "Potencial gravitacional → cinética (e depois elétrica)"
+          ],
+          "answer": 3,
+          "explanation": "A água armazenada no reservatório, em grande altura, tem energia potencial gravitacional. Ao descer, ela ganha velocidade: energia cinética, que gira as turbinas do gerador e é convertida em energia elétrica."
+        }
+      ]
+    },
+    {
+      "id": "fis-7ef-02",
+      "title": "Calor e temperatura: propagação e isolantes térmicos",
+      "summary": "Temperatura e calor não são a mesma coisa. A temperatura está ligada ao grau de agitação das partículas de um corpo: quanto mais agitadas, maior a temperatura, medida em graus Celsius (°C). Calor é energia térmica em trânsito, e ele passa espontaneamente do corpo de maior temperatura para o de menor temperatura, até que os dois atinjam o equilíbrio térmico. A sensação térmica depende também do material: um piso de cerâmica parece mais frio que um tapete, embora os dois estejam à mesma temperatura, porque a cerâmica conduz calor mais rápido.\n\nO calor se propaga de três maneiras. Na condução, a energia passa de partícula para partícula por contato, principalmente nos sólidos; metais são bons condutores e madeira, ar, isopor e lã são isolantes. Na convecção, ocorrem correntes de líquidos e gases: o ar quente sobe e o frio desce, formando a brisa do mar e o funcionamento da geladeira. Na irradiação, o calor viaja como ondas eletromagnéticas e não precisa de meio material: é assim que o Sol aquece a Terra através do espaço.",
+      "formulas": [
+        "O calor flui espontaneamente do corpo de maior temperatura para o de menor temperatura até o equilíbrio térmico.",
+        "Condução: passa de partícula para partícula, por contato (principalmente em sólidos).",
+        "Convecção: correntes de fluidos (líquidos e gases): o quente sobe, o frio desce.",
+        "Irradiação: ondas eletromagnéticas; não precisa de meio material."
+      ],
+      "examples": [
+        "Uma colher de metal deixada numa panela quente esquenta rapidamente a mão, pois o metal conduz bem o calor. Já o cabo de madeira demora mais para aquecer, pois a madeira é isolante térmico.",
+        "Na praia, durante o dia, a areia aquece mais rápido que a água, porque tem calor específico menor: recebendo a mesma energia do Sol, sua temperatura sobe mais. O ar sobre a areia também esquenta, fica menos denso e sobe; o ar mais frio vindo do mar ocupa seu lugar, formando a brisa marítima (convecção)."
+      ],
+      "keyPoints": [
+        "Temperatura mede a agitação das partículas; calor é energia em trânsito.",
+        "O calor passa espontaneamente do quente para o frio até o equilíbrio térmico.",
+        "Condução: por contato; convecção: correntes em fluidos; irradiação: ondas, sem meio.",
+        "Metais são bons condutores; madeira, ar e isopor são isolantes.",
+        "Sensação térmica não é temperatura: depende do material e das condições do ambiente."
+      ],
+      "exercises": [
+        {
+          "id": "fis-7ef-02-ex1",
+          "prompt": "Ao colocar uma colher de alumínio e uma colher de pau em uma panela de água fervente, por que o cabo da colher de alumínio esquenta mais rápido?",
+          "options": [
+            "Porque a madeira conduz calor mais rápido que o alumínio",
+            "Porque o alumínio está mais frio que a água",
+            "Porque o alumínio é melhor condutor de calor que a madeira",
+            "Porque o calor só passa por irradiação"
+          ],
+          "answer": 2,
+          "explanation": "O alumínio é bom condutor térmico: o calor da água passa rapidamente de partícula para partícula ao longo da colher. A madeira é isolante, então a condução pelo cabo é lenta."
+        },
+        {
+          "id": "fis-7ef-02-ex2",
+          "prompt": "O Sol aquece a Terra mesmo separado dela pelo vácuo do espaço. Qual é o processo de propagação do calor responsável?",
+          "options": ["Condução", "Convecção", "Evaporação", "Irradiação"],
+          "answer": 3,
+          "explanation": "A irradiação é o único processo que não precisa de meio material: o calor chega à Terra como ondas eletromagnéticas (radiação). Condução e convecção exigem matéria, por isso não funcionam no vácuo."
+        }
+      ]
+    }
+  ]
+}

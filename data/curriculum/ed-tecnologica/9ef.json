@@ -1,0 +1,102 @@
+{
+  "subjectId": "ed-tecnologica",
+  "year": "9ef",
+  "modules": [
+    {
+      "id": "tec-9ef-01",
+      "title": "Introdução à programação com Python: variáveis, tipos e operadores",
+      "summary": "Programar é escrever instruções que o computador executa em sequência. Em **Python**, uma das linguagens mais usadas no ensino, começamos guardando valores em **variáveis**, que são nomes associados a dados na memória. A linha idade = 14 cria a variável idade com o valor inteiro 14. Os tipos básicos são int (números inteiros), float (números decimais), str (textos, entre aspas) e bool (True ou False).\n\nO comando input() sempre devolve texto. Por isso, para ler um número, usamos conversão: idade = int(input(\"Qual a sua idade? \")). Já print() mostra resultados na tela. As variáveis podem mudar de valor durante o programa, e o sinal = significa atribuir, não comparar. Para comparar, usamos ==. Os operadores aritméticos são +, -, *, /, // (divisão inteira), % (resto) e ** (potência).\n\nA ordem das operações segue a matemática: primeiro potências, depois multiplicações e divisões, por fim somas e subtrações; parênteses alteram essa ordem. Também é possível juntar textos com + ou montar mensagens com f-strings, como f\"Olá, {nome}\". Erros de sintaxe impedem o programa de rodar, enquanto erros de lógica produzem respostas erradas mesmo com o código funcionando: por isso é importante testar com exemplos conhecidos.",
+      "formulas": [
+        "variável = valor (o sinal = atribui; == compara).",
+        "Tipos básicos: int (inteiro), float (decimal), str (texto) e bool (True/False).",
+        "Leitura numérica: int(input(...)) ou float(input(...)); input() sozinho devolve str.",
+        "Operadores: + - * / // % **; parênteses definem a ordem de cálculo."
+      ],
+      "examples": [
+        "nota1 = float(input(\"Nota 1: \")) e nota2 = float(input(\"Nota 2: \")) permitem calcular media = (nota1 + nota2) / 2 e exibir com print(media).",
+        "Em 17 // 5 o resultado é 3 (quantas vezes 5 cabe em 17) e 17 % 5 é 2 (o resto da divisão)."
+      ],
+      "keyPoints": [
+        "Variável é um nome que guarda um valor que pode ser consultado ou alterado.",
+        "input() retorna texto; converta com int() ou float() quando precisar de números.",
+        "Use == para comparar e = para atribuir.",
+        "// devolve o quociente inteiro e % devolve o resto da divisão; ** calcula potência.",
+        "Sempre teste o programa com entradas conhecidas para verificar a lógica."
+      ],
+      "exercises": [
+        {
+          "id": "tec-9ef-01-ex1",
+          "prompt": "Qual é o resultado exibido pelo trecho de código Python abaixo?\n\nprint(17 // 5, 17 % 5)",
+          "options": [
+            "3.4 e 0",
+            "3 e 2",
+            "2 e 3",
+            "3 e 0"
+          ],
+          "answer": 1,
+          "explanation": "O operador // calcula a divisão inteira: 5 cabe 3 vezes em 17, então 17 // 5 vale 3. O operador % devolve o resto: 17 - 3 × 5 = 2. Logo, a saída é 3 e 2."
+        },
+        {
+          "id": "tec-9ef-01-ex2",
+          "prompt": "Qual é o valor da expressão Python 5 + 3 * 2 ** 2, considerando a precedência dos operadores?",
+          "options": [
+            "32",
+            "16",
+            "17",
+            "64"
+          ],
+          "answer": 2,
+          "explanation": "Primeiro resolve-se a potência 2 ** 2 = 4; depois a multiplicação 3 * 4 = 12; por fim a soma 5 + 12 = 17. Sem respeitar a precedência, chegaria a valores como 32 ou 64."
+        }
+      ]
+    },
+    {
+      "id": "tec-9ef-02",
+      "title": "Internet, redes e web: como os dados viajam e por que se proteger",
+      "summary": "A **internet** é uma enorme rede de redes que conecta computadores, celulares e servidores no mundo inteiro. Já a **web** é um dos serviços que funcionam sobre a internet: um conjunto de páginas e recursos acessados pelo navegador por meio de endereços (URLs). Quando você digita um endereço, o **DNS** traduz o nome do site em um endereço IP, que identifica o servidor na rede. Em seguida, o navegador envia um pedido (protocolo HTTP ou HTTPS) e recebe a página.\n\nOs dados não viajam em um bloco único: são divididos em **pacotes** que podem seguir caminhos diferentes e são remontados no destino. Roteadores e outros equipamentos encaminham esses pacotes. O protocolo TCP ajuda a garantir que cheguem completos e na ordem certa, enquanto o IP cuida do endereçamento. Quando o site usa HTTPS, a comunicação é protegida por criptografia TLS, dificultando que alguém leia ou altere as informações no caminho.\n\nA conexão à internet pode ser por cabo de fibra, sinal móvel 4G/5G ou Wi-Fi. Redes sem fio abertas exigem cuidado, pois o tráfego pode ser monitorado. Por isso, evite acessar banco e e-mail em redes públicas sem proteção, confirme se o endereço tem HTTPS e mantenha o navegador e o sistema atualizados.",
+      "formulas": [
+        "Internet = infraestrutura global de redes; Web = serviço de páginas e recursos acessado pelo navegador.",
+        "DNS traduz nomes de sites em endereços IP.",
+        "Dados viajam em pacotes, que são encaminhados e remontados no destino.",
+        "HTTPS = HTTP + TLS, que criptografa a comunicação entre navegador e servidor."
+      ],
+      "examples": [
+        "Ao acessar um site de notícias, o DNS descobre o IP do servidor, o navegador pede a página via HTTPS e o servidor devolve os arquivos em pacotes que o navegador monta.",
+        "Em uma rede Wi-Fi aberta de praça, uma pessoa evita entrar no aplicativo do banco e prefere usar os dados móveis, que são criptografados."
+      ],
+      "keyPoints": [
+        "Internet e web não são sinônimos: a web é um serviço que usa a internet.",
+        "O DNS converte nomes de domínio em endereços IP.",
+        "Os dados são divididos em pacotes e remontados no destino.",
+        "HTTPS usa TLS para proteger a comunicação contra leitura e alteração.",
+        "Redes públicas abertas merecem cuidado extra e HTTPS deve ser conferido."
+      ],
+      "exercises": [
+        {
+          "id": "tec-9ef-02-ex1",
+          "prompt": "Qual é a principal função do sistema DNS quando um usuário digita um endereço de site no navegador?",
+          "options": [
+            "Traduzir o nome do domínio em um endereço IP.",
+            "Criptografar as senhas salvas no computador.",
+            "Armazenar as cópias de segurança das páginas.",
+            "Medir a velocidade da conexão de internet."
+          ],
+          "answer": 0,
+          "explanation": "O DNS funciona como uma agenda: associa nomes fáceis de lembrar, como exemplo.com, ao endereço IP do servidor correspondente. Criptografia, backup e medição de velocidade são funções de outras tecnologias."
+        },
+        {
+          "id": "tec-9ef-02-ex2",
+          "prompt": "Um banco informa que seu site usa HTTPS. O que isso significa para o usuário?",
+          "options": [
+            "Que o site é necessariamente oficial e confiável.",
+            "Que a página carrega mais rápido que os sites sem HTTPS.",
+            "Que a comunicação entre navegador e servidor é criptografada por TLS.",
+            "Que o computador do usuário não pode ser infectado por programas."
+          ],
+          "answer": 2,
+          "explanation": "O HTTPS protege os dados em trânsito com TLS, dificultando que sejam lidos ou modificados no caminho. Ele não garante que o site seja honesto, nem impede vírus no aparelho, nem define a velocidade da conexão."
+        }
+      ]
+    }
+  ]
+}

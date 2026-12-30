@@ -1,8 +1,8 @@
 {
   "id": "https://thedeveloper314-png.github.io/estuda-plus/",
-  "name": "Estuda+ — Caderno de Estudos",
-  "short_name": "Estuda+",
-  "description": "Caderno de estudos gratuito com resumos de 11 matérias, flashcards com repetição espaçada, quizzes com explicação, pomodoro, planejador e caderno digital.",
+  "name": "Cativo Estudos — Estuda+",
+  "short_name": "Cativo Estudos",
+  "description": "Plataforma gratuita com 14 matérias, trilhas do 6º ano ao ENEM, 224 módulos com teoria e exercícios comentados, tutor Cativo IA, resumos, flashcards, quizzes, redação, pomodoro e planejador.",
   "lang": "pt-BR",
   "dir": "ltr",
   "categories": ["education"],

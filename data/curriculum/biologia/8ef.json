@@ -1,0 +1,100 @@
+{
+  "subjectId": "biologia",
+  "year": "8ef",
+  "modules": [
+    {
+      "id": "bio-8ef-01",
+      "title": "Reprodução humana e saúde sexual",
+      "summary": "Na puberdade, o hipotálamo e a hipófise estimulam os testículos e os ovários a produzir hormônios sexuais. Nos meninos, a testosterona promove o crescimento dos órgãos sexuais, o aparecimento de pelos, o engrossamento da voz e o início da produção de espermatozoides. Nas meninas, os estrogênios e a progesterona promovem o crescimento das mamas, o alargamento dos quadris, o surgimento de pelos e o início dos ciclos menstruais. Essas mudanças ocorrem em idades diferentes, o que é normal.\n\nNo sistema reprodutor feminino, os ovários produzem ovócitos e hormônios; as tubas uterinas levam o ovócito ao útero, e a fecundação geralmente ocorre na tuba. O útero abriga o embrião e o feto durante a gestação. No ciclo menstrual de cerca de 28 dias, a menstruação corresponde à descida do endométrio; por volta do 14º dia ocorre a ovulação. No sistema reprodutor masculino, os testículos produzem espermatozoides, que saem pela uretra. Na fecundação, o espermatozoide se une ao ovócito e forma o zigoto, que se divide até originar o embrião.\n\nPara evitar gestações, existem métodos de barreira, hormonais, DIU e cirúrgicos. A camisinha é o único método que também reduz o risco de infecções sexualmente transmissíveis (ISTs), como HIV, sífilis, HPV, gonorreia e clamídia. Vacinas contra HPV e hepatite B, testagem e tratamento completam a prevenção.",
+      "formulas": [
+        "Ciclo menstrual médio: 28 dias; ovulação próxima do 14º dia",
+        "Fecundação: espermatozoide + ovócito → zigoto (2n)",
+        "Camisinha: único método que também reduz o risco de ISTs",
+        "Menstruação: queda de estrogênio e progesterona → descamação do endométrio"
+      ],
+      "examples": [
+        "Se um ciclo menstrual de 28 dias começa em 1º de janeiro, o primeiro dia da menstruação é 1º de janeiro. A ovulação deve ocorrer perto do 14º dia, ou seja, em 14 de janeiro. O próximo ciclo deve começar por volta de 29 de janeiro. Variações de alguns dias são comuns e nem sempre indicam problema.",
+        "Uma pessoa usa apenas pílula anticoncepcional. A pílula combina hormônios que impedem a ovulação e espessam o muco cervical, mas não cria barreira física contra espermatozoides ou micro-organismos. Por isso ela é eficaz contra gravidez, mas não protege contra ISTs; o preservativo é necessário para essa proteção."
+      ],
+      "keyPoints": [
+        "A puberdade é controlada por hormônios e ocorre em ritmos diferentes em cada pessoa.",
+        "A fecundação geralmente ocorre na tuba uterina e origina o zigoto.",
+        "A camisinha é o método que prevê gravidez e também reduz o risco de ISTs.",
+        "Vacinas, testagem e tratamento são importantes na prevenção de ISTs."
+      ],
+      "exercises": [
+        {
+          "id": "bio-8ef-01-ex1",
+          "prompt": "Qual método contraceptivo também reduz o risco de infecções sexualmente transmissíveis?",
+          "options": [
+            "Pílula anticoncepcional",
+            "Preservativo (camisinha)",
+            "DIU de cobre",
+            "Ligadura das tubas uterinas"
+          ],
+          "answer": 1,
+          "explanation": "O preservativo é uma barreira física que impede o contato de fluidos e reduz a transmissão de ISTs. Pílula, DIU e ligadura atuam apenas na prevenção da gravidez, sem bloquear a passagem de micro-organismos."
+        },
+        {
+          "id": "bio-8ef-01-ex2",
+          "prompt": "Em condições normais, em qual local do sistema reprodutor feminino ocorre a fecundação?",
+          "options": [
+            "Ovário",
+            "Útero",
+            "Tuba uterina",
+            "Vagina"
+          ],
+          "answer": 2,
+          "explanation": "O ovócito é liberado pelo ovário e captado pela tuba uterina. É na tuba que ele normalmente encontra o espermatozoide e ocorre a fecundação. Depois, o embrião segue para o útero, onde se implanta."
+        }
+      ]
+    },
+    {
+      "id": "bio-8ef-02",
+      "title": "Sistema locomotor e alimentação saudável",
+      "summary": "Os ossos formam o esqueleto, sustentam o corpo, protegem órgãos, armazenam cálcio e fósforo e produzem células sanguíneas na medula óssea vermelha. Os músculos se ligam aos ossos por tendões e, ao se contrair, produzem movimento; ligamentos unem osso a osso nas articulações. Os músculos só puxam, não empurram, por isso trabalham em pares antagonistas: no braço, o bíceps contrai para flexionar o antebraço enquanto o tríceps relaxa; para estender, ocorre o contrário. Ossos e músculos precisam de cálcio, proteínas, vitamina D e exercícios regulares.\n\nUma alimentação saudável fornece energia e materiais para o corpo. Carboidratos e proteínas fornecem cerca de 4 kcal por grama; lipídios fornecem cerca de 9 kcal por grama. Carboidratos são a principal fonte rápida de energia, proteínas são usadas na construção e reparação de tecidos e lipídios formam reservas, membranas e hormônios. Vitaminas, minerais, fibras e água não fornecem energia, mas são essenciais para o funcionamento do corpo.\n\nUma dieta equilibrada é variada, com frutas, verduras, legumes, cereais integrais, feijões, carnes e ovos em quantidades adequadas. O excesso de açúcar, sódio e gorduras saturadas e trans em ultraprocessados favorece obesidade, hipertensão e diabetes. Praticar atividade física, dormir bem e evitar bebidas açucaradas previnem doenças e melhoram a qualidade de vida.",
+      "formulas": [
+        "Carboidratos: cerca de 4 kcal/g; proteínas: cerca de 4 kcal/g; lipídios: cerca de 9 kcal/g",
+        "Energia total (kcal) = 4 × g(carboidratos + proteínas) + 9 × g(lipídios)",
+        "Tendão = músculo–osso; ligamento = osso–osso",
+        "Movimento: músculos antagonistas (um contrai, o outro relaxa)"
+      ],
+      "examples": [
+        "Um lanche contém 20 g de carboidratos, 5 g de proteínas e 10 g de lipídios. A energia é 20 × 4 + 5 × 4 + 10 × 9 = 80 + 20 + 90 = 190 kcal. Vitaminas e minerais presentes no lanche não entram nessa conta, pois não fornecem energia.",
+        "Para flexionar o antebraço, o bíceps se contrai e encurta, enquanto o tríceps relaxa e se alonga. Para estender o braço, o tríceps se contrai e o bíceps relaxa. Um músculo não consegue empurrar o osso de volta, por isso os dois trabalham em conjunto."
+      ],
+      "keyPoints": [
+        "Ossos sustentam, protegem, armazenam minerais e produzem células sanguíneas na medula óssea vermelha.",
+        "Tendões ligam músculo a osso; ligamentos ligam osso a osso.",
+        "Lipídios fornecem 9 kcal/g; carboidratos e proteínas fornecem 4 kcal/g.",
+        "Vitaminas e minerais não fornecem energia, mas são indispensáveis ao metabolismo."
+      ],
+      "exercises": [
+        {
+          "id": "bio-8ef-02-ex1",
+          "prompt": "Qual grupo de nutrientes fornece cerca de 9 kcal por grama?",
+          "options": [
+            "Lipídios",
+            "Proteínas",
+            "Carboidratos",
+            "Vitaminas"
+          ],
+          "answer": 0,
+          "explanation": "Os lipídios são a reserva energética mais concentrada e fornecem cerca de 9 kcal/g. Carboidratos e proteínas fornecem cerca de 4 kcal/g, e vitaminas não fornecem energia."
+        },
+        {
+          "id": "bio-8ef-02-ex2",
+          "prompt": "Uma refeição contém 40 g de carboidratos, 10 g de proteínas e 10 g de lipídios. Qual é o valor energético aproximado dessa refeição?",
+          "options": [
+            "200 kcal",
+            "240 kcal",
+            "390 kcal",
+            "290 kcal"
+          ],
+          "answer": 3,
+          "explanation": "Calculamos separadamente: 40 g de carboidratos × 4 = 160 kcal; 10 g de proteínas × 4 = 40 kcal; 10 g de lipídios × 9 = 90 kcal. Total: 160 + 40 + 90 = 290 kcal. A alternativa 390 kcal surgiria se os lipídios fossem contados como 4 kcal/g."
+        }
+      ]
+    }
+  ]
+}

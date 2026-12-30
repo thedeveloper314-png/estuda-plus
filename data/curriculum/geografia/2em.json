@@ -1,0 +1,106 @@
+{
+  "subjectId": "geografia",
+  "year": "2em",
+  "modules": [
+    {
+      "id": "geo-2em-01",
+      "title": "Geografia econômica: setores, globalização e cadeias globais de valor",
+      "summary": "A **economia** divide-se em **setores**: **primário** (extração: agricultura, pecuária, mineração, pesca, extrativismo), **secundário** (transformação: indústria, construção, energia), **terciário** (serviços: comércio, transporte, saúde, educação, finanças, TI, administração pública) e **quaternário** (serviços baseados em conhecimento, P&D, inovação, consultoria de alta especialização). A **globalização** aprofundou a divisão internacional do trabalho: países centrais concentram atividades de alto valor agregado (quaternário, tecnologia, finanças, marcas, patentes); países periféricos especializam-se em primário e manufaturas de baixo valor; países semiperiféricos (como o Brasil) têm misto.\n\nAs **cadeias globais de valor (CGV)** fragmentam a produção entre países: design e P&D nos EUA/Europa/Ásia desenvolvida, componentes em vários países, montagem na China/Vietnã/México, logística e marketing globais. Quem controla a propriedade intelectual e a marca captura a maior parte do lucro (ex.: iPhone — design Apple/EUA, chips Taiwan/EUA/Coréia, montagem China). O **comércio internacional** é regido pela OMC, acordos bilaterais e blocos (UE, USMCA, Mercosul, AfCFTA, RCEP).\n\nO **Investimento Estrangeiro Direto (IED)** move capital para instalação de fábricas, aquisição de empresas e infraestrutura. **Paraísos fiscais** e planejamento tributário agressivo erosionam bases tributárias. A **nova geografia industrial** vê relocalização (*reshoring*, *nearshoring*, *friendshoring*) por riscos geopolíticos, pandemia e cadeias de suprimento. A **indústria 4.0** e a **economia verde** (hidrogênio verde, baterias, energias renováveis) redesenham mapas de investimento.",
+      "formulas": [
+        "Setores: primário (extração) → secundário (indústria) → terciário (serviços) → quaternário (conhecimento/P&D)",
+        "Globalização: divisão internacional do trabalho — centro (alto valor) × periferia (primário/baixo valor) × semiperiferia (misto)",
+        "Cadeias Globais de Valor (CGV): fragmentação transfronteiriça; lucro concentrado em P&D, marca, propriedade intelectual",
+        "Blocos: UE, USMCA, Mercosul, AfCFTA, RCEP; OMC regula comércio multilateral",
+        "IED: capital para fábricas, aquisições, infraestrutura; paraísos fiscais erosionam arrecadação",
+        "Tendências: reshoring/nearshoring/friendshoring, indústria 4.0, economia verde (H₂ verde, baterias)"
+      ],
+      "examples": [
+        "Um smartphone tem design e software nos EUA (quaternário), processador de Taiwan (secundário de alta tech), tela da Coreia, sensores do Japão, montagem na China/Índia (secundário), venda global (terciário). A Apple captura a maior fatia do valor pela marca e ecossistema.",
+        "O Mercosul (Brasil, Argentina, Paraguai, Uruguai, Bolívia em adesão) é união aduaneira imperfeita: tarifa externa comum incompleta, livre comércio interno com exceções. O acordo Mercosul-UE (2024) prevê liberalização progressiva."
+      ],
+      "keyPoints": [
+        "Quatro setores econômicos: primário, secundário, terciário, quaternário (conhecimento/inovação).",
+        "Globalização cria cadeias globais de valor; países centrais ficam com P&D, marca, finanças; periferia com commodities e montagem.",
+        "CGV: quem tem propriedade intelectual e marca lucra mais; montagem é etapa de baixo valor agregado.",
+        "Blocos econômicos e OMC regulam comércio; IED move fábricas e infraestrutura entre países.",
+        "Riscos recentes (pandemia, geopolítica) impulsionam reshoring/nearshoring; economia verde e indústria 4.0 criam novos polos."
+      ],
+      "exercises": [
+        {
+          "id": "geo-2em-01-ex1",
+          "prompt": "Em uma cadeia global de valor (CGV), a etapa que costuma concentrar a maior parcela do valor agregado e do lucro é:",
+          "options": [
+            "A extração de matérias-primas (setor primário)",
+            "A montagem final do produto em fábricas de baixo custo",
+            "O design, a pesquisa e desenvolvimento (P&D), a marca e a propriedade intelectual",
+            "O transporte marítimo internacional de contêineres"
+          ],
+          "answer": 2,
+          "explanation": "Nas CGV, o lucro concentra-se no 'sorriso da curva de valor': P&D, design, marca, software, propriedade intelectual (etapas quaternárias). Extração e montagem são etapas de menor valor agregado; o transporte é serviço logístico necessário, mas não captura a renda da inovação."
+        },
+        {
+          "id": "geo-2em-01-ex2",
+          "prompt": "O termo *nearshoring* refere-se a:",
+          "options": [
+            "Trazer toda a produção de volta para o país de origem da matriz",
+            "Deslocar etapas da cadeia para países geograficamente próximos e/ou aliados políticos, reduzindo riscos logísticos e geopolíticos",
+            "Transferir a produção para o país com a mão de obra mais barata do momento",
+            "Eliminar estoques e adotar produção *just-in-time* global"
+          ],
+          "answer": 1,
+          "explanation": "*Reshoring* é trazer para o país de origem; *nearshoring* é mover para países vizinhos ou aliados (ex.: empresas dos EUA indo para o México); *friendshoring* prioriza aliados políticos. Todos visam reduzir dependência de fornecedores distantes ou rivais."
+        }
+      ]
+    },
+    {
+      "id": "geo-2em-02",
+      "title": "Geografia urbana: metrópoles, regiões metropolitanas e desafios da cidade contemporânea",
+      "summary": "A **urbanização** mundial superou 50% em 2007 e caminha para 70% em 2050. As **metrópoles** são cidades que exercem comando e controle sobre uma área ampla, articulando fluxos de pessoas, capitais, informações e mercadorias. Formam **regiões metropolitanas** (conurbação de municípios vizinhos com integração funcional) e **megalópoles** (cadeia de metrópoles interligadas, ex.: BosWash nos EUA, Tóquio-Osaka no Japão, Rio-São Paulo no Brasil).\n\nA **estrutura intraurbana** clássica (Burgess, Hoyt, Harris-Ullman) descreve CBD (centro), zona de transição, áreas residenciais por renda e subcentros. Na **cidade contemporânea**, há **fragmentação socioespacial**: centros gentrificados, periferias distantes com infraestrutura precária, *gated communities* (condomínios fechados), *edge cities* (subcentros policêntricos em antigas periferias) e ocupações informais (favelas, loteamentos irregulares). No Brasil, o **Estatuto da Cidade (Lei 10.257/2001)** institui **plano diretor**, **ZEIS** (Zonas Especiais de Interesse Social), **outorga onerosa**, **IPI progressivo no tempo** e **parcelamento, edificação ou utilização compulsórios**.\n\nDesafios: **mobilidade** (transporte público de massa, integração modal, mobilidade ativa), **saneamento** (água, esgoto, drenagem, resíduos — marco legal do saneamento, Lei 14.026/2020), **habitação** (déficit quantitativo e qualitativo), **resiliência climática** (enchentes, ilhas de calor, áreas de risco), **segurança** e **governança metropolitana** (consórcios, fundos, planejamento integrado). A **Agenda 2030 (ODS 11)** e a **Nova Agenda Urbana (ONU-Habitat)** orientam políticas para cidades inclusivas, seguras, resilientes e sustentáveis.",
+      "formulas": [
+        "Metrópole = comando/controle regional; Região Metropolitana = conurbação + integração funcional; Megalópole = cadeia de metrópoles",
+        "Estrutura clássica: CBD → transição → residencial (por renda) → subcentros; Contemporânea: fragmentação, gentrificação, *gated communities*, *edge cities*, favelas",
+        "Estatuto da Cidade (Lei 10.257/2001): plano diretor, ZEIS, outorga onerosa, IPTU progressivo, parcelamento compulsório",
+        "Marco Legal do Saneamento (Lei 14.026/2020): universalização até 2033, regionalização, regulação",
+        "Desafios: mobilidade (transporte de massa, ativa), saneamento, habitação, resiliência climática, governança metropolitana",
+        "ODS 11 (Agenda 2030) + Nova Agenda Urbana (ONU-Habitat): cidades inclusivas, seguras, resilientes, sustentáveis"
+      ],
+      "examples": [
+        "A RMSP (Região Metropolitana de São Paulo) tem 39 municípios conurbados; o centro expandido gentrifica-se enquanto a periferia leste e sul concentra longos deslocamentos pendulares. O Rodoanel e o metrô tentam estruturar a mobilidade regional.",
+        "Curitiba (PR) pioneira no BRT (Bus Rapid Transit) e no plano diretor com eixos estruturais de adensamento ao longo de corredores de ônibus; referência em planejamento urbano integrado transporte-uso do solo."
+      ],
+      "keyPoints": [
+        "Metrópoles comandam regiões; regiões metropolitanas integram municípios conurbados; megalópoles encadeiam metrópoles.",
+        "Cidade contemporânea é fragmentada: gentrificação no centro, periferias distantes, condomínios fechados, *edge cities*, favelas.",
+        "Estatuto da Cidade (2001) dá instrumentos: plano diretor, ZEIS, outorga onerosa, IPTU progressivo, uso compulsório.",
+        "Marco do Saneamento (2020) meta universalização 2033; mobilidade de massa e ativa são essenciais.",
+        "Resiliência climática, governança metropolitana e ODS 11 orientam o futuro urbano."
+      ],
+      "exercises": [
+        {
+          "id": "geo-2em-02-ex1",
+          "prompt": "O instrumento urbanístico **ZEIS (Zona Especial de Interesse Social)**, previsto no Estatuto da Cidade, destina-se a:",
+          "options": [
+            "Regularizar e urbanizar assentamentos de baixa renda e garantir moradia digna",
+            "Criar áreas exclusivas para empreendimentos de alto padrão",
+            "Reservar terrenos para expansão industrial nas periferias",
+            "Proibir qualquer construção em áreas de risco geológico"
+          ],
+          "answer": 0,
+          "explanation": "ZEIS são áreas delimitadas no plano diretor para regularização fundiária, urbanização de favelas e produção de habitação de interesse social. É ferramenta de combate à segregação. Áreas de risco têm tratamento específico (não edificação, remoção), mas ZEIS foca na inclusão."
+        },
+        {
+          "id": "geo-2em-02-ex2",
+          "prompt": "Uma **megalópole** é corretamente definida como:",
+          "options": [
+            "Uma única cidade com mais de 10 milhões de habitantes",
+            "Uma cadeia contínua de metrópoles e regiões metropolitanas interligadas funcional e fisicamente",
+            "O centro financeiro de um país",
+            "Qualquer aglomeração urbana com mais de 1 milhão de habitantes"
+          ],
+          "answer": 1,
+          "explanation": "Megalópole (ex.: BosWash EUA, Tóquio-Nagoya-Osaka, Rio-São Paulo) é a integração de várias metrópoles/regiões metropolitanas em um corredor urbano contínuo. Cidade de 10 mi+ é megacidade; centro financeiro é função, não forma."
+        }
+      ]
+    }
+  ]
+}

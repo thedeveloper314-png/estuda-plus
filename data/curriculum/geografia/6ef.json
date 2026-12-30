@@ -1,0 +1,96 @@
+{
+  "subjectId": "geografia",
+  "year": "6ef",
+  "modules": [
+    {
+      "id": "geo-6ef-01",
+      "title": "Paisagem, lugar e espaço geográfico",
+      "summary": "A Geografia estuda o **espaço geográfico**, isto é, a natureza transformada pela ação das pessoas ao longo do tempo. Para compreendê-lo, usa conceitos como paisagem, lugar, território, região e escala. A **paisagem** é tudo o que podemos perceber pelos sentidos em determinado momento: pode ser natural, quando predominam elementos da natureza, ou cultural (humanizada), quando há campos, cidades, estradas e outras marcas da sociedade.\n\nO **lugar** é a parte do espaço com que cada pessoa se identifica e onde vive sua rotina: a casa, a escola, o bairro. Já o **território** envolve relações de poder, posse e controle sobre uma área, como o território de um país ou de uma comunidade. A paisagem muda com o tempo: uma área de mata pode se transformar em bairro residencial, e uma antiga fábrica pode virar centro cultural.\n\nA Geografia também trabalha com diferentes escalas: o local, o regional, o nacional e o global. Um mesmo fato, como a poluição de um rio, pode ser analisado em várias escalas, ligando o lugar em que vivemos a processos maiores.",
+      "formulas": [
+        "Espaço geográfico = natureza + ação humana ao longo do tempo",
+        "Paisagem natural (predomínio da natureza) × paisagem cultural (transformada pela sociedade)",
+        "Lugar = vivência e identidade; território = poder e controle",
+        "Escalas: local → regional → nacional → global"
+      ],
+      "examples": [
+        "Um pasto com gado e uma floresta formam paisagens distintas; se o pasto é substituído por casas e ruas, a paisagem cultural se transforma.",
+        "O bairro onde você mora é seu lugar; a cidade e o país são territórios com regras e poderes próprios, como a prefeitura e o governo federal."
+      ],
+      "keyPoints": [
+        "A Geografia estuda o espaço geográfico, a natureza transformada pela sociedade.",
+        "Paisagem é o que percebemos do espaço em um momento; pode ser natural ou cultural.",
+        "Lugar envolve vivência e identidade; território envolve poder e controle.",
+        "As escalas geográficas vão do local ao global."
+      ],
+      "exercises": [
+        {
+          "id": "geo-6ef-01-ex1",
+          "prompt": "Uma praça com árvores, bancos e casas ao redor é um exemplo de:",
+          "options": [
+            "Paisagem apenas natural",
+            "Paisagem cultural, com elementos da natureza e da ação humana",
+            "Território sem regras",
+            "Espaço sem identidade"
+          ],
+          "answer": 1,
+          "explanation": "A praça reúne elementos naturais (árvores, terra) e elementos construídos pela sociedade (bancos, calçadas, casas), por isso é uma paisagem cultural. Paisagem natural é aquela em que predominam os elementos da natureza."
+        },
+        {
+          "id": "geo-6ef-01-ex2",
+          "prompt": "O conceito de lugar, em Geografia, está mais associado a:",
+          "options": [
+            "Relações de poder e soberania de um Estado",
+            "Apenas aos limites oficiais entre países",
+            "Vivência, afetividade e identidade das pessoas com o espaço",
+            "Apenas à escala global"
+          ],
+          "answer": 2,
+          "explanation": "Lugar é o espaço carregado de vivência e identidade: é onde a pessoa mora, estuda e cria laços. Relações de poder e controle sobre uma área definem o conceito de território, não o de lugar."
+        }
+      ]
+    },
+    {
+      "id": "geo-6ef-02",
+      "title": "Cartografia: mapas, coordenadas e escala",
+      "summary": "A **cartografia** é a arte e a técnica de representar a superfície da Terra por meio de mapas, cartas, croquis e maquetes. Como a Terra é esférica, toda representação em uma folha plana exige **projeções cartográficas**, cada uma com distorções. A projeção de Mercator, por exemplo, facilita a navegação, mas amplia as áreas próximas aos polos; a de Peters valoriza as proporções reais das áreas.\n\nOs mapas usam **escala**, que indica quantas vezes o espaço real foi reduzido. Na escala 1:100.000, cada centímetro do mapa representa 1 quilômetro no terreno. Os elementos essenciais de um mapa incluem título, legenda, orientação (rosa dos ventos) e fonte.\n\nPara localizar qualquer ponto, usamos as **coordenadas geográficas**: **latitude**, medida a partir do Equador (de 0° a 90° N ou S), e **longitude**, medida a partir do Meridiano de Greenwich (de 0° a 180° L ou O). O Brasil, por exemplo, está quase todo no Hemisfério Sul e no Ocidente. As curvas de nível representam o relevo e as altitudes.",
+      "formulas": [
+        "Escala 1:100.000 → 1 cm no mapa = 1 km no terreno",
+        "Latitude: Equador (0°) → polos (90° N e S); longitude: Greenwich (0°) → 180° L e O",
+        "Projeções: Mercator (navegação, áreas polares ampliadas) × Peters (proporções de área)",
+        "Mapa completo: título + legenda + escala + orientação + fonte"
+      ],
+      "examples": [
+        "Se um mapa tem escala 1:50.000 e duas cidades estão a 4 cm no papel, a distância real é 4 × 50.000 = 200.000 cm = 2 km.",
+        "Brasília está aproximadamente a 15°45' S e 47°55' O: latitude sul e longitude oeste, portanto no Hemisfério Sul e a oeste de Greenwich."
+      ],
+      "keyPoints": [
+        "Cartografia é a representação da Terra por meio de mapas, cartas e outras formas.",
+        "Toda projeção cartográfica apresenta distorções; Mercator e Peters distorcem de modos diferentes.",
+        "A escala indica a relação entre as medidas do mapa e as do terreno real.",
+        "A latitude é medida a partir do Equador; a longitude, a partir de Greenwich.",
+        "O Brasil está quase todo no Hemisfério Sul e no Hemisfério Ocidental."
+      ],
+      "exercises": [
+        {
+          "id": "geo-6ef-02-ex1",
+          "prompt": "Em um mapa de escala 1:200.000, uma distância de 3 cm no papel corresponde, no terreno, a:",
+          "options": ["600 m", "6 km", "60 km", "2 km"],
+          "answer": 1,
+          "explanation": "Multiplica-se 3 cm por 200.000: 600.000 cm. Como 100.000 cm equivalem a 1 km, o resultado é 6 km. Escala é sempre a razão entre a medida no mapa e a medida real."
+        },
+        {
+          "id": "geo-6ef-02-ex2",
+          "prompt": "A longitude é a distância angular de um ponto medida em relação:",
+          "options": [
+            "Ao Equador",
+            "Ao Trópico de Capricórnio",
+            "Ao Meridiano de Greenwich",
+            "Ao polo Norte"
+          ],
+          "answer": 2,
+          "explanation": "A longitude indica a posição leste ou oeste em relação ao Meridiano de Greenwich, adotado como 0°. A latitude, por sua vez, é medida em relação ao Equador, entre 0° e 90° para norte ou sul."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "subjectId": "espanhol",
+  "year": "7ef",
+  "modules": [
+    {
+      "id": "esp-7ef-01",
+      "title": "Presente do indicativo: verbos regulares em -ar, -er e -ir",
+      "summary": "Em espanhol os verbos se dividem em três conjugações, de acordo com a terminação do infinitivo: **-ar** (*hablar* = falar, *estudiar* = estudar, *trabajar* = trabalhar), **-er** (*comer* = comer, *beber* = beber, *aprender* = aprender) e **-ir** (*vivir* = morar/viver, *escribir* = escrever, *abrir* = abrir). O **presente do indicativo** é usado para ações habituais, verdades e fatos atuais: *Estudio español todos los días* (Estudo espanhol todos os dias).\n\nAs terminações regulares são: -ar → *-o, -as, -a, -amos, -áis, -an* (*hablo, hablas, habla, hablamos, habláis, hablan*); -er → *-o, -es, -e, -emos, -éis, -en* (*como, comes, come, comemos, coméis, comen*); -ir → *-o, -es, -e, -imos, -ís, -en* (*vivo, vives, vive, vivimos, vivís, viven*). Como as terminações já indicam quem pratica a ação, os pronomes sujeto costumam ser omitidos: *Trabajo en una escuela* (Trabalho em uma escola), *¿Dónde vives?* (Onde você mora?).\n\nAtenção às diferenças regionais: *vosotros/vosotras* (vós) é usado sobretudo na Espanha, enquanto na América Latina usamos *ustedes* (vocês). Algumas expressões de tempo ajudam a descrever a rotina: *todos los días* (todos os dias), *por la mañana* (de manhã), *por la tarde* (à tarde), *por la noche* (à noite), *los lunes* (às segundas-feiras), *siempre* (sempre), *nunca* (nunca) e *a veces* (às vezes).",
+      "formulas": [
+        "-ar: -o, -as, -a, -amos, -áis, -an (hablar → hablo, hablas, habla, hablamos, habláis, hablan)",
+        "-er: -o, -es, -e, -emos, -éis, -en (comer → como, comes, come, comemos, coméis, comen)",
+        "-ir: -o, -es, -e, -imos, -ís, -en (vivir → vivo, vives, vive, vivimos, vivís, viven)",
+        "O pronome sujeto costuma ser omitido: Trabajo en una escuela. / ¿Dónde vives?"
+      ],
+      "examples": [
+        "'Estudio español por la mañana y trabajo por la tarde.' — Estudo espanhol de manhã e trabalho à tarde.",
+        "'¿Dónde vives? — Vivo en São Paulo.' — Onde você mora? — Moro em São Paulo."
+      ],
+      "keyPoints": [
+        "São três conjugações: -ar, -er e -ir.",
+        "As terminações mudam conforme a pessoa: hablo, hablas, habla...",
+        "O pronome sujeto geralmente é dispensável: Vivo en Brasil.",
+        "Vosotros é usado na Espanha; ustedes, na América Latina."
+      ],
+      "exercises": [
+        {
+          "id": "esp-7ef-01-ex1",
+          "prompt": "Complete a frase: 'Yo ___ español y mi hermana ___ inglés.'",
+          "options": ["habla / estudia", "hablo / estudias", "hablo / estudia", "hablas / estudio"],
+          "answer": 2,
+          "explanation": "Com 'yo', o verbo 'hablar' fica 'hablo'; com 'mi hermana' (ela), 'estudiar' fica 'estudia'. As demais opções trocam as terminações entre as pessoas do discurso."
+        },
+        {
+          "id": "esp-7ef-01-ex2",
+          "prompt": "Complete: '¿Dónde ___ tus padres? — Ellos ___ en Madrid.'",
+          "options": ["viven / viven", "vive / vive", "vives / viven", "viven / vive"],
+          "answer": 0,
+          "explanation": "'Tus padres' e 'ellos' correspondem à terceira pessoa do plural, então o verbo 'vivir' fica 'viven' nas duas lacunas. 'Vive' é singular e 'vives' é a forma de 'tú'."
+        }
+      ]
+    },
+    {
+      "id": "esp-7ef-02",
+      "title": "A família, o verbo tener e os adjetivos possessivos",
+      "summary": "Para falar da **família** em espanhol, usamos: *la familia* (a família), *los padres* (os pais), *la madre* (a mãe), *el padre* (o pai), *el hermano / la hermana* (irmão/irmã), *los abuelos* (avós), *el tío / la tía* (tio/tia), *el primo / la prima* (primo/prima), *el hijo / la hija* (filho/filha), *el esposo / la esposa* (esposo/esposa), *el sobrino / la sobrina* (sobrinho/sobrinha) e *el nieto / la nieta* (neto/neta). As palavras têm gênero, então dizemos *tengo un hermano y dos hermanas*.\n\nO verbo **tener** (ter) é irregular no presente: *tengo, tienes, tiene, tenemos, tenéis, tienen*. Usamos *tener* para posse (*Tengo una bicicleta* = Tenho uma bicicleta) e para a idade (*Tengo doce años* = Tenho doze anos); para perguntar: *¿Cuántos años tienes?* / *¿Cuántos hermanos tienes? — Tengo dos.* Para descrever pessoas, usamos *ser*: *Mi padre es alto* (Meu pai é alto); *Mi prima es simpática* (Minha prima é simpática).\n\nOs **adjetivos possessivos** são *mi/mis* (meu/meus), *tu/tus* (seu/seus, de você), *su/sus* (dele/dela/você/deles/vocês), *nuestro/nuestra/nuestros/nuestras* (nosso/a)(s) e *vuestro/vuestra...* (de vós). Eles concordam em gênero e número com aquilo que é possuído: *mis primos* (meus primos), *nuestra casa* (nossa casa). Como *su* é ambíguo, usa-se *de él, de ella, de usted, de ellos* para esclarecer: *su casa = la casa de ella* (a casa dela).",
+      "formulas": [
+        "tener: tengo, tienes, tiene, tenemos, tenéis, tienen",
+        "Idade com tener: Tengo doce años. / ¿Cuántos años tienes?",
+        "Posesivos: mi(s), tu(s), su(s), nuestro/a(s) — concordam em número e gênero com o possuído",
+        "su é ambíguo: su casa = casa dele/dela/você/deles; para esclarecer: la casa de ella"
+      ],
+      "examples": [
+        "'Mis abuelos tienen una casa en el campo.' — Meus avós têm uma casa no campo.",
+        "'¿Cuántos hermanos tienes? — Tengo dos hermanos y una hermana.' — Quantos irmãos você tem? — Tenho dois irmãos e uma irmã."
+      ],
+      "keyPoints": [
+        "tener é irregular: tengo, tienes, tiene, tenemos, tenéis, tienen.",
+        "Idade se diz com tener: Tengo trece años.",
+        "Os possessivos concordam com o que é possuído: mis primos, nuestra casa.",
+        "Para descrever pessoas usamos ser: Mi hermana es divertida."
+      ],
+      "exercises": [
+        {
+          "id": "esp-7ef-02-ex1",
+          "prompt": "Complete: 'Mi hermana ___ quince años y yo ___ trece.'",
+          "options": ["tienes / tengo", "tengo / tiene", "tiene / tengo", "tiene / tiene"],
+          "answer": 2,
+          "explanation": "Com 'mi hermana' (ela), usamos 'tiene' (terceira pessoa do singular); com 'yo', usamos 'tengo' (primeira pessoa). 'Tienes' é a forma de 'tú', por isso as outras opções não combinam com os sujeitos."
+        },
+        {
+          "id": "esp-7ef-02-ex2",
+          "prompt": "Escolha a frase correta:",
+          "options": [
+            "Nuestros abuelos tiene una casa.",
+            "Nuestro abuelos tienen una casa.",
+            "Nuestras abuelos tienen una casa.",
+            "Nuestros abuelos tienen una casa."
+          ],
+          "answer": 3,
+          "explanation": "'Abuelos' é masculino plural, então o possessivo correto é 'nuestros' (terminação -os), e o verbo 'tener' com 'ellos' é 'tienen'. As outras opções erram a concordância do possessivo ou a forma do verbo."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "subjectId": "matematica",
+  "year": "7ef",
+  "modules": [
+    {
+      "id": "mat-7ef-01",
+      "title": "Números inteiros: reta numérica e operações",
+      "summary": "Os números inteiros (Z) ampliam os naturais com os negativos: ..., −3, −2, −1, 0, 1, 2, 3, ... Eles aparecem em temperaturas abaixo de zero, saldos bancários, altitudes abaixo do nível do mar e andares de subsolo. Na reta numérica, quanto mais à direita, maior o número, por isso −2 > −5. O módulo de um número é sua distância até o zero e nunca é negativo: |−7| = 7 e |7| = 7.\n\nNa adição, se os sinais são iguais, somamos os módulos e conservamos o sinal (+3 + +5 = +8; −3 + (−5) = −8); se os sinais são diferentes, subtraímos os módulos e usamos o sinal do número de maior módulo (−8 + 3 = −5). A subtração se transforma em adição do oposto: a − b = a + (−b), logo 5 − (−3) = 5 + 3 = 8. Na multiplicação e na divisão, sinais iguais dão resultado positivo e sinais diferentes dão resultado negativo: (−4) × (−6) = +24 e −36 ÷ 9 = −4. Na potenciação, base negativa com expoente par gera resultado positivo, e com expoente ímpar, negativo: (−2)³ = −8 e (−2)⁴ = 16.",
+      "formulas": [
+        "Adição: sinais iguais → soma dos módulos com o mesmo sinal; sinais diferentes → diferença dos módulos com o sinal do maior módulo.",
+        "Subtração: a − b = a + (−b) (somar o oposto).",
+        "Multiplicação e divisão: sinais iguais → positivo; sinais diferentes → negativo.",
+        "Potência de base negativa: expoente par → resultado positivo; expoente ímpar → resultado negativo."
+      ],
+      "examples": [
+        "Calcule −8 + 3 − (−5). Primeiro, −8 + 3 = −5: os módulos são 8 e 3, a diferença é 5 e o sinal é o de −8. Depois, −5 − (−5) = −5 + 5 = 0.",
+        "Resolva (−2)³ + (−3)² × (−2). Temos (−2)³ = −8 e (−3)² = +9. Então 9 × (−2) = −18 e, por fim, −8 + (−18) = −26."
+      ],
+      "keyPoints": [
+        "O módulo de um número é sua distância até o zero e é sempre positivo ou nulo.",
+        "Na reta numérica, quem está mais à direita é maior: −2 > −5.",
+        "Subtrair um número negativo equivale a somar o seu oposto.",
+        "Sinais iguais na multiplicação ou divisão dão resultado positivo; sinais diferentes, negativo.",
+        "Na potência de base negativa: expoente par → positivo; expoente ímpar → negativo."
+      ],
+      "exercises": [
+        {
+          "id": "mat-7ef-01-ex1",
+          "prompt": "O saldo de uma conta bancária era −R$ 120,00. Foram depositados R$ 75,00 e, em seguida, foi debitado um pagamento de R$ 40,00. Qual é o saldo final?",
+          "options": ["−R$ 85,00", "−R$ 35,00", "R$ 85,00", "−R$ 185,00"],
+          "answer": 0,
+          "explanation": "Depósito é adição: −120 + 75 = −45. Pagamento é subtração: −45 − 40 = −85. O saldo final é −R$ 85,00, ou seja, a conta continua negativa em 85 reais."
+        },
+        {
+          "id": "mat-7ef-01-ex2",
+          "prompt": "Qual é o resultado da expressão (−3)² − 4 × (−2) + (−10) ÷ (−5)?",
+          "options": ["−1", "5", "19", "27"],
+          "answer": 2,
+          "explanation": "Primeiro potências e multiplicações/divisões: (−3)² = 9; 4 × (−2) = −8, e subtrair −8 equivale a +8; (−10) ÷ (−5) = +2. Somando: 9 + 8 + 2 = 19."
+        }
+      ]
+    },
+    {
+      "id": "mat-7ef-02",
+      "title": "Equações do 1º grau com uma incógnita",
+      "summary": "Uma equação é uma igualdade que contém pelo menos uma letra, a incógnita, cujo valor queremos descobrir. Resolver uma equação é encontrar o valor da incógnita que torna a igualdade verdadeira. A ideia básica é a da balança de dois pratos: o que é feito de um lado deve ser feito do outro lado. Assim, se somamos, subtraímos, multiplicamos ou dividimos (por número diferente de zero) os dois membros, a igualdade se mantém e a equação continua equivalente.\n\nO objetivo é isolar a incógnita, passando para o outro membro os termos com letra e os números. De forma prática, o que está somando passa subtraindo, o que está subtraindo passa somando, o que está multiplicando passa dividindo e o que está dividindo passa multiplicando. Sempre que houver frações, podemos multiplicar toda a equação pelo mínimo múltiplo comum dos denominadores. Depois de encontrar a solução, é importante substituí-la na equação original para conferir. A equação ax + b = 0, com a ≠ 0, tem solução única x = −b/a.",
+      "formulas": [
+        "Equação do 1º grau: ax + b = 0, com a ≠ 0 → x = −b/a",
+        "Operações inversas: o que soma passa subtraindo; o que multiplica passa dividindo (e vice-versa).",
+        "Com frações, multiplique toda a equação pelo mmc dos denominadores."
+      ],
+      "examples": [
+        "Resolva 3x − 7 = x + 5. Subtraindo x dos dois lados: 2x − 7 = 5. Somando 7: 2x = 12. Dividindo por 2: x = 6. Conferindo: 3 · 6 − 7 = 11 e 6 + 5 = 11.",
+        "A soma de três números consecutivos é 87. Chamando o menor de x, os outros são x + 1 e x + 2: x + (x + 1) + (x + 2) = 87 → 3x + 3 = 87 → 3x = 84 → x = 28. Os números são 28, 29 e 30, e 28 + 29 + 30 = 87."
+      ],
+      "keyPoints": [
+        "Equação é uma igualdade com incógnita; resolver é achar o valor que a torna verdadeira.",
+        "Toda operação feita em um membro deve ser feita no outro (ideia da balança).",
+        "ax + b = 0, com a ≠ 0, tem solução única x = −b/a.",
+        "Sempre substitua a solução na equação original para conferir.",
+        "Números consecutivos: x, x + 1, x + 2; pares consecutivos: x, x + 2."
+      ],
+      "exercises": [
+        {
+          "id": "mat-7ef-02-ex1",
+          "prompt": "Resolva a equação 5x + 12 = 2x − 3.",
+          "options": ["x = −5", "x = 5", "x = −3", "x = 3"],
+          "answer": 0,
+          "explanation": "Passando os termos com x para a esquerda e os números para a direita: 5x − 2x = −3 − 12 → 3x = −15 → x = −5. Conferindo: 5 · (−5) + 12 = −13 e 2 · (−5) − 3 = −13."
+        },
+        {
+          "id": "mat-7ef-02-ex2",
+          "prompt": "O perímetro de um retângulo é 46 cm e o comprimento tem 5 cm a mais que a largura. Qual é a medida da largura?",
+          "options": ["7 cm", "9 cm", "14 cm", "18 cm"],
+          "answer": 1,
+          "explanation": "Se a largura é l, o comprimento é l + 5. O perímetro é 2 · (l + l + 5) = 46 → 2(2l + 5) = 46 → 4l + 10 = 46 → 4l = 36 → l = 9 cm. Então o comprimento é 14 cm, e 2 · (9 + 14) = 46 cm."
+        }
+      ]
+    }
+  ]
+}

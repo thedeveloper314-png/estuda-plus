@@ -1,0 +1,105 @@
+{
+  "subjectId": "geografia",
+  "year": "3em",
+  "modules": [
+    {
+      "id": "geo-3em-01",
+      "title": "Geografia do Brasil: dinâmica territorial, regiões e desigualdades",
+      "summary": "O **território brasileiro** é marcado por contrastes. A **regionalização do IBGE** (1969, atualizada) divide o país em **Norte, Nordeste, Centro-Oeste, Sudeste e Sul** com base em aspectos naturais, socioeconômicos e histórico-culturais. Outras leituras: **complexos regionais de Pedro Geiger** (Amazônia, Nordeste, Centro-Sul) e **domínios morfoclimáticos de Aziz Ab'Sáber** (amazônico, cerrado, caatinga, mares de morros, araucárias, pradarias).\n\nO **Sudeste** concentra ~42% da população, ~53% do PIB, a maior malha logística, as maiores metrópoles (São Paulo, Rio de Janeiro, Belo Horizonte) e o parque industrial mais diversificado. O **Sul** destaca-se por IDH elevado, agroindústria forte, imigração europeia e pequena propriedade. O **Centro-Oeste** expandiu-se com a fronteira agrícola (soja, milho, carne), Brasília como metrópole planejada e o Pantanal. O **Nordeste** tem litoral dinâmico (turismo, portos, energia eólica/solar), sertão semiárido com desafios hídricos (transposição do São Francisco, cisternas) e desigualdade histórica. O **Norte** abriga a Amazônia, biodiversidade, povos indígenas, ribeirinhos, quilombolas; economia baseada em extrativismo, mineração (Carajás), energia (Tucuruí, Belo Monte), zona franca de Manaus e desmatamento pressionado por agropecuária e garimpo.\n\nAs **desigualdades regionais** medem-se por PIB per capita, IDH, infraestrutura, acesso a serviços. Políticas de desenvolvimento regional (SUDENE, SUDAM, BRDE, BNB, Fundos Constitucionais) buscam reduzi-las, mas a concentração persiste. A **integração nacional** passa por logística (ferrovias Norte-Sul, Leste-Oeste, FIOL, porto de Itaqui, hidrovias), energia (rede nacional, renováveis), banda larga e políticas para Amazônia sustentável (bioeconomia, pagamento por serviços ambientais, rastreabilidade da cadeia da carne/soja).",
+      "formulas": [
+        "IBGE: 5 regiões (Norte, Nordeste, Centro-Oeste, Sudeste, Sul); Geiger: 3 complexos (Amazônia, Nordeste, Centro-Sul); Ab'Sáber: 6 domínios morfoclimáticos",
+        "Sudeste: ~42% pop, ~53% PIB, maior indústria e metrópoles; Sul: alto IDH, agroindústria, imigração europeia",
+        "Centro-Oeste: fronteira agrícola (soja/milho/carne), Brasília, Pantanal; Nordeste: litoral dinâmico + sertão semiárido (transposição, cisternas)",
+        "Norte: Amazônia, biodiversidade, povos tradicionais, mineração, energia, ZFM, desmatamento/garimpo",
+        "Desigualdades: PIB pc, IDH, infraestrutura; Políticas: SUDENE, SUDAM, Fundos Constitucionais, BRDE/BNB",
+        "Integração: logística (ferrovias, hidrovias, portos), energia, banda larga, bioeconomia amazônica, rastreabilidade"
+      ],
+      "examples": [
+        "O IDH-M 2010 mostra Santa Catarina (0,774) e Distrito Federal (0,824) no topo; Maranhão (0,639) e Alagoas (0,631) na base. O PIB per capita de São Paulo é ~4x o do Piauí.",
+        "A Ferrovia Norte-Sul liga Porto Nacional (TO) a Estrela d'Oeste (SP), e a FIOL (Ferrovia de Integração Oeste-Leste) ligará Ilhéus (BA) a Figueirópolis (TO), escoando produção do Matopiba."
+      ],
+      "keyPoints": [
+        "IBGE divide o Brasil em 5 regiões; Geiger e Ab'Sáber oferecem leituras complementares (complexos e domínios morfoclimáticos).",
+        "Sudeste concentra população, PIB e indústria; Sul tem alto IDH; Centro-Oeste é fronteira agrícola; Nordeste tem litoral dinâmico e sertão desafiado; Norte abriga Amazônia e povos tradicionais.",
+        "Desigualdades regionais persistem (PIB pc, IDH, infraestrutura). Fundos Constitucionais e bancos regionais (BNB, BRDE) atuam na redução.",
+        "Integração territorial exige logística (ferrovias, hidrovias), energia, conectividade e políticas para Amazônia (bioeconomia, rastreabilidade, PSA).",
+        "A Amazônia é central: biodiversidade, clima, povos, economia; desmatamento e garimpo ilegal são ameaças urgentes."
+      ],
+      "exercises": [
+        {
+          "id": "geo-3em-01-ex1",
+          "prompt": "Qual complexo regional de Pedro Geiger agrupa os estados do Sul, Sudeste e Centro-Oeste (exceto parte do Norte de Minas)?",
+          "options": [
+            "Complexo da Amazônia",
+            "Complexo do Nordeste",
+            "Complexo do Centro-Sul",
+            "Complexo do Litoral"
+          ],
+          "answer": 2,
+          "explanation": "Geiger propôs três complexos: Amazônia (Norte + partes do Centro-Oeste/Maranhão), Nordeste (estados nordestinos + Norte de MG/ES) e Centro-Sul (Sul, Sudeste, Centro-Oeste menos o norte de MT/GO/MS). O Centro-Sul é o mais industrializado e urbanizado."
+        },
+        {
+          "id": "geo-3em-01-ex2",
+          "prompt": "A **Zona Franca de Manaus (ZFM)**, criada em 1967, é um polo industrial que se mantém por meio de:",
+          "options": [
+            "Incentivos fiscais federais (IPI, ICMS, II) e a contrapartida de preservação da floresta em torno",
+            "Subsídios estaduais do Amazonas sem contrapartidas ambientais",
+            "Investimentos privados exclusivos, sem benefícios tributários",
+            "Acordos comerciais bilaterais com países andinos"
+          ],
+          "answer": 0,
+          "explanation": "A ZFM concede isenção/redução de IPI, ICMS (estadual) e Imposto de Importação para bens produzidos lá, com o objetivo de ocupar o território e gerar empregos. A contrapartida ambiental e a manutenção da floresta ao redor são condicionantes legais. Não é subsídio estadual puro nem investimento sem incentivos."
+        }
+      ]
+    },
+    {
+      "id": "geo-3em-02",
+      "title": "Questões ambientais globais e do Brasil: mudanças climáticas, biodiversidade e governança",
+      "summary": "As **mudanças climáticas** são o maior desafio ambiental global. O **efeito estufa** natural mantém a Terra habitável; o **antropogênico** (CO₂ de queima de fósseis, CH₄ de pecuária/arroz/aterros, N₂O de fertilizantes, gases fluorados) intensifica o aquecimento. O **IPCC** (Painel Intergovernamental sobre Mudanças Climáticas) consolida a ciência: +1,1 °C desde a era pré-industrial; meta do **Acordo de Paris (2015)**: limitar a +1,5 °C a +2 °C. **NDCs** (Contribuições Nacionalmente Determinadas) são as metas nacionais; o Brasil comprometeu-se a reduzir emissões em 48% até 2025 e 53% até 2030 (base 2005), zerar desmatamento ilegal até 2028 e atingir neutralidade climática até 2050.\n\nA **perda de biodiversidade** (IPBES) ameaça 1 milhão de espécies. No Brasil, **biomas** (Amazônia, Cerrado, Caatinga, Mata Atlântica, Pampa, Pantanal) abrigam mega-diversidade. **Unidades de Conservação** (UCs): **proteção integral** (parques, reservas biológicas, estações ecológicas) e **uso sustentável** (APAs, reservas de desenvolvimento sustentável, reservas extrativistas, florestas nacionais). **Terras Indígenas** (13% do território) são as áreas mais preservadas. **COP 30 (Belém, 2025)** coloca o Brasil no centro da governança climática global.\n\n**Governança ambiental brasileira**: **Política Nacional do Meio Ambiente (Lei 6.938/1981)**, **Sistema Nacional do Meio Ambiente (SISNAMA)**, **CONAMA**, **IBAMA**, **ICMBio**, **Código Florestal (Lei 12.651/2012)**, **Lei de Crimes Ambientais (9.605/1998)**, **Pagamento por Serviços Ambientais (Lei 14.119/2021)**, **Mercado de Carbono (Lei 15.042/2024 — SBCE)**. **Desafios**: desmatamento (Amazônia, Cerrado), garimpo ilegal, queimadas, licenciamento flexibilizado, grilagem, violência contra defensores ambientais e povos tradicionais.",
+      "formulas": [
+        "Efeito estufa: natural (vida) × antropogênico (CO₂ fóssil, CH₄ pecuária/arroz, N₂O fertilizantes, fluorados)",
+        "IPCC: +1,1 °C desde pré-industrial; Acordo de Paris: meta +1,5 °C / +2 °C; NDCs Brasil: -48% (2025), -53% (2030), base 2005; zero desmatamento ilegal 2028; neutralidade 2050",
+        "Biodiversidade: IPBES 1 mi espécies ameaçadas; Brasil: 6 biomas, mega-diversidade; UCs proteção integral + uso sustentável; TIs 13% território, mais preservadas",
+        "COP 30 Belém 2025; Governança: Lei 6.938/81, SISNAMA, CONAMA, IBAMA, ICMBio, Código Florestal 12.651/12, Lei 9.605/98, PSA 14.119/21, SBCE 15.042/24",
+        "Desafios: desmatamento, garimpo, queimadas, licenciamento fraco, grilagem, violência socioambiental"
+      ],
+      "examples": [
+        "O desmatamento na Amazônia caiu ~50% em 2023 vs 2022 após recomposição de fiscalização (IBAMA, PF, Forças Armadas) e embargo de crédito a áreas embargadas. No Cerrado, porém, o desmatamento segue alto.",
+        "O **mercado de carbono brasileiro (SBCE)** criará cotas de emissão para grandes emissores e permitirá comércio de créditos de projetos de redução/remoção (REDD+, restauração, energia limpa), com integridade ambiental e salvaguardas sociais."
+      ],
+      "keyPoints": [
+        "Aquecimento global: +1,1 °C; Acordo de Paris visa +1,5 °C; NDCs brasileiras: -48% (2025), -53% (2030), neutralidade 2050.",
+        "Brasil é mega-diverso (6 biomas); UCs e Terras Indígenas protegem; IPBES alerta para 1 milhão de espécies em risco.",
+        "COP 30 em Belém (2025) é marco da diplomacia climática brasileira.",
+        "Arcabouço legal: PNMA (6.938/81), Código Florestal (12.651/12), Lei de Crimes (9.605/98), PSA (14.119/21), Mercado de Carbono (15.042/24).",
+        "Desafios urgentes: desmatamento (Amazônia/Cerrado), garimpo, queimadas, grilagem, violência contra povos da floresta."
+      ],
+      "exercises": [
+        {
+          "id": "geo-3em-02-ex1",
+          "prompt": "A **NDC (Contribuição Nacionalmente Determinada)** do Brasil no Acordo de Paris prevê a redução de emissões de gases de efeito estufa em relação a 2005 de:",
+          "options": [
+            "20% até 2025 e 30% até 2030",
+            "37% até 2025 e 43% até 2030",
+            "48% até 2025 e 53% até 2030",
+            "50% até 2025 e 60% até 2030"
+          ],
+          "answer": 2,
+          "explanation": "A NDC brasileira atualizada (2023) compromete-se com redução de 48% até 2025 e 53% até 2030, tendo 2005 como ano-base. Inclui zerar desmatamento ilegal até 2028 e neutralidade climática até 2050. Valores anteriores (37%/43%) foram superados."
+        },
+        {
+          "id": "geo-3em-02-ex2",
+          "prompt": "As **Terras Indígenas (TIs)** no Brasil correspondem a aproximadamente 13% do território nacional e são reconhecidas como:",
+          "options": [
+            "Áreas de uso exclusivo para mineração e agronegócio",
+            "As áreas com os maiores índices de desmatamento da Amazônia",
+            "As áreas mais bem preservadas do país, com menor taxa de desmatamento",
+            "Unidades de Conservação de proteção integral geridas pelo ICMBio"
+          ],
+          "answer": 2,
+          "explanation": "Estudos mostram que as TIs são as áreas mais preservadas do Brasil, com taxas de desmatamento muito inferiores às de UCs e áreas privadas. A gestão é dos povos indígenas com apoio da FUNAI; não são UCs (geridas pelo ICMBio) nem áreas para mineração/agronegócio (atividades vedadas sem consentimento livre, prévio e informado)."
+        }
+      ]
+    }
+  ]
+}

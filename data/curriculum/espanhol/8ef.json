@@ -1,0 +1,90 @@
+{
+  "subjectId": "espanhol",
+  "year": "8ef",
+  "modules": [
+    {
+      "id": "esp-8ef-01",
+      "title": "Gostos e preferências: gustar, encantar e verbos parecidos",
+      "summary": "Em espanhol, para falar do que gostamos usamos o verbo **gustar**, que funciona de maneira diferente do português. Em *Me gusta el chocolate* (Eu gosto de chocolate), o sujeito gramatical é *el chocolate*, e a pessoa que gosta aparece representada pelo pronome *me*. Por isso o verbo concorda com **aquilo de que se gosta**: *Me gusta el fútbol* (singular ou infinitivo); *Me gustan los videojuegos* (plural). Nunca se diz *Yo gusto nada*.\n\nOs pronomes são *me* (a mim), *te* (a ti), *le* (a ele/ela/você), *nos* (a nós), *os* (a vós) e *les* (a eles/elas/vocês). Para dar ênfase, usamos *a mí, a ti, a él, a ella, a usted, a nosotros*: *A mí me gusta mucho la música; a mi hermano le gustan los deportes.* Na negativa: *No me gusta nada* (Não gosto nada) ou *No me gusta mucho* (Não gosto muito). Na pergunta: *¿Te gusta...? ¿Qué te gusta hacer los fines de semana?*\n\nOutros verbos funcionam do mesmo jeito: **encantar** (adorar: *Me encantan los gatos*), **interesar** (*Me interesa la historia*), **molestar** (*Me molesta el ruido*) e **doler** (*Me duele la cabeza* = Minha cabeça dói). Responda sempre pensando se a coisa é singular ou plural: *¿Te gusta el café? — Sí, me encanta.*",
+      "formulas": [
+        "me / te / le / nos / os / les + gusta (+ singular ou infinitivo) / gustan (+ plural)",
+        "Me gusta el fútbol. / Me gustan los videojuegos. / Me gusta bailar.",
+        "Ênfase: A mí me gusta... / A ti te gusta... / A él le gusta...",
+        "Pergunta e resposta: ¿Te gusta...? — Sí, me gusta mucho. / No, no me gusta nada."
+      ],
+      "examples": [
+        "'Me gustan las películas de acción.' — Eu gosto de filmes de ação. (literalmente: 'agradam-me os filmes')",
+        "'¿Te gusta bailar? — Sí, me encanta.' — Você gosta de dançar? — Sim, adoro."
+      ],
+      "keyPoints": [
+        "O verbo concorda com o que se gosta, e não com a pessoa: Me gustan los libros.",
+        "Me gusta + singular ou infinitivo; me gustan + plural.",
+        "Me encanta/encantan significa 'adoro/adoramos'.",
+        "'A mí me gusta' reforça ou enfatiza o sujeito que gosta."
+      ],
+      "exercises": [
+        {
+          "id": "esp-8ef-01-ex1",
+          "prompt": "Complete: 'A mí ___ ___ los libros de misterio.'",
+          "options": ["me / gusta", "me / gustan", "le / gustan", "yo / gusto"],
+          "answer": 1,
+          "explanation": "Com 'a mí' o pronome é 'me'. Como 'los libros' está no plural, o verbo fica no plural: 'me gustan'. 'Le' seria para ele/ela/você, e 'yo gusto' não existe nessa construção."
+        },
+        {
+          "id": "esp-8ef-01-ex2",
+          "prompt": "Qual pergunta está correta em espanhol?",
+          "options": [
+            "¿Qué te gusta hacer los fines de semana?",
+            "¿Qué te gustas hacer los fines de semana?",
+            "¿Qué te gustan hacer los fines de semana?",
+            "¿Qué yo gusto hacer los fines de semana?"
+          ],
+          "answer": 0,
+          "explanation": "Quando o que se gosta é uma ação (verbo no infinitivo), usa-se sempre 'gusta' no singular: '¿Qué te gusta hacer...?' (O que você gosta de fazer nos fins de semana?). 'Gustas' não é a forma usada nessa estrutura e 'gustan' só aparece com substantivo plural."
+        }
+      ]
+    },
+    {
+      "id": "esp-8ef-02",
+      "title": "Verbos reflexivos e a rotina diária em espanhol",
+      "summary": "Os **verbos reflexivos** indicam ações que a pessoa faz em si mesma. Eles vêm acompanhados de um pronome que concorda com o sujeito: *me, te, se, nos, os, se*. Exemplo: *Me despierto a las siete* (Acordo às sete); *¿A qué hora te acuestas?* (A que horas você se deita?); *Mi padre se afeita por la mañana* (Meu pai se barbeia de manhã). O pronome vem antes do verbo conjugado, mas pode se ligar ao infinitivo: *Voy a levantarme* ou *Me voy a levantar* (Vou me levantar).\n\nNa rotina diária, usamos verbos como *despertarse* (acordar), *levantarse* (levantar-se), *ducharse* (tomar banho), *lavarse los dientes* (escovar os dentes), *peinarse* (pentear-se), *vestirse* (vestir-se), *desayunar* (tomar café da manhã — não reflexivo), *acostarse* (deitar-se) e *dormirse* (adormecer). Alguns mudam a raiz: *despertarse* (e → ie: me despierto, te despiertas, se despierta, nos despertamos, os despertáis, se despiertan), *acostarse* (o → ue: me acuesto) e *vestirse* (e → i: me visto).\n\nPara ordenar a rotina: *primero* (primeiro), *luego / después* (depois), *más tarde* (mais tarde), *por último* (por último). Com partes do corpo, usamos o artigo definido em vez do possessivo: *Me lavo los dientes*, *Me lavo las manos* (e não *mis dientes*). E atenção: *despertarse* é acordar; *levantarse* é sair da cama.",
+      "formulas": [
+        "Reflexivo: me, te, se, nos, os, se + verbo conjugado (me despierto, te duchas, se acuesta)",
+        "Infinitivo: levantarse → Voy a levantarme. / Me voy a levantar.",
+        "Mudança de raiz: despertarse (e→ie), acostarse (o→ue), vestirse (e→i)",
+        "Partes do corpo com artigo: Me lavo los dientes. / Se lava las manos."
+      ],
+      "examples": [
+        "'Me despierto a las seis y media, me ducho y desayuno.' — Acordo às seis e meia, tomo banho e tomo café da manhã.",
+        "'Voy a acostarme temprano porque mañana tengo escuela.' — Vou me deitar cedo porque amanhã tenho aula."
+      ],
+      "keyPoints": [
+        "O pronome reflexivo concorda com o sujeito: me, te, se, nos, os, se.",
+        "Verbos com mudança de raiz: despertarse (e→ie), acostarse (o→ue), vestirse (e→i).",
+        "O pronome fica antes do verbo conjugado ou ligado ao infinitivo.",
+        "Com partes do corpo usa-se o artigo definido: Me lavo las manos."
+      ],
+      "exercises": [
+        {
+          "id": "esp-8ef-02-ex1",
+          "prompt": "Complete: 'Yo ___ acuesto a las diez y mi hermano ___ despierta a las siete.'",
+          "options": ["me / se", "te / se", "me / te", "se / me"],
+          "answer": 0,
+          "explanation": "Com 'yo' usamos 'me' (me acuesto) e com 'mi hermano' (ele) usamos 'se' (se despierta). 'Te' corresponde a 'tú', e a última opção inverte os pronomes."
+        },
+        {
+          "id": "esp-8ef-02-ex2",
+          "prompt": "Escolha a frase correta em espanhol:",
+          "options": [
+            "Yo despierto a las siete.",
+            "Yo se despierto a las siete.",
+            "Me despierto a las siete.",
+            "Yo me despierta a las siete."
+          ],
+          "answer": 2,
+          "explanation": "O verbo reflexivo 'despertarse' pede o pronome 'me' com 'yo' e a terminação '-o' (me despierto). Sem o pronome, 'yo despierto' significa 'eu desperto (alguém)'; 'se' é para ele/ela/você; e 'despierta' é a forma de él/ella/usted."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "subjectId": "geografia",
+  "year": "prevest",
+  "modules": [
+    {
+      "id": "geo-prevest-01",
+      "title": "Geopolítica contemporânea: poder, conflitos, blocos e organismos internacionais",
+      "summary": "A **geopolítica** estuda as relações entre poder, território e política em escala global. Após a Guerra Fria (EUA × URSS, 1947–1991), o mundo tornou-se **unipolar** (EUA hegemônicos) e caminha para **multipolaridade** (EUA, China, UE, Rússia, Índia, Brasil, África do Sul — BRICS+). **Conflitos atuais**: Ucrânia-Rússia (2022–) reconfigura segurança europeia, energia e comércio de grãos/fertilizantes; Oriente Médio (Israel-Palestina, Irã, Síria, Iêmen) envolve petróleo, sectarismo, potências regionais e globais; Mar do Sul da China (disputas territoriais, liberdade de navegação, bases militares); Sahel (golpes, jihadismo, influência Rússia/França/EUA); Coreia do Norte (programa nuclear).\n\n**Organismos internacionais**: **ONU** (Conselho de Segurança com P5 com veto, Assembleia Geral, agências como OMS, FAO, UNESCO, ACNUR); **FMI** e **Banco Mundial** (governança ocidental, condicionalidades, reforma de cotas em debate); **OMC** (regras de comércio, órgão de apelação paralisado, disputas EUA-China); **G20** (fórum de grandes economias, presidência rotativa, Brasil 2024); **BRICS** (Brasil, Rússia, Índia, China, África do Sul + novos membros 2024: Egito, Etiópia, Irã, EAU, Arábia Saudita) — Novo Banco de Desenvolvimento (NDB), arranjos de moedas locais.\n\n**Blocos regionais**: **UE** (mercado único, euro, defesa comum em construção, alargamento); **USMCA** (EUA, México, Canadá — substituiu NAFTA); **Mercosul** (Brasil, Argentina, Paraguai, Uruguai, Bolívia — união aduaneira imperfeita, acordo com UE 2024); **AfCFTA** (África, maior área de livre comércio por nº de países); **RCEP** (Ásia-Pacífico, 15 países, China, Japão, Coreia, ASEAN, Austrália, NZ); **Aliança do Pacífico** (Chile, Colômbia, México, Peru). **OTAN** (aliança militar ocidental, expansão leste, Art. 5).",
+      "formulas": [
+        "Pós-Guerra Fria: unipolar (EUA) → multipolar (EUA, China, UE, Rússia, Índia, Brasil, BRICS+)",
+        "Conflitos-chave: Ucrânia-Rússia (segurança/energia/grãos), Oriente Médio, Mar do Sul da China, Sahel, Coreia do Norte",
+        "ONU: CS (P5 veto) + AG + agências; FMI/Bird (governança ocidental, reforma cotas); OMC (apelação paralisada)",
+        "G20 (Brasil 2024); BRICS+ (NDB, moedas locais, expansão 2024)",
+        "Blocos: UE (mercado único, euro), USMCA, Mercosul (UE 2024), AfCFTA, RCEP, Aliança do Pacífico",
+        "OTAN (Art. 5, expansão leste); geoeconomia: sanções, cadeias críticas, tecnologia, energia"
+      ],
+      "examples": [
+        "A guerra na Ucrânia (2022) fez a UE acelerar independência do gás russo (REPowerEU), reforçar a OTAN (Finlândia, Suécia entram) e elevar gastos militares. O Brasil manteve posição de não alinhamento automático, defendendo negociação e reforma da ONU.",
+        "O BRICS criou o NDB (Xangai) para financiar infraestrutura sem condicionalidades do FMI/Bird. A expansão de 2024 dobrou o peso demográfico e petrolífero do bloco."
+      ],
+      "keyPoints": [
+        "Mundo caminha da unipolaridade para multipolaridade; EUA, China, UE, Rússia, Índia, Brasil, BRICS+ são atores centrais.",
+        "Conflitos (Ucrânia, Oriente Médio, Mar do Sul da China, Sahel) redesenham alianças, energia, comércio e segurança.",
+        "ONU, FMI, Bird, OMC, G20, BRICS+ são arenas de poder; reformas de governança (CS da ONU, cotas FMI/Bird) são disputadas.",
+        "Blocos econômicos (UE, USMCA, Mercosul, AfCFTA, RCEP) e militares (OTAN) estruturam cooperação e competição.",
+        "Geoeconomia: sanções, controle de cadeias críticas (semicondutores, terras raras, energia), tecnologia como poder."
+      ],
+      "exercises": [
+        {
+          "id": "geo-prevest-01-ex1",
+          "prompt": "O **BRICS** expandiu-se em 2024 com a entrada de cinco novos membros. Qual dos seguintes países NÃO integra essa expansão?",
+          "options": [
+            "Egito",
+            "Etiópia",
+            "Irã",
+            "Turquia"
+          ],
+          "answer": 3,
+          "explanation": "A expansão de 2024 adicionou Egito, Etiópia, Irã, Emirados Árabes Unidos e Arábia Saudita (esta última com adesão formalizada em 2025). A Turquia manifestou interesse, mas não estava no grupo inicial de novos membros."
+        },
+        {
+          "id": "geo-prevest-01-ex2",
+          "prompt": "O **Acordo de Paris (2015)**, sob a Convenção-Quadro da ONU sobre Mudança do Clima (UNFCCC), estabelece como meta de longo prazo:",
+          "options": [
+            "Limitar o aquecimento global a +3 °C até 2100",
+            "Manter o aumento da temperatura média global bem abaixo de +2 °C e envidar esforços para limitá-lo a +1,5 °C",
+            "Zerar todas as emissões de CO₂ até 2030",
+            "Exigir que apenas países desenvolvidos reduzam emissões"
+          ],
+          "answer": 1,
+          "explanation": "O Artigo 2 do Acordo de Paris define 'manter o aumento da temperatura média global bem abaixo de 2 °C acima dos níveis pré-industriais e envidar esforços para limitar o aumento a 1,5 °C'. As NDCs são voluntárias e abrangem todos os países (responsabilidades comuns mas diferenciadas)."
+        }
+      ]
+    },
+    {
+      "id": "geo-prevest-02",
+      "title": "Análise de dados geográficos: gráficos, mapas temáticos, indicadores e leitura crítica",
+      "summary": "A **linguagem cartográfica** e a **estatística** são ferramentas centrais da Geografia. **Mapas temáticos**: coroplético (áreas sombreadas por classes de valores), de pontos (distribuição discreta), de isolinhas (linhas de igual valor: isotermas, isobaras, isohietas), de fluxos (setas proporcionais a movimentos), anamórficos (área distorcida pela variável). **Escalas**: numérica (1:100.000), gráfica (barra), verbal. **Projeções**: conforme (formas), equivalente (áreas), equidistante (distâncias), afiláticas (compromisso).\n\n**Gráficos**: barras (comparação), linhas (série temporal), pizza (participação), dispersão (correlação), caixa-bigodes (distribuição), histograma (frequência). **Indicadores demográficos/econômicos/sociais**: taxa de natalidade, mortalidade, fecundidade, crescimento vegetativo, migratório; IDH (saúde, educação, renda — média geométrica), Gini (desigualdade 0–1), PIB per capita, taxa de urbanização, expectativa de vida, analfabetismo, Pnad/IBGE.\n\n**Leitura crítica**: verificar **fonte**, **ano**, **definição do indicador**, **unidade**, **recorte territorial**, **escala de tempo**, **viés de seleção**, **correlação ≠ causalidade**. **Ecologia de escalas**: o que vale para o país pode não valer para o município. **Dados abertos**: IBGE (SIDRA, API), IPEA, DataSUS, INEP, Banco Mundial (WDI), ONU (UNdata), NASA/NOAA (clima), MapBiomas (cobertura/uso da terra).",
+      "formulas": [
+        "Mapas: coroplético (classes), pontos (discreto), isolinhas (igual valor), fluxos (movimento), anamórficos (área = variável)",
+        "Projeções: conforme (formas), equivalente (áreas), equidistante (distâncias), afiláticas (compromisso)",
+        "Gráficos: barras, linhas (temporal), pizza (parte/todo), dispersão (correlação), boxplot, histograma",
+        "Indicadores: natalidade, mortalidade, fecundidade, cresc. vegetativo/migratório; IDH (geomédia saúde/educação/renda), Gini (0–1), PIB pc, urbanização, expectativa de vida",
+        "Leitura crítica: fonte, ano, definição, unidade, recorte, escala, viés, correlação ≠ causalidade, ecologia de escalas",
+        "Fontes abertas: IBGE (SIDRA/API), IPEA, DataSUS, INEP, Banco Mundial (WDI), ONU, NASA/NOAA, MapBiomas"
+      ],
+      "examples": [
+        "Um mapa coroplético do IDH por UF (dados 2010) mostra o Sul/Sudeste em tons escuros (alto) e Norte/Nordeste em tons claros (baixo). Ao comparar com 2000, vê-se convergência, mas desigualdades persistem. O MapBiomas mostra perda de floresta no Cerrado (2000–2023) com expansão da soja.",
+        "Um gráfico de dispersão com PIB per capita (eixo x) e expectativa de vida (eixo y) por país mostra correlação positiva, mas com outliers (ex.: EUA: PIB alto, expectativa menor que pares; Cuba: PIB menor, expectativa alta). Correlação não implica causalidade direta."
+      ],
+      "keyPoints": [
+        "Mapas temáticos (coroplético, pontos, isolinhas, fluxos, anamórficos) exigem legenda, escala, projeção, fonte e ano.",
+        "Projeções distorcem forma, área, distância ou direção; nenhuma é perfeita; escolha depende do objetivo.",
+        "Gráficos: barras (comparar), linhas (tempo), pizza (partes), dispersão (relação), boxplot (distribuição).",
+        "Indicadores-chave: IDH (saúde, educação, renda), Gini (desigualdade), taxas demográficas, PIB pc.",
+        "Leitura crítica: checar fonte, ano, definição, unidade, recorte, viés; correlação ≠ causalidade; escala importa.",
+        "Use dados abertos: IBGE/SIDRA, IPEA, Banco Mundial, ONU, MapBiomas, NASA/NOAA."
+      ],
+      "exercises": [
+        {
+          "id": "geo-prevest-02-ex1",
+          "prompt": "Um mapa **coroplético** representa uma variável quantitativa por meio de:",
+          "options": [
+            "Pontos proporcionais à quantidade em cada local",
+            "Linhas que unem pontos de igual valor (isolinhas)",
+            "Áreas (polígonos) sombreadas em tons ou cores conforme classes de valores",
+            "Setas cuja espessura indica a magnitude de fluxos"
+          ],
+          "answer": 2,
+          "explanation": "Coroplético = áreas (municípios, estados, países) coloridas por classes de valores (ex.: IDH 0,6–0,7, 0,7–0,8…). Pontos proporcionais usam círculos; isolinhas unem igual valor; mapas de fluxos usam setas."
+        },
+        {
+          "id": "geo-prevest-02-ex2",
+          "prompt": "O **IDH (Índice de Desenvolvimento Humano)** é calculado como a média geométrica de três dimensões. Quais são elas?",
+          "options": [
+            "PIB per capita, taxa de alfabetização, expectativa de vida",
+            "Renda (GNI pc), educação (anos de estudo esperados/médios), saúde (expectativa de vida ao nascer)",
+            "Taxa de urbanização, PIB total, população ocupada",
+            "Gasto público em saúde, gasto em educação, IDH-M municipal"
+          ],
+          "answer": 1,
+          "explanation": "Desde 2010, o IDH do PNUD usa: (1) Saúde — expectativa de vida ao nascer; (2) Educação — anos de estudo esperados (crianças) e médios (adultos); (3) Renda — Renda Nacional Bruta per capita (PPP). A média geométrica penaliza desequilíbrios entre dimensões. O antigo IDH usava alfabetização e PIB pc."
+        }
+      ]
+    }
+  ]
+}

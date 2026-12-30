@@ -1,0 +1,102 @@
+{
+  "subjectId": "ed-financeira",
+  "year": "8ef",
+  "modules": [
+    {
+      "id": "fin-8ef-01",
+      "title": "Sistemas de pagamento e segurança financeira: Pix, cartões e boletos",
+      "summary": "Hoje existem várias formas de pagar e transferir dinheiro, cada uma com características próprias. O **dinheiro em espécie** é imediato e não depende de internet, mas pode ser perdido ou roubado. O **cartão de débito** retira o valor diretamente da conta corrente ou da conta digital no momento da compra. O **cartão de crédito**, por sua vez, usa um limite oferecido pela instituição e acumula as compras em uma fatura mensal, que pode ser paga integralmente ou em parte, com juros no valor restante.\n\nO **Pix**, sistema de pagamentos instantâneos criado pelo Banco Central, funciona 24 horas por dia, todos os dias, inclusive fins de semana e feriados. Ele permite transferir valores entre contas em segundos, usando chaves como CPF/CNPJ, e-mail, telefone ou chave aleatória. Já o **boleto bancário** é um documento de cobrança que pode ser pago em bancos, lotéricas ou aplicativos; a confirmação para quem recebe pode levar até dois dias úteis, dependendo do banco e do horário. Cartões e carteiras digitais também permitem pagar aproximando o celular da maquininha.\n\nA praticidade exige cuidado. Nunca compartilhe senhas, códigos recebidos por SMS ou notificações, e desconfie de pedidos para transferir dinheiro com urgência. Antes de confirmar um Pix, confira o nome do destinatário, a instituição e o valor. Guardar comprovantes e conferir o extrato ajuda a identificar cobranças indevidas.",
+      "formulas": [
+        "Débito = dinheiro da própria conta na hora; crédito = usa limite e gera fatura posterior.",
+        "Pix = transferência instantânea, disponível 24 horas, inclusive fins de semana e feriados.",
+        "Boleto = cobrança com possível prazo de compensação; confira beneficiário, valor e vencimento.",
+        "Segurança: nunca compartilhar senha, código SMS ou token; confirmar destinatário antes de pagar."
+      ],
+      "examples": [
+        "Para pagar uma conta de luz, uma família pode usar o código de barras do boleto pelo aplicativo do banco. O pagamento aparece como agendado ou processado, mas a confirmação ao beneficiário pode levar até dois dias úteis.",
+        "Ao fazer um Pix para comprar um ingresso, o comprador confere se o nome que aparece na tela é o mesmo do vendedor antes de digitar a senha."
+      ],
+      "keyPoints": [
+        "Débito usa o saldo da conta; crédito usa limite e gera fatura.",
+        "Pix é instantâneo e funciona todos os dias, a qualquer hora.",
+        "Boletos podem levar até dois dias úteis para serem compensados.",
+        "Antes de transferir, confira destinatário, instituição e valor.",
+        "Senhas e códigos de verificação nunca devem ser compartilhados."
+      ],
+      "exercises": [
+        {
+          "id": "fin-8ef-01-ex1",
+          "prompt": "Qual é a diferença principal entre usar um cartão de débito e um cartão de crédito em uma compra?",
+          "options": [
+            "O débito usa o saldo da conta no momento da compra; o crédito usa um limite e gera uma fatura para pagamento posterior.",
+            "O débito sempre cobra juros; o crédito nunca cobra juros.",
+            "O crédito retira o dinheiro da conta na hora; o débito acumula a compra para o mês seguinte.",
+            "Os dois funcionam exatamente do mesmo jeito, mudando apenas a cor do cartão."
+          ],
+          "answer": 0,
+          "explanation": "No débito, o valor é descontado do saldo disponível na conta. No crédito, a compra é somada à fatura e o pagamento ocorre depois; se a fatura não for paga integralmente, podem incidir juros sobre o saldo devedor."
+        },
+        {
+          "id": "fin-8ef-01-ex2",
+          "prompt": "Um estudante recebe uma ligação em que a pessoa diz ser do banco e pede o código de seis dígitos enviado por SMS para 'desbloquear o aplicativo'. O que ele deve fazer?",
+          "options": [
+            "Informar o código, pois quem ligou já sabe o número da conta.",
+            "Desligar e entrar no aplicativo oficial ou ligar para o canal de atendimento que aparece no cartão ou no site do banco.",
+            "Enviar o código por mensagem para agilizar o atendimento.",
+            "Baixar um aplicativo indicado pelo suposto atendente e digitar o código nele."
+          ],
+          "answer": 1,
+          "explanation": "Códigos enviados por SMS ou notificação são pessoais e nunca devem ser informados a terceiros. A ligação é um exemplo de golpe de engenharia social. O caminho seguro é encerrar o contato e procurar o banco pelos canais oficiais."
+        }
+      ]
+    },
+    {
+      "id": "fin-8ef-02",
+      "title": "Porcentagem no comércio: descontos, acréscimos e comparação de preços",
+      "summary": "Nas compras do dia a dia, a **porcentagem** aparece em descontos, acréscimos, promoções e parcelamentos. Calcular p% de um valor é multiplicar esse valor por p/100. Assim, 20% de R$ 150,00 é 0,20 × 150 = R$ 30,00. Para aplicar um desconto, podemos subtrair esse valor ou multiplicar diretamente pelo fator (1 − p/100): com 20% de desconto, o fator é 0,80. Para um acréscimo de 20%, o fator é 1,20.\n\nNas promoções com **descontos sucessivos**, os percentuais não são somados. Uma liquidação com 20% de desconto e, depois, mais 10% sobre o valor já reduzido equivale a multiplicar por 0,80 × 0,90 = 0,72, ou seja, um desconto total de 28%, e não de 30%. \n\nOutra habilidade importante é comparar o **preço por unidade de medida**. Um pacote de 2 litros por R$ 10,00 custa R$ 5,00 por litro; um de 1,5 litro por R$ 7,80 custa R$ 5,20 por litro. Para produtos equivalentes, o menor preço por unidade é mais vantajoso. Também vale checar a validade, a qualidade e se o desconto não foi embutido em um preço inicial inflado. Controlar esses detalhes evita cair em falsas promoções.",
+      "formulas": [
+        "Desconto de p%: preço final = preço × (1 − p/100); acréscimo: × (1 + p/100).",
+        "Descontos sucessivos multiplicam fatores: 20% e 10% → 0,80 × 0,90 = 0,72 (28% no total).",
+        "Acréscimo de 10% e desconto de 10%: 1,10 × 0,90 = 0,99 (não volta ao preço inicial).",
+        "Preço por unidade = preço total ÷ quantidade; compare produtos equivalentes."
+      ],
+      "examples": [
+        "Um tênis de R$ 200,00 com 30% de desconto fica por 200 × 0,70 = R$ 140,00. Se ganhar mais 10% de desconto, o preço final será 140 × 0,90 = R$ 126,00, desconto total de 37% sobre o valor inicial.",
+        "No mercado, 3 kg de arroz por R$ 18,00 custam R$ 6,00/kg. Um pacote de 5 kg por R$ 27,50 custa R$ 5,50/kg, portanto sai mais barato por quilo."
+      ],
+      "keyPoints": [
+        "Porcentagem é uma razão de base 100.",
+        "Descontos e acréscimos podem ser calculados por fatores multiplicativos.",
+        "Descontos sucessivos não se somam; multiplicam-se os fatores.",
+        "Acréscimo e desconto de mesma taxa não retornam ao valor original.",
+        "Comparar preços por unidade ajuda a identificar a oferta realmente mais vantajosa."
+      ],
+      "exercises": [
+        {
+          "id": "fin-8ef-02-ex1",
+          "prompt": "Uma loja oferece 20% de desconto sobre o preço de um produto e, em seguida, mais 10% de desconto sobre o valor já reduzido. Qual é o desconto total em relação ao preço original?",
+          "options": [
+            "30%",
+            "28%",
+            "25%",
+            "72%"
+          ],
+          "answer": 1,
+          "explanation": "Os descontos são multiplicativos: 0,80 × 0,90 = 0,72. O cliente paga 72% do preço original, logo o desconto total é 100% − 72% = 28%. Somar 20% + 10% = 30% é incorreto porque o segundo desconto incide sobre um valor menor."
+        },
+        {
+          "id": "fin-8ef-02-ex2",
+          "prompt": "Qual opção é mais vantajosa por litro de suco, considerando produtos equivalentes?",
+          "options": [
+            "Garrafa de 1 litro por R$ 5,40.",
+            "Garrafa de 1,5 litro por R$ 7,80.",
+            "Garrafa de 2 litros por R$ 10,00.",
+            "Garrafa de 3 litros por R$ 16,50."
+          ],
+          "answer": 2,
+          "explanation": "Calculando o preço por litro: R$ 5,40/L; 7,80 ÷ 1,5 = R$ 5,20/L; 10,00 ÷ 2 = R$ 5,00/L; 16,50 ÷ 3 = R$ 5,50/L. O menor valor por litro é R$ 5,00, da garrafa de 2 litros."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "subjectId": "matematica",
+  "year": "prevest",
+  "modules": [
+    {
+      "id": "mat-prevest-01",
+      "title": "Matemática financeira: porcentagem e juros no ENEM",
+      "summary": "Em provas como o ENEM, porcentagem e juros aparecem em compras, descontos, reajustes e investimentos. A porcentagem é uma razão de denominador 100: p% de um valor V é (p/100) · V. O caminho mais seguro é trabalhar com fatores multiplicativos: um aumento de p% multiplica por (1 + p/100) e um desconto de p% multiplica por (1 − p/100). Aumentos ou descontos sucessivos nunca devem ser somados: eles se multiplicam. Um produto que sobe 10% e depois cai 10% fica com fator 1,10 · 0,90 = 0,99, ou seja, 1% abaixo do preço original.\n\nNos juros simples, a taxa incide sempre sobre o capital inicial: J = C · i · t e M = C(1 + i · t). Nos juros compostos, os juros de cada período são incorporados ao capital e rendem no período seguinte: M = C(1 + i)^t. Por isso, para t > 1 e i > 0, o montante composto é maior que o simples. Taxa e tempo devem estar na mesma unidade (taxa ao mês com tempo em meses, por exemplo), e a taxa i deve ser usada na forma decimal: 10% ao mês significa i = 0,10.",
+      "formulas": [
+        "p% de V = (p/100) · V; aumento de p%: × (1 + p/100); desconto de p%: × (1 − p/100)",
+        "Taxas sucessivas: fator total = f₁ · f₂ · ... · fₙ",
+        "Juros simples: J = C · i · t e M = C(1 + i · t)",
+        "Juros compostos: M = C · (1 + i)^t"
+      ],
+      "examples": [
+        "Um produto de R$ 250,00 sofreu aumento de 20% e, depois, desconto de 20%. Fatores: 1,20 × 0,80 = 0,96 → 250 × 0,96 = R$ 240,00, ou seja, 4% abaixo do preço inicial (e não o mesmo valor).",
+        "R$ 1.000,00 a 10% ao mês durante 3 meses. Juros simples: M = 1000(1 + 0,1 · 3) = R$ 1.300,00. Juros compostos: M = 1000(1,1)³ = 1000 · 1,331 = R$ 1.331,00. A diferença é R$ 31,00, pois nos compostos cada mês rende sobre o montante atualizado."
+      ],
+      "keyPoints": [
+        "Porcentagem e juros resolvem-se por fatores multiplicativos.",
+        "Aumentos e descontos sucessivos multiplicam os fatores; nunca some as taxas.",
+        "Juros simples: M = C(1 + it); juros compostos: M = C(1 + i)^t.",
+        "Taxa e tempo devem estar na mesma unidade, e i é usado em forma decimal."
+      ],
+      "exercises": [
+        {
+          "id": "mat-prevest-01-ex1",
+          "prompt": "Um investimento de R$ 2.000,00 rende juros compostos de 5% ao mês durante 2 meses. Qual é o montante?",
+          "options": ["R$ 2.200,00", "R$ 2.205,00", "R$ 2.210,00", "R$ 2.100,00"],
+          "answer": 1,
+          "explanation": "M = C(1 + i)^t = 2000 · (1,05)² = 2000 · 1,1025 = R$ 2.205,00. Os R$ 2.200,00 correspondem a juros simples (2000 · (1 + 0,05 · 2)), e os R$ 2.100,00 a apenas 1 mês de juros."
+        },
+        {
+          "id": "mat-prevest-01-ex2",
+          "prompt": "Um celular de R$ 1.200,00 foi comprado com desconto de 15%. Qual foi o valor pago?",
+          "options": ["R$ 1.020,00", "R$ 1.180,00", "R$ 1.050,00", "R$ 980,00"],
+          "answer": 0,
+          "explanation": "Desconto de 15% → fator 0,85. Valor pago: 1200 × 0,85 = R$ 1.020,00. Outro caminho: 15% de 1200 = 180 e 1200 − 180 = 1020. Pagar R$ 1.180,00 seria um desconto de apenas R$ 20,00."
+        }
+      ]
+    },
+    {
+      "id": "mat-prevest-02",
+      "title": "Contagem e probabilidade: estratégias para o ENEM",
+      "summary": "Problemas de contagem e probabilidade costumam se resolver pela decomposição em etapas. O princípio multiplicativo diz que, se uma decisão pode ser tomada em m possibilidades e outra em n possibilidades, o total de combinações é m · n. Quando a ordem importa (como senhas ou pódios), usamos arranjos: A(n, p) = n!/(n − p)!. Quando a ordem não importa (comissões, subconjuntos), usamos combinações: C(n, p) = n!/[p!(n − p)!]. Casos como anagramas ou filas são permutações simples: P(n) = n!.\n\nNa probabilidade clássica, com resultados igualmente possíveis, P(A) = número de casos favoráveis ÷ número de casos possíveis. O evento complementar tem P(Aᶜ) = 1 − P(A), útil quando contar os casos contrários é mais fácil. Para eventos independentes, P(A e B) = P(A) · P(B). Se a probabilidade de A muda porque já sabemos que B ocorreu, usamos a probabilidade condicional: P(A|B) = P(A ∩ B)/P(B). Fique atento a retiradas sem reposição: depois de retirar um objeto, o total e os favoráveis diminuem, como em uma urna com 4 bolas vermelhas e 6 azuis, em que P(duas vermelhas) = (4/10) · (3/9) = 2/15.",
+      "formulas": [
+        "Princípio multiplicativo: m possibilidades em uma etapa × n possibilidades em outra = m · n",
+        "P(n) = n!; A(n, p) = n!/(n − p)!; C(n, p) = n!/[p!(n − p)!]",
+        "P(A) = casos favoráveis/casos possíveis; P(Aᶜ) = 1 − P(A)",
+        "Independentes: P(A ∩ B) = P(A) · P(B); condicional: P(A|B) = P(A ∩ B)/P(B)"
+      ],
+      "examples": [
+        "Uma comissão de 2 alunos será escolhida entre 5. Como a ordem não importa, C(5, 2) = (5 · 4)/(2 · 1) = 10 comissões possíveis. Se a comissão tivesse presidente e vice, a ordem importaria: A(5, 2) = 5 · 4 = 20.",
+        "Uma urna tem 4 bolas vermelhas e 6 azuis. Retirando 2 bolas sem reposição, P(duas vermelhas) = (4/10) · (3/9) = 12/90 = 2/15 ≈ 13,3%. O segundo denominador é 9 porque, após a primeira retirada, restam 9 bolas."
+      ],
+      "keyPoints": [
+        "Princípio multiplicativo: escolhas em etapas independentes multiplicam-se.",
+        "Combinação: a ordem não importa; arranjo e permutação: a ordem importa.",
+        "Probabilidade é favoráveis ÷ possíveis, e o complementar é 1 − P(A).",
+        "Sem reposição, o total e os favoráveis diminuem a cada retirada.",
+        "Em eventos independentes, multiplicam-se as probabilidades."
+      ],
+      "exercises": [
+        {
+          "id": "mat-prevest-02-ex1",
+          "prompt": "De quantas maneiras podemos escolher 3 jogadores entre 8 para formar um trio, sem que a ordem de escolha importe?",
+          "options": ["24", "112", "56", "336"],
+          "answer": 2,
+          "explanation": "A ordem não importa, então usamos combinação: C(8, 3) = 8!/(3! · 5!) = (8 · 7 · 6)/(3 · 2 · 1) = 336/6 = 56. O valor 336 é o arranjo A(8, 3), que contaria a mesma equipe várias vezes em ordens diferentes."
+        },
+        {
+          "id": "mat-prevest-02-ex2",
+          "prompt": "Lançando-se um dado honesto de 6 faces duas vezes, qual é a probabilidade de sair 6 nos dois lançamentos?",
+          "options": ["1/6", "1/12", "2/6", "1/36"],
+          "answer": 3,
+          "explanation": "Os lançamentos são independentes e cada um tem probabilidade 1/6 de dar 6. Logo P(6 e 6) = (1/6) · (1/6) = 1/36. Somar 1/6 + 1/6 = 2/6 é um erro comum, que contaria o caso (6, 6) duas vezes; a probabilidade de sair pelo menos um 6 é 1 − (5/6)² = 11/36."
+        }
+      ]
+    }
+  ]
+}

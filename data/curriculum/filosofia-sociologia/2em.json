@@ -1,0 +1,100 @@
+{
+  "subjectId": "filosofia-sociologia",
+  "year": "2em",
+  "modules": [
+    {
+      "id": "fil-2em-01",
+      "title": "Filosofia moderna: do racionalismo a Kant",
+      "summary": "A Filosofia moderna, dos séculos XVII e XVIII, nasceu junto com a ciência moderna e colocou a razão humana no centro das perguntas sobre o conhecimento. René Descartes (1596-1650) procurou um fundamento indubitável para o saber. Em O Discurso do Método (1637), aplicou a dúvida metódica a tudo o que pudesse ser colocado em questão e concluiu que, mesmo duvidando de tudo, era impossível duvidar de que pensava. Daí a famosa frase 'Penso, logo existo'.\n\nLocke e Hume, representantes do empirismo britânico, reagiram ao racionalismo: para eles, a mente é uma folha em branco que recebe ideias pela experiência sensível. Hume mostrou que a relação de causa e efeito não é percebida diretamente, mas nasce do hábito de ver um fenômeno seguido do outro.\n\nImmanuel Kant (1724-1804) tentou superar essa disputa. Para ele, todo conhecimento começa com a experiência, mas não se reduz a ela: os dados dos sentidos são organizados por formas a priori da mente, como o espaço, o tempo e as categorias. Sem experiência, os conceitos ficam vazios; sem conceitos, as percepções são cegas.\n\nNa moral, Kant defendeu o imperativo categórico: agir só segundo máximas que possam valer como lei universal, tratando as pessoas como fins, e não apenas como meios. Sua palavra de ordem iluminista era 'Sapere aude': ouse pensar por conta própria.",
+      "formulas": [
+        "Descartes: dúvida metódica e 'Penso, logo existo' como fundamento do conhecimento",
+        "Racionalismo (Descartes): a razão como fonte principal; empirismo (Locke, Hume): a experiência sensível como origem",
+        "Kant: conhecimento = dados dos sentidos + formas a priori da mente (espaço, tempo, categorias)",
+        "Imperativo categórico: agir só segundo máximas universalizáveis, tratando pessoas como fins, não apenas como meios"
+      ],
+      "examples": [
+        "Descartes duvida dos sentidos, dos sonhos e até das verdades matemáticas, mas conclui que enquanto pensa não pode duvidar de sua própria existência como ser pensante.",
+        "Kant exemplifica o imperativo categórico com a promessa falsa: não se pode querer que prometer sem intenção de cumprir vire uma lei universal, pois isso destruiria a confiança nas promessas."
+      ],
+      "keyPoints": [
+        "Descartes inaugura o racionalismo moderno com a dúvida metódica.",
+        "Locke e Hume defendem que o conhecimento vem da experiência.",
+        "Kant concilia empirismo e racionalismo com as formas a priori.",
+        "O imperativo categórico avalia a moral pela universalidade das máximas."
+      ],
+      "exercises": [
+        {
+          "id": "fil-2em-01-ex1",
+          "prompt": "Para Kant, o conhecimento começa com a experiência, mas não se reduz a ela, porque:",
+          "options": [
+            "a mente humana nasce com todas as ideias prontas, como pensava Platão",
+            "os sentidos nunca fornecem informação confiável sobre o mundo",
+            "a experiência sensível é organizada por formas e categorias a priori da própria mente, como o espaço e o tempo",
+            "a razão pura produz sozinha os objetos do mundo, sem qualquer dado sensível"
+          ],
+          "answer": 2,
+          "explanation": "Kant combina os dois lados: os sentidos fornecem o conteúdo e a mente aplica formas a priori (espaço, tempo, categorias) que organizam esse conteúdo. Não se trata de ideias inatas platônicas nem de pura produção racional do objeto, e Kant confia nos sentidos como fonte do conteúdo do conhecimento."
+        },
+        {
+          "id": "fil-2em-01-ex2",
+          "prompt": "O imperativo categórico de Kant afirma que devemos:",
+          "options": [
+            "agir apenas segundo máximas que possamos querer como lei universal, tratando as pessoas como fins e não apenas como meios",
+            "buscar sempre a maior felicidade para o maior número de pessoas",
+            "seguir a tradição do nosso grupo social para manter a ordem",
+            "avaliar cada ação apenas pela sua utilidade prática"
+          ],
+          "answer": 0,
+          "explanation": "O imperativo categórico é a lei moral que a própria razão se dá: a máxima da ação deve poder valer para todos, e as pessoas têm dignidade, não preço. Buscar a maior felicidade para o maior número é o princípio utilitarista; seguir a tradição é a moral costumeira."
+        }
+      ]
+    },
+    {
+      "id": "fil-2em-02",
+      "title": "Marx e Weber: trabalho, alienação e ação social",
+      "summary": "Karl Marx (1818-1883), em obras como o Manifesto Comunista (1848, escrito com Engels) e O Capital (1867), propôs o materialismo histórico: as condições materiais de vida, sobretudo o modo de produção, moldam a organização da sociedade, suas leis, sua política e suas ideias. No capitalismo, a burguesia é dona dos meios de produção e o proletariado vende sua força de trabalho. Dessa relação nasce a mais-valia, o valor produzido pelo trabalhador que não retorna a ele em forma de salário, e a alienação, o estranhamento do trabalhador em relação ao produto e ao próprio trabalho.\n\nMax Weber (1864-1920), em A Ética Protestante e o Espírito do Capitalismo (1904-1905), partiu de outra pergunta: o sentido que as pessoas dão às suas ações. Ação social é aquela orientada pelo comportamento de outras pessoas. Weber distingue tipos: tradicional, afetiva, racional em relação a valores e racional em relação a fins.\n\nWeber também estudou a dominação legítima, isto é, a obediência tida como válida: tradicional, carismática e racional-legal, típica da burocracia moderna.\n\nOs dois autores diferem no ponto de partida: Marx enfatiza o conflito de classes e a economia; Weber, o sentido da ação social e o processo de racionalização das sociedades modernas. Ambos, porém, são indispensáveis para pensar o trabalho e a vida social.",
+      "formulas": [
+        "Marx: modo de produção (infraestrutura) influencia leis, política e ideias (superestrutura)",
+        "Mais-valia = valor produzido pelo trabalhador além do valor pago como salário",
+        "Weber: ação social é orientada pelo comportamento dos outros (tradicional, afetiva, racional por valores, racional por fins)",
+        "Dominação legítima em Weber: tradicional, carismática e racional-legal"
+      ],
+      "examples": [
+        "Um trabalhador que repete a mesma etapa na linha de montagem e não vê o produto final nem decide sobre ele: é uma ilustração da alienação descrita por Marx.",
+        "Um concurso público que seleciona servidores por regras impessoais e provas: aproxima-se da dominação racional-legal e da burocracia estudadas por Weber."
+      ],
+      "keyPoints": [
+        "Marx analisa o capitalismo como relação entre burguesia e proletariado.",
+        "Mais-valia e alienação são conceitos centrais em Marx.",
+        "Weber define a ação social pelo sentido atribuído à ação.",
+        "A dominação racional-legal se expressa na burocracia moderna."
+      ],
+      "exercises": [
+        {
+          "id": "fil-2em-02-ex1",
+          "prompt": "Para Marx, a mais-valia corresponde a:",
+          "options": [
+            "ao lucro obtido pelo aumento de produtividade tecnológica sem relação com o trabalho",
+            "ao salário pago em dólares aos trabalhadores estrangeiros",
+            "à riqueza produzida para os consumidores",
+            "à diferença entre o valor produzido pelo trabalhador e o valor pago a ele como salário, apropriada pelo dono dos meios de produção"
+          ],
+          "answer": 3,
+          "explanation": "A mais-valia é a parte do valor criada pelo trabalho que não é paga ao trabalhador e fica com o capitalista. Ela decorre da relação de exploração na produção capitalista, e não de nacionalidade do salário nem do consumo."
+        },
+        {
+          "id": "fil-2em-02-ex2",
+          "prompt": "Em Weber, uma ação é considerada social quando:",
+          "options": [
+            "é realizada por hábito automático, sem qualquer sentido",
+            "é orientada pelo comportamento de outras pessoas, com um sentido subjetivo",
+            "ocorre apenas dentro da família ou da igreja",
+            "segue sempre uma lei escrita do Estado"
+          ],
+          "answer": 1,
+          "explanation": "Para Weber, a ação social tem sentido subjetivo e se orienta pela ação dos outros, podendo ser tradicional, afetiva ou racional (em relação a valores ou a fins). Ela não depende de estar em instituições específicas nem de estar prevista em lei."
+        }
+      ]
+    }
+  ]
+}

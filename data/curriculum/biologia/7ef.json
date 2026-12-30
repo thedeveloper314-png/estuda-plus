@@ -1,0 +1,100 @@
+{
+  "subjectId": "biologia",
+  "year": "7ef",
+  "modules": [
+    {
+      "id": "bio-7ef-01",
+      "title": "Ecologia: ecossistemas e cadeias alimentares",
+      "summary": "A ecologia estuda as relações dos seres vivos com o ambiente e entre si. O conjunto de todos os ecossistemas forma a biosfera. Em um ecossistema, existem fatores bióticos (seres vivos e suas interações) e abióticos (luz, temperatura, água, solo, ar). População é o conjunto de indivíduos da mesma espécie em um local; comunidade é o conjunto de populações diferentes; ecossistema é a comunidade mais o ambiente abiótico. Habitat é o lugar onde vive o organismo, e nicho ecológico é o papel que ele desempenha.\n\nA energia entra nas cadeias alimentares pelos produtores, seres autotróficos como plantas, algas e cianobactérias, que produzem matéria orgânica por fotossíntese ou quimiossíntese. Os consumidores primários, herbívoros, comem produtores; os secundários comem os primários, e assim por diante. Decompositores, como fungos e bactérias, reciclam a matéria orgânica, devolvendo nutrientes ao ambiente.\n\nA energia flui em um único sentido na cadeia e diminui a cada nível trófico: a regra dos 10% indica que cerca de 10% da energia passa para o nível seguinte, e o restante é perdido principalmente como calor. Já a matéria é reciclada. Em uma cadeia, os poluentes podem se acumular nos organismos, é a magnificação trófica, que torna o topo da cadeia mais vulnerável.",
+      "formulas": [
+        "Fluxo de energia: produtor → consumidor → decompositor (unidirecional)",
+        "Regra dos 10%: cerca de 10% da energia passa para o nível trófico seguinte",
+        "Ecossistema = fatores bióticos + fatores abióticos",
+        "Cadeia alimentar: produtores → consumidores → decompositores"
+      ],
+      "examples": [
+        "Se os produtores de um ecossistema armazenam 10.000 kcal de energia, cerca de 1.000 kcal chegam aos herbívoros, 100 kcal aos carnívoros que comem os herbívoros e 10 kcal ao próximo nível carnívoro. A cada transferência perde-se energia na forma de calor, principalmente.",
+        "Na cadeia capim → gafanhoto → sapo → cobra → gavião, o capim é produtor (1º nível trófico), o gafanhoto é consumidor primário (2º nível), o sapo é consumidor secundário (3º nível), a cobra é consumidor terciário (4º nível) e o gavião é consumidor quaternário (5º nível)."
+      ],
+      "keyPoints": [
+        "Produtores transformam energia luminosa ou de reações químicas em energia química orgânica.",
+        "A energia flui em sentido único e diminui ao longo da cadeia; a matéria é reciclada.",
+        "Cerca de 10% da energia passa de um nível trófico para o seguinte.",
+        "A magnificação trófica concentra poluentes nos níveis mais altos da cadeia."
+      ],
+      "exercises": [
+        {
+          "id": "bio-7ef-01-ex1",
+          "prompt": "Na cadeia alimentar fitoplâncton → zooplâncton → peixe pequeno → peixe grande, o peixe pequeno ocupa qual nível trófico e que papel desempenha?",
+          "options": [
+            "Produtor",
+            "Consumidor secundário",
+            "Consumidor primário",
+            "Decompositor"
+          ],
+          "answer": 1,
+          "explanation": "O fitoplâncton é o produtor (1º nível). O zooplâncton, que come o fitoplâncton, é consumidor primário (2º nível). O peixe pequeno, que come o zooplâncton, é consumidor secundário (3º nível)."
+        },
+        {
+          "id": "bio-7ef-01-ex2",
+          "prompt": "Por que a quantidade de energia disponível diminui ao longo de uma cadeia alimentar?",
+          "options": [
+            "Porque a matéria dos organismos desaparece completamente.",
+            "Porque a energia é destruída pelos decompositores.",
+            "Porque parte da energia é usada no metabolismo e dissipada como calor.",
+            "Porque os produtores armazenam toda a energia que recebem."
+          ],
+          "answer": 2,
+          "explanation": "Os organismos usam energia para respiração, movimento, manutenção e reprodução, e boa parte dessa energia é dissipada como calor, não sendo transferida ao nível seguinte. A matéria continua circulando; a energia não é destruída, apenas se transforma em formas menos aproveitáveis."
+        }
+      ]
+    },
+    {
+      "id": "bio-7ef-02",
+      "title": "Microrganismos: vírus, bactérias, fungos e protozoários",
+      "summary": "Os micro-organismos incluem vírus, bactérias, fungos e protozoários. Nem todos causam doenças: muitos são essenciais para o ambiente, para a produção de alimentos e para a saúde. Os vírus não têm células, apenas material genético (DNA ou RNA) envolto por uma cápsula de proteína, às vezes com um envelope. São parasitas intracelulares obrigatórios: só se reproduzem dentro de uma célula hospedeira. Por isso antibióticos não funcionam contra viroses.\n\nAs bactérias são procariontes unicelulares. Há bactérias benéficas na microbiota intestinal, na produção de iogurte, queijos e medicamentos, e na fixação de nitrogênio no solo. Outras causam tuberculose, cólera e tétano, e são tratadas com antibióticos. Os fungos são eucariontes, heterótrofos, com parede celular de quitina, e atuam como decompositores, na fermentação do pão e de bebidas e na produção de penicilina; também causam micoses. Os protozoários são eucariontes unicelulares, como o Plasmodium, causador da malária, transmitida pelo mosquito Anopheles.\n\nA prevenção inclui lavar as mãos, saneamento básico, água tratada, alimentos seguros, vacinas, uso de preservativos e combate a vetores. Evitar automedicação e completar os antibióticos prescritos ajuda a frear a resistência bacteriana.",
+      "formulas": [
+        "Vírus = material genético + capsídeo proteico (acelular)",
+        "Antibióticos: atuam contra bactérias, não contra vírus",
+        "Fungos: eucariontes, heterótrofos, parede celular de quitina",
+        "Protozoários: unicelulares eucariontes, muitos causam doenças"
+      ],
+      "examples": [
+        "Um antibiótico não cura a gripe porque a gripe é causada por vírus. Os antibióticos atuam em estruturas ou processos das bactérias, como a parede celular e os ribossomos, que os vírus não possuem. Usar antibióticos sem indicação não combate o vírus e ainda favorece a seleção de bactérias resistentes.",
+        "A malária é causada pelo protozoário Plasmodium e transmitida pela picada do mosquito Anopheles infectado. Já a dengue é causada por um vírus e transmitida pelo Aedes aegypti. Por isso, eliminar água parada combate o Aedes, mas não controla a malária. Para a malária, evita-se a picada do Anopheles com telas e mosquiteiros."
+      ],
+      "keyPoints": [
+        "Vírus são acelulares e parasitas intracelulares obrigatórios; antibióticos não os eliminam.",
+        "Bactérias são procariontes e podem ser benéficas ou patogênicas; antibióticos agem sobre elas.",
+        "Fungos são eucariontes decompositores, usados em alimentos e medicamentos, e podem causar micoses.",
+        "Protozoários são eucariontes unicelulares; alguns são parasitas, como o Plasmodium."
+      ],
+      "exercises": [
+        {
+          "id": "bio-7ef-02-ex1",
+          "prompt": "Qual característica é própria dos vírus?",
+          "options": [
+            "São acelulares e dependem de uma célula hospedeira para se reproduzir.",
+            "Têm ribossomos e realizam respiração celular.",
+            "São células procariontes com parede celular.",
+            "São fungos unicelulares que fazem fermentação."
+          ],
+          "answer": 0,
+          "explanation": "Vírus não têm célula, ribossomos nem metabolismo energético próprio. São formados basicamente por material genético e capsídeo proteico e só se multiplicam usando a maquinaria de uma célula hospedeira. Por isso não são tratados com antibióticos."
+        },
+        {
+          "id": "bio-7ef-02-ex2",
+          "prompt": "Qual das doenças abaixo é causada por um vírus transmitido pelo mosquito Aedes aegypti?",
+          "options": [
+            "Tuberculose",
+            "Giardíase",
+            "Tétano",
+            "Dengue"
+          ],
+          "answer": 3,
+          "explanation": "A dengue é uma virose transmitida pelo Aedes aegypti. Tuberculose é causada por bactéria, giardíase por protozoário e tétano por bactéria encontrada no solo e em objetos contaminados."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "subjectId": "redacao",
+  "year": "8ef",
+  "modules": [
+    {
+      "id": "red-8ef-01",
+      "title": "Carta de solicitação e carta do leitor: pedir, opinar e fundamentar",
+      "summary": "A carta é um gênero que estabelece uma conversa entre quem escreve e um destinatário definido. Duas cartas aparecem com frequência no cotidiano e nas provas: a carta de solicitação e a carta do leitor. Ambas têm um propósito claro, um interlocutor específico e uma estrutura organizada em apresentação, desenvolvimento e fechamento.\n\nA carta de solicitação é um pedido formal dirigido a uma autoridade ou instituição. Nela, quem escreve se identifica, apresenta o pedido com uma justificativa (por que o pedido é necessário) e faz o fechamento com local, data e assinatura. A linguagem deve ser respeitosa, clara e de acordo com a norma culta, com verbos como solicitar, requerer e agradecer.\n\nA carta do leitor é enviada a jornais, revistas ou sites para comentar uma matéria publicada. Ela apresenta a referência à publicação, a opinião do leitor e os argumentos que a sustentam, podendo elogiar ou criticar. Apesar de ser uma opinião pessoal, deve manter o respeito e a clareza.\n\nNas duas cartas, a argumentação inicial é parecida: primeiro se diz o que se pensa ou pede, depois se apresenta a razão. A diferença está no objetivo: pedir algo a quem pode atender (solicitação) ou participar do debate público (carta do leitor).",
+      "formulas": [
+        "Carta de solicitação: quem escreve → a quem → o que pede → por que (justificativa) → fechamento.",
+        "Carta do leitor: referência à matéria + opinião + argumento + assinatura.",
+        "Carta formal: norma culta, tratamento respeitoso, local, data e assinatura.",
+        "Argumentação inicial: opinião ou pedido + razão que o justifica."
+      ],
+      "examples": [
+        "Carta de solicitação: 'Prezado diretor, nós, estudantes do 8º ano, solicitamos a reforma do laboratório de ciências. O espaço está com equipamentos quebrados desde março, o que prejudica as aulas práticas. Contamos com sua atenção. Atenciosamente, os estudantes do 8º ano.'",
+        "Carta do leitor: 'Li a reportagem sobre o transporte público publicada no dia 5. Concordo com a denúncia: a demora dos ônibus prejudica diariamente os trabalhadores, que perdem horas nos pontos de parada.'"
+      ],
+      "keyPoints": [
+        "Carta de solicitação pede algo a uma autoridade, com justificativa e linguagem formal.",
+        "Carta do leitor comenta uma publicação, com opinião e argumentos.",
+        "As duas têm destinatário definido, propósito claro e estrutura organizada.",
+        "Norma culta e respeito são essenciais em cartas formais."
+      ],
+      "exercises": [
+        {
+          "id": "red-8ef-01-ex1",
+          "prompt": "Uma escola vai realizar uma feira de ciências, mas o laboratório está com equipamentos quebrados. Um grupo de estudantes decide escrever à direção pedindo a reforma do laboratório, apresentando justificativas e uma proposta. Qual gênero é mais adequado para esse fim?",
+          "options": [
+            "Uma notícia, pois deve relatar o fato de forma objetiva.",
+            "Uma carta de solicitação, pois é um pedido formal, com justificativa, dirigido a uma autoridade responsável.",
+            "Uma propaganda, pois precisa convencer o público a consumir um produto.",
+            "Uma receita, pois apresenta instruções de como usar o laboratório."
+          ],
+          "answer": 1,
+          "explanation": "O grupo quer pedir algo a quem tem poder de atender (a direção), com justificativa (equipamentos quebrados) e proposta (reforma). Esse é o objetivo da carta de solicitação. Notícia apenas informa um fato; propaganda busca vender ou persuadir o público em geral; receita ensina a fazer algo."
+        },
+        {
+          "id": "red-8ef-01-ex2",
+          "prompt": "Em uma carta do leitor enviada a um jornal sobre uma reportagem a respeito do transporte público, qual trecho cumpre melhor a função de apresentar a opinião e a argumentação inicial?",
+          "options": [
+            "Venho, por meio desta, solicitar a reforma do laboratório de ciências da minha escola.",
+            "A reportagem publicada no dia 5 informou que os ônibus atrasam e que as tarifas são altas.",
+            "Li a reportagem sobre o transporte público publicada no dia 5. Concordo com a denúncia: a demora dos ônibus prejudica diariamente os trabalhadores, que perdem horas nos pontos de parada.",
+            "Assinado: morador do bairro Central, aos 10 de maio de 2026."
+          ],
+          "answer": 2,
+          "explanation": "A alternativa C cita a publicação lida, apresenta a opinião ('concordo com a denúncia') e traz um argumento que a sustenta (trabalhadores perdem horas nos pontos). A é uma carta de solicitação; B apenas resume a reportagem, sem opinião; D é o fechamento da carta, não a argumentação inicial."
+        }
+      ]
+    },
+    {
+      "id": "red-8ef-02",
+      "title": "Argumentação inicial: fatos, opiniões e conectivos de oposição e causa",
+      "summary": "Argumentar é defender um ponto de vista com razões. Mesmo em textos curtos, como um parágrafo de opinião, é possível argumentar: apresenta-se uma afirmação (a tese), explica-se por que ela é válida e oferece-se um exemplo ou dado. Assim, o leitor entende não apenas o que pensamos, mas por que pensamos assim.\n\nUm cuidado essencial é distinguir fato de opinião. Fato é algo verificável: 'O Brasil tem 26 estados e o Distrito Federal', 'A escola tem 500 alunos'. Opinião é um julgamento, uma avaliação: 'O Brasil é o melhor país do mundo', 'A escola deveria ter mais clubes'. Opiniões não são erradas, mas precisam de justificativa; fatos precisam ser verdadeiros e comprováveis.\n\nPara ligar as ideias, usamos conectivos. Os de oposição (mas, porém, contudo, entretanto) mostram uma resistência ou contraste em relação ao que foi dito antes. Os de causa (porque, pois, já que, uma vez que) explicam o motivo de algo. Os de consequência ou conclusão (por isso, portanto, assim) indicam o resultado do que foi afirmado.\n\nAo escrever, evite repetir 'eu acho que'. Prefira formulações mais impessoais, como 'é importante', 'deve-se considerar' ou 'os dados mostram', que dão ao texto mais credibilidade.",
+      "formulas": [
+        "Argumento inicial = opinião (tese) + razão + exemplo ou dado.",
+        "Fato se verifica; opinião se justifica.",
+        "Oposição: mas, porém, contudo. Causa: porque, pois, já que. Conclusão: por isso, portanto.",
+        "Prefira 'é necessário', 'deve-se' a repetir 'eu acho'."
+      ],
+      "examples": [
+        "'O bairro precisa de mais áreas de lazer, porque as crianças não têm onde brincar com segurança. Por isso, os terrenos vazios poderiam virar praças.' A opinião é clara, e a razão vem introduzida por 'porque'.",
+        "'A cidade tem 300 mil habitantes (IBGE), mas apenas quatro praças públicas.' O conectivo 'mas' destaca a oposição entre o tamanho da população e a quantidade de espaços de lazer."
+      ],
+      "keyPoints": [
+        "Argumentar é apresentar uma opinião sustentada por razões e exemplos.",
+        "Fato é verificável; opinião é uma avaliação que precisa de justificativa.",
+        "Conectivos de oposição contrastam ideias; os de causa explicam motivos.",
+        "Linguagem impessoal dá mais credibilidade ao texto argumentativo."
+      ],
+      "exercises": [
+        {
+          "id": "red-8ef-02-ex1",
+          "prompt": "Qual das frases a seguir é um fato, e não uma opinião?",
+          "options": [
+            "O futebol é o esporte mais bonito do mundo.",
+            "Nossa cidade precisa de mais parques.",
+            "O Brasil tem 26 estados e o Distrito Federal.",
+            "Estudar em grupo é sempre melhor do que estudar sozinho."
+          ],
+          "answer": 2,
+          "explanation": "A frase 'O Brasil tem 26 estados e o Distrito Federal' é um dado verificável, portanto um fato. As alternativas A, B e D expressam avaliações ou desejos ('mais bonito', 'precisa', 'sempre melhor'), que são opiniões e precisariam de justificativa para convencer alguém."
+        },
+        {
+          "id": "red-8ef-02-ex2",
+          "prompt": "No trecho 'O bairro precisa de mais áreas de lazer, porque as crianças não têm onde brincar com segurança', o conectivo 'porque' introduz uma ideia de:",
+          "options": [
+            "Causa.",
+            "Oposição.",
+            "Adição.",
+            "Conclusão."
+          ],
+          "answer": 0,
+          "explanation": "'Porque' liga a afirmação à razão que a justifica: a falta de locais seguros para as crianças é o motivo de o bairro precisar de áreas de lazer. Por isso, expressa causa. Oposição seria 'mas'; adição, 'além disso'; conclusão, 'portanto'."
+        }
+      ]
+    }
+  ]
+}

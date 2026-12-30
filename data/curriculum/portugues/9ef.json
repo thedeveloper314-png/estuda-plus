@@ -1,0 +1,100 @@
+{
+  "subjectId": "portugues",
+  "year": "9ef",
+  "modules": [
+    {
+      "id": "por-9ef-01",
+      "title": "Período composto: orações coordenadas e subordinadas",
+      "summary": "Período é a frase formada por uma ou mais orações. Quando há apenas um verbo, o período é simples: 'Estudamos muito'. Quando há dois ou mais verbos, o período é composto: 'Cheguei cedo, mas esperei muito porque o portão estava fechado'. Nesse exemplo, há três orações, e cada uma se organiza em torno de um verbo.\n\nNo período composto por coordenação, as orações são independentes: uma não exerce função sintática na outra. Elas podem ser assindéticas, quando não têm conjunção ('Chegou, viu, venceu'), ou sindéticas, quando são ligadas por conjunções: aditivas (e, nem), adversativas (mas, porém, contudo, todavia), alternativas (ou... ou, ora... ora), conclusivas (logo, portanto, assim) e explicativas (porque, pois, já que).\n\nNo período composto por subordinação, uma oração depende da outra e exerce função sintática nela. As subordinadas substantivas funcionam como substantivos ('Espero que você venha' = objeto direto). As adjetivas modificam um substantivo e são introduzidas por pronome relativo ('O livro que li é ótimo'). As adverbiais indicam circunstância: causa, condição, tempo, concessão, finalidade, entre outras.\n\nDica de análise: conte os verbos para saber o número de orações e observe se as conjunções ligam orações independentes (coordenação) ou introduzem uma oração que completa ou modifica a outra (subordinação).",
+      "formulas": [
+        "Número de orações = número de verbos (ou locuções verbais) do período.",
+        "Coordenadas: independentes (assindéticas ou sindéticas). Subordinadas: uma exerce função sintática na outra.",
+        "Coordenadas sindéticas: aditivas (e), adversativas (mas), alternativas (ou... ou), conclusivas (logo), explicativas (pois).",
+        "Subordinadas: substantivas (função de substantivo), adjetivas (pronome relativo), adverbiais (circunstância)."
+      ],
+      "examples": [
+        "'Cheguei cedo, mas esperei muito porque o portão estava fechado.' Três orações: 'Cheguei cedo' (coordenada assindética), 'mas esperei muito' (coordenada sindética adversativa) e 'porque o portão estava fechado' (subordinada adverbial causal).",
+        "'O filme que assistimos ontem venceu o festival.' A oração 'que assistimos ontem' é subordinada adjetiva, pois modifica o substantivo 'filme'."
+      ],
+      "keyPoints": [
+        "Cada verbo corresponde a uma oração; conte-os para saber se o período é simples ou composto.",
+        "Nas coordenadas, as orações são independentes; nas subordinadas, uma completa ou modifica a outra.",
+        "As conjunções coordenativas indicam adição, oposição, alternativa, conclusão ou explicação.",
+        "Subordinadas substantivas, adjetivas e adverbiais exercem funções diferentes na oração principal."
+      ],
+      "exercises": [
+        {
+          "id": "por-9ef-01-ex1",
+          "prompt": "Quantas orações há no período 'Cheguei cedo, mas esperei muito porque o portão estava fechado'?",
+          "options": [
+            "Uma oração.",
+            "Duas orações.",
+            "Três orações.",
+            "Quatro orações."
+          ],
+          "answer": 2,
+          "explanation": "Cada verbo indica uma oração: 'Cheguei', 'esperei' e 'estava' formam três orações. A primeira é coordenada assindética, a segunda é coordenada adversativa ('mas') e a terceira é subordinada adverbial causal ('porque')."
+        },
+        {
+          "id": "por-9ef-01-ex2",
+          "prompt": "No período 'Embora estivesse chovendo, os alunos saíram para o recreio', a oração 'Embora estivesse chovendo' classifica-se como subordinada adverbial:",
+          "options": [
+            "Causal.",
+            "Temporal.",
+            "Condicional.",
+            "Concessiva."
+          ],
+          "answer": 3,
+          "explanation": "A conjunção 'embora' introduz uma concessão: algo que poderia impedir a ação principal, mas não impediu (chovia, e mesmo assim os alunos saíram). Por isso, é subordinada adverbial concessiva. Causal seria 'porque'; temporal, 'quando'; condicional, 'se'."
+        }
+      ]
+    },
+    {
+      "id": "por-9ef-02",
+      "title": "Gêneros argumentativos: artigo de opinião, editorial e charge",
+      "summary": "Os gêneros argumentativos circulam na imprensa e nas redes e têm em comum o objetivo de defender um ponto de vista. O artigo de opinião é assinado: seu autor apresenta uma tese sobre um tema atual e a sustenta com argumentos, dados e exemplos, em geral com estrutura de introdução, desenvolvimento e conclusão. A linguagem é clara e pode trazer marcas pessoais, como 'defendo que' ou 'acredito'.\n\nO editorial expressa a opinião do próprio veículo (jornal ou revista), e não de uma pessoa. Por isso, não é assinado e costuma usar linguagem mais impessoal, defendendo a posição institucional diante de um fato importante.\n\nA charge é um desenho crítico e humorístico, que combina imagem e, às vezes, palavras. Para interpretá-la, observe os personagens, as expressões, os exageros, a ironia e o contexto de atualidade, pois a charge costuma dialogar com notícias do momento e com outros textos (intertextualidade).\n\nPara analisar qualquer um desses gêneros, identifique a tese, os argumentos (autoridade, exemplos, dados, causa e consequência) e os recursos usados para persuadir.",
+      "formulas": [
+        "Artigo de opinião: tese + argumentos + conclusão, com autoria identificada.",
+        "Editorial = opinião institucional do veículo, sem assinatura.",
+        "Charge = imagem + humor + crítica; observe ironia, exagero e contexto.",
+        "Tipos de argumento: autoridade, exemplo, dados estatísticos, causa e consequência."
+      ],
+      "examples": [
+        "Artigo de opinião: 'Defendo que as escolas ofereçam transporte gratuito a quem mora longe. Dados do IBGE mostram que muitos alunos levam mais de uma hora até a escola, e a evasão aumenta entre eles.' Há tese explícita e argumento com dado.",
+        "Editorial: 'Este jornal apura há semanas os problemas do transporte público e considera urgente a renovação da frota.' O texto fala em nome do veículo, sem assinatura."
+      ],
+      "keyPoints": [
+        "O artigo de opinião é assinado e defende a tese de um autor com argumentos.",
+        "O editorial representa a opinião do jornal ou revista e não é assinado.",
+        "A charge critica por meio do humor, da imagem, da ironia e do contexto.",
+        "Em textos argumentativos, identifique a tese e os argumentos que a sustentam."
+      ],
+      "exercises": [
+        {
+          "id": "por-9ef-02-ex1",
+          "prompt": "Leia o trecho: 'Defendo que as escolas públicas ofereçam transporte gratuito aos estudantes que moram longe. Dados do IBGE mostram que muitos alunos levam mais de uma hora para chegar à escola. Além disso, a evasão aumenta entre os que gastam muito tempo no deslocamento.' Esse trecho pertence a qual gênero?",
+          "options": [
+            "Notícia, pois apenas informa um fato recente, sem opinião.",
+            "Charge, pois combina imagem e humor para criticar a escola.",
+            "Editorial, pois expressa a opinião institucional de um jornal, sem autoria.",
+            "Artigo de opinião, pois defende uma tese com argumentos e dados e revela o ponto de vista do autor."
+          ],
+          "answer": 3,
+          "explanation": "O trecho apresenta uma tese explícita ('defendo que...') e a sustenta com dados e argumentos, em texto assinado em primeira pessoa. Isso caracteriza o artigo de opinião. Não é notícia, porque há opinião; não é charge, porque não há imagem nem humor; não é editorial, porque o editorial fala em nome do veículo, sem primeira pessoa."
+        },
+        {
+          "id": "por-9ef-02-ex2",
+          "prompt": "Sobre a charge, é correto afirmar que:",
+          "options": [
+            "é um texto que apresenta apenas dados objetivos, sem opinião.",
+            "é um desenho crítico e humorístico que combina imagem e, às vezes, palavras, usando ironia e exagero para comentar um fato social ou político.",
+            "é um gênero narrativo longo, sem relação com assuntos da atualidade.",
+            "é um texto instrucional que ensina a fazer algo passo a passo."
+          ],
+          "answer": 1,
+          "explanation": "A charge é um gênero visual e argumentativo: por meio do desenho, do humor, do exagero e da ironia, critica um fato social ou político. Costuma depender do contexto noticioso e pode trazer palavras curtas. Não é um texto meramente objetivo (A), nem narrativo longo (C), nem instrucional (D)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "subjectId": "quimica",
+  "year": "7ef",
+  "modules": [
+    {
+      "id": "qui-7ef-01",
+      "title": "Transformações físicas e químicas",
+      "summary": "Nas transformações físicas, a substância continua sendo a mesma, mesmo que mude de aparência ou de estado. São exemplos: gelo derretendo, água fervendo, papel sendo cortado, sal se dissolvendo em água e um copo de vidro se quebrando. As mudanças de estado são físicas porque o vapor de água continua sendo água e o gelo também.\n\nNas transformações químicas, chamadas de reações, novas substâncias são formadas, com propriedades diferentes das iniciais. Os sinais que costumam acompanhar essas transformações são mudança de cor, formação de gás, de precipitado, de luz ou calor, mudança de odor e variação de temperatura. Enferrujar ferro, queimar combustível, cozinhar alimentos, fermentar massa e respirar são exemplos de transformações químicas.\n\nNas reações, os reagentes se transformam em produtos. Em um sistema fechado, a massa total dos reagentes é igual à massa total dos produtos, pois os átomos apenas se reorganizam. Isso explica por que uma palha de aço enferrujada fica mais pesada em recipiente aberto: ela incorporou oxigênio do ar.",
+      "formulas": [
+        "Reagentes → produtos",
+        "Massa dos reagentes = massa dos produtos (sistema fechado)",
+        "Evidências de reação: gás, precipitação, cor, luz/calor, odor",
+        "Mudança de estado = transformação física"
+      ],
+      "examples": [
+        "Ao queimar completamente 12 g de carbono com 32 g de gás oxigênio, formam-se 44 g de gás carbônico. Somando as massas: 12 + 32 = 44 g, o que confirma a conservação da massa em sistema fechado.",
+        "Dissolvem-se 20 g de sal em 80 g de água. A massa total é 100 g e a transformação é física. Se toda a água evaporar, recuperam-se os 20 g de sal, agora com aparência de cristais brancos."
+      ],
+      "keyPoints": [
+        "Transformação física não muda a identidade química da substância.",
+        "Transformação química forma novas substâncias e está ligada a evidências como gás, cor ou calor.",
+        "Em sistema fechado, a massa se conserva nas reações.",
+        "Dissolver sal em água é fenômeno físico; enferrujar ferro é fenômeno químico."
+      ],
+      "exercises": [
+        {
+          "id": "qui-7ef-01-ex1",
+          "prompt": "Qual das situações abaixo é evidência de transformação química?",
+          "options": [
+            "Gelo derretendo ao sol",
+            "Formação de bolhas ao misturar vinagre e bicarbonato de sódio",
+            "Papel sendo cortado em pedaços",
+            "Açúcar se dissolvendo em água morna"
+          ],
+          "answer": 1,
+          "explanation": "As bolhas indicam produção de gás carbônico, uma nova substância resultante da reação entre o ácido acético do vinagre e o bicarbonato. Derreter gelo, cortar papel e dissolver açúcar são transformações físicas, pois as substâncias continuam as mesmas."
+        },
+        {
+          "id": "qui-7ef-01-ex2",
+          "prompt": "Uma palha de aço é deixada ao ar úmido e enferruja. Em recipiente aberto, sua massa aumenta. Por que isso acontece?",
+          "options": [
+            "A massa foi criada pela reação de oxidação.",
+            "O ferro perdeu elétrons, e por isso ficou mais pesado.",
+            "A palha de aço absorveu umidade do ar, formando apenas água líquida.",
+            "O ferro se combinou com o oxigênio do ar, incorporando átomos à nova substância."
+          ],
+          "answer": 3,
+          "explanation": "Na formação da ferrugem, o ferro reage com oxigênio e água, incorporando esses elementos. Em sistema aberto, a massa do sólido aumenta. Nada foi criado: em sistema fechado, a massa total dos reagentes e produtos seria igual."
+        }
+      ]
+    },
+    {
+      "id": "qui-7ef-02",
+      "title": "Água, ar e solo: qualidade e ciclos",
+      "summary": "A água cobre cerca de 71% da superfície da Terra, mas a maior parte é salgada. A água doce participa do ciclo da água: evaporação e transpiração das plantas levam vapor à atmosfera; a condensação forma nuvens; a precipitação devolve a água ao solo e aos rios, que se infiltra ou escoa para mares e lagos. A água é polar, dissolve muitas substâncias e tem alto calor específico, ajudando a regular a temperatura.\n\nO ar seco é uma mistura de gases, formada por cerca de 78% de nitrogênio, 21% de oxigênio, 1% de argônio e pequenas quantidades de gás carbônico e outros gases, em volume. A poluição do ar por monóxido de carbono, óxidos de enxofre e nitrogênio e material particulado causa doenças respiratórias e chuva ácida. Já os gases de efeito estufa, como CO₂, metano e vapor de água, retêm parte do calor irradiado pela Terra.\n\nO solo se forma pela decomposição de rochas, misturada à matéria orgânica. Sua qualidade depende de minerais, húmus, água, ar e organismos. Erosão, lixo, agrotóxicos e esgoto degradam solo e água. No tratamento da água, passamos por coagulação, floculação, decantação, filtração e desinfecção antes de ela chegar às casas.",
+      "formulas": [
+        "Ar seco (em volume): ~78% N₂, ~21% O₂, ~1% outros gases",
+        "Tratamento da água: captação → coagulação/floculação → decantação → filtração → desinfecção",
+        "Chuva ácida: SO₂ e NOₓ + água → ácidos",
+        "Ciclo da água: evaporação/transpiração → condensação → precipitação → infiltração ou escoamento"
+      ],
+      "examples": [
+        "Se em uma amostra de ar seco há 25 L de oxigênio, que corresponde a 21% do total, o volume aproximado de ar é V = 25/0,21 ≈ 119 L. Desse total, cerca de 93 L são de nitrogênio (78% de 119 L).",
+        "A água de um rio turvo passa primeiro por coagulação e floculação, depois por decantação e filtração, e só então pela desinfecção. O coagulante ajuda a agrupar partículas muito finas em flocos maiores, que decantam e ficam retidos no filtro. Só filtrar não seria suficiente para eliminar micro-organismos, por isso a desinfecção é uma etapa separada."
+      ],
+      "keyPoints": [
+        "A água circula entre atmosfera, solo, seres vivos e oceanos pelo ciclo da água.",
+        "O ar seco tem cerca de 78% de N₂ e 21% de O₂ em volume.",
+        "A desinfecção é a etapa do tratamento da água que elimina muitos micro-organismos.",
+        "Solo fértil depende de minerais, matéria orgânica, água e ar; erosão e poluição reduzem sua qualidade."
+      ],
+      "exercises": [
+        {
+          "id": "qui-7ef-02-ex1",
+          "prompt": "Qual gás é o mais abundante no ar seco em volume?",
+          "options": [
+            "Gás oxigênio (O₂)",
+            "Gás carbônico (CO₂)",
+            "Argônio (Ar)",
+            "Gás nitrogênio (N₂)"
+          ],
+          "answer": 3,
+          "explanation": "O ar seco contém aproximadamente 78% de nitrogênio em volume, 21% de oxigênio, 1% de argônio e pequenas quantidades de gás carbônico e outros gases. Por isso o mais abundante é o N₂."
+        },
+        {
+          "id": "qui-7ef-02-ex2",
+          "prompt": "No tratamento de água para abastecimento, qual etapa tem como objetivo principal eliminar micro-organismos patogênicos?",
+          "options": [
+            "Desinfecção",
+            "Decantação",
+            "Coagulação",
+            "Filtração"
+          ],
+          "answer": 0,
+          "explanation": "A desinfecção, feita com cloro, ozônio ou radiação ultravioleta, elimina ou inativa micro-organismos. Coagulação, decantação e filtração retiram, sobretudo, partículas em suspensão e não garantem a eliminação de todos os patógenos."
+        }
+      ]
+    }
+  ]
+}

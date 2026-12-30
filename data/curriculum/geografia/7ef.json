@@ -1,0 +1,97 @@
+{
+  "subjectId": "geografia",
+  "year": "7ef",
+  "modules": [
+    {
+      "id": "geo-7ef-01",
+      "title": "Formação territorial do Brasil e regionalização",
+      "summary": "O território brasileiro se formou a partir do século XVI, com a ocupação portuguesa iniciada no litoral e baseada no açúcar, na pecuária e, depois, no ouro das Minas Gerais. A expansão para o interior, com bandeirantes, missões, criadores de gado e a coleta das drogas do sertão, ultrapassou os limites do **Tratado de Tordesilhas (1494)**. O **Tratado de Madri (1750)** buscou oficializar essa ocupação, usando o princípio do uti possidetis: a terra pertence a quem a ocupa.\n\nAo longo dos séculos, o Brasil teve vários ciclos econômicos (pau-brasil, açúcar, ouro e café) e fronteiras disputadas com vizinhos, como na Guerra do Paraguai (1864–1870) e em questões com a Argentina. As fronteiras atuais foram definidas em grande parte por tratados e pela diplomacia, com destaque para a atuação do Barão do Rio Branco.\n\nPara estudar o país, usa-se a **regionalização**. O IBGE divide o Brasil em cinco grandes regiões: Norte, Nordeste, Centro-Oeste, Sudeste e Sul. Há outras propostas, como os complexos regionais de Pedro Geiger (Amazônia, Nordeste e Centro-Sul) e os domínios morfoclimáticos de Aziz Ab'Sáber.",
+      "formulas": [
+        "Tratado de Tordesilhas (1494) → Tratado de Madri (1750), que adota o uti possidetis",
+        "Ciclos econômicos: pau-brasil → açúcar → ouro → café",
+        "Regionalização do IBGE: Norte, Nordeste, Centro-Oeste, Sudeste e Sul",
+        "Outras leituras: complexos regionais de Geiger e domínios morfoclimáticos de Ab'Sáber"
+      ],
+      "examples": [
+        "O princípio do uti possidetis, adotado em Madri (1750), considerava que o território pertencia a quem efetivamente o ocupava, o que legitimou o avanço português além de Tordesilhas.",
+        "Quem mora em Manaus está na região Norte do IBGE, no complexo regional da Amazônia (Geiger) e no domínio morfoclimático amazônico (Ab'Sáber): cada divisão destaca aspectos diferentes."
+      ],
+      "keyPoints": [
+        "A ocupação portuguesa começou pelo litoral e avançou para o interior com bandeirantes, missões e pecuária.",
+        "O Tratado de Madri (1750) buscou reconhecer a ocupação além do que previa Tordesilhas.",
+        "O Brasil passou por ciclos econômicos: pau-brasil, açúcar, ouro e café.",
+        "O IBGE divide o Brasil em cinco regiões: Norte, Nordeste, Centro-Oeste, Sudeste e Sul.",
+        "Geiger propôs três complexos regionais; Ab'Sáber, os domínios morfoclimáticos."
+      ],
+      "exercises": [
+        {
+          "id": "geo-7ef-01-ex1",
+          "prompt": "O Tratado de Madri (1750) baseou-se no princípio do uti possidetis, que significa:",
+          "options": [
+            "A terra pertence a quem a ocupa efetivamente",
+            "As terras devem ser divididas ao meio entre os países",
+            "O mar pertence a todos os povos",
+            "O território pertence ao papa"
+          ],
+          "answer": 0,
+          "explanation": "Uti possidetis significa 'como possuis': a posse efetiva da terra dava direito a ela. Com isso, Portugal conseguiu reconhecer domínios que já ocupava para além da linha de Tordesilhas, como partes da Amazônia e do Centro-Oeste."
+        },
+        {
+          "id": "geo-7ef-01-ex2",
+          "prompt": "Qual proposta de regionalização do Brasil divide o país em Amazônia, Nordeste e Centro-Sul?",
+          "options": [
+            "As cinco regiões oficiais do IBGE",
+            "Os complexos regionais de Pedro Geiger",
+            "Os domínios morfoclimáticos de Aziz Ab'Sáber",
+            "As grandes bacias hidrográficas"
+          ],
+          "answer": 1,
+          "explanation": "Pedro Geiger propôs três complexos regionais que levam em conta a economia e a história da ocupação: Amazônia, Nordeste e Centro-Sul. O IBGE usa cinco regiões, e Ab'Sáber divide o país em domínios morfoclimáticos."
+        }
+      ]
+    },
+    {
+      "id": "geo-7ef-02",
+      "title": "Relevo e domínios morfoclimáticos do Brasil",
+      "summary": "O relevo brasileiro é formado por **planaltos**, **planícies** e **depressões**. Os planaltos ocupam a maior parte do território, com altitudes geralmente entre 300 e 1.200 metros; as planícies aparecem sobretudo em faixas litorâneas e ao longo de grandes rios, como o Amazonas e o Pantanal; as depressões são áreas rebaixadas pela erosão. O ponto mais alto do país é o Pico da Neblina, com cerca de 2.995 metros, na fronteira com a Venezuela. Uma das classificações mais usadas do relevo é a de Jurandyr Ross.\n\nO clima predominantemente tropical e a grande extensão do território favorecem diferentes **domínios morfoclimáticos**, estudados por Aziz Ab'Sáber: amazônico, cerrado, caatinga, mares de morros, araucárias e pradarias, além das faixas de transição. Cada domínio combina relevo, clima, solo, vegetação e hidrografia.\n\nA ação humana, porém, vem alterando esses domínios: desmatamento para agropecuária, queimadas, urbanização e mineração pressionam a Amazônia, o Cerrado e a Mata Atlântica, enquanto a caatinga enfrenta a desertificação em áreas mais frágeis.",
+      "formulas": [
+        "Relevo brasileiro: planaltos (maioria do território) + planícies + depressões",
+        "Domínios morfoclimáticos de Ab'Sáber: amazônico, cerrado, caatinga, mares de morros, araucárias e pradarias",
+        "Domínio = relevo + clima + solo + vegetação + hidrografia",
+        "Pico da Neblina: cerca de 2.995 m, na fronteira com a Venezuela"
+      ],
+      "examples": [
+        "A caatinga combina clima semiárido, vegetação adaptada à seca e solos rasos: é um domínio morfoclimático típico do sertão do Nordeste.",
+        "O Pantanal é uma planície sedimentar alagável; já o Planalto Central, onde está Brasília, apresenta altitudes em torno de 1.000 metros e abriga nascentes de grandes bacias."
+      ],
+      "keyPoints": [
+        "O relevo brasileiro é formado por planaltos, planícies e depressões.",
+        "Os planaltos cobrem a maior parte do território; as planícies ocupam faixas litorâneas e fluviais.",
+        "O Pico da Neblina (cerca de 2.995 m) é o ponto mais alto do Brasil.",
+        "Ab'Sáber definiu seis domínios morfoclimáticos, além das faixas de transição.",
+        "Desmatamento, queimadas e agropecuária alteram os domínios morfoclimáticos."
+      ],
+      "exercises": [
+        {
+          "id": "geo-7ef-02-ex1",
+          "prompt": "Qual é o ponto mais alto do Brasil, com cerca de 2.995 metros, localizado na fronteira com a Venezuela?",
+          "options": ["Pico da Bandeira", "Pico da Neblina", "Monte Roraima", "Pico Paraná"],
+          "answer": 1,
+          "explanation": "O Pico da Neblina, no Amazonas, na fronteira com a Venezuela, é o ponto mais alto do país. O Pico da Bandeira, na divisa entre Espírito Santo e Minas Gerais, é o terceiro mais alto."
+        },
+        {
+          "id": "geo-7ef-02-ex2",
+          "prompt": "Os domínios morfoclimáticos propostos por Aziz Ab'Sáber caracterizam-se por:",
+          "options": [
+            "Considerar apenas o clima de cada área",
+            "Dividir o país nas cinco regiões oficiais do IBGE",
+            "Combinar relevo, clima, solo, vegetação e hidrografia em grandes áreas",
+            "Tratar somente das bacias hidrográficas"
+          ],
+          "answer": 2,
+          "explanation": "Para Ab'Sáber, cada domínio é definido pela combinação de vários elementos naturais (relevo, clima, solo, vegetação e hidrografia), e não por um critério isolado. As cinco regiões oficiais são a divisão do IBGE, com critérios principalmente socioeconômicos e histórico-culturais."
+        }
+      ]
+    }
+  ]
+}

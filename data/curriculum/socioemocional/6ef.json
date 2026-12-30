@@ -1,0 +1,100 @@
+{
+  "subjectId": "socioemocional",
+  "year": "6ef",
+  "modules": [
+    {
+      "id": "soc-6ef-01",
+      "title": "Autoconhecimento: reconhecer emoções e qualidades",
+      "summary": "Autoconhecimento é se conhecer cada vez melhor: perceber o que você sente, por que reage de um jeito ou de outro, do que gosta e no que é bom, e o que ainda quer aprender. Não é uma tarefa de um dia só: é um olhar que você exercita aos poucos, aprendendo com o que vive.\n\nAs emoções são reações que acontecem no corpo e nos pensamentos diante do que ocorre. Alegria, raiva, medo, tristeza, entusiasmo e vergonha trazem informações úteis. A raiva pode indicar que um limite foi ultrapassado; o medo, que algo parece arriscado; a tristeza, que algo importante se perdeu ou faltou. Dar nome ao que se sente ajuda a entender o que se precisa, antes de agir.\n\nVocê pode treinar esse olhar com perguntas simples: O que aconteceu? O que senti no corpo? O que pensei? O que fiz? O que faria diferente na próxima vez? Também vale reconhecer as próprias qualidades, como ouvir bem, ser criativo, organizar o material ou fazer os colegas rirem, e pedir a pessoas de confiança que digam o que admiram em você.\n\nAutoconhecimento não é se rotular nem se comparar com os outros: cada pessoa tem um ritmo. Se alguma emoção ficar muito pesada por muito tempo e atrapalhar sua rotina, procure um adulto de confiança: pedir ajuda é um sinal de cuidado.",
+      "formulas": [
+        "Autoconhecimento = perceber o que sinto, o que penso e o que faço",
+        "Nomear a emoção antes de reagir ajuda a escolher uma resposta melhor",
+        "Perguntas-guia: O que aconteceu? O que senti? O que preciso?",
+        "Qualidade = algo que faço bem e que pode crescer com prática"
+      ],
+      "examples": [
+        "Antes de uma prova, sentir frio na barriga e pensar 'vou tirar nota baixa'. Perceber que aquele aperto é ansiedade ajuda a respirar com calma e a focar no que ainda dá para estudar.",
+        "Pedir a três pessoas de confiança que digam uma qualidade sua e comparar com o que você pensa sobre si mesmo: às vezes os outros enxergam forças que passam despercebidas."
+      ],
+      "keyPoints": [
+        "Autoconhecimento é um exercício contínuo de perceber-se.",
+        "Toda emoção traz informação importante.",
+        "Dar nome ao que se sente ajuda a escolher como agir.",
+        "Reconhecer qualidades e aceitar ajuda são formas de cuidado."
+      ],
+      "exercises": [
+        {
+          "id": "soc-6ef-01-ex1",
+          "prompt": "Qual atitude mostra autoconhecimento?",
+          "options": [
+            "Fazer algo só porque todo mundo está fazendo.",
+            "Agir sempre do mesmo jeito, sem pensar nas emoções.",
+            "Perceber que fica irritado quando tem pressa e tentar se organizar melhor.",
+            "Evitar qualquer conversa sobre o que sente."
+          ],
+          "answer": 2,
+          "explanation": "Autoconhecimento é perceber o que se sente e usar essa informação para escolher melhor. Reconhecer que a pressa aumenta a irritação e se organizar é um exemplo prático; seguir a maioria, agir no automático ou evitar falar sobre sentimentos não ampliam esse conhecimento."
+        },
+        {
+          "id": "soc-6ef-01-ex2",
+          "prompt": "Ao notar que está com raiva antes de responder a uma provocação, uma boa estratégia é:",
+          "options": [
+            "pausar, respirar fundo e dar um nome ao que sente antes de decidir como responder",
+            "gritar mais alto para mostrar quem manda",
+            "guardar tudo e fingir que não sentiu nada",
+            "decidir que nunca mais vai sentir raiva na vida"
+          ],
+          "answer": 0,
+          "explanation": "Pausar e nomear a emoção dá tempo para escolher uma resposta em vez de reagir por impulso. Gritar pode piorar o conflito, guardar tudo faz a tensão se acumular e prometer nunca mais sentir raiva é impossível: emoções surgem, e o que está ao nosso alcance é o que fazemos com elas."
+        }
+      ]
+    },
+    {
+      "id": "soc-6ef-02",
+      "title": "Amizade, empatia e convivência respeitosa",
+      "summary": "Amizade é uma relação de confiança, cuidado e respeito mútuo. Amigos se alegram com as conquistas um do outro, podem discordar sem se ofender e não precisam fazer tudo juntos. Uma amizade saudável não usa segredos como arma, não obriga o outro a fazer o que não quer e não faz de alguém motivo de piada.\n\nEmpatia é tentar entender o que a outra pessoa sente e vive, olhando a situação pelo ponto de vista dela. Não significa concordar com tudo nem resolver os problemas do outro por ele: significa escutar de verdade, perguntar como a pessoa está e respeitar o que ela precisa.\n\nNa convivência, alguns combinados ajudam muito: escutar sem interromper, chamar as pessoas pelo nome, não rir de características físicas ou de erros, discordar da ideia sem atacar quem pensou e saber pedir desculpas de verdade, tentando reparar o que foi feito. Conflitos acontecem em qualquer grupo; o que importa é como são resolvidos.\n\nQuando uma brincadeira vira humilhação ou quando alguém é excluído de propósito, isso não é 'só uma brincadeira'. Contar para um adulto de confiança, como professor ou responsável, protege quem está sofrendo e ajuda o grupo a aprender a conviver melhor.",
+      "formulas": [
+        "Amizade saudável = confiança + respeito + cuidado mútuo",
+        "Empatia = tentar entender o que o outro sente e vive antes de julgar",
+        "Resolver conflito: falar do que aconteceu, não atacar a pessoa",
+        "Escuta ativa = olhar, ouvir sem interromper e confirmar o que entendeu"
+      ],
+      "examples": [
+        "Um aluno novo fica sozinho no recreio: convidá-lo para acompanhar o grupo na atividade é um gesto simples de empatia e acolhimento.",
+        "Um amigo conta um segredo que era para ficar entre vocês dois: em vez de espalhar, conversar com ele sobre a confiança quebrada e receber um pedido de desculpas sincero ajuda a reconstruir a amizade."
+      ],
+      "keyPoints": [
+        "Amizade envolve confiança e respeito, mesmo nas discordâncias.",
+        "Empatia é escutar e compreender antes de julgar.",
+        "Pedir desculpas de verdade inclui tentar reparar o erro.",
+        "Brincadeira que humilha não é brincadeira: buscar ajuda protege."
+      ],
+      "exercises": [
+        {
+          "id": "soc-6ef-02-ex1",
+          "prompt": "Um colega novo fica sempre sozinho no recreio. Qual atitude demonstra empatia?",
+          "options": [
+            "Rir dele para mostrar que ele é diferente.",
+            "Convidá-lo para conhecer a turma e perguntar se ele quer participar da atividade.",
+            "Falar dele para outras pessoas da escola.",
+            "Ignorá-lo porque ele ainda não falou nada."
+          ],
+          "answer": 1,
+          "explanation": "Empatia é perceber a situação do outro e agir para acolher sem invadir: convidar e perguntar demonstra cuidado e respeita a vontade dele. Rir, falar pelas costas ou ignorar só aumentam o isolamento."
+        },
+        {
+          "id": "soc-6ef-02-ex2",
+          "prompt": "Dois amigos brigaram porque um espalhou um segredo do outro. Qual atitude mais ajuda a resolver o conflito?",
+          "options": [
+            "Fazer as pazes sem conversar sobre o que aconteceu.",
+            "Responder espalhando um segredo do outro também.",
+            "Parar de falar com todos os colegas da turma.",
+            "Reconhecer o erro, pedir desculpas e conversar sobre o que cada um sentiu e sobre o que pode mudar."
+          ],
+          "answer": 3,
+          "explanation": "Reconhecer o erro, pedir desculpas e dialogar sobre sentimentos e mudanças repara a confiança e evita que o conflito se repita. Fingir que nada aconteceu deixa a mágoa guardada, e revidar amplia o conflito."
+        }
+      ]
+    }
+  ]
+}

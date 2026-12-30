@@ -1,0 +1,100 @@
+{
+  "subjectId": "biologia",
+  "year": "prevest",
+  "modules": [
+    {
+      "id": "bio-prevest-01",
+      "title": "Imunologia e saúde pública: vacinas e epidemias",
+      "summary": "O sistema imunológico defende o organismo contra patógenos e células alteradas. A imunidade inata é a primeira linha: barreiras físicas, químicas e biológicas, como pele, mucosas e microbiota; além de células como macrófagos, neutrófilos e células natural killer, do processo inflamatório e do sistema complemento. Ela age rápido, sem memória e com receptores que reconhecem padrões gerais.\n\nA imunidade adaptativa é específica e tem memória. Na resposta humoral, linfócitos B reconhecem antígenos, proliferam e se diferenciam em plasmócitos, que produzem anticorpos específicos. Na resposta celular, linfócitos T auxiliares (CD4+) coordenam a resposta e linfócitos T citotóxicos (CD8+) destroem células infectadas. Após a primeira exposição, formam-se células de memória; em um segundo contato, a resposta é mais rápida, intensa e duradoura.\n\nA vacina contém antígenos que estimulam a imunidade ativa sem causar a doença; o soro contém anticorpos prontos, conferindo imunidade passiva imediata, mas temporária. A cobertura vacinal alta protege indiretamente quem não pode se vacinar, é a imunidade coletiva. Água tratada, saneamento, controle de vetores e vigilância epidemiológica completam a prevenção.",
+      "formulas": [
+        "Imunidade ativa: o corpo produz a própria resposta (vacina ou infecção); passiva: recebe anticorpos prontos (soro, leite materno)",
+        "Resposta secundária: mais rápida, intensa e duradoura, graças às células de memória",
+        "Vacina = imunidade ativa artificial; soro = imunidade passiva artificial",
+        "Limiar de imunidade coletiva = 1 − 1/R₀"
+      ],
+      "examples": [
+        "Uma pessoa que recebe a vacina contra o sarampo produz seus próprios anticorpos e células de memória, adquirindo imunidade ativa artificial, que demora alguns dias ou semanas para se desenvolver. Já uma pessoa mordida por cobra recebe soro antiofídico com anticorpos prontos, imunidade passiva artificial, que age imediatamente, mas dura poucas semanas.",
+        "Para uma doença com R₀ = 5, o limiar de imunidade coletiva é 1 − 1/5 = 1 − 0,2 = 0,8, ou 80%. Se a vacina for eficaz e a cobertura vacinal passar desse valor, a transmissão tende a cair e fica mais difícil ocorrer surtos. O valor exato depende da eficácia da vacina e das características da população."
+      ],
+      "keyPoints": [
+        "Imunidade inata é rápida, inespecífica e sem memória; imunidade adaptativa é específica e tem memória.",
+        "Vacinas geram imunidade ativa e memória; soros fornecem imunidade passiva imediata e temporária.",
+        "Na resposta secundária, as células de memória produzem resposta mais rápida e intensa.",
+        "Vacinação em massa, saneamento e controle de vetores são medidas de saúde pública."
+      ],
+      "exercises": [
+        {
+          "id": "bio-prevest-01-ex1",
+          "prompt": "Uma pessoa mordida por uma cobra peçonhenta recebe soro antiofídico. Esse soro confere qual tipo de imunidade?",
+          "options": [
+            "Ativa artificial",
+            "Passiva artificial",
+            "Ativa natural",
+            "Passiva natural"
+          ],
+          "answer": 1,
+          "explanation": "O soro contém anticorpos prontos, produzidos em outro organismo, por isso a pessoa não precisa produzi-los. A proteção é imediata, mas temporária, caracterizando imunidade passiva artificial. A vacina seria ativa artificial; a passagem de anticorpos da mãe para o filho é passiva natural; a infecção é ativa natural."
+        },
+        {
+          "id": "bio-prevest-01-ex2",
+          "prompt": "Por que uma segunda dose de vacina produz uma resposta imunológica mais rápida e intensa que a primeira?",
+          "options": [
+            "Porque o antígeno da vacina permanece para sempre no organismo.",
+            "Porque os anticorpos da primeira dose não são degradados.",
+            "Porque o patógeno se torna menos virulento após a vacinação.",
+            "Porque as células de memória formadas na primeira dose proliferam rapidamente ao reencontrar o antígeno."
+          ],
+          "answer": 3,
+          "explanation": "Após a primeira exposição, formam-se linfócitos B e T de memória. No reencontro com o mesmo antígeno, essas células proliferam e se diferenciam mais rapidamente, gerando anticorpos em maior quantidade e com maior afinidade. Os anticorpos não duram para sempre, e a vacina não altera a virulência do patógeno."
+        }
+      ]
+    },
+    {
+      "id": "bio-prevest-02",
+      "title": "Biotecnologia: PCR, transgenia e clonagem",
+      "summary": "A engenharia genética permite manipular o DNA de um organismo. Para produzir uma proteína humana em bactérias, corta-se o gene de interesse e um vetor, geralmente um plasmídeo, com a mesma enzima de restrição, que reconhece sequências específicas e gera extremidades coesivas. A DNA ligase une os fragmentos, formando DNA recombinante, que é introduzido na bactéria por transformação. Marcadores de seleção, como resistência a antibióticos, ajudam a identificar as células que receberam o plasmídeo. Assim, bactérias modificadas produzem insulina humana em larga escala.\n\nA reação em cadeia da polimerase (PCR) amplifica DNA in vitro. Cada ciclo tem desnaturação (cerca de 95 °C), anelamento de primers (cerca de 55 °C) e extensão pela Taq DNA polimerase (cerca de 72 °C). Em cerca de 30 ciclos, produzem-se bilhões de cópias. A PCR é usada em diagnósticos, testes de paternidade e perícia criminal. A eletroforese em gel separa fragmentos de DNA pelo tamanho: como o DNA é negativo, migra para o polo positivo, e os fragmentos menores avançam mais rápido.\n\nA clonagem reprodutiva transfere um núcleo somático para um óvulo enucleado, como ocorreu com a ovelha Dolly. A CRISPR-Cas9 permite editar genes com precisão, com aplicações na agricultura e na medicina, mas levanta questões éticas e de biossegurança que exigem regulação e debate público.",
+      "formulas": [
+        "PCR: desnaturação (≈95 °C) → anelamento de primers (≈55 °C) → extensão (≈72 °C)",
+        "Após n ciclos de PCR: cerca de 2ⁿ cópias por molécula inicial",
+        "Eletroforese: fragmentos menores migram mais rápido; DNA negativo vai para o polo positivo",
+        "DNA recombinante: enzima de restrição corta + DNA ligase liga + vetor (plasmídeo)"
+      ],
+      "examples": [
+        "A partir de uma única molécula de DNA, após 10 ciclos de PCR, o número teórico de cópias é 2¹⁰ = 1.024. Após 20 ciclos, é 2²⁰ = 1.048.576, cerca de 1 milhão de cópias. O crescimento é exponencial porque cada nova fita serve de molde no ciclo seguinte.",
+        "Para produzir insulina humana em bactérias, o gene da insulina e o plasmídeo são cortados pela mesma enzima de restrição, gerando extremidades coesivas compatíveis. A DNA ligase une o gene ao plasmídeo. O plasmídeo recombinante é inserido em bactérias, que passam a produzir insulina humana, com menor risco de reação imunológica do que a insulina extraída de animais."
+      ],
+      "keyPoints": [
+        "Enzimas de restrição cortam DNA em sequências específicas; DNA ligase une fragmentos.",
+        "A PCR amplifica DNA em ciclos de desnaturação, anelamento e extensão, com crescimento exponencial.",
+        "Eletroforese separa fragmentos de DNA pelo tamanho, com os menores migrando mais rápido.",
+        "Transgenia introduz genes de outra espécie; clonagem reprodutiva produz indivíduos geneticamente semelhantes ao doador do núcleo."
+      ],
+      "exercises": [
+        {
+          "id": "bio-prevest-02-ex1",
+          "prompt": "Na produção de DNA recombinante, qual enzima é responsável por unir covalentemente o gene de interesse ao plasmídeo?",
+          "options": [
+            "DNA polimerase",
+            "Enzima de restrição",
+            "DNA ligase",
+            "Taq DNA polimerase"
+          ],
+          "answer": 2,
+          "explanation": "A DNA ligase catalisa a formação de ligações fosfodiéster entre os fragmentos, selando o gene no plasmídeo. A enzima de restrição corta o DNA; a DNA polimerase e a Taq polimerase sintetizam novas fitas durante a replicação ou a PCR."
+        },
+        {
+          "id": "bio-prevest-02-ex2",
+          "prompt": "Quantas cópias teóricas de uma molécula de DNA são produzidas após 5 ciclos de PCR?",
+          "options": [
+            "10",
+            "32",
+            "25",
+            "64"
+          ],
+          "answer": 1,
+          "explanation": "A cada ciclo, o número de cópias dobra. Após n ciclos, o total é 2ⁿ. Para n = 5, 2⁵ = 32 cópias. O valor 10 seria 2 × 5, e 64 seria o resultado de 6 ciclos."
+        }
+      ]
+    }
+  ]
+}

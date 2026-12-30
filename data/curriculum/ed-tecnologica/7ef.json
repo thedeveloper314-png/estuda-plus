@@ -1,0 +1,102 @@
+{
+  "subjectId": "ed-tecnologica",
+  "year": "7ef",
+  "modules": [
+    {
+      "id": "tec-7ef-01",
+      "title": "Segurança na internet, contas protegidas e privacidade digital",
+      "summary": "Usar a internet com segurança exige proteger as contas, os dados pessoais e os aparelhos. A primeira barreira é a **senha forte**: ela deve ser longa, única para cada serviço e difícil de adivinhar. Datas de nascimento, nomes de familiares e sequências como 123456 são fáceis de descobrir. Uma boa prática é montar uma frase-senha e guardá-la em um gerenciador de senhas confiável, sem compartilhá-la com ninguém.\n\nA **verificação em duas etapas** acrescenta uma segunda prova de identidade, como um código enviado ao celular ou gerado por aplicativo. Assim, mesmo que alguém descubra a senha, ainda precisará desse segundo fator. Outro cuidado é reconhecer o **phishing**: mensagens que imitam bancos, lojas ou redes sociais para pedir senhas, códigos ou dados bancários. Sinais comuns são urgência exagerada, prêmios improváveis, erros de escrita e links desconhecidos. Nunca se deve clicar no link: o ideal é abrir o aplicativo oficial ou digitar o endereço do site.\n\nPrivacidade é controlar o que se compartilha e com quem. Configurar as redes sociais para amigos, evitar divulgar endereço, rotina, documentos e localização em tempo real e desligar a câmera quando não estiver usando são atitudes simples. O respeito também vale: não divulgar conversas ou fotos de colegas sem autorização.",
+      "formulas": [
+        "Senha forte: longa, única e difícil de adivinhar; use gerenciador de senhas.",
+        "Verificação em duas etapas = senha + segundo fator (código, biometria ou aplicativo).",
+        "Desconfie de urgência, prêmios e pedidos de dados: confira pelo canal oficial.",
+        "Privacidade: compartilhe só o necessário e restrinja quem pode ver."
+      ],
+      "examples": [
+        "Um e-mail avisa que a conta será bloqueada em 1 hora e pede a senha por um link. O caminho seguro é ignorar o link e abrir o aplicativo oficial do banco.",
+        "Ao postar uma foto da escola, um estudante desativa a localização e escolhe uma lista restrita de amigos, evitando expor a rotina."
+      ],
+      "keyPoints": [
+        "Cada conta importante deve ter senha própria e longa.",
+        "A verificação em duas etapas protege mesmo se a senha vazar.",
+        "Phishing imita instituições conhecidas para roubar dados; não clique em links suspeitos.",
+        "Dados pessoais e localização não devem ser compartilhados publicamente.",
+        "Respeitar a privacidade dos outros também é segurança digital."
+      ],
+      "exercises": [
+        {
+          "id": "tec-7ef-01-ex1",
+          "prompt": "Um estudante recebe uma mensagem dizendo que ganhou um celular, mas precisa clicar em um link e informar a senha da conta para receber o prêmio. Essa mensagem é um exemplo de:",
+          "options": [
+            "Atualização de segurança do sistema",
+            "Phishing, tentativa de obter dados de forma fraudulenta",
+            "Backup automático da conta",
+            "Criptografia de ponta a ponta"
+          ],
+          "answer": 1,
+          "explanation": "Phishing é a tentativa de enganar a pessoa para que ela entregue dados como senhas e códigos, muitas vezes com promessas de prêmio ou ameaças de bloqueio. Não se deve clicar no link nem responder à mensagem."
+        },
+        {
+          "id": "tec-7ef-01-ex2",
+          "prompt": "Qual medida aumenta mais a proteção de uma conta de e-mail mesmo que outra pessoa descubra a senha?",
+          "options": [
+            "Usar o primeiro nome como senha.",
+            "Anotar a senha no caderno e levá-lo para a escola.",
+            "Desativar as atualizações do celular.",
+            "Ativar a verificação em duas etapas com um aplicativo autenticador."
+          ],
+          "answer": 3,
+          "explanation": "Com a verificação em duas etapas, além da senha é necessário um segundo código gerado pelo aplicativo, que muda com frequência. As outras alternativas enfraquecem a segurança ou não impedem o uso da senha vazada."
+        }
+      ]
+    },
+    {
+      "id": "tec-7ef-02",
+      "title": "Algoritmos no cotidiano: sequência, decisão e repetição",
+      "summary": "Muitas tarefas do dia a dia podem ser descritas como algoritmos, isto é, sequências de passos que levam a um resultado. Além de simplesmente executar comandos em ordem, os algoritmos usam **estruturas de controle** para tomar decisões e repetir ações. Essas estruturas aparecem em jogos, aplicativos, caixas eletrônicos e até em regras da escola.\n\nA **decisão** acontece quando o algoritmo precisa escolher entre caminhos diferentes. Ela usa uma condição, ou seja, uma pergunta que só pode ser verdadeira ou falsa. Por exemplo: se a média for maior ou igual a 6, o aluno é aprovado; senão, faz recuperação. Na programação em blocos, isso aparece como uma peça de condição dentro do bloco se... então; em pseudocódigo, usa-se SE... ENTÃO... SENÃO. As condições podem combinar comparações (maior, menor, igual) com os conectivos E, OU e NÃO.\n\nA **repetição** serve para executar o mesmo trecho várias vezes sem copiá-lo. O comando enquanto testa a condição antes de cada volta e continua enquanto ela for verdadeira; o comando para controla a repetição com um contador, como uma tarefa feita para cada um dos 20 alunos da turma. Repetir sem uma condição de parada correta cria um laço infinito, que trava o programa. Por isso, planejar a condição e testar com poucos dados é essencial.",
+      "formulas": [
+        "SE condição ENTÃO ação 1 SENÃO ação 2.",
+        "ENQUANTO condição verdadeira: repetir o bloco.",
+        "PARA contador de início até fim: executar o bloco.",
+        "Comparações: > (maior), < (menor), == (igual), != (diferente), >= e <=."
+      ],
+      "examples": [
+        "Uma loja online oferece frete grátis para compras a partir de R$ 100. Se o total for maior ou igual a R$ 100, o frete fica zero; senão, cobra-se R$ 20.",
+        "Para lavar 12 pratos, o algoritmo repete a ação 'ensabuar, enxaguar e guardar' 12 vezes, usando um contador."
+      ],
+      "keyPoints": [
+        "Estruturas de controle alteram a ordem de execução dos comandos.",
+        "Decisão escolhe um caminho com base em uma condição verdadeira ou falsa.",
+        "Repetição executa um bloco várias vezes; exige uma condição de parada.",
+        "Laço infinito ocorre quando a repetição nunca termina.",
+        "Testar com poucos dados ajuda a encontrar erros de lógica."
+      ],
+      "exercises": [
+        {
+          "id": "tec-7ef-02-ex1",
+          "prompt": "Considere a regra: SE valor da compra >= 100 ENTÃO frete = 0 SENÃO frete = 20. Em uma compra de R$ 85,00, qual será o frete?",
+          "options": [
+            "R$ 0, porque o frete é sempre grátis.",
+            "R$ 20,00, porque 85 é menor que 100.",
+            "R$ 85,00, porque o frete é igual ao valor da compra.",
+            "R$ 100,00, porque a regra cobra a diferença."
+          ],
+          "answer": 1,
+          "explanation": "A condição 85 >= 100 é falsa, então o algoritmo executa o caminho SENÃO, atribuindo frete de R$ 20,00. A regra não calcula diferença nem altera o preço do produto."
+        },
+        {
+          "id": "tec-7ef-02-ex2",
+          "prompt": "Em um aplicativo, o usuário deve digitar uma senha até que ela esteja correta. Qual estrutura é mais adequada para repetir a pergunta enquanto a senha for incorreta?",
+          "options": [
+            "Sequência simples, sem repetição.",
+            "Decisão simples, usada uma única vez.",
+            "Repetição com ENQUANTO.",
+            "Atribuição de uma variável."
+          ],
+          "answer": 2,
+          "explanation": "O ENQUANTO repete o bloco enquanto a condição 'senha incorreta' for verdadeira, testando-a antes de cada tentativa. Uma sequência ou decisão simples executaria a pergunta apenas uma vez."
+        }
+      ]
+    }
+  ]
+}

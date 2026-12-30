@@ -1,0 +1,86 @@
+{
+  "subjectId": "matematica",
+  "year": "6ef",
+  "modules": [
+    {
+      "id": "mat-6ef-01",
+      "title": "Operações com números naturais e decimais",
+      "summary": "Os números naturais (0, 1, 2, 3, ...) servem para contar, e os números decimais aparecem quando dividimos uma unidade em partes iguais: 2,5 significa 2 unidades e 5 décimos. Em uma expressão numérica, as operações seguem uma ordem obrigatória: primeiro resolvem-se os parênteses ( ), depois os colchetes [ ] e as chaves { }; em seguida, potenciações e raízes; depois, multiplicações e divisões na ordem em que aparecem; por último, adições e subtrações, também da esquerda para a direita.\n\nPara multiplicar decimais, multiplicamos como se fossem inteiros e damos ao produto a soma das casas decimais dos fatores. Em 2,5 × 0,4 fazemos 25 × 4 = 100 e, como há duas casas decimais ao todo, o resultado é 1,00, ou seja, 1. Para dividir decimais, eliminamos as casas decimais: 7,2 ÷ 0,8 é o mesmo que 72 ÷ 8 = 9, pois multiplicamos dividendo e divisor por 10. Conferir com uma estimativa ajuda a evitar erros: 7,2 dividido por um número menor que 1 deve dar mais que 7,2.",
+      "formulas": [
+        "Ordem das operações: parênteses ( ) → colchetes [ ] → chaves { } → potências e raízes → multiplicações e divisões → adições e subtrações.",
+        "Multiplicação de decimais: multiplique como inteiros e conte as casas decimais dos dois fatores (a soma é o número de casas do resultado).",
+        "Divisão de decimais: multiplique dividendo e divisor por 10, 100 ou 1 000 até o divisor virar inteiro.",
+        "Valor posicional: 1 unidade = 10 décimos = 100 centésimos = 1 000 milésimos."
+      ],
+      "examples": [
+        "Calcule 2,35 × 4. Fazemos 235 × 4 = 940 e, como 2,35 tem duas casas decimais, o resultado tem duas casas: 9,40 = 9,4. Conferindo: 4 × 2 = 8 e 4 × 0,35 = 1,4, total 9,4.",
+        "Resolva 20 − 3 × (4 + 2²) ÷ 6. Primeiro o parêntese: 4 + 2² = 4 + 4 = 8. Depois 3 × 8 = 24 e 24 ÷ 6 = 4. Por último, 20 − 4 = 16."
+      ],
+      "keyPoints": [
+        "Na expressão numérica, resolvem-se primeiro parênteses, depois colchetes e chaves.",
+        "Potenciação e radiciação vêm antes de multiplicações e divisões.",
+        "Ao multiplicar decimais, o número de casas decimais do produto é a soma das casas dos fatores.",
+        "Para dividir decimais, igualamos o número de casas ou multiplicamos por potência de 10.",
+        "Estimativas confirmam o resultado: 2,5 × 0,4 = 1 e 7,2 ÷ 0,8 = 9."
+      ],
+      "exercises": [
+        {
+          "id": "mat-6ef-01-ex1",
+          "prompt": "Uma lanchonete vende 1,5 L de suco por R$ 9,00. Mantendo o mesmo preço por litro, quanto custam 0,4 L desse suco?",
+          "options": ["R$ 2,00", "R$ 2,25", "R$ 2,40", "R$ 3,60"],
+          "answer": 2,
+          "explanation": "O preço por litro é 9,00 ÷ 1,5 = R$ 6,00. Assim, 0,4 L custam 0,4 × 6,00 = R$ 2,40. Outro caminho: 9,00 × 0,4 ÷ 1,5 = 3,60 ÷ 1,5 = R$ 2,40. As alternativas R$ 2,00 e R$ 2,25 erram o preço unitário, e R$ 3,60 corresponde a 0,6 L."
+        },
+        {
+          "id": "mat-6ef-01-ex2",
+          "prompt": "Qual é o valor da expressão 50 − 2 × (3 + 4 × 2)?",
+          "options": ["18", "28", "32", "36"],
+          "answer": 1,
+          "explanation": "Dentro do parêntese, a multiplicação vem antes da adição: 4 × 2 = 8 e 3 + 8 = 11. A expressão fica 50 − 2 × 11 = 50 − 22 = 28. Quem soma 3 + 4 antes de multiplicar obtém outro valor e se esquece da ordem das operações."
+        }
+      ]
+    },
+    {
+      "id": "mat-6ef-02",
+      "title": "Perímetro, área e volume de figuras e blocos retangulares",
+      "summary": "Perímetro é a soma dos comprimentos de todos os lados de uma figura: numa cerca, por exemplo, é o total de tela ou arame necessário para contornar o terreno. Já a área mede a superfície ocupada pela figura e é expressa em unidades quadradas (cm², m²); o volume mede o espaço ocupado por um sólido e usa unidades cúbicas (cm³, m³). Por isso não se comparam direto: 1 m = 100 cm, mas 1 m² = 10 000 cm² e 1 m³ = 1 000 000 cm³.\n\nAs fórmulas principais são fáceis de lembrar: o retângulo tem área igual a base × altura (A = b · h) e perímetro 2 · (b + h); o quadrado, com lados iguais, tem A = l² e P = 4 · l; o triângulo tem A = (b · h)/2, metade do retângulo de mesma base e altura. Para figuras de formato irregular, podemos decompô-las em retângulos e triângulos e somar as áreas. No bloco retangular (caixa, piscina, cômodo), o volume é comprimento × largura × altura, e 1 m³ equivale a 1 000 litros.",
+      "formulas": [
+        "Perímetro do retângulo: P = 2 · (b + h); do quadrado: P = 4 · l",
+        "Área do retângulo: A = b · h; do quadrado: A = l²; do triângulo: A = (b · h)/2",
+        "Volume do bloco retangular: V = comprimento × largura × altura",
+        "Conversões: 1 m = 100 cm; 1 m² = 10 000 cm²; 1 m³ = 1 000 L"
+      ],
+      "examples": [
+        "Um retângulo mede 8 cm por 5 cm. Perímetro: 2 · (8 + 5) = 26 cm. Área: 8 · 5 = 40 cm². Um triângulo com base 8 cm e altura 5 cm teria área (8 · 5)/2 = 20 cm², exatamente a metade do retângulo.",
+        "Uma caixa-d'água em forma de bloco retangular tem 2 m de comprimento, 1 m de largura e 1,5 m de altura. V = 2 · 1 · 1,5 = 3 m³. Como 1 m³ = 1 000 L, a caixa comporta 3 000 litros."
+      ],
+      "keyPoints": [
+        "Perímetro é soma de comprimentos (cm ou m); área é superfície (cm² ou m²); volume é espaço ocupado (cm³ ou m³).",
+        "A = l² no quadrado, A = b · h no retângulo e A = (b · h)/2 no triângulo.",
+        "V = comprimento × largura × altura no bloco retangular; 1 m³ = 1 000 L.",
+        "Antes de calcular, deixe todas as medidas na mesma unidade."
+      ],
+      "exercises": [
+        {
+          "id": "mat-6ef-02-ex1",
+          "prompt": "Um terreno retangular tem 12 m de frente e 25 m de profundidade. Qual é o seu perímetro e a sua área?",
+          "options": [
+            "Perímetro 37 m e área 300 m²",
+            "Perímetro 74 m e área 300 m²",
+            "Perímetro 74 m e área 148 m²",
+            "Perímetro 300 m e área 74 m²"
+          ],
+          "answer": 1,
+          "explanation": "Perímetro: 2 · (12 + 25) = 2 · 37 = 74 m. Área: 12 × 25 = 300 m². A alternativa com área 148 m² corresponde a 2 · 74, e a última troca perímetro por área."
+        },
+        {
+          "id": "mat-6ef-02-ex2",
+          "prompt": "Uma piscina em forma de bloco retangular tem 5 m de comprimento, 3 m de largura e 1,4 m de profundidade. Qual é o seu volume?",
+          "options": ["14,8 m³", "18,4 m³", "42 m³", "21 m³"],
+          "answer": 3,
+          "explanation": "V = comprimento × largura × profundidade = 5 × 3 × 1,4 = 15 × 1,4 = 21 m³ (o que equivale a 21 000 L). A soma 5 + 3 + 1,4 = 9,4 ou multiplicações parciais aparecem em parte das alternativas erradas."
+        }
+      ]
+    }
+  ]
+}

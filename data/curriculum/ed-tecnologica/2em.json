@@ -1,0 +1,102 @@
+{
+  "subjectId": "ed-tecnologica",
+  "year": "2em",
+  "modules": [
+    {
+      "id": "tec-2em-01",
+      "title": "Funções e listas em Python: organizar, reutilizar e processar dados",
+      "summary": "Quando um programa cresce, repetir o mesmo trecho várias vezes dificulta a leitura e a manutenção. As **funções** resolvem isso: agrupam comandos sob um nome, podem receber parâmetros e devolver um resultado com return. Em Python, define-se uma função com def, como em def dobro(x): return 2 * x. O return envia o valor de volta para quem chamou a função; já print apenas mostra o valor na tela, sem devolvê-lo.\n\nAs variáveis criadas dentro de uma função são locais e não existem fora dela, o que evita efeitos colaterais indesejados. Uma função deve ter uma responsabilidade clara e um nome descritivo. Também é possível definir valores padrão para parâmetros, como def saudacao(nome=\"estudante\").\n\nUma **lista** guarda vários valores em ordem. Os índices começam em 0: em notas = [7, 8, 9], notas[0] é 7 e notas[-1] é 9. As listas podem crescer com append, ser percorridas com for e resumidas com len, sum, max e min. A fatia lista[1:3] pega do índice 1 até o 2, sem incluir o 3. Combinar funções e listas permite criar soluções organizadas, como uma função que recebe uma lista de notas e devolve a média.",
+      "formulas": [
+        "def nome(parâmetros): bloco com return resultado.",
+        "return devolve o valor e encerra a função; print apenas exibe.",
+        "Índices de lista vão de 0 a len(lista) - 1; índice -1 acessa o último item.",
+        "lista.append(x) adiciona ao final; lista[a:b] pega de a até b - 1."
+      ],
+      "examples": [
+        "def media(notas): return sum(notas) / len(notas). Ao chamar media([6, 8, 10]), o resultado é 8.0.",
+        "Em nomes = [\"Ana\", \"Bia\", \"Caio\"], nomes[1] é \"Bia\", nomes[-1] é \"Caio\" e nomes[0:2] é [\"Ana\", \"Bia\"]."
+      ],
+      "keyPoints": [
+        "Funções evitam repetição e tornam o código mais legível e fácil de testar.",
+        "return devolve um valor; print só mostra na tela.",
+        "Variáveis definidas dentro da função são locais.",
+        "Listas guardam elementos em ordem e começam no índice 0.",
+        "append adiciona itens; len, sum, max e min resumem listas; fatias excluem o índice final."
+      ],
+      "exercises": [
+        {
+          "id": "tec-2em-01-ex1",
+          "prompt": "Observe o código Python:\n\ndef dobro(x):\n    return 2 * x\n\nprint(dobro(5) + 1)\n\nQual valor será exibido?",
+          "options": [
+            "6",
+            "10",
+            "11",
+            "12"
+          ],
+          "answer": 2,
+          "explanation": "A função dobro(5) devolve 2 × 5 = 10. Depois o programa soma 1 antes de imprimir: 10 + 1 = 11. Se a função apenas imprimisse o dobro, o retorno seria None e a soma geraria erro."
+        },
+        {
+          "id": "tec-2em-01-ex2",
+          "prompt": "Considere a lista numeros = [10, 20, 30, 40]. Qual é o resultado da expressão numeros[1:3] em Python?",
+          "options": [
+            "[10, 20]",
+            "[10, 20, 30]",
+            "[20, 30, 40]",
+            "[20, 30]"
+          ],
+          "answer": 3,
+          "explanation": "A fatia [1:3] começa no índice 1 (valor 20) e vai até o índice 3, sem incluí-lo. Assim, entram os índices 1 e 2, resultando em [20, 30]."
+        }
+      ]
+    },
+    {
+      "id": "tec-2em-02",
+      "title": "Redes, web e segurança digital: protocolos, criptografia e golpes",
+      "summary": "A comunicação em rede segue **protocolos**, que são regras comuns para que equipamentos diferentes se entendam. O conjunto TCP/IP organiza esse funcionamento: o IP endereça e encaminha pacotes entre redes, e o TCP garante entrega ordenada e confiável quando isso é necessário. Já o UDP é mais rápido e leve, mas não confirma cada entrega, por isso é usado em transmissões ao vivo e jogos. Na web, o HTTP define como navegador e servidor trocam mensagens; o HTTPS acrescenta o TLS, que criptografa a comunicação.\n\nA **criptografia** transforma a mensagem para que apenas quem tem a chave consiga lê-la. Na criptografia simétrica, a mesma chave cifra e decifra; na assimétrica, há uma chave pública para cifrar e uma privada para decifrar. O **hash**, por sua vez, é um resumo unidirecional usado para verificar integridade e armazenar senhas com segurança, não para esconder mensagens que precisam ser recuperadas.\n\nOs golpes exploram a confiança das pessoas, não apenas falhas técnicas. Phishing, mensagens falsas de bancos, links maliciosos e engenharia social buscam senhas, códigos ou pagamentos. Para se proteger, use autenticação em duas etapas, desconfie de urgência, confira o endereço do site, não instale programas de origem desconhecida e mantenha backup em cópias separadas.",
+      "formulas": [
+        "TCP: entrega confiável e ordenada; UDP: rápido, sem confirmação; IP: endereçamento e roteamento.",
+        "HTTPS = HTTP + TLS: protege dados em trânsito, mas não prova que o site é idôneo.",
+        "Criptografia simétrica usa uma chave; assimétrica usa par de chaves (pública e privada).",
+        "Hash é resumo unidirecional para verificar integridade; senhas são guardadas com salt e hash."
+      ],
+      "examples": [
+        "Ao fazer um Pix pelo aplicativo do banco, a conexão HTTPS com TLS impede que os dados sejam lidos no caminho; mesmo assim, é preciso conferir o destinatário antes de confirmar.",
+        "Um site sério armazena apenas o hash da senha com salt. Se a base for vazada, os criminosos não veem a senha original diretamente, mas ainda podem tentar adivinhá-la, por isso senhas fortes são essenciais."
+      ],
+      "keyPoints": [
+        "Protocolos são regras comuns que permitem a comunicação entre sistemas.",
+        "TCP prioriza entrega confiável; UDP prioriza velocidade e menor overhead.",
+        "HTTPS criptografa o tráfego com TLS, mas não garante que o site seja confiável.",
+        "Hash verifica integridade e é diferente de criptografia, pois é unidirecional.",
+        "A maioria dos golpes explora engenharia social; desconfie de urgência e confira canais oficiais."
+      ],
+      "exercises": [
+        {
+          "id": "tec-2em-02-ex1",
+          "prompt": "Um site de compras exibe o cadeado de conexão segura no navegador. O que essa configuração garante ao comprador?",
+          "options": [
+            "Que a loja é oficial e honesta.",
+            "Que o preço anunciado é o menor do mercado.",
+            "Que o computador ficará livre de programas maliciosos.",
+            "Que os dados trocados entre navegador e servidor são criptografados pelo TLS."
+          ],
+          "answer": 3,
+          "explanation": "O HTTPS protege o canal de comunicação com TLS, dificultando a leitura ou alteração dos dados em trânsito. Ele não atesta a honestidade da loja, não compara preços e não impede que o usuário baixe arquivos maliciosos."
+        },
+        {
+          "id": "tec-2em-02-ex2",
+          "prompt": "Qual é a principal diferença entre hash e criptografia no armazenamento de senhas?",
+          "options": [
+            "O hash é reversível com a chave correta, enquanto a criptografia nunca pode ser revertida.",
+            "O hash gera um resumo unidirecional, usado para comparar senhas sem armazenar o texto original; a criptografia é feita para ser decifrada por quem tem a chave.",
+            "Os dois são idênticos e podem ser usados como sinônimos.",
+            "A criptografia só serve para compactar arquivos, e o hash só serve para transmitir vídeos."
+          ],
+          "answer": 1,
+          "explanation": "Um hash é calculado a partir da senha e não permite recuperar o texto original; para conferir o login, compara-se o hash do que foi digitado com o armazenado. A criptografia é reversível com a chave e serve para proteger dados que precisam voltar ao conteúdo original."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "subjectId": "socioemocional",
+  "year": "8ef",
+  "modules": [
+    {
+      "id": "soc-8ef-01",
+      "title": "Tomada de decisão e pressão do grupo",
+      "summary": "Todos os dias tomamos decisões, das pequenas às grandes. Decidir é escolher entre alternativas, e toda escolha envolve ganhos e perdas: se eu estudo agora, deixo o jogo para depois; se aceito um convite, talvez perca horas de sono. Decisões responsáveis consideram o curto e o longo prazo.\n\nUm jeito prático de decidir melhor é seguir alguns passos: parar e reconhecer o que está em jogo, levantar as opções possíveis, avaliar prós e contras de cada uma, considerar seus valores e as consequências para você e para os outros, e, se quiser, conversar com alguém de confiança. Depois da decisão, vale avaliar o que deu certo e o que faria diferente.\n\nA pressão do grupo pode atrapalhar esse processo. O desejo de pertencer é forte, e às vezes faz alguém fazer algo que não faria sozinho. Nem todo grupo é ruim: amigos podem incentivar a estudar, praticar esporte e cuidar da saúde. A pergunta-chave é: isso é o que eu quero ou o que estão esperando de mim?\n\nDizer não com calma, olhando nos olhos, é uma resposta completa: 'Não me sinto bem com isso'. Quando há riscos à saúde ou à segurança, procurar um adulto confiável é a atitude mais segura.",
+      "formulas": [
+        "Decisão = escolha entre alternativas, com consequências de curto e de longo prazo",
+        "Passo a passo: pare → reconheça o que está em jogo → liste opções → avalie prós e contras → escolha → avalie depois",
+        "Pergunta-chave: 'Isso é o que eu quero ou o que esperam de mim?'",
+        "'Não' dito com calma e respeito é uma resposta completa"
+      ],
+      "examples": [
+        "Amigos chamam você para sair na noite anterior à prova: listar as opções, avaliar o cansaço de dormir pouco e o efeito na nota ajuda a escolher com mais consciência.",
+        "Um grupo propõe uma 'brincadeira' arriscada com um colega: discordar em voz alta e chamar o grupo a pensar nas consequências pode proteger todos."
+      ],
+      "keyPoints": [
+        "Toda decisão tem ganhos, perdas e consequências.",
+        "Listar opções e analisar prós e contras melhora a escolha.",
+        "Pressão do grupo pode ser positiva ou negativa.",
+        "Discordar com respeito e buscar apoio são atitudes autônomas."
+      ],
+      "exercises": [
+        {
+          "id": "soc-8ef-01-ex1",
+          "prompt": "Um grupo de amigos decide fazer uma 'brincadeira' que pode machucar outro colega. Qual é a melhor atitude?",
+          "options": [
+            "Participar para não ficar de fora.",
+            "Dizer que não concorda e tentar chamar o grupo a pensar nas consequências.",
+            "Rir e filmar para postar depois.",
+            "Sair sem falar nada e fingir que não viu."
+          ],
+          "answer": 1,
+          "explanation": "Discordar e provocar a reflexão do grupo é uma resposta autônoma e responsável. Participar por medo de exclusão aumenta o dano, filmar piora a humilhação e sair calado não protege ninguém."
+        },
+        {
+          "id": "soc-8ef-01-ex2",
+          "prompt": "Antes de uma decisão importante, qual atitude ajuda a decidir melhor?",
+          "options": [
+            "Agir por impulso para não gastar tempo.",
+            "Escolher sempre a opção que os outros aprovam.",
+            "Listar as opções, avaliar prós e contras e considerar seus valores e as consequências.",
+            "Escolher a primeira ideia que vier à cabeça."
+          ],
+          "answer": 2,
+          "explanation": "Analisar alternativas, consequências e valores é um método prático de decisão responsável. Impulso, dependência total da aprovação alheia e a primeira ideia que surge podem levar a escolhas que você não gostaria de ter feito."
+        }
+      ]
+    },
+    {
+      "id": "soc-8ef-02",
+      "title": "Respeito às diferenças e combate ao bullying",
+      "summary": "As pessoas diferem em aparência, jeito de falar, origem, religião, tradição familiar, habilidades, ritmo de aprendizagem e muitos outros aspectos. Essas diferenças fazem parte da vida em sociedade. Respeitar significa tratar todos com dignidade, mesmo quando não se concorda com tudo.\n\nO bullying é uma intimidação sistemática: alguém ou um grupo repete, de propósito, atitudes que machucam outra pessoa. Ele pode ser físico, verbal (apelidos pejorativos, ameaças), social (excluir de propósito, espalhar boatos) ou virtual, quando ocorre por celular e redes sociais, o cyberbullying. As consequências para quem sofre são sérias: medo, isolamento, queda no rendimento e problemas de saúde.\n\nO Brasil tem a Lei nº 13.185/2015, que criou o Programa de Combate à Intimidação Sistemática, e a Lei nº 14.811/2024, que tornou o bullying e o cyberbullying crimes previstos no Código Penal. Mas nenhuma lei substitui a atitude de cada estudante.\n\nUma brincadeira é saudável quando todos riem juntos e ninguém se sente humilhado. Quando alguém sofre e não consegue interromper a situação, não é brincadeira. Não participar, apoiar a vítima, guardar provas e avisar um adulto são atitudes que interrompem o ciclo.",
+      "formulas": [
+        "Bullying = intimidação sistemática, repetida e intencional: física, verbal, social ou virtual",
+        "Cyberbullying = bullying praticado por meios digitais (mensagens, redes sociais, grupos)",
+        "Lei nº 13.185/2015 (Programa de Combate à Intimidação Sistemática) e Lei nº 14.811/2024 (bullying e cyberbullying tipificados no Código Penal)",
+        "Critério prático: se uma pessoa se sente humilhada e a situação não para, não é brincadeira"
+      ],
+      "examples": [
+        "Um grupo de alunos cria um perfil falso para expor um colega: é cyberbullying, e divulgar o conteúdo também amplia o dano. A atitude correta é não compartilhar, guardar as provas e avisar a escola e um responsável.",
+        "Um estudante com deficiência é sempre escolhido por último nos trabalhos em grupo: a exclusão repetida é uma forma de bullying social."
+      ],
+      "keyPoints": [
+        "Respeitar as diferenças é tratar todos com dignidade.",
+        "Bullying é repetido, intencional e causa sofrimento.",
+        "O cyberbullying também é bullying e tem consequências graves.",
+        "Não participar, apoiar a vítima, guardar provas e buscar adultos interrompem o ciclo."
+      ],
+      "exercises": [
+        {
+          "id": "soc-8ef-02-ex1",
+          "prompt": "Um estudante vê colegas criando um grupo para ridicularizar outro aluno. O que ele deve fazer?",
+          "options": [
+            "Não participar, guardar provas e avisar um adulto da escola, além de apoiar a vítima.",
+            "Entrar no grupo apenas para acompanhar as mensagens.",
+            "Compartilhar as piadas para que os outros também vejam.",
+            "Não fazer nada, porque o problema não é dele."
+          ],
+          "answer": 0,
+          "explanation": "Não participar, preservar as provas, avisar a escola e apoiar a vítima são as atitudes que efetivamente interrompem o bullying. Acompanhar em silêncio, compartilhar mensagens e omitir-se contribuem para que a violência continue."
+        },
+        {
+          "id": "soc-8ef-02-ex2",
+          "prompt": "Qual característica diferencia o bullying de uma brincadeira?",
+          "options": [
+            "Ocorrer apenas na internet.",
+            "Ser uma piada contada uma única vez entre amigos que riem juntos.",
+            "Envolver alunos de séries diferentes.",
+            "Repetir-se de forma intencional e causar humilhação ou sofrimento a alguém que não consegue interromper a situação."
+          ],
+          "answer": 3,
+          "explanation": "O que define o bullying é a repetição intencional ligada a uma relação de desequilíbrio de poder, na qual a vítima não consegue parar a situação e sofre com ela. Uma piada isolada entre amigos que riem juntos não se enquadra, e o bullying não ocorre só na internet nem depende da série dos envolvidos."
+        }
+      ]
+    }
+  ]
+}

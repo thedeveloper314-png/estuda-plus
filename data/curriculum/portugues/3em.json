@@ -1,0 +1,100 @@
+{
+  "subjectId": "portugues",
+  "year": "3em",
+  "modules": [
+    {
+      "id": "por-3em-01",
+      "title": "Modernismo brasileiro: fases, autores e rupturas (a partir de 1922)",
+      "summary": "O Modernismo brasileiro tem como marco a Semana de Arte Moderna, realizada no Teatro Municipal de São Paulo em fevereiro de 1922. O movimento propunha romper com o academicismo, com a métrica rígida e com o vocabulário rebuscado do Parnasianismo, valorizando a liberdade formal, o verso livre, a linguagem coloquial, o humor e a identidade cultural brasileira.\n\nNa primeira fase (1922–1930), chamada de heroica, destacam-se Mário de Andrade, com 'Pauliceia Desvairada' e 'Macunaíma' (1928), Oswald de Andrade, autor dos manifestos Pau-Brasil (1924) e Antropofágico (1928), e Manuel Bandeira, com 'Libertinagem' (1930). As artes plásticas participam com Anita Malfatti e Tarsila do Amaral, autora do 'Abaporu' (1928).\n\nNa segunda fase (1930–1945), a poesia amadurece e ganha tom social e reflexivo com Carlos Drummond de Andrade ('Alguma Poesia', 1930; 'Sentimento do Mundo', 1940; 'A Rosa do Povo', 1945). Na prosa, o romance regionalista de 1930 retrata as desigualdades do país com Graciliano Ramos ('Vidas Secas', 1938), Rachel de Queiroz ('O Quinze', 1930) e Jorge Amado ('Capitães da Areia', 1937).\n\nNa terceira fase (a partir de 1945), a literatura busca rigor e invenção: Guimarães Rosa ('Sagarana', 1946; 'Grande Sertão: Veredas', 1956), Clarice Lispector ('Perto do Coração Selvagem', 1943; 'A Hora da Estrela', 1973) e João Cabral de Melo Neto ('Morte e Vida Severina', 1955).",
+      "formulas": [
+        "Semana de Arte Moderna: fevereiro de 1922, Teatro Municipal de São Paulo.",
+        "1ª fase (1922–1930): ruptura e humor — Mário de Andrade, Oswald de Andrade, Manuel Bandeira.",
+        "2ª fase (1930–1945): poesia social (Drummond) e romance regionalista (Graciliano, Rachel de Queiroz, Jorge Amado).",
+        "3ª fase (1945–): Guimarães Rosa, Clarice Lispector e João Cabral de Melo Neto."
+      ],
+      "examples": [
+        "Em 'Macunaíma' (1928), Mário de Andrade cria o 'herói sem nenhum caráter', misturando lendas indígenas, linguagem coloquial e crítica ao Brasil moderno.",
+        "Drummond, em 'No meio do caminho' (1928), repete 'tinha uma pedra' como obstáculo e ironiza a poesia tradicional, combinando linguagem simples e reflexão."
+      ],
+      "keyPoints": [
+        "A Semana de Arte Moderna (1922) simboliza a ruptura com o academicismo e a valorização da cultura brasileira.",
+        "A 1ª fase modernista é marcada pelo humor, pela liberdade formal e pela linguagem coloquial.",
+        "A 2ª fase aprofunda a crítica social, com Drummond na poesia e Graciliano Ramos no romance regionalista.",
+        "A 3ª fase explora a invenção da linguagem com Guimarães Rosa, Clarice Lispector e João Cabral."
+      ],
+      "exercises": [
+        {
+          "id": "por-3em-01-ex1",
+          "prompt": "A Semana de Arte Moderna, considerada marco inicial do Modernismo brasileiro, ocorreu em qual ano e cidade?",
+          "options": [
+            "1922, em São Paulo.",
+            "1922, no Rio de Janeiro.",
+            "1930, em São Paulo.",
+            "1945, em São Paulo."
+          ],
+          "answer": 0,
+          "explanation": "A Semana de Arte Moderna aconteceu em fevereiro de 1922, no Teatro Municipal de São Paulo, reunindo escritores e artistas como Mário de Andrade, Oswald de Andrade, Anita Malfatti e Tarsila do Amaral. As demais datas e cidades não correspondem ao evento."
+        },
+        {
+          "id": "por-3em-01-ex2",
+          "prompt": "Leia o trecho do poema 'Vou-me Embora pra Pasárgada', de Manuel Bandeira: 'Vou-me embora pra Pasárgada / Lá sou amigo do rei'. Sobre a primeira fase do Modernismo, é correto afirmar que:",
+          "options": [
+            "buscava a forma fixa do soneto parnasiano e a linguagem rebuscada.",
+            "defendia a 'arte pela arte' e os temas greco-romanos.",
+            "valorizava a liberdade formal, o humor, a linguagem coloquial e a identidade brasileira.",
+            "recusava qualquer tema cotidiano e só tratava de mitologia."
+          ],
+          "answer": 2,
+          "explanation": "A primeira fase modernista rompe com o Parnasianismo e o academicismo, adotando liberdade formal, linguagem próxima da fala, humor e temas nacionais e cotidianos — como faz Manuel Bandeira em 'Libertinagem'. As alternativas A, B e D descrevem características do Parnasianismo ou posturas contrárias ao projeto modernista."
+        }
+      ]
+    },
+    {
+      "id": "por-3em-02",
+      "title": "Estilística e figuras de pensamento: ironia, paradoxo, antítese e eufemismo",
+      "summary": "A estilística estuda os recursos expressivos da língua (sons, palavras, construções) que produzem efeitos de sentido além do literal. Entre elas, as figuras de pensamento ampliam o sentido de uma ideia: a antítese opõe termos ou ideias de sentido contrário ('Era uma noite escura, mas o coração ardia'); o paradoxo (ou oxímoro) aproxima termos contraditórios na mesma expressão ('silêncio ensurdecedor', 'doce amargura'), criando uma contradição aparente que faz o leitor refletir.\n\nA ironia diz o contrário do que pretende comunicar, com intenção crítica ou humorística, e depende fortemente do contexto: 'Que belo dia para a praia!', dito durante uma tempestade. O eufemismo suaviza uma ideia desagradável ('o avô passou para melhor' em vez de 'morreu'), e a hipérbole exagera deliberadamente ('chorei rios de lágrimas'). Já a personificação atribui traços humanos ao que não é humano ('o vento sussurrava segredos').\n\nA leitura crítica de textos literários, jornalísticos e publicitários depende de perceber essas figuras e também a intertextualidade, isto é, o diálogo entre textos. Um texto pode retomar outro por meio da citação, da alusão, da paráfrase (reexplicar mantendo o sentido) ou da paródia (transformar com humor ou crítica).\n\nIdentificar esses recursos não é decorar nomes: é perceber como orientam a interpretação, criam humor ou reforçam uma crítica.",
+      "formulas": [
+        "Antítese = oposição de ideias. Paradoxo (oxímoro) = contradição aparente na mesma expressão.",
+        "Ironia = dizer o contrário do que se pretende, com intenção crítica ou humorística.",
+        "Eufemismo = suavizar. Hipérbole = exagerar. Personificação = atribuir traços humanos.",
+        "Paráfrase = reexplicar mantendo o sentido; paródia = transformar com humor ou crítica."
+      ],
+      "examples": [
+        "'O silêncio era ensurdecedor.' A expressão reúne termos contraditórios na mesma ideia, o que caracteriza o paradoxo (oxímoro).",
+        "'Muito obrigado por chegar duas horas atrasado; foi exatamente o que eu precisava para descansar.' A frase elogia o atraso, mas critica-o com humor: trata-se de ironia."
+      ],
+      "keyPoints": [
+        "A estilística estuda os recursos expressivos que ampliam o sentido do texto.",
+        "Antítese opõe ideias; paradoxo aproxima termos contraditórios na mesma expressão.",
+        "Ironia diz o contrário com intenção crítica ou humorística; eufemismo suaviza uma informação.",
+        "A intertextualidade dialoga com outros textos por citação, alusão, paráfrase ou paródia."
+      ],
+      "exercises": [
+        {
+          "id": "por-3em-02-ex1",
+          "prompt": "Na frase 'O silêncio era ensurdecedor', qual figura de linguagem está presente?",
+          "options": [
+            "Eufemismo.",
+            "Paradoxo (oxímoro).",
+            "Metonímia.",
+            "Comparação."
+          ],
+          "answer": 1,
+          "explanation": "A expressão une 'silêncio' e 'ensurdecedor', ideias contraditórias que, juntas, criam um sentido figurado de silêncio intenso e opressor: é o paradoxo (ou oxímoro). Eufemismo suavizaria uma informação; metonímia substituiria por proximidade; comparação exigiria um conectivo ('como')."
+        },
+        {
+          "id": "por-3em-02-ex2",
+          "prompt": "Leia: 'Muito obrigado por chegar duas horas atrasado; foi exatamente o que eu precisava para descansar.' A afirmação expressa qual figura de pensamento?",
+          "options": [
+            "Eufemismo, pois suaviza uma notícia triste.",
+            "Hipérbole, pois exagera a espera.",
+            "Ironia, pois afirma o contrário do que realmente quer criticar, com humor.",
+            "Intertextualidade, pois cita outro texto."
+          ],
+          "answer": 2,
+          "explanation": "A frase agradece e elogia algo que na verdade incomodou (o atraso). Ao dizer o contrário do que se pretende, com tom crítico e bem-humorado, o falante usa ironia. Não há suavização de informação desagradável (eufemismo), exagero numérico (hipérbole) nem referência a outro texto (intertextualidade)."
+        }
+      ]
+    }
+  ]
+}

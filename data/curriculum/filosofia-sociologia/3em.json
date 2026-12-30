@@ -1,0 +1,100 @@
+{
+  "subjectId": "filosofia-sociologia",
+  "year": "3em",
+  "modules": [
+    {
+      "id": "fil-3em-01",
+      "title": "Filosofia contemporânea: existencialismo, Escola de Frankfurt e Foucault",
+      "summary": "As guerras mundiais e os totalitarismos do século XX levaram a filosofia a perguntar pela existência concreta. Para Jean-Paul Sartre (1905-1980), 'a existência precede a essência': o ser humano primeiro existe e se define pelas suas escolhas, sem uma natureza fixa que decida seu destino. Daí a ideia de que somos livres e responsáveis, ou, em suas palavras, condenados a ser livres. Simone de Beauvoir (1908-1986), em O Segundo Sexo (1949), aplicou essa perspectiva à condição feminina: 'não se nasce mulher, torna-se mulher'.\n\nA Escola de Frankfurt, grupo de pensadores ligados ao Instituto de Pesquisa Social fundado em 1923, formulou a teoria crítica da sociedade. Adorno e Horkheimer, na Dialética do Esclarecimento (1947), analisaram a indústria cultural: bens produzidos em série para o consumo de massa, que tendem a padronizar gostos e enfraquecer a reflexão.\n\nMichel Foucault (1926-1984), em Vigiar e Punir (1975), mostrou que o poder moderno funciona menos por castigos visíveis e mais por disciplina: escolas, prisões e hospitais classificam, vigiam e corrigem comportamentos. Hannah Arendt (1906-1975) estudou o totalitarismo e cunhou a expressão banalidade do mal para explicar como pessoas comuns podem colaborar com atrocidades quando deixam de pensar criticamente.",
+      "formulas": [
+        "Existencialismo (Sartre): a existência precede a essência; somos livres e responsáveis pelas escolhas",
+        "Escola de Frankfurt: teoria crítica, crítica da razão instrumental e indústria cultural",
+        "Foucault: poder disciplinar — vigilância, exame e normalização em instituições como escola e prisão",
+        "Arendt: banalidade do mal — a ausência de pensamento crítico pode facilitar atrocidades"
+      ],
+      "examples": [
+        "Um estilo musical lançado por uma grande gravadora é repetido em novelas, jogos e redes até virar padrão: a crítica à indústria cultural mostra como o gosto pode ser moldado comercialmente.",
+        "Em uma escola com câmeras, notas e boletins de comportamento, o aluno é observado e classificado o tempo todo: é um exemplo do poder disciplinar descrito por Foucault."
+      ],
+      "keyPoints": [
+        "Sartre e Beauvoir: existencialismo, liberdade e responsabilidade.",
+        "Escola de Frankfurt: teoria crítica e indústria cultural.",
+        "Foucault: o poder disciplinar atua pela vigilância e pela norma.",
+        "Arendt: banalidade do mal e a importância de pensar criticamente."
+      ],
+      "exercises": [
+        {
+          "id": "fil-3em-01-ex1",
+          "prompt": "A frase de Sartre 'a existência precede a essência' significa que:",
+          "options": [
+            "o ser humano primeiro existe e depois se define por suas escolhas, não havendo uma natureza humana fixa que determine seu destino",
+            "a essência de cada pessoa nasce com ela e nunca muda",
+            "as condições materiais determinam completamente a vida humana",
+            "a liberdade humana é uma ilusão, pois somos definidos por forças exteriores"
+          ],
+          "answer": 0,
+          "explanation": "Para o existencialismo sartreano, primeiro surgimos no mundo e só depois nos tornamos quem somos, por meio de projetos e escolhas. Isso afirma a liberdade e a responsabilidade humanas, em oposição a uma essência prévia ou ao determinismo absoluto."
+        },
+        {
+          "id": "fil-3em-01-ex2",
+          "prompt": "O conceito de indústria cultural, formulado por Adorno e Horkheimer, refere-se:",
+          "options": [
+            "à produção artesanal de obras de arte únicas para poucos",
+            "à produção industrial de bens culturais padronizados, voltados ao consumo em massa, que moldam gostos e reduzem a capacidade crítica",
+            "à política estatal de financiamento de museus e teatros",
+            "ao conjunto de escolas técnicas de música e cinema"
+          ],
+          "answer": 1,
+          "explanation": "Indústria cultural não é a arte artesanal nem escola de arte: é a produção em série de filmes, músicas, programas e produtos culturais para o consumo de massa, com padronização e estímulo ao conformismo. A crítica frankfurtiana alerta para o efeito desse processo sobre a capacidade de reflexão."
+        }
+      ]
+    },
+    {
+      "id": "fil-3em-02",
+      "title": "Política, cidadania e movimentos sociais no Brasil",
+      "summary": "Movimentos sociais são ações coletivas organizadas que reivindicam direitos, mudanças ou reconhecimento. Eles são parte da vida democrática: levam ao espaço público demandas que muitas vezes não aparecem nas instituições formais. No Brasil, o movimento negro, com o Movimento Negro Unificado (1978), o movimento sindical do ABC, o MST (1984), o movimento feminista, os movimentos indígenas e LGBTQIA+ e as ocupações estudantis são exemplos de lutas que influenciaram leis e políticas.\n\nAs Diretas Já (1983-1984) reuniram multidões em todo o país para exigir eleições diretas para a Presidência. A campanha pressionou o Congresso e ajudou a abrir caminho para a redemocratização, culminando na Constituição de 1988, que ampliou os canais de participação popular.\n\nA Constituição prevê instrumentos de democracia direta e semidireta: plebiscito, referendo e iniciativa popular, além de conselhos, audiências públicas, orçamento participativo e conferências. A iniciativa popular exige assinaturas de pelo menos 1% do eleitorado nacional, em cinco estados ou mais.\n\nOs movimentos sociais não são todos iguais: alguns lutam por redistribuição de renda e terra, outros por reconhecimento de identidades e direitos culturais. Na democracia, a diversidade de vozes é legítima, e o debate público deve se dar por meios pacíficos e respeitosos.",
+      "formulas": [
+        "Movimento social = ação coletiva organizada que reivindica direitos, mudanças ou reconhecimento",
+        "Repertórios de ação: marchas, greves, abaixo-assinados, ocupações e campanhas nas redes",
+        "Democracia direta na Constituição de 1988: plebiscito, referendo e iniciativa popular",
+        "Iniciativa popular: 1% do eleitorado nacional, em pelo menos 5 estados, com 0,3% em cada um"
+      ],
+      "examples": [
+        "Diretas Já (1983-1984): comícios com centenas de milhares de pessoas pedindo eleições diretas para presidente.",
+        "Ocupações de escolas por estudantes em 2015 e 2016, em protesto contra mudanças na rede escolar e contra a reforma do ensino médio."
+      ],
+      "keyPoints": [
+        "Movimentos sociais reivindicam direitos e ampliam o debate público.",
+        "Diretas Já (1983-1984) foi decisiva para a redemocratização.",
+        "A Constituição de 1988 criou instrumentos de participação popular.",
+        "A iniciativa popular exige 1% do eleitorado em pelo menos cinco estados."
+      ],
+      "exercises": [
+        {
+          "id": "fil-3em-02-ex1",
+          "prompt": "As Diretas Já, em 1983-1984, foram:",
+          "options": [
+            "um movimento armado contra a ditadura militar",
+            "uma campanha da ONU pela democracia no Brasil",
+            "uma campanha popular por eleições diretas para a Presidência, que reuniu multidões e pressionou o Congresso",
+            "uma greve geral de trabalhadores da indústria automobilística"
+          ],
+          "answer": 2,
+          "explanation": "As Diretas Já foram uma campanha pacífica e popular, com comícios e manifestações, pela aprovação da emenda Dante de Oliveira, que restabelecia eleições diretas para presidente. A emenda foi derrotada no Congresso em 1984, mas o movimento foi decisivo para a redemocratização."
+        },
+        {
+          "id": "fil-3em-02-ex2",
+          "prompt": "Qual instrumento de participação direta da população em decisões políticas está previsto na Constituição de 1988?",
+          "options": [
+            "O veto presidencial a projetos de lei",
+            "O mandato parlamentar temporário",
+            "A medida provisória editada pelo presidente",
+            "O plebiscito e o referendo"
+          ],
+          "answer": 3,
+          "explanation": "Plebiscito (consulta antes da decisão) e referendo (confirmação posterior) são instrumentos de democracia direta previstos na Constituição. Veto e medida provisória são atos do Executivo ou do processo legislativo, e mandato é exercício de representação, não consulta popular."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "subjectId": "espanhol",
+  "year": "2em",
+  "modules": [
+    {
+      "id": "esp-2em-01",
+      "title": "Presente de subjuntivo: desejos, dúvidas e opiniões",
+      "summary": "O **presente de subjuntivo** em espanhol expressa desejos, dúvidas, emoções e necessidades. As terminações funcionam de forma invertida em relação ao indicativo: verbos em *-ar* recebem *-e, -es, -e, -emos, -éis, -en* (*hablar → hable, hables, hable, hablemos, habléis, hablen*); verbos em *-er* e *-ir* recebem *-a, -as, -a, -amos, -áis, -an* (*comer → coma, comas, coma...*; *vivir → viva, vivas, viva...*).\n\nA base costuma ser a **primeira pessoa do presente do indicativo**: *hablo → hable*, *tengo → tenga*, *hago → haga*, *pongo → ponga*, *salgo → salga*, *vengo → venga*, *digo → diga*, *conozco → conozca*. Alguns verbos são irregulares: *ser → sea*, *ir → vaya*, *haber → haya*, *saber → sepa*, *estar → esté* e *dar → dé*. Usamos o subjuntivo depois de expressões como *quiero que...*, *espero que...*, *ojalá...*, *es importante que...*, *es posible que...*, *no creo que...*: *Quiero que vengas a mi cumpleaños* (Quero que você venha ao meu aniversário); *Es importante que hagas la tarea* (É importante que você faça a lição); *No creo que sea verdad* (Não acho que seja verdade).\n\nCompare: *Creo que es verdad* (afirmação, indicativo) e *No creo que sea verdad* (dúvida, subjuntivo). A palavra *que* costuma ser a pista: com mudança de sujeito e ideia de desejo, dúvida ou emoção, aparece o subjuntivo.",
+      "formulas": [
+        "-ar: -e, -es, -e, -emos, -éis, -en (hablar → hable, hables, hable...)",
+        "-er/-ir: -a, -as, -a, -amos, -áis, -an (comer → coma; vivir → viva)",
+        "Base na 1ª pessoa do presente: tengo → tenga, hago → haga, salgo → salga, conozco → conozca",
+        "Irregulares: ser → sea, ir → vaya, haber → haya, saber → sepa, estar → esté, dar → dé"
+      ],
+      "examples": [
+        "'Quiero que vengas a mi cumpleaños.' — Quero que você venha ao meu aniversário.",
+        "'Es importante que los estudiantes hagan la tarea.' — É importante que os estudantes façam a lição de casa."
+      ],
+      "keyPoints": [
+        "O subjuntivo aparece após querer que, esperar que, ojalá, es importante que, no creo que.",
+        "As terminações se invertem: -ar → -e...; -er/-ir → -a...",
+        "Irregulares essenciais: sea, vaya, haya, sepa, esté, dé, tenga, haga.",
+        "Afirmação com 'creo que' usa indicativo; dúvida com 'no creo que' usa subjuntivo."
+      ],
+      "exercises": [
+        {
+          "id": "esp-2em-01-ex1",
+          "prompt": "Complete: 'Espero que ___ (tener) éxito en el examen.'",
+          "options": ["tienes", "tengas", "tendrás", "tener"],
+          "answer": 1,
+          "explanation": "Depois de 'esperar que' com sujeito diferente usamos o presente de subjuntivo. A base vem de 'tengo' → 'tenga', e a forma de 'tú' é 'tengas'. 'Tienes' é indicativo, 'tendrás' é futuro e 'tener' é infinitivo."
+        },
+        {
+          "id": "esp-2em-01-ex2",
+          "prompt": "Qual frase está correta no presente de subjuntivo?",
+          "options": [
+            "Quiero que vengas conmigo.",
+            "Quiero que vienes conmigo.",
+            "Quiero que vendrás conmigo.",
+            "Quiero que venir conmigo."
+          ],
+          "answer": 0,
+          "explanation": "'Quiero que' com sujeito diferente pede subjuntivo: 'ven' (presente de indicativo) → 'venga' → 'vengas'. As outras opções usam indicativo ('vienes'), futuro ('vendrás') ou infinitivo ('venir'), que não cabem nessa estrutura."
+        }
+      ]
+    },
+    {
+      "id": "esp-2em-02",
+      "title": "Imperativo: dar conselhos, ordens e instruções",
+      "summary": "O **imperativo** é usado para dar ordens, conselhos, instruções e pedidos. Para **tú** no afirmativo, usamos a forma da terceira pessoa do presente do indicativo: *habla* (fale), *come* (coma), *escribe* (escreva). Formas irregulares frequentes: *haz* (hacer), *pon* (poner), *sal* (salir), *ven* (venir), *ten* (tener), *di* (decir), *sé* (ser), *ve* (ir). Exemplo: *Ven aquí y haz la tarea* (Venha aqui e faça a lição).\n\nPara **usted** e **ustedes**, o imperativo usa as formas do presente de subjuntivo: *Pase, por favor* (Passe, por favor); *Sigan todo recto* (Sigam tudo reto); *No fume aquí* (Não fume aqui). Para **nosotros**, *hablemos, comamos, escribamos* (ou *vamos a + infinitivo*). Para o **negativo**, todas as pessoas usam *no* + subjuntivo: *No hables tan rápido* (Não fale tão rápido); *No comas tanto dulce* (Não coma tanto doce); *No olviden el libro* (Não esqueçam o livro).\n\nOs pronomes se ligam ao imperativo afirmativo, formando uma palavra só: *Hazlo ahora* (Faça isso agora); *Cómelo todo* (Coma tudo); *Dime la verdad* (Diga-me a verdade). No negativo, eles vêm antes do verbo: *No lo hagas*; *No se lo digas a nadie* (Não conte isso a ninguém). Para suavizar, use *por favor* ou perguntas como *¿Puedes...? / ¿Podrías...?*.",
+      "formulas": [
+        "Imperativo afirmativo (tú) = 3ª pessoa do presente: habla, come, escribe",
+        "Irregulares (tú): haz, pon, sal, ven, ten, di, sé, ve",
+        "Negativo de todas as pessoas: no + presente de subjuntivo (no hables, no coma, no fumen)",
+        "Pronomes: ligados no afirmativo (hazlo, cómelo); antes no negativo (no lo hagas)"
+      ],
+      "examples": [
+        "'Habla más despacio, por favor.' — Fale mais devagar, por favor.",
+        "'No olvides cerrar la puerta.' — Não se esqueça de fechar a porta."
+      ],
+      "keyPoints": [
+        "Afirmativo do tú usa a 3ª pessoa do presente: habla, come, escribe.",
+        "Negativo usa no + subjuntivo: no hables, no coma, no fumen.",
+        "Os pronomes se ligam ao afirmativo (hazlo) e vêm antes no negativo (no lo hagas).",
+        "Usted e ustedes usam formas do subjuntivo: pase, pasen, sigan."
+      ],
+      "exercises": [
+        {
+          "id": "esp-2em-02-ex1",
+          "prompt": "Qual é o imperativo afirmativo correto (forma de 'tú') dos verbos 'venir' e 'hacer'?",
+          "options": ["ven / haz", "vienes / haces", "ven / hace", "venga / haga"],
+          "answer": 0,
+          "explanation": "'Ven' e 'haz' são as formas irregulares do imperativo afirmativo de 'tú' para 'venir' e 'hacer'. 'Vienes / haces' é presente do indicativo, 'hace' é a 3ª pessoa (usada com usted) e 'venga / haga' são formas de usted."
+        },
+        {
+          "id": "esp-2em-02-ex2",
+          "prompt": "Transforme em negativa: 'Come la fruta.'",
+          "options": [
+            "No comes la fruta.",
+            "No comer la fruta.",
+            "No comas la fruta.",
+            "No la come."
+          ],
+          "answer": 2,
+          "explanation": "O imperativo negativo de 'tú' é 'no' + presente de subjuntivo: 'No comas la fruta.' (Não coma a fruta). 'No comes' é presente do indicativo negado e 'no comer' é infinitivo."
+        }
+      ]
+    }
+  ]
+}

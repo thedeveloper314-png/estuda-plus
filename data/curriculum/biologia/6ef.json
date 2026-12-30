@@ -1,0 +1,100 @@
+{
+  "subjectId": "biologia",
+  "year": "6ef",
+  "modules": [
+    {
+      "id": "bio-6ef-01",
+      "title": "Célula: unidade da vida",
+      "summary": "Todos os seres vivos são formados por células, exceto os vírus, que são acelulares. A célula é a menor unidade estrutural e funcional da vida, e novas células surgem apenas de células preexistentes. A maioria das células é microscópica e medida em micrômetros (µm): uma célula animal típica tem cerca de 10 a 30 µm, enquanto uma bactéria tem cerca de 1 a 5 µm. O microscópio óptico amplia imagens em até cerca de 1.500 vezes, e o microscópio eletrônico permite aumentos muito maiores.\n\nExistem dois grandes tipos de organização celular. Os procariontes, como bactérias e arqueias, não têm núcleo delimitado por membrana nem organelas membranosas; o DNA fica em uma região chamada nucleoide, e há ribossomos espalhados no citoplasma. Os eucariontes, como animais, plantas, fungos e protozoários, têm núcleo com carioteca e organelas membranosas, como mitocôndrias e retículo endoplasmático.\n\nEm geral, todas as células têm membrana plasmática, citoplasma, material genético e ribossomos. A célula vegetal também tem parede celular de celulose, cloroplastos e um vacúolo central grande. Nos organismos pluricelulares, as células se organizam em tecidos, órgãos, sistemas e organismo.",
+      "formulas": [
+        "Célula → tecido → órgão → sistema → organismo",
+        "Procarionte: sem núcleo delimitado nem organelas membranosas",
+        "Eucarionte: núcleo com carioteca e organelas membranosas",
+        "1 µm = 10⁻⁶ m"
+      ],
+      "examples": [
+        "Uma célula animal de 20 µm de diâmetro observada com aumento de 400 vezes parece ter 20 × 400 = 8.000 µm. Como 1.000 µm = 1 mm, o tamanho aparente é de 8 mm, visível a olho nu.",
+        "Ao comparar uma bactéria com uma célula vegetal, ambas têm membrana plasmática, citoplasma, ribossomos e DNA. A bactéria não tem núcleo com carioteca, cloroplastos nem vacúolo central; seu DNA fica no nucleoide. A célula vegetal tem núcleo, cloroplastos, parede de celulose e vacúolo central."
+      ],
+      "keyPoints": [
+        "A célula é a unidade estrutural e funcional dos seres vivos; vírus são acelulares.",
+        "Procariontes não têm núcleo delimitado nem organelas membranosas.",
+        "Eucariontes têm núcleo com carioteca e organelas membranosas.",
+        "A célula vegetal tem parede de celulose, cloroplastos e vacúolo central."
+      ],
+      "exercises": [
+        {
+          "id": "bio-6ef-01-ex1",
+          "prompt": "Qual estrutura está presente em células eucariontes, mas ausente em células procariontes?",
+          "options": [
+            "Ribossomos",
+            "Membrana plasmática",
+            "Núcleo delimitado por carioteca",
+            "Material genético (DNA)"
+          ],
+          "answer": 2,
+          "explanation": "Procariontes têm DNA, ribossomos e membrana plasmática, mas não possuem núcleo delimitado por membrana: o DNA fica no nucleoide. O núcleo com carioteca é uma característica dos eucariontes."
+        },
+        {
+          "id": "bio-6ef-01-ex2",
+          "prompt": "Qual conjunto de estruturas caracteriza uma célula vegetal em comparação com uma célula animal?",
+          "options": [
+            "Centríolos, lisossomos e flagelo",
+            "Parede celular de celulose, cloroplastos e vacúolo central",
+            "Ausência de mitocôndrias e de núcleo",
+            "Nucleoide circular e cápsula de polissacarídeo"
+          ],
+          "answer": 1,
+          "explanation": "A célula vegetal tem parede celular de celulose, cloroplastos e um vacúolo central grande, estruturas ausentes na célula animal. Ela também possui mitocôndrias e núcleo. Nucleoide e cápsula são típicos de procariontes."
+        }
+      ]
+    },
+    {
+      "id": "bio-6ef-02",
+      "title": "Corpo humano: sistemas e integração",
+      "summary": "O corpo humano é formado por sistemas que trabalham integrados. No sistema digestório, os alimentos passam pela boca, esôfago, estômago, intestino delgado e intestino grosso. Na boca e no estômago, sofrem digestão mecânica e química; no intestino delgado, ocorre a maior parte da absorção de nutrientes, facilitada pelas vilosidades intestinais. O intestino grosso absorve água e forma as fezes. O fígado produz bile e o pâncreas produz enzimas digestivas.\n\nNo sistema respiratório, o ar entra pelo nariz, passa por faringe, laringe, traqueia, brônquios e bronquíolos até os alvéolos, pequenos sacos onde ocorrem as trocas gasosas: o oxigênio entra no sangue e o gás carbônico sai. O diafragma auxilia os movimentos respiratórios. O sistema circulatório leva o sangue pelo corpo: o coração tem quatro câmaras (dois átrios e dois ventrículos); artérias saem do coração, veias chegam a ele e capilares fazem as trocas.\n\nNo sangue, as hemácias transportam oxigênio ligado à hemoglobina, os leucócitos defendem o corpo e as plaquetas participam da coagulação. O sistema urinário filtra o sangue nos rins e elimina urina com substâncias tóxicas. Os sistemas nervoso e endócrino coordenam todos os outros.",
+      "formulas": [
+        "Coração: 2 átrios + 2 ventrículos",
+        "Vias respiratórias: nariz → faringe → laringe → traqueia → brônquios → bronquíolos → alvéolos",
+        "Sangue = plasma + hemácias + leucócitos + plaquetas",
+        "Nutrientes: carboidratos, lipídios, proteínas, vitaminas, minerais e água"
+      ],
+      "examples": [
+        "Na digestão, as macromoléculas são quebradas em partes menores: carboidratos viram monossacarídeos, como a glicose; proteínas viram aminoácidos; lipídios viram ácidos graxos e glicerol. Essas unidades pequenas são absorbidas no intestino delgado e levadas pelo sangue às células.",
+        "Em repouso, uma pessoa respira 12 vezes por minuto, com cerca de 0,5 L de ar por movimento: 12 × 0,5 = 6 L/min. Durante exercício, pode respirar 30 vezes por minuto, com 1 L por movimento: 30 × 1 = 30 L/min, cinco vezes mais, o que ajuda a fornecer mais oxigênio aos músculos."
+      ],
+      "keyPoints": [
+        "A maior absorção de nutrientes ocorre no intestino delgado, por causa das vilosidades.",
+        "As trocas gasosas ocorrem nos alvéolos pulmonares.",
+        "O coração tem quatro câmaras: dois átrios e dois ventrículos.",
+        "Hemácias transportam O₂, leucócitos defendem o corpo e plaquetas ajudam na coagulação."
+      ],
+      "exercises": [
+        {
+          "id": "bio-6ef-02-ex1",
+          "prompt": "Em qual órgão do sistema digestório ocorre a maior parte da absorção de nutrientes?",
+          "options": [
+            "Estômago",
+            "Intestino grosso",
+            "Esôfago",
+            "Intestino delgado"
+          ],
+          "answer": 3,
+          "explanation": "O intestino delgado tem vilosidades e microvilosidades que aumentam muito a superfície de absorção, além de receber enzimas do pâncreas e bile do fígado. O estômago digere parcialmente, o esôfago apenas conduz o alimento e o intestino grosso absorve principalmente água."
+        },
+        {
+          "id": "bio-6ef-02-ex2",
+          "prompt": "Qual é a função principal das hemácias no sangue?",
+          "options": [
+            "Transportar oxigênio ligado à hemoglobina",
+            "Produzir anticorpos contra patógenos",
+            "Participar da coagulação do sangue",
+            "Digerir lipídios no intestino delgado"
+          ],
+          "answer": 0,
+          "explanation": "As hemácias são células cheias de hemoglobina, proteína que se liga ao oxigênio nos pulmões e o transporta aos tecidos. Os leucócitos atuam na defesa, as plaquetas na coagulação e a digestão de lipídios depende da bile e das lipases."
+        }
+      ]
+    }
+  ]
+}

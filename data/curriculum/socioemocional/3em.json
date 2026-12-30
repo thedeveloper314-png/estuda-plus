@@ -1,0 +1,100 @@
+{
+  "subjectId": "socioemocional",
+  "year": "3em",
+  "modules": [
+    {
+      "id": "soc-3em-01",
+      "title": "Carreira, profissões e mundo do trabalho",
+      "summary": "O mundo do trabalho mudou muito nas últimas décadas. A ideia de uma carreira linear, em que se escolhe uma profissão aos 18 anos e se fica nela para sempre, deu lugar a trajetórias com múltiplas transições. Tecnologia, automação e inteligência artificial transformam funções e criam outras, o que faz da aprendizagem contínua uma necessidade: competências técnicas caminham junto com habilidades socioemocionais, como comunicação, colaboração e resolução de problemas.\n\nConhecer as possibilidades ajuda a escolher. Há cursos de graduação, cursos técnicos e tecnólogos, aprendizagem profissional (o Jovem Aprendiz, dos 14 aos 24 anos), estágios regulamentados pela Lei nº 11.788/2008, empreendedorismo e concursos públicos. Feiras de profissões, conversas com profissionais e experiências práticas informam mais do que suposições, e testes vocacionais servem de apoio, não de resposta definitiva.\n\nUma escolha madura combina autoconhecimento, informação e experiência, sem se submeter apenas às promessas do mercado. Ter um plano A e alternativas realistas reduz a pressão. Afinal, a trajetória pode ser ajustada ao longo do caminho, e aprender a aprender é a habilidade mais valiosa em qualquer área.",
+      "formulas": [
+        "Carreira no século XXI: múltiplas transições e aprendizagem contínua",
+        "Competências = técnicas (o que sei fazer) + socioemocionais (como trabalho e convivo)",
+        "Portas de entrada: graduação, cursos técnicos e tecnólogos, aprendizagem (14 a 24 anos), estágio (Lei nº 11.788/2008)",
+        "Escolha profissional = autoconhecimento + informação + experiência + plano B"
+      ],
+      "examples": [
+        "Um estudante de 16 anos entra como Jovem Aprendiz em uma indústria: recebe formação técnico-profissional metódica, registro em carteira e experiência que o ajuda a decidir sobre cursos futuros.",
+        "Uma estudante que gosta de tecnologia faz um curso curto de programação no contraturno e, com o projeto, descobre se prefere computação, design ou engenharia."
+      ],
+      "keyPoints": [
+        "Carreiras são mais flexíveis e exigem aprendizagem contínua.",
+        "Competências técnicas e socioemocionais são igualmente importantes.",
+        "Há várias portas de entrada no trabalho, inclusive aprendizagem e estágio.",
+        "Autoconhecimento, informação e experiência orientam a escolha."
+      ],
+      "exercises": [
+        {
+          "id": "soc-3em-01-ex1",
+          "prompt": "Qual afirmação sobre o mundo do trabalho contemporâneo é adequada?",
+          "options": [
+            "Quem escolhe uma profissão aos 17 anos jamais poderá mudar de área.",
+            "A tecnologia só cria empregos e nunca transforma os que existem.",
+            "A aprendizagem contínua e as competências socioemocionais tornam-se cada vez mais importantes, pois profissões e ferramentas mudam ao longo da vida.",
+            "Só existem boas carreiras na área de tecnologia."
+          ],
+          "answer": 2,
+          "explanation": "As transformações tecnológicas alteram tarefas e exigem atualização permanente, além de habilidades de comunicação e colaboração. Mudar de área é possível e comum, nenhuma área garante sucesso sozinha, e a tecnologia transforma postos de trabalho em vez de apenas criá-los."
+        },
+        {
+          "id": "soc-3em-01-ex2",
+          "prompt": "O contrato de aprendizagem (Jovem Aprendiz) destina-se a jovens:",
+          "options": [
+            "de qualquer idade, desde que tenham ensino superior completo",
+            "entre 14 e 24 anos, com formação técnico-profissional metódica e registro em carteira",
+            "apenas maiores de 30 anos em busca de recolocação",
+            "de 10 a 13 anos, em regime de meio período"
+          ],
+          "answer": 1,
+          "explanation": "A Lei nº 10.097/2000 estabelece a aprendizagem para jovens de 14 a 24 anos (sem limite de idade para pessoas com deficiência), com contrato registrado em carteira e formação técnico-profissional metódica. Não se destina a crianças nem a maiores de 30 anos."
+        }
+      ]
+    },
+    {
+      "id": "soc-3em-02",
+      "title": "Fim do Ensino Médio: escolhas, pressão e equilíbrio emocional",
+      "summary": "O último ano do Ensino Médio costuma concentrar expectativas: ENEM, vestibulares, escolha da profissão, primeiro emprego. É normal sentir pressão vinda de si mesmo, da família, dos amigos e das redes sociais, onde todos parecem estar à frente. Reconhecer essa pressão é o primeiro passo para lidar com ela de forma saudável.\n\nOrganizar-se ajuda a reduzir a ansiedade: um calendário de provas, um plano de estudo realista, sono regular e pausas protegidas. A ansiedade diante de uma prova é uma resposta natural do corpo; estratégias simples, como respirar devagar e seguir a rotina, ajudam a atravessá-la. Se o sofrimento for intenso ou durar semanas, atrapalhando sono, apetite e estudos, conversar com um adulto de confiança e procurar um profissional de saúde é o cuidado indicado. O CVV atende pelo 188, de graça, 24 horas, e o SUS oferece apoio pelo CAPS e pelas UBS.\n\nTambém ajuda a reenquadrar o momento: o ENEM é uma porta importante, mas não a única. Cursos técnicos, trabalho, faculdades para depois e novas tentativas fazem parte de muitos caminhos. Celebrar os progressos e apoiar os amigos torna essa reta final mais leve para todos.",
+      "formulas": [
+        "Pressão dosada vira motivação; pressão sem descanso vira paralisia",
+        "Reta final: sono regular + blocos de estudo + pausas + lazer",
+        "Sinal de alerta: ansiedade que atrapalha sono, apetite e rotina por semanas — buscar apoio",
+        "Plano A + plano B: o ENEM é uma porta importante, não a única"
+      ],
+      "examples": [
+        "Na véspera da prova, um estudante evita revisar conteúdos novos, prepara o material, dorme no horário habitual e usa a respiração lenta se o coração acelerar ao acordar.",
+        "Uma estudante que não passou na primeira tentativa conversa com a família, pesquisa cursos técnicos e planeja uma nova prova no ano seguinte, sem tratar o resultado como fracasso pessoal."
+      ],
+      "keyPoints": [
+        "A pressão no fim do Ensino Médio é comum e pode ser administrada.",
+        "Rotina, sono e pausas reduzem a ansiedade e melhoram o desempenho.",
+        "Sofrimento prolongado pede apoio de adultos e profissionais.",
+        "O ENEM é uma porta importante, mas não a única."
+      ],
+      "exercises": [
+        {
+          "id": "soc-3em-02-ex1",
+          "prompt": "Diante da pressão do ENEM, qual atitude é mais equilibrada?",
+          "options": [
+            "Estudar até de madrugada todos os dias, sem pausas.",
+            "Deixar de falar com os amigos até o dia da prova.",
+            "Comparar-se o tempo todo com colegas que parecem mais avançados.",
+            "Manter uma rotina de estudo realista, com sono, pausas e lazer, e definir planos alternativos."
+          ],
+          "answer": 3,
+          "explanation": "Equilíbrio significa estudar com constância e também cuidar do corpo e das relações, tendo alternativas caso o resultado não venha. Virar noites, isolar-se ou se comparar constantemente aumenta o desgaste e não melhora o aprendizado."
+        },
+        {
+          "id": "soc-3em-02-ex2",
+          "prompt": "Se a ansiedade está atrapalhando o sono, a alimentação e os estudos por várias semanas, o mais adequado é:",
+          "options": [
+            "conversar com um adulto de confiança e procurar um profissional de saúde, como o serviço público de saúde mental (CAPS e UBS) ou o CVV pelo 188",
+            "esconder de todos e continuar como se nada estivesse acontecendo",
+            "abandonar os estudos e desistir do Ensino Médio",
+            "aumentar as horas de estudo, inclusive durante a madrugada"
+          ],
+          "answer": 0,
+          "explanation": "Sofrimento que dura semanas e interfere na rotina merece atenção profissional. Falar com um adulto de confiança e buscar o serviço de saúde ou o CVV (188, gratuito, 24 horas) é a atitude de cuidado. Esconder, abandonar os estudos ou estudar de madrugada tendem a piorar a situação."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "subjectId": "ed-financeira",
+  "year": "3em",
+  "modules": [
+    {
+      "id": "fin-3em-01",
+      "title": "Empreendedorismo e gestão financeira de um negócio",
+      "summary": "Empreender é identificar um problema ou desejo do público e criar uma solução que gere valor, seja um produto, um serviço ou uma melhoria em algo existente. Antes de abrir um negócio, é importante conhecer o cliente, analisar a concorrência e testar a ideia com poucos recursos. O **modelo de negócio** descreve como a empresa vai gerar receita, quais custos terá e como entregará valor de forma sustentável.\n\nA gestão financeira separa dois conceitos que não são sinônimos: **lucro** e **fluxo de caixa**. O lucro é a diferença entre receitas e custos e despesas em determinado período; o fluxo de caixa registra quando o dinheiro efetivamente entra e sai. Uma venda a prazo gera receita e lucro na venda, mas o dinheiro só entra no caixa quando o cliente paga. Por isso, uma empresa lucrativa pode ficar sem dinheiro para pagar fornecedores se vender muito a prazo e não acompanhar os recebimentos.\n\nOs custos podem ser fixos (aluguel, salários, internet) ou variáveis (matéria-prima, embalagens, comissões). A **margem de contribuição** mostra quanto cada venda ajuda a pagar os custos fixos e a gerar lucro. O **ponto de equilíbrio** indica quantas unidades precisam ser vendidas para cobrir todos os custos. Também é essencial precificar corretamente, separar o dinheiro pessoal do caixa da empresa, registrar as operações e planejar a reposição de estoque.",
+      "formulas": [
+        "Receita = preço de venda × quantidade vendida.",
+        "Lucro = receita − custos − despesas.",
+        "Margem de contribuição unitária = preço de venda − custo variável por unidade.",
+        "Ponto de equilíbrio (em unidades) = custos e despesas fixos ÷ margem de contribuição unitária."
+      ],
+      "examples": [
+        "Um estudante vende camisetas personalizadas por R$ 40,00. O custo variável de cada uma é R$ 25,00 e os custos fixos mensais somam R$ 600,00. A margem é R$ 15,00; o ponto de equilíbrio é 600 ÷ 15 = 40 camisetas por mês.",
+        "Uma papelaria vende R$ 5.000,00 no mês, mas recebe só R$ 3.000,00 porque o restante foi a prazo. O lucro pode existir, porém o caixa disponível para pagar contas é menor."
+      ],
+      "keyPoints": [
+        "Empreender começa por identificar um problema real do público e testar a solução.",
+        "Lucro e fluxo de caixa são diferentes: lucro é resultado; caixa é dinheiro disponível no momento.",
+        "Custos fixos não variam com a quantidade; custos variáveis variam com a produção ou venda.",
+        "Margem de contribuição e ponto de equilíbrio ajudam a saber se o negócio se paga.",
+        "Separar finanças pessoais e da empresa e registrar tudo evita confusão e prejuízos."
+      ],
+      "exercises": [
+        {
+          "id": "fin-3em-01-ex1",
+          "prompt": "Um pequeno negócio tem custos fixos mensais de R$ 600,00, custo variável de R$ 25,00 por unidade e vende cada unidade por R$ 40,00. Quantas unidades precisa vender por mês para atingir o ponto de equilíbrio?",
+          "options": [
+            "15 unidades",
+            "24 unidades",
+            "40 unidades",
+            "60 unidades"
+          ],
+          "answer": 2,
+          "explanation": "A margem de contribuição unitária é 40 − 25 = R$ 15,00. O ponto de equilíbrio é 600 ÷ 15 = 40 unidades. Abaixo disso, a margem não cobre os custos fixos; acima, o negócio começa a ter lucro."
+        },
+        {
+          "id": "fin-3em-01-ex2",
+          "prompt": "Uma empresa vendeu R$ 10.000,00 em serviços, sendo metade a prazo para receber em 60 dias, e teve lucro contábil de R$ 2.000,00 no mês. Por que ela pode ter dificuldade para pagar as contas imediatas mesmo sendo lucrativa?",
+          "options": [
+            "Porque o lucro contábil nunca considera as vendas realizadas.",
+            "Porque parte das vendas ainda não entrou no caixa, e o lucro não equivale ao dinheiro disponível.",
+            "Porque toda venda a prazo é obrigatoriamente um prejuízo.",
+            "Porque o lucro só existe quando a empresa recebe tudo no mesmo dia."
+          ],
+          "answer": 1,
+          "explanation": "O lucro considera receitas e despesas do período, independentemente de o dinheiro já ter sido recebido. Se metade das vendas será recebida em 60 dias, o fluxo de caixa atual é menor que o lucro contábil, o que pode dificultar pagamentos imediatos."
+        }
+      ]
+    },
+    {
+      "id": "fin-3em-02",
+      "title": "Crédito, financiamentos e decisões financeiras de longo prazo",
+      "summary": "As decisões financeiras de longo prazo, como comprar um imóvel, financiar um carro, fazer faculdade ou planejar a aposentadoria, envolvem valores grandes e muitos anos. Por isso, exigem comparar alternativas, entender o custo do crédito e avaliar a capacidade de pagamento futura. O **financiamento** é um crédito pago em parcelas ao longo do tempo, que incluem a devolução do valor emprestado (amortização) e os juros, além de possíveis seguros, tarifas e impostos.\n\nExistem diferentes sistemas de amortização. No **Sistema Price**, as parcelas têm valor fixo e os juros são maiores no início; no **Sistema SAC**, a amortização é constante e as parcelas são decrescentes. Para comparar propostas, não basta olhar o valor da parcela: é preciso verificar o **CET** (Custo Efetivo Total), o valor total pago, o prazo e a entrada exigida. Um prazo muito longo reduz a parcela mensal, mas pode aumentar bastante os juros totais. O comprometimento da renda também deve ser avaliado para não deixar pouca margem a imprevistos.\n\nNa aposentadoria e nos objetivos de longo prazo, o tempo e a constância são aliados do planejamento. Pequenas contribuições mensais podem se acumular com os juros compostos. É importante desconfiar de promessas de retorno garantido, entender o risco de cada aplicação e manter uma reserva de emergência separada dos recursos de longo prazo.",
+      "formulas": [
+        "Parcela do financiamento = amortização + juros (+ seguros e tarifas).",
+        "Sistema Price: parcelas fixas, com mais juros no início; SAC: amortização constante e parcelas decrescentes.",
+        "CET = custo total do crédito em percentual, incluindo juros, tarifas, seguros e tributos.",
+        "Comprometimento da renda = parcela mensal ÷ renda líquida mensal × 100%."
+      ],
+      "examples": [
+        "Um financiamento imobiliário de 30 anos tem parcela menor do que um de 15 anos, mas, como os juros incidem por muito mais tempo, o total pago ao final pode ser bem maior.",
+        "Uma família com renda líquida de R$ 4.000,00 avalia uma parcela de R$ 1.200,00. O comprometimento é 1.200 ÷ 4.000 = 30%; se houver outros créditos, esse percentual aumenta e reduz a margem para despesas essenciais."
+      ],
+      "keyPoints": [
+        "Financiamentos de longo prazo devem considerar prazo, juros, entrada e capacidade de pagamento.",
+        "O CET permite comparar o custo real de propostas de crédito.",
+        "Price tem parcelas fixas; SAC tem parcelas decrescentes e amortização constante.",
+        "Prazos maiores reduzem a parcela, mas podem aumentar o total de juros pagos.",
+        "Juros compostos, tempo e constância são centrais no planejamento de longo prazo."
+      ],
+      "exercises": [
+        {
+          "id": "fin-3em-02-ex1",
+          "prompt": "Qual é a diferença principal entre os sistemas de amortização Price e SAC em um financiamento?",
+          "options": [
+            "No Price, as parcelas são fixas; no SAC, as parcelas são decrescentes porque a amortização é constante.",
+            "No Price, não há cobrança de juros; no SAC, só há juros.",
+            "No SAC, as parcelas são fixas; no Price, as parcelas sempre aumentam.",
+            "Os dois sistemas são idênticos e não alteram o valor total pago."
+          ],
+          "answer": 0,
+          "explanation": "No Sistema Price, a prestação total é fixa, com juros maiores nas primeiras parcelas. No SAC, a parte da amortização é constante, os juros caem ao longo do tempo e, por isso, as parcelas são decrescentes. Ambos cobram juros."
+        },
+        {
+          "id": "fin-3em-02-ex2",
+          "prompt": "Um cliente recebe duas propostas de empréstimo com a mesma taxa de juros divulgada, mas com tarifas e seguros diferentes. Qual indicador permite comparar o custo total real das duas propostas?",
+          "options": [
+            "O saldo do cartão de crédito.",
+            "O CET (Custo Efetivo Total).",
+            "A taxa de câmbio do dólar.",
+            "O índice de inflação do mês anterior."
+          ],
+          "answer": 1,
+          "explanation": "O CET reúne juros, tarifas, seguros e tributos, expressando o custo total do crédito em percentual. Assim, é possível comparar propostas que têm a mesma taxa anunciada, mas encargos diferentes. Câmbio e inflação não substituem esse cálculo específico."
+        }
+      ]
+    }
+  ]
+}

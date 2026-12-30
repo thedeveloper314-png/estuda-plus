@@ -1,0 +1,100 @@
+{
+  "subjectId": "quimica",
+  "year": "2em",
+  "modules": [
+    {
+      "id": "qui-2em-01",
+      "title": "Ligações, geometria molecular e forças intermoleculares",
+      "summary": "Na ligação covalente, não metais compartilham pares de elétrons para atingir estabilidade. A estrutura de Lewis representa esses elétrons e permite prever a geometria. Pela teoria VSEPR, os pares de elétrons ao redor do átomo central se repelem e se afastam o máximo possível: com duas nuvens eletrônicas, a geometria é linear; com três, trigonal plana; com quatro, tetraédrica. Pares livres reduzem os ângulos, como ocorre na amônia, piramidal, e na água, angular.\n\nA polaridade depende da eletronegatividade e da geometria. Ligações polares podem se cancelar por simetria: o CO₂ é linear e apolar, enquanto a H₂O é angular e polar. Moléculas apolares interagem por dipolo instantâneo-induzido, as forças de London, mais fracas. Moléculas polares interagem por dipolo-dipolo. Quando o hidrogênio está ligado a flúor, oxigênio ou nitrogênio, formam-se ligações de hidrogênio, as interações intermoleculares mais fortes.\n\nEssas forças explicam propriedades como pontos de ebulição e solubilidade. A água ferve a 100 °C ao nível do mar por causa das ligações de hidrogênio, enquanto o H₂S, embora tenha massa molar maior, é um gás à temperatura ambiente. Substâncias polares dissolvem-se bem em água e substâncias apolares em solventes apolares.",
+      "formulas": [
+        "VSEPR: 2 nuvens = linear; 3 = trigonal plana; 4 = tetraédrica",
+        "CO₂: linear e apolar; H₂O: angular e polar",
+        "Forças intermoleculares: dipolo induzido < dipolo-dipolo < ligação de hidrogênio",
+        "Ligação de hidrogênio: H ligado a F, O ou N"
+      ],
+      "examples": [
+        "No CH₄, o carbono tem 4 ligações simples e nenhum par livre, então há 4 nuvens eletrônicas e a geometria é tetraédrica. As ligações C–H são pouco polares e se distribuem simetricamente, por isso a molécula é apolar. No CO₂, o carbono tem 2 nuvens eletrônicas, a geometria é linear e os dois dipolos C=O se cancelam.",
+        "A H₂O e o H₂S têm geometria angular e são polares, mas o oxigênio é menor e mais eletronegativo que o enxofre. A água forma ligações de hidrogênio entre suas moléculas, enquanto o H₂S interage apenas por dipolo-dipolo. Por isso a água ferve a 100 °C a 1 atm e o H₂S ferve a cerca de −60 °C."
+      ],
+      "keyPoints": [
+        "A geometria molecular depende do número de nuvens eletrônicas ao redor do átomo central.",
+        "Molécula polar depende de ligações polares e de geometria assimétrica.",
+        "Ligação de hidrogênio ocorre quando H se liga a F, O ou N.",
+        "As forças intermoleculares explicam ponto de ebulição e solubilidade."
+      ],
+      "exercises": [
+        {
+          "id": "qui-2em-01-ex1",
+          "prompt": "Qual é a geometria molecular da amônia (NH₃), que possui três ligações N–H e um par de elétrons livres no nitrogênio?",
+          "options": [
+            "Linear",
+            "Trigonal plana",
+            "Piramidal",
+            "Tetraédrica"
+          ],
+          "answer": 2,
+          "explanation": "O nitrogênio tem 4 nuvens eletrônicas (3 ligações e 1 par livre). A distribuição é tetraédrica nos elétrons, mas a geometria molecular, considerando apenas os átomos, é piramidal, com ângulo H–N–H menor que 109,5°."
+        },
+        {
+          "id": "qui-2em-01-ex2",
+          "prompt": "Qual das substâncias abaixo forma ligações de hidrogênio entre suas moléculas no estado líquido?",
+          "options": [
+            "CH₄",
+            "H₂O",
+            "CO₂",
+            "HCl"
+          ],
+          "answer": 1,
+          "explanation": "A ligação de hidrogênio exige H ligado a F, O ou N. Na água, cada H está ligado a O, e cada molécula pode fazer até quatro ligações de hidrogênio. CH₄ e CO₂ são apolares; o HCl tem dipolo-dipolo, mas o cloro não é F, O ou N."
+        }
+      ]
+    },
+    {
+      "id": "qui-2em-02",
+      "title": "Funções inorgânicas e reações de neutralização",
+      "summary": "Ácidos, bases, sais e óxidos são funções inorgânicas. Segundo Arrhenius, ácido é substância que, em água, libera íons H⁺ (na prática, H₃O⁺), e base é a que libera OH⁻. Essa definição não explica bem a amônia, NH₃, que é base sem ter OH. Por isso, na definição de Brønsted-Lowry, ácido é doador de próton e base é receptor de próton.\n\nÁcidos fortes, como HCl, HNO₃ e H₂SO₄, ionizam-se bem em água; ácidos como o acético, presente no vinagre, são fracos. Bases fortes incluem NaOH, KOH e Ca(OH)₂; NH₃ é base fraca. A fenolftaleína fica rosa em meio básico, e o papel de tornassol fica vermelho em ácido e azul em base. A escala de pH vai de 0 a 14: a 25 °C, pH 7 é neutro, abaixo de 7 é ácido e acima de 7 é básico.\n\nA reação entre ácido e base forma sal e água, é a neutralização. HCl + NaOH → NaCl + H₂O. Em solução, íons H⁺ e OH⁻ se unem para formar água. O sal pode deixar a solução levemente ácida ou básica, dependendo da força do ácido e da base de origem. Óxidos ácidos, como CO₂ e SO₃, reagem com água formando ácidos; óxidos básicos, como CaO e Na₂O, formam bases. Há ainda óxidos anfóteros, como Al₂O₃, e neutros, como CO e NO.",
+      "formulas": [
+        "Ácido + base → sal + água",
+        "HCl + NaOH → NaCl + H₂O",
+        "H⁺ + OH⁻ → H₂O (equação iônica da neutralização)",
+        "pH = −log[H⁺]; a 25 °C: pH 7 neutro, pH < 7 ácido, pH > 7 básico"
+      ],
+      "examples": [
+        "Ao misturar 0,1 mol de HCl com 0,1 mol de NaOH, ocorre neutralização total: HCl + NaOH → NaCl + H₂O. Formam-se 0,1 mol de NaCl. Como a massa molar do NaCl é 58,5 g/mol, a massa de sal é 0,1 × 58,5 = 5,85 g.",
+        "A neutralização do ácido sulfúrico é H₂SO₄ + 2 NaOH → Na₂SO₄ + 2 H₂O. Cada mol de H₂SO₄ libera 2 mols de H⁺, por isso precisa de 2 mols de NaOH. Se usarmos 1 mol de H₂SO₄, formam-se 1 mol de Na₂SO₄ e 2 mols de água."
+      ],
+      "keyPoints": [
+        "Arrhenius: ácido libera H⁺ e base libera OH⁻ em água; Brønsted-Lowry fala em doação e recepção de próton.",
+        "pH menor que 7 indica meio ácido; maior que 7, meio básico, a 25 °C.",
+        "Neutralização produz sal e água, mas nem sempre pH 7.",
+        "HCl, HNO₃ e H₂SO₄ são ácidos fortes; NaOH e KOH são bases fortes."
+      ],
+      "exercises": [
+        {
+          "id": "qui-2em-02-ex1",
+          "prompt": "Qual sal é formado na reação de neutralização entre ácido nítrico (HNO₃) e hidróxido de potássio (KOH)?",
+          "options": [
+            "KNO₃",
+            "K₂NO₃",
+            "KNO₂",
+            "KOH"
+          ],
+          "answer": 0,
+          "explanation": "A equação é HNO₃ + KOH → KNO₃ + H₂O. O cátion K⁺ se une ao ânion NO₃⁻ na proporção 1:1, pois as cargas são +1 e −1. KNO₂ seria formado a partir de ácido nitroso, HNO₂, e KOH é uma base."
+        },
+        {
+          "id": "qui-2em-02-ex2",
+          "prompt": "Qual é o pH aproximado de uma solução aquosa de ácido clorídrico 0,01 mol/L, considerado totalmente ionizado?",
+          "options": [
+            "12",
+            "7",
+            "2",
+            "0"
+          ],
+          "answer": 2,
+          "explanation": "O HCl é ácido forte e monoproteico, então [H⁺] = 0,01 mol/L = 10⁻² mol/L. O pH é −log(10⁻²) = 2. O valor 7 seria uma solução neutra e 12 seria básica."
+        }
+      ]
+    }
+  ]
+}

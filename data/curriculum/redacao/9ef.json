@@ -1,0 +1,100 @@
+{
+  "subjectId": "redacao",
+  "year": "9ef",
+  "modules": [
+    {
+      "id": "red-9ef-01",
+      "title": "Artigo de opinião: estrutura, tese e argumentos",
+      "summary": "O artigo de opinião é um gênero argumentativo assinado, publicado em jornais, revistas, sites e blogs. Nele, o autor defende um ponto de vista sobre um tema polêmico da atualidade. Diferentemente da notícia, que busca informar, o artigo de opinião quer convencer o leitor de uma ideia, e por isso deixa clara a posição de quem escreve.\n\nA estrutura costuma ter quatro partes: título, introdução, desenvolvimento e conclusão. Na introdução, o autor apresenta o tema, muitas vezes com uma frase de contextualização, e logo após explicita a tese, ou seja, a sua posição. Na conclusão, retoma a tese e resume os pontos principais, podendo apontar uma proposta ou encaminhamento.\n\nNo desenvolvimento, cada parágrafo deve defender uma ideia com um argumento. Os argumentos podem vir de exemplos, dados estatísticos, opinião de especialistas (argumento de autoridade), relações de causa e consequência ou comparações. Um parágrafo não deve misturar vários argumentos sem conexão.\n\nA linguagem é clara, objetiva e de acordo com a norma culta. Os conectivos ajudam a articular os parágrafos: 'além disso', para acrescentar; 'por outro lado', para contrastar; 'por isso' e 'portanto', para concluir. Cuidado com o senso comum sem justificativa e com o texto que apenas repete a opinião sem provas.",
+      "formulas": [
+        "Artigo de opinião = título + introdução (contexto e tese) + desenvolvimento (argumentos) + conclusão.",
+        "Tese = posição clara sobre o tema; argumento = razão + prova (exemplo, dado, autoridade).",
+        "Cada parágrafo de desenvolvimento defende uma única ideia principal.",
+        "Conectivos: além disso (adição), por outro lado (oposição), portanto (conclusão)."
+      ],
+      "examples": [
+        "Introdução: 'Nos últimos anos, o uso de celulares em sala de aula virou tema de debate entre educadores. Acredito que os aparelhos devem ser usados apenas com orientação pedagógica, pois sem mediação eles dispersam os alunos.' Tema, tese e início da justificativa em um só parágrafo.",
+        "Desenvolvimento: 'Primeiramente, os celulares facilitam pesquisas rápidas durante as aulas. Entretanto, sem regras claras, viram distração constante.' O parágrafo apresenta um benefício e logo aponta um limite."
+      ],
+      "keyPoints": [
+        "O artigo de opinião é assinado e defende uma tese sobre tema polêmico.",
+        "A introdução apresenta o tema e a tese; o desenvolvimento traz argumentos; a conclusão retoma a tese.",
+        "Cada parágrafo de desenvolvimento deve sustentar uma ideia central com prova.",
+        "Conectivos e linguagem impessoal tornam o artigo mais claro e convincente."
+      ],
+      "exercises": [
+        {
+          "id": "red-9ef-01-ex1",
+          "prompt": "Leia a introdução de um artigo de opinião: 'Nos últimos anos, o uso de celulares em sala de aula virou tema de debate entre educadores. Acredito que os aparelhos devem ser usados apenas com orientação pedagógica, pois sem mediação eles dispersam os alunos.' Qual é a tese defendida?",
+          "options": [
+            "Os celulares nunca deveriam existir nas escolas.",
+            "O uso de celulares em sala de aula deve ocorrer apenas com orientação pedagógica.",
+            "Os educadores não gostam de tecnologia.",
+            "O debate sobre celulares começou na semana passada."
+          ],
+          "answer": 1,
+          "explanation": "A tese é a posição do autor sobre o tema. No trecho, ela aparece em 'Acredito que os aparelhos devem ser usados apenas com orientação pedagógica'. A alternativa A exagera e não corresponde ao texto; C não é afirmada; D é apenas uma referência de tempo, não uma opinião."
+        },
+        {
+          "id": "red-9ef-01-ex2",
+          "prompt": "Em um artigo de opinião, qual deve ser a função da conclusão?",
+          "options": [
+            "Apresentar uma tese diferente da defendida na introdução, para surpreender o leitor.",
+            "Trazer apenas uma pergunta sem resposta nem ligação com o texto.",
+            "Listar exemplos novos, sem relação com os argumentos anteriores.",
+            "Retomar a tese e resumir os argumentos, podendo indicar uma solução ou encaminhamento."
+          ],
+          "answer": 3,
+          "explanation": "A conclusão deve fechar o raciocínio: retomar a tese para confirmar o ponto de vista e resumir os principais argumentos, podendo sugerir uma solução. Trocar de tese (A), deixar uma pergunta solta (B) ou incluir exemplos sem conexão (C) prejudicaria a coerência do artigo."
+        }
+      ]
+    },
+    {
+      "id": "red-9ef-02",
+      "title": "Revisão textual: acentuação, pontuação e coesão lexical",
+      "summary": "Revisar não é apenas 'procurar erros': é reler o texto para melhorar a clareza, a correção e a ligação entre as ideias. Uma boa revisão acontece em etapas: primeiro, observa-se o conteúdo (se a ideia está completa e ordenada); depois, a ligação entre as frases; por fim, ortografia, acentuação e pontuação. Ler em voz alta ajuda a perceber repetições e frases truncadas.\n\nNa acentuação, vale lembrar as regras principais: acentuam-se as oxítonas terminadas em a, e, o e em seguida de s (café, Paraná, cipó, vocês); as paroxítonas terminadas em l, n, r, x, i, u, ã, ão, ps e em ditongo (fácil, lápis, órgão, série); e todas as proparoxítonas (médico, lâmpada, próximo).\n\nNa pontuação, a vírgula separa itens de uma enumeração, isola o vocativo, o aposto e o adjunto adverbial deslocado. Ela não deve separar o sujeito do verbo nem o verbo de seu complemento direto. Os dois-pontos anunciam explicações, enumerações ou falas, e o ponto final encerra o período.\n\nA coesão lexical evita repetições cansativas. Em vez de repetir 'os alunos' várias vezes, podemos usar pronomes ('eles'), sinônimos ('os estudantes') ou expressões como 'a turma'. Substituições bem escolhidas tornam o texto mais fluido sem mudar o sentido.",
+      "formulas": [
+        "Oxítonas: acento em a, e, o (seguidos ou não de s) e em (café, Paraná, cipó, vocês).",
+        "Paroxítonas: acento em l, n, r, x, i, u, ã, ão, ps e ditongos (fácil, lápis, órgão, série).",
+        "Proparoxítonas: todas acentuadas (médico, lâmpada, próximo).",
+        "Vírgula nunca separa sujeito e verbo. Coesão lexical: pronomes, sinônimos e hiperônimos."
+      ],
+      "examples": [
+        "Texto sem revisão: 'Os alunos fizeram o projeto. Os alunos apresentaram o projeto.' Com coesão lexical: 'Os alunos fizeram o projeto e o apresentaram à comunidade.'",
+        "Pontuação correta: 'Ontem à tarde, os alunos do 9º ano apresentaram o projeto à comunidade.' A vírgula isola o adjunto adverbial deslocado; não há vírgula entre o sujeito e o verbo."
+      ],
+      "keyPoints": [
+        "Revisar é verificar conteúdo, coesão, ortografia, acentuação e pontuação, nesta ordem.",
+        "Oxítonas, paroxítonas e proparoxítonas seguem regras específicas de acentuação.",
+        "A vírgula isola termos deslocados e elementos explicativos, mas não separa sujeito e verbo.",
+        "Substituir repetições por pronomes e sinônimos melhora a coesão sem alterar o sentido."
+      ],
+      "exercises": [
+        {
+          "id": "red-9ef-02-ex1",
+          "prompt": "Em qual alternativa todas as palavras estão acentuadas corretamente?",
+          "options": [
+            "café, fácil, lâmpada, país",
+            "cafe, fácil, lâmpada, país",
+            "café, facíl, lâmpada, país",
+            "café, fácil, lampada, país"
+          ],
+          "answer": 0,
+          "explanation": "A alternativa A traz 'café' (oxítona terminada em e), 'fácil' (paroxítona terminada em l), 'lâmpada' (proparoxítona, todas acentuadas) e 'país' (hiato com i tônico). Em B falta o acento de café; em C, 'facíl' está acentuado indevidamente; em D falta o acento de 'lâmpada'."
+        },
+        {
+          "id": "red-9ef-02-ex2",
+          "prompt": "Qual alternativa apresenta uso correto da vírgula?",
+          "options": [
+            "Os alunos, do 9º ano fizeram uma bela apresentação.",
+            "Ontem à tarde, os alunos do 9º ano apresentaram o projeto à comunidade.",
+            "Os alunos do 9º ano, apresentaram, o projeto à comunidade.",
+            "Ontem, à tarde os alunos do 9º ano, apresentaram o projeto à comunidade."
+          ],
+          "answer": 1,
+          "explanation": "Em B, a vírgula isola o adjunto adverbial deslocado 'Ontem à tarde', e não separa o sujeito ('os alunos do 9º ano') do verbo ('apresentaram'). Em A, a vírgula separa o sujeito de parte do seu complemento; em C e D, há vírgulas separando sujeito e verbo e o verbo do seu complemento, o que é incorreto."
+        }
+      ]
+    }
+  ]
+}

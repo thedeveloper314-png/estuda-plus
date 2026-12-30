@@ -1,0 +1,100 @@
+{
+  "subjectId": "portugues",
+  "year": "2em",
+  "modules": [
+    {
+      "id": "por-2em-01",
+      "title": "Regência verbal e nominal e crase: a preposição exigida",
+      "summary": "Regência é a relação entre um termo regente (verbo ou nome) e seus complementos: ela define se há preposição e qual é exigida. Dizer 'assistir o filme' soa natural na fala, mas, na norma culta, exige-se 'assistir ao filme' e 'obedecer às regras'.\n\nAlguns verbos mudam de regência conforme o sentido: 'assistir' (ver) pede a preposição a ('assistir ao jogo'), enquanto 'assistir' (ajudar) é transitivo direto ('assistir o paciente'). 'Aspirar' (desejar) pede a ('aspirar ao cargo'); 'preferir' exige a ('prefiro café a chá'); 'obedecer' exige a ('obedecer às normas'); 'namorar' é transitivo direto ('namorar alguém'); e 'lembrar-se' exige de ('lembrar-se do compromisso').\n\nNa regência nominal, substantivos e adjetivos também exigem preposição: 'acesso a', 'obediência a', 'preferência por', 'alheio a', 'apto a', 'ansioso por'. Já a crase é a fusão da preposição a com o artigo definido feminino a, marcada pelo acento grave. O teste prático é trocar o termo feminino por um masculino: se aparecer 'ao', há crase ('Entregou o prêmio à aluna' → 'ao aluno').\n\nNão ocorre crase antes de verbo, de palavra masculina, de pronome pessoal nem de palavras femininas em sentido geral ('a pé'). Usa-se crase em locuções como 'às vezes', 'às pressas', 'à noite' e 'à medida que'.",
+      "formulas": [
+        "Assistir = ver → 'assistir ao filme'; ajudar → 'assistir o paciente'.",
+        "Preferir: 'prefiro café a chá' (nunca 'mais que'). Namorar alguém (sem preposição). Obedecer às regras.",
+        "Crase = preposição a + artigo a. Teste: troque o feminino por masculino; se aparecer 'ao', há crase.",
+        "Nunca há crase antes de verbo, de palavra masculina e de pronome pessoal."
+      ],
+      "examples": [
+        "'Os alunos assistiram ao documentário e depois desobedeceram às normas da sala.' Os dois verbos exigem a preposição a, e 'às normas' recebe crase pela fusão de a + as.",
+        "'Entregou o prêmio à aluna.' Teste: 'Entregou o prêmio ao aluno.' Como aparece 'ao', confirma-se a crase em 'à aluna'."
+      ],
+      "keyPoints": [
+        "Regência é a preposição exigida pelo verbo ou pelo nome.",
+        "Alguns verbos mudam de sentido e de regência: assistir e aspirar, entre outros.",
+        "'Namorar' não pede preposição; 'obedecer' e 'assistir' (ver) pedem a.",
+        "Teste da crase: substitua por masculino; se 'ao' couber, há crase."
+      ],
+      "exercises": [
+        {
+          "id": "por-2em-01-ex1",
+          "prompt": "Assinale a alternativa em que a regência verbal está de acordo com a norma culta.",
+          "options": [
+            "Prefiro café mais que chá.",
+            "Ele assistiu o filme ontem à noite.",
+            "Os alunos desobedeceram às regras da escola.",
+            "Ela namorava com o rapaz do bairro."
+          ],
+          "answer": 2,
+          "explanation": "Em 'desobedecer às regras', o verbo desobedecer exige a preposição a, que se funde com o artigo as (crase): construção correta. Em A, o certo é 'Prefiro café a chá'; em B, 'assistiu ao filme' (sentido de ver); em D, 'namorar' é transitivo direto: 'namorava o rapaz'."
+        },
+        {
+          "id": "por-2em-01-ex2",
+          "prompt": "Em qual alternativa o uso da crase está correto?",
+          "options": [
+            "Entreguei o convite à diretora.",
+            "Entreguei o convite à ele.",
+            "Cheguei à pé à escola.",
+            "A aluna começou à estudar para a prova."
+          ],
+          "answer": 0,
+          "explanation": "Em 'à diretora', há a fusão da preposição a (entregar algo a alguém) com o artigo a: teste trocando por 'ao diretor', e a crase se confirma. Em B, não há crase antes de pronome pessoal ('a ele'); em C, não há crase em 'a pé' (palavra feminina em sentido geral); em D, não há crase antes de verbo ('começou a estudar')."
+        }
+      ]
+    },
+    {
+      "id": "por-2em-02",
+      "title": "Romantismo e Realismo no Brasil: idealização e crítica social",
+      "summary": "O Romantismo brasileiro tem como marco inicial a publicação de 'Suspiros Poéticos e Saudades', de Gonçalves de Magalhães, em 1836. Suas características principais são a valorização da emoção e da imaginação, o nacionalismo, a exaltação da natureza e a idealização da mulher e do amor. Na poesia, destacam-se Gonçalves Dias, com a poesia indianista e nacionalista, Álvares de Azevedo, com a fase ultrarromântica marcada pelo pessimismo e pelo 'mal do século', e Castro Alves, cuja poesia social e abolicionista representa a terceira fase. Na prosa, José de Alencar constrói o romance nacional e indianista, com obras como 'Iracema', 'O Guarani' e 'Senhora'.\n\nEm 1881, a publicação de 'Memórias Póstumas de Brás Cubas', de Machado de Assis, rompe com a idealização romântica e inaugura o Realismo no Brasil. O Realismo prioriza a análise psicológica, a crítica social, a ironia e a observação objetiva dos costumes. Machado explora a ambiguidade e a consciência das personagens em 'Memórias Póstumas de Brás Cubas', 'Quincas Borba' (1891) e 'Dom Casmurro' (1899).\n\nNo mesmo ano de 1881, 'O Mulato', de Aluísio Azevedo, abre caminho para o Naturalismo, que se aprofunda em 'O Cortiço' (1890). Influenciado pela ciência do século XIX, o Naturalismo retrata o determinismo do meio e da hereditariedade, com personagens das camadas populares e forte crítica social.\n\nPara diferenciar os movimentos: Romantismo idealiza, emociona e nacionaliza; Realismo analisa, ironiza e critica; Naturalismo explica o ser humano pelo meio e pela herança biológica.",
+      "formulas": [
+        "Romantismo (1836): emoção, nacionalismo, idealização. Realismo/Naturalismo (1881): crítica, observação, análise.",
+        "Romantismo: 1ª fase indianista (Gonçalves Dias), 2ª ultrarromântica (Álvares de Azevedo), 3ª condoreira (Castro Alves).",
+        "Marcos: 1836 — Suspiros Poéticos e Saudades; 1881 — Memórias Póstumas de Brás Cubas e O Mulato.",
+        "Machado de Assis: Brás Cubas (1881), Quincas Borba (1891), Dom Casmurro (1899)."
+      ],
+      "examples": [
+        "Romantismo: em 'Iracema', José de Alencar idealiza a indígena como 'virgem dos lábios de mel', símbolo de pureza e da formação nacional.",
+        "Realismo: em 'Dom Casmurro', Machado de Assis deixa a culpa de Capitu em aberto, expondo a ambiguidade e o ciúme de Bentinho sem julgamento moral direto."
+      ],
+      "keyPoints": [
+        "O Romantismo valoriza emoção, imaginação, nacionalismo e idealização da mulher e do amor.",
+        "O Realismo começa em 1881 com 'Memórias Póstumas de Brás Cubas', de Machado de Assis.",
+        "O Naturalismo retrata o determinismo do meio e da herança em personagens populares.",
+        "Machado de Assis é o principal nome do Realismo brasileiro, com ironia e análise psicológica."
+      ],
+      "exercises": [
+        {
+          "id": "por-2em-02-ex1",
+          "prompt": "A publicação de 'Memórias Póstumas de Brás Cubas', em 1881, é considerada o marco inicial de qual movimento literário no Brasil?",
+          "options": [
+            "Romantismo.",
+            "Realismo.",
+            "Parnasianismo.",
+            "Modernismo."
+          ],
+          "answer": 1,
+          "explanation": "Com 'Memórias Póstumas de Brás Cubas', Machado de Assis rompe com a idealização romântica e inaugura o Realismo brasileiro, marcado pela ironia, pela análise psicológica e pela crítica social. O Romantismo começou em 1836; o Parnasianismo se firmou nas últimas décadas do século XIX; o Modernismo surge em 1922."
+        },
+        {
+          "id": "por-2em-02-ex2",
+          "prompt": "Sobre o Romantismo brasileiro, assinale a alternativa correta.",
+          "options": [
+            "Buscava a objetividade científica e o determinismo do meio, retratando cortiços e personagens marginalizados.",
+            "Criticava a idealização romântica por meio da ironia e da análise psicológica.",
+            "Valorizava a emoção, a imaginação e o nacionalismo, com destaque para José de Alencar, Castro Alves e Álvares de Azevedo.",
+            "Defendia a 'arte pela arte', com sonetos rigorosos e temas greco-romanos."
+          ],
+          "answer": 2,
+          "explanation": "O Romantismo valoriza emoção, imaginação, nacionalismo e idealização, com autores como José de Alencar (prosa), Castro Alves (poesia social) e Álvares de Azevedo (ultrarromantismo). As alternativas A e B descrevem, respectivamente, o Naturalismo e o Realismo; a D representa o Parnasianismo."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "subjectId": "espanhol",
+  "year": "6ef",
+  "modules": [
+    {
+      "id": "esp-6ef-01",
+      "title": "Saudações, apresentações e o alfabeto espanhol",
+      "summary": "Para cumprimentar em espanhol usamos **¡Hola!** (Olá!), **¡Buenos días!** (Bom dia!), **¡Buenas tardes!** (Boa tarde!) e **¡Buenas noches!** (Boa noite!). Para se despedir: **¡Adiós!** (Tchau!), **¡Hasta luego!** (Até logo!) e **¡Hasta mañana!** (Até amanhã!). Note que as perguntas e exclamações começam com sinal invertido: *¿Cómo te llamas?* (Como você se chama?), *¡Mucho gusto!* (Prazer!). Para se apresentar: *Me llamo Ana* (Meu nome é Ana); *¿De dónde eres?* — *Soy de Brasil* (De onde você é? — Sou do Brasil); *¿Cuántos años tienes?* — *Tengo doce años* (Quantos anos você tem? — Tenho doze anos).\n\nO **alfabeto espanhol** tem 27 letras: a, b, c, d, e, f, g, h, i, j, k, l, m, n, ñ, o, p, q, r, s, t, u, v, w, x, y, z. A letra **ñ** (eñe) é a marca do idioma, como em *español* e *año*. Combinações como *ch*, *ll* e *rr* são dígrafos (dois sons/letras formando um som), não letras separadas. *H* é sempre muda (*hola* soa como \"ola\"). *B* e *v* têm a mesma pronúncia, e *ll* costuma soar como \"lh\" em português (*llave* → \"liave\"). A letra *y* é chamada de *ye* (ou *i griega*).",
+      "formulas": [
+        "Saludos: ¡Hola! / ¡Buenos días! / ¡Buenas tardes! / ¡Buenas noches!",
+        "Despedidas: ¡Adiós! / ¡Hasta luego! / ¡Hasta mañana!",
+        "¿Cómo te llamas? — Me llamo... / ¿De dónde eres? — Soy de... / ¿Cuántos años tienes? — Tengo... años.",
+        "Alfabeto: 27 letras (de a a z, incluindo ñ); ch, ll e rr são dígrafos"
+      ],
+      "examples": [
+        "'¡Hola! Me llamo Pedro. Soy de Brasil.' — Olá! Meu nome é Pedro. Sou do Brasil.",
+        "'La letra h (hache) es muda: hotel se pronuncia como \"otel\".' — A letra h é muda: hotel se pronuncia como 'otel'."
+      ],
+      "keyPoints": [
+        "Perguntas e exclamações começam com ¿ e ¡: ¿Cómo estás? ¡Genial!",
+        "O alfabeto espanhol tem 27 letras, com a ñ incluída.",
+        "A letra h é sempre muda.",
+        "Apresentar-se: Me llamo... / Soy de... / Tengo... años."
+      ],
+      "exercises": [
+        {
+          "id": "esp-6ef-01-ex1",
+          "prompt": "Qual é a forma correta de perguntar o nome de alguém em espanhol?",
+          "options": ["¿Cómo se llamas?", "¿Cómo te llamo?", "¿Cómo te llamas?", "¿Qué llamas tú?"],
+          "answer": 2,
+          "explanation": "A pergunta correta é '¿Cómo te llamas?' (Como você se chama?). O verbo pronominal 'llamarse' usa o pronome 'te' para 'tú', e a forma com 'se' seria para 'usted' ('¿Cómo se llama usted?'). As outras opções erram o pronome ou o verbo."
+        },
+        {
+          "id": "esp-6ef-01-ex2",
+          "prompt": "Como se pronuncia a letra 'h' (hache) em espanhol?",
+          "options": [
+            "Como em português, com som aspirado.",
+            "Como o 'j' espanhol.",
+            "Como o 'ch' espanhol.",
+            "É muda, não se pronuncia."
+          ],
+          "answer": 3,
+          "explanation": "A letra 'h' em espanhol é muda: 'hola' se pronuncia 'ola' e 'hotel' se pronuncia 'otel'. O som de 'j' (aspirado) é escrito com j ou com g antes de e/i (gente, girasol)."
+        }
+      ]
+    },
+    {
+      "id": "esp-6ef-02",
+      "title": "Artigos, gênero e número: o masculino e o feminino em espanhol",
+      "summary": "Em espanhol, os substantivos podem ser **masculinos** ou **femininos**, e os artigos concordam com eles. Artigos definidos: *el* (o), *la* (a), *los* (os), *las* (as) — *el libro* (o livro), *la mesa* (a mesa), *los libros*, *las mesas*. Artigos indefinidos: *un, una, unos, unas* — *un cuaderno* (um caderno), *una silla* (uma cadeira). Em geral, palavras terminadas em *-o* são masculinas (*el niño, el perro*) e as terminadas em *-a* são femininas (*la niña, la casa*).\n\nHá exceções importantes: são masculinos *el día, el mapa, el problema, el idioma, el planeta, el sistema*; e femininos *la mano, la foto, la moto, la clase, la ciudad, la noche*. Além disso, palavras que começam com **a** tônico usam *el* no singular, mesmo sendo femininas, para evitar o choque de sons: *el agua fría* (a água fria), *el aula* (a sala de aula). No plural, volta o artigo feminino: *las aguas frías*.\n\nPara formar o **plural**: palavras terminadas em vogal acrescentam *-s* (*libro → libros, mesa → mesas*); as terminadas em consoante acrescentam *-es* (*ciudad → ciudades, color → colores*); as terminadas em *z* trocam *z* por *c* e somam *-es* (*luz → luces, lápiz → lápices*). Alguns substantivos não mudam no plural, apenas o artigo: *el lunes → los lunes* (segunda-feira / segundas-feiras).",
+      "formulas": [
+        "Definidos: el / la / los / las; indefinidos: un / una / unos / unas",
+        "Plural: vogal + s (libro → libros); consoante + es (ciudad → ciudades); z → ces (luz → luces)",
+        "Masculinos em -a: el día, el mapa, el problema, el idioma, el sistema",
+        "Femininos antes de a tônico: el agua fría / las aguas frías; el aula / las aulas"
+      ],
+      "examples": [
+        "'El libro está sobre la mesa.' — O livro está sobre a mesa.",
+        "'Las ciudades grandes tienen muchos problemas.' — As cidades grandes têm muitos problemas."
+      ],
+      "keyPoints": [
+        "O artigo concorda em gênero e número com o substantivo.",
+        "El mapa, el problema, el día e el idioma são masculinos, apesar do -a.",
+        "La mano, la foto e la moto são femininas, apesar do -o.",
+        "Diz-se 'el agua fría' (singular) e 'las aguas frías' (plural)."
+      ],
+      "exercises": [
+        {
+          "id": "esp-6ef-02-ex1",
+          "prompt": "Complete: '___ problema de la ciudad es ___ agua del río.'",
+          "options": ["La / él", "El / el", "La / la", "El / la"],
+          "answer": 1,
+          "explanation": "'Problema' é masculino apesar do -a, então usa-se 'el'. 'Agua' é feminino, mas começa com a tônico e, no singular, recebe 'el' para evitar o encontro de vogais: 'el agua fría'. A palavra 'del' já é a contração de 'de + el'."
+        },
+        {
+          "id": "esp-6ef-02-ex2",
+          "prompt": "Qual é o plural correto de 'la ciudad' e 'la luz'?",
+          "options": ["las ciudades, las luces", "las ciudads, las luzes", "las ciudades, las luzs", "los ciudades, los luces"],
+          "answer": 0,
+          "explanation": "Palavras terminadas em consoante recebem '-es' ('ciudad → ciudades'); palavras terminadas em '-z' trocam o z por c e recebem '-es' ('luz → luces'). O artigo feminino plural das duas é 'las'."
+        }
+      ]
+    }
+  ]
+}

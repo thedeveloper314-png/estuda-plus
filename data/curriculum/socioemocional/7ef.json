@@ -1,0 +1,101 @@
+{
+  "subjectId": "socioemocional",
+  "year": "7ef",
+  "modules": [
+    {
+      "id": "soc-7ef-01",
+      "title": "Organização da rotina e hábitos de estudo",
+      "summary": "Rotina é a sequência de atividades que se repete ao longo da semana: dormir, estudar, cuidar da casa, praticar esportes, encontrar amigos e descansar. Ter uma rotina organizada dá segurança e libera a cabeça, porque você não precisa decidir a cada momento o que fazer. Mas rotina não é rigidez: ela precisa ser realista e caber na sua vida, com espaço para imprevistos e lazer.\n\nBons hábitos de estudo fazem mais diferença do que horas seguidas de esforço. Estudar um pouco quase todos os dias e revisar a matéria em outro dia ajuda a memória. Funciona bem definir um lugar fixo, deixar o material pronto e usar blocos de foco: por exemplo, estudar com atenção por 25 minutos e fazer uma pausa curta de 5. Uma tarefa grande deve ser dividida em partes menores com datas.\n\nFerramentas simples, como agenda, lista de tarefas e checklist, ajudam a visualizar prazos. Os adolescentes costumam precisar de 8 a 10 horas de sono por noite, e dormir bem melhora a concentração e o humor. Se a organização falhar em uma semana, ajuste o plano e recomece no dia seguinte, sem se culpar.",
+      "formulas": [
+        "Rotina realista: sono + escola + estudo + lazer + convivência",
+        "Bloco de foco: 25 minutos de estudo + 5 minutos de pausa (adaptação do Pomodoro)",
+        "Dividir tarefa grande em partes pequenas, cada uma com uma data",
+        "Prioridades: começar pelo que é urgente e importante"
+      ],
+      "examples": [
+        "Prova na sexta-feira: em vez de estudar seis horas na quinta à noite, dividir o conteúdo em quatro blocos de 30 minutos, de segunda a quinta, com revisão rápida na sexta de manhã.",
+        "Deixar a mochila organizada e o material separado na noite anterior evita atrasos e esquecimentos no dia de aula."
+      ],
+      "keyPoints": [
+        "Rotina organizada dá segurança e precisa ser realista.",
+        "Revisar e distribuir o estudo no tempo rende mais que maratona.",
+        "Dividir tarefas grandes em partes menores com prazo.",
+        "Sono de 8 a 10 horas ajuda concentração e humor."
+      ],
+      "exercises": [
+        {
+          "id": "soc-7ef-01-ex1",
+          "prompt": "Qual hábito tende a melhorar o rendimento nos estudos?",
+          "options": [
+            "Estudar um pouco quase todos os dias e revisar, em vez de deixar tudo para a véspera.",
+            "Passar a noite anterior à prova estudando sem dormir.",
+            "Estudar com o celular ao lado, checando notificações a cada minuto.",
+            "Copiar o livro inteiro sem tentar entender."
+          ],
+          "answer": 0,
+          "explanation": "Estudar em doses pequenas e revisar fortalece a memória e evita a sobrecarga da véspera. Virar a noite prejudica a concentração, o celular por perto favorece as distrações e copiar sem entender não desenvolve o aprendizado."
+        },
+        {
+          "id": "soc-7ef-01-ex2",
+          "prompt": "Uma aluna tem um trabalho grande para entregar em duas semanas. Qual é a melhor forma de organizar?",
+          "options": [
+            "Esperar o último dia e fazer tudo correndo.",
+            "Desistir de entregar, porque é muito longo.",
+            "Dividir o trabalho em partes menores com datas e fazer um pouco a cada dia.",
+            "Pedir para um colega fazer por ela."
+          ],
+          "answer": 2,
+          "explanation": "Dividir um projeto em etapas com prazos controla a ansiedade, melhora a qualidade e ajuda a cumprir a entrega. Deixar para a última hora, desistir ou pedir para outra pessoa fazer não são hábitos de estudo responsáveis."
+        }
+      ]
+    },
+    {
+      "id": "soc-7ef-02",
+      "title": "Emoções em ação: frustração, estresse e conflitos",
+      "summary": "Frustração é o que sentimos quando algo que esperávamos não acontece: a nota que não veio, o passeio cancelado, o amigo que não respondeu. É uma emoção normal e até útil, porque nos ensina a lidar com limites e a pensar em novos caminhos. O desafio é não deixar que ela vire desistência nem ataque contra os outros.\n\nO estresse é uma resposta do corpo e da mente a desafios e cobranças. Ele aparece de jeitos diferentes: coração acelerado, dor de cabeça, cansaço, irritação, dificuldade para dormir ou vontade de chorar. Quando os sinais aparecem, pausas, respiração lenta, atividade física, conversar com alguém de confiança e diminuir compromissos ajudam a recuperar o equilíbrio. Se o mal-estar durar muito tempo, avisar um adulto de confiança é importante.\n\nConflitos também são normais em qualquer convivência. Em vez de gritar ou acusar, ajuda usar a mensagem-eu, com três partes: o que eu senti, o que aconteceu e o que eu gostaria. Por exemplo: 'Eu fiquei chateado quando imitaram minha voz porque me senti diminuído; gostaria que parassem'. Ouvir a resposta do outro com atenção é metade da solução.\n\nCometer erros faz parte de aprender: comparar-se com quem você era antes vale mais do que se comparar com os outros.",
+      "formulas": [
+        "Frustração = expectativa que não se cumpriu; aceitar o limite e pensar no próximo passo",
+        "Sinais de estresse: corpo e humor avisam antes do cansaço extremo",
+        "Mensagem-eu: 'Eu senti ... quando ... porque ...; eu gostaria que ...'",
+        "Respiração lenta: inspirar contando até 4, segurar até 4 e soltar contando até 6, algumas vezes"
+      ],
+      "examples": [
+        "Tirar uma nota abaixo do esperado pode gerar raiva e vontade de desistir. Respirar, reconhecer a frustração e perguntar ao professor onde errou transforma o erro em aprendizado.",
+        "Em uma discussão no grupo, uma colega diz: 'Vocês estão sendo injustos comigo'. Em vez de responder na hora, a turma combina um tempo para esfriar e depois conversa com calma."
+      ],
+      "keyPoints": [
+        "Frustração é normal e pode ensinar a lidar com limites.",
+        "Estresse aparece no corpo e no humor.",
+        "Pausas, respiração e apoio de pessoas de confiança ajudam a regular as emoções.",
+        "A mensagem-eu expressa o incômodo sem atacar o outro.",
+        "Pedir ajuda a um adulto é cuidado, não fraqueza."
+      ],
+      "exercises": [
+        {
+          "id": "soc-7ef-02-ex1",
+          "prompt": "Qual é um exemplo de mensagem-eu em um conflito?",
+          "options": [
+            "'Você sempre estraga tudo!'",
+            "'Todo mundo acha você chato.'",
+            "'Ninguém aguenta mais você.'",
+            "'Eu fiquei chateado quando riram do meu erro, porque me senti humilhado. Gostaria que parassem.'"
+          ],
+          "answer": 3,
+          "explanation": "A mensagem-eu descreve o que a pessoa sentiu, o que aconteceu e o que ela pede, sem generalizar nem atacar o caráter do outro. As demais alternativas usam acusações, generalizações e falas em nome de terceiros, o que costuma aumentar o conflito."
+        },
+        {
+          "id": "soc-7ef-02-ex2",
+          "prompt": "Quando a frustração aumenta, uma atitude útil é:",
+          "options": [
+            "ignorar completamente o que está sentindo.",
+            "fazer uma pausa, respirar com calma e pensar no que pode ser feito no próximo passo.",
+            "descontar em alguém que não tem relação com o assunto.",
+            "decidir que nunca mais vai tentar nada."
+          ],
+          "answer": 1,
+          "explanation": "Pausa e respiração acalmam o corpo e permitem escolher melhor o que fazer em seguida. Ignorar a emoção não a resolve, descontar em terceiros machuca quem não tem culpa e desistir de tudo impede de aprender com a frustração."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "subjectId": "portugues",
+  "year": "7ef",
+  "modules": [
+    {
+      "id": "por-7ef-01",
+      "title": "Verbos: tempo, modo e pessoa nas três conjugações",
+      "summary": "O verbo é a palavra que indica ação (correr, estudar), estado (ser, estar, ficar), fenômeno da natureza (chover, ventar) ou processo (crescer, envelhecer). Ele varia em tempo, modo, número, pessoa e voz. Reconhecer essas flexões ajuda a entender quando o texto apresenta um fato real, uma hipótese ou uma ordem.\n\nOs modos verbais são três. O indicativo expressa certeza, fato real ou provável: 'Amanhã viajarei'. O subjuntivo expressa dúvida, desejo, hipótese ou suposição: 'Se eu viajasse, ficaria feliz'; 'Espero que você venha'. O imperativo expressa ordem, pedido ou conselho: 'Estude mais!'; 'Por favor, ajude-me'.\n\nNo indicativo, os tempos mais usados são: presente (fato atual ou habitual), pretérito perfeito (ação concluída: 'estudei'), pretérito imperfeito (ação habitual ou contínua no passado: 'estudava'), futuro do presente (vai acontecer: 'estudarei') e futuro do pretérito (hipótese ligada ao passado: 'estudaria').\n\nOs verbos regulares se dividem em três conjugações: 1ª (-ar), 2ª (-er) e 3ª (-ir). Neles, o radical permanece e mudam as terminações. Os irregulares alteram o radical ou as terminações: ser, estar, ter, ir, fazer, entre outros.",
+      "formulas": [
+        "Indicativo = fato/certeza; Subjuntivo = dúvida, desejo, hipótese; Imperativo = ordem, pedido ou conselho.",
+        "Pretérito perfeito = ação concluída; pretérito imperfeito = ação habitual ou em andamento no passado.",
+        "Subjuntivo: presente (-e/-a), imperfeito (-sse), futuro (-r).",
+        "Conjugações: 1ª (-ar), 2ª (-er), 3ª (-ir). Radical + vogal temática + terminação."
+      ],
+      "examples": [
+        "'Estudei muito ontem, mas hoje estudo pouco.' 'Estudei' está no pretérito perfeito (ação concluída); 'estudo', no presente (fato atual).",
+        "'Se eu estudasse mais, passaria com folga.' 'estudasse' é subjuntivo do pretérito imperfeito (hipótese); 'passaria' é futuro do pretérito do indicativo (consequência da hipótese)."
+      ],
+      "keyPoints": [
+        "Os três modos verbais indicam certeza (indicativo), hipótese ou desejo (subjuntivo) e ordem ou pedido (imperativo).",
+        "Pretérito perfeito indica ação concluída; imperfeito indica ação habitual ou não concluída no passado.",
+        "Terminações de subjuntivo costumam trazer -e/-a (presente), -sse (imperfeito) e -r (futuro).",
+        "As três conjugações se reconhecem pela terminação do infinitivo: -ar, -er, -ir."
+      ],
+      "exercises": [
+        {
+          "id": "por-7ef-01-ex1",
+          "prompt": "Na frase 'Se eu tivesse mais tempo, viajaria pelo Brasil', os verbos 'tivesse' e 'viajaria' estão, respectivamente, em quais modos e tempos?",
+          "options": [
+            "Subjuntivo do pretérito imperfeito e futuro do pretérito do indicativo.",
+            "Indicativo do pretérito perfeito e presente do subjuntivo.",
+            "Subjuntivo do presente e futuro do presente do indicativo.",
+            "Imperativo e pretérito imperfeito do indicativo."
+          ],
+          "answer": 0,
+          "explanation": "A terminação -sse indica subjuntivo do pretérito imperfeito (hipótese: 'se eu tivesse'). 'Viajaria' é futuro do pretérito do indicativo, usado para indicar a consequência de uma hipótese. As demais alternativas trocam tempos e modos: 'tivesse' não é indicativo, nem presente, nem imperativo."
+        },
+        {
+          "id": "por-7ef-01-ex2",
+          "prompt": "Em qual alternativa há um verbo no modo imperativo?",
+          "options": [
+            "Ela estuda na mesma escola que eu.",
+            "Estudei a lição antes de dormir.",
+            "Estude com atenção e revise a matéria!",
+            "Se ele estudasse, teria boas notas."
+          ],
+          "answer": 2,
+          "explanation": "Em 'Estude com atenção e revise a matéria!', os verbos 'estude' e 'revise' expressam ordem ou conselho, característicos do modo imperativo. Em A, 'estuda' está no presente do indicativo; em B, 'estudei' está no pretérito perfeito do indicativo; em D, 'estudasse' está no subjuntivo do pretérito imperfeito."
+        }
+      ]
+    },
+    {
+      "id": "por-7ef-02",
+      "title": "Gêneros jornalísticos: notícia, reportagem e propaganda",
+      "summary": "Os gêneros jornalísticos circulam em jornais, revistas, sites e redes sociais e cumprem funções diferentes. A notícia relata um fato recente e de interesse público com linguagem objetiva e direta. Em geral, começa pelo lide, que responde às perguntas essenciais: o quê, quem, quando, onde, como e por quê. Depois vêm os detalhes, em ordem decrescente de importância (pirâmide invertida).\n\nA reportagem aprofunda um tema: traz contexto, dados, entrevistas e diferentes pontos de vista, podendo ser mais extensa e interpretativa. Já a propaganda tem objetivo persuasivo: quer convencer o público a mudar de ideia ou a adquirir algo. Por isso, combina linguagem verbal e visual, com imagens, cores, slogan, verbos no imperativo e apelo emocional.\n\nPara ler criticamente esses gêneros, separe fato de opinião, identifique o público-alvo e pergunte quem fala, com que intenção e quais recursos são usados para chamar a atenção. Na propaganda, a escolha de imagens e palavras nunca é neutra: ela orienta o modo como o leitor interpreta a mensagem.\n\nNa prova, reconheça o gênero pelo objetivo: informar o fato (notícia), aprofundá-lo (reportagem) ou persuadir (propaganda).",
+      "formulas": [
+        "Lide da notícia: o quê + quem + quando + onde + como + por quê.",
+        "Notícia informa o fato; reportagem aprofunda; propaganda persuade.",
+        "Pirâmide invertida: informação mais importante no começo.",
+        "Propaganda: slogan, imagem, imperativo, cores e apelo emocional."
+      ],
+      "examples": [
+        "Notícia: 'Nesta segunda-feira (10), a prefeitura anunciou a construção de uma nova biblioteca no centro. A obra deve começar em março e atender cerca de 5 mil estudantes.' O texto responde ao que, quem, quando, onde e como, com linguagem objetiva.",
+        "Propaganda: 'Corra atrás dos seus sonhos!' com a imagem de um corredor ao amanhecer. O verbo no imperativo ('corra') e a imagem inspiradora buscam emocionar e convencer o consumidor."
+      ],
+      "keyPoints": [
+        "A notícia é objetiva, curta e traz no início as informações essenciais (lide).",
+        "A reportagem amplia o tema com contexto, dados e entrevistas.",
+        "A propaganda combina texto e imagem para persuadir um público específico.",
+        "Ler criticamente é distinguir fatos de opiniões e perceber a intenção do texto."
+      ],
+      "exercises": [
+        {
+          "id": "por-7ef-02-ex1",
+          "prompt": "Leia: 'Nesta segunda-feira (10), a prefeitura anunciou a construção de uma nova biblioteca no centro da cidade. A obra deve começar em março e atender cerca de 5 mil estudantes.' Esse trecho é característico de qual gênero?",
+          "options": [
+            "Propaganda, pois tenta convencer o leitor a frequentar a biblioteca.",
+            "Notícia, pois relata um fato recente e responde a perguntas essenciais, como o quê, quem, quando e onde.",
+            "Reportagem, pois apresenta entrevistas e análises aprofundadas do assunto.",
+            "Editorial, pois defende a opinião do jornal sobre a obra."
+          ],
+          "answer": 1,
+          "explanation": "O trecho informa um fato recente (anúncio da obra), com data, responsável (prefeitura), lugar (centro) e consequência (atender estudantes), sem opinião explícita nem imagem persuasiva. Essas são características da notícia. Propaganda e editorial têm caráter persuasivo, e a reportagem aprofunda o tema com mais contexto e entrevistas."
+        },
+        {
+          "id": "por-7ef-02-ex2",
+          "prompt": "Em uma propaganda de tênis esportivo aparece a frase 'Corra atrás dos seus sonhos', acompanhada da imagem de um corredor ao amanhecer. Qual alternativa descreve corretamente os recursos usados nesse gênero?",
+          "options": [
+            "Linguagem predominantemente científica e objetiva, sem imagens.",
+            "Apresentação de dados econômicos e de diferentes versões sobre o produto.",
+            "Texto longo, organizado em pirâmide invertida, com foco na informação.",
+            "Uso de verbo no imperativo, imagem atrativa e apelo emocional para persuadir o consumidor."
+          ],
+          "answer": 3,
+          "explanation": "A propaganda quer persuadir: por isso usa o verbo no imperativo ('corra'), uma imagem inspiradora e uma mensagem emocional ligada a sonhos. A notícia é que costuma usar linguagem objetiva e pirâmide invertida; a reportagem é que aprofunda o tema com dados e versões; linguagem científica não é típica de anúncio publicitário."
+        }
+      ]
+    }
+  ]
+}

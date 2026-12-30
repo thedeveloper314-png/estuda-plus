@@ -1,0 +1,100 @@
+{
+  "subjectId": "filosofia-sociologia",
+  "year": "6ef",
+  "modules": [
+    {
+      "id": "fil-6ef-01",
+      "title": "O que é Filosofia? Admirar-se e fazer perguntas",
+      "summary": "A palavra Filosofia vem do grego: philos significa amigo ou amante, e sophia significa sabedoria. Filosofia é, portanto, o 'amor à sabedoria'. Os primeiros filósofos surgiram na Grécia antiga, por volta do século VI a.C., e mudaram o jeito de explicar o mundo: em vez de aceitar histórias prontas, passaram a buscar explicações racionais, baseadas na observação e no argumento.\n\nFilosofar é fazer perguntas que quase nunca paramos para pensar: O que é a justiça? O que é o tempo? Como sei que algo é verdadeiro? Por que devo obedecer a certas regras? Essas perguntas parecem simples, mas escondem desacordos profundos. A filosofia não despreza as respostas: ela examina se os motivos dados para sustentá-las são bons.\n\nPor isso, filosofia não é apenas 'dar a minha opinião'. Opinião é o que eu acho; argumento filosófico é o que eu consigo justificar com razões, exemplos e com o exame das objeções. Quem filosofa aprende a ouvir o outro lado, a reconhecer quando não sabe e a mudar de ideia diante de um argumento melhor.\n\nA atitude filosófica aparece quando questionamos uma notícia antes de compartilhar, quando estranhamos uma regra injusta ou quando perguntamos por que as coisas são como são. A filosofia é, ao mesmo tempo, uma disciplina antiga e uma ferramenta atual para pensar com mais clareza.",
+      "formulas": [
+        "Filosofia = philos (amigo, amante) + sophia (sabedoria) = amor à sabedoria",
+        "Perguntas filosóficas básicas: O que é? Por que é assim? Como sabemos? Deveria ser assim?",
+        "Opinião = 'eu acho'; argumento = 'eu justifico com razões e examino o contrário'",
+        "Atitude filosófica = admirar-se + duvidar do óbvio + buscar razões"
+      ],
+      "examples": [
+        "Ao ver uma manchete na internet, em vez de compartilhar na hora, perguntar: quem escreveu, com base em quê e por que quer que eu acredite nisso?",
+        "Quando alguém diz 'é justo porque sempre foi assim', perguntar: o fato de ser antigo torna uma regra justa?"
+      ],
+      "keyPoints": [
+        "Filosofia significa amor à sabedoria e nasceu na Grécia antiga.",
+        "Filosofar é perguntar e justificar com razões, não apenas opinar.",
+        "O argumento filosófico examina objeções e aceita mudar de ideia.",
+        "A atitude filosófica vale para notícias, regras e situações do cotidiano."
+      ],
+      "exercises": [
+        {
+          "id": "fil-6ef-01-ex1",
+          "prompt": "Em uma discussão sobre o uso de celulares na escola, um estudante diz: 'Proibir é errado, e pronto'. Qual atitude seria mais filosófica diante dessa fala?",
+          "options": [
+            "Repetir a frase mais alto para vencer a discussão",
+            "Concordar sem pensar, porque todo mundo pensa assim",
+            "Pedir os motivos e examinar os dois lados, como o que se ganha e o que se perde com a proibição",
+            "Mudar de assunto, porque perguntas não levam a nada"
+          ],
+          "answer": 2,
+          "explanation": "A atitude filosófica pede razões e examina o outro lado. Pedir motivos e avaliar benefícios e prejuízos é argumentar; repetir a frase, concordar sem pensar ou fugir da discussão não examina nada."
+        },
+        {
+          "id": "fil-6ef-01-ex2",
+          "prompt": "A origem grega da palavra Filosofia e o trabalho dos primeiros filósofos indicam que ela significa:",
+          "options": [
+            "Amor à sabedoria, entendida como busca de explicações racionais",
+            "Crença em tudo o que os antigos diziam sem questionar",
+            "Coleção de opiniões pessoais que ninguém pode discutir",
+            "Estudo de histórias antigas sem relação com o presente"
+          ],
+          "answer": 0,
+          "explanation": "Philos (amor) e sophia (sabedoria) formam a expressão amor à sabedoria. Os primeiros filósofos buscavam explicações racionais em vez de aceitar tradições sem exame, e por isso a filosofia não se reduz a opiniões fechadas nem a um passado sem relação com o presente."
+        }
+      ]
+    },
+    {
+      "id": "fil-6ef-02",
+      "title": "Convivência, regras e cidadania no dia a dia",
+      "summary": "Viver em sociedade exige combinados. Sem regras, qualquer grupo vira conflito: na fila, no trânsito, na sala de aula ou no jogo. Algumas regras são escritas, como as leis do país, o Estatuto da Criança e do Adolescente e o regimento da escola. Outras são não escritas, como esperar a vez de falar ou deixar o lugar no ônibus para quem precisa mais.\n\nCidadania é participar da vida da comunidade, tendo direitos e também deveres. A Constituição de 1988 afirma que crianças e adolescentes têm direito à educação, à proteção e ao respeito. Ao mesmo tempo, todos temos o dever de respeitar os outros: cumprir as regras não é obedecer por medo, e sim cuidar para que a vida comum funcione.\n\nEm uma democracia, as decisões coletivas são discutidas e podem ser cobradas. Participar não é só votar: é opinar em uma assembleia, ajudar no grêmio estudantil, escolher representantes de turma ou sugerir melhorias no conselho de classe. Regras justas valem para todos, inclusive para quem tem autoridade.\n\nUma regra injusta pode ser questionada por argumentos e, se for preciso, por meios pacíficos e legais. Resolver conflitos com diálogo, ouvir quem pensa diferente e reparar erros são formas concretas de praticar cidadania todos os dias.",
+      "formulas": [
+        "Regra escrita = lei, regimento, estatuto; regra não escrita = costume e bom senso",
+        "Cidadania = direitos + deveres + participação",
+        "Democracia = decisões coletivas + respeito à maioria + garantia dos direitos das minorias",
+        "Regra justa: clara, igual para todos e possível de ser cumprida"
+      ],
+      "examples": [
+        "No regimento escolar, chegar no horário e cuidar do patrimônio são deveres; o direito à escuta e a uma avaliação justa também está no regimento.",
+        "Em um trabalho em grupo, combinar prazos e dividir tarefas é uma regra da convivência: quando alguém não cumpre, o grupo conversa antes de acusar."
+      ],
+      "keyPoints": [
+        "Regras escritas e não escritas organizam a vida em sociedade.",
+        "Cidadania une direitos, deveres e participação nas decisões coletivas.",
+        "A Constituição de 1988 e o ECA protegem crianças e adolescentes.",
+        "Regras justas valem para todos e podem ser questionadas com argumentos."
+      ],
+      "exercises": [
+        {
+          "id": "fil-6ef-02-ex1",
+          "prompt": "Os alunos de uma turma percebem que o pátio vive sujo no recreio. Qual atitude expressa melhor a participação cidadã na escola?",
+          "options": [
+            "Reclamar na rede social sem contar a ninguém da escola",
+            "Esperar que outra pessoa resolva, porque o problema não é de ninguém",
+            "Jogar mais lixo para mostrar que a escola é ruim",
+            "Levar a proposta ao conselho de classe ou ao grêmio e combinar uma campanha de cuidado com o pátio"
+          ],
+          "answer": 3,
+          "explanation": "Cidadania é participar das decisões e agir de forma organizada para melhorar o que é coletivo. Levar a proposta a um espaço de participação e construir um combinado coletivo é diferente de reclamar de forma isolada, omitir-se ou piorar o problema."
+        },
+        {
+          "id": "fil-6ef-02-ex2",
+          "prompt": "Por que dizemos que uma regra da escola vale também para o diretor e para os professores?",
+          "options": [
+            "Porque regras justas devem valer para todos, inclusive para quem tem autoridade",
+            "Porque os adultos não podem criar regras para si mesmos",
+            "Porque estudantes podem obrigar o diretor a fazer qualquer coisa",
+            "Porque regras existem apenas para punir quem manda"
+          ],
+          "answer": 0,
+          "explanation": "A ideia de justiça ligada à cidadania é que a regra deve valer igualmente para todos, sem privilégios para quem manda. Isso não significa que alunos mandam no diretor, nem que regras servem somente para punir: elas organizam direitos e deveres de toda a comunidade."
+        }
+      ]
+    }
+  ]
+}

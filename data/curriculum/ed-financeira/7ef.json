@@ -1,0 +1,102 @@
+{
+  "subjectId": "ed-financeira",
+  "year": "7ef",
+  "modules": [
+    {
+      "id": "fin-7ef-01",
+      "title": "Orçamento pessoal e familiar: planejar, registrar e priorizar gastos",
+      "summary": "O **orçamento** é uma ferramenta de planejamento que mostra quanto dinheiro entra, quanto sai e para onde vai. Em uma família, ele ajuda a evitar dívidas e a garantir que as contas essenciais sejam pagas antes dos gastos supérfluos. O orçamento não precisa ser complicado: basta registrar as receitas e as despesas em um caderno, uma planilha ou um aplicativo, de preferência na hora em que o gasto acontece.\n\nAs **receitas** são os valores que entram, como salário, mesada ou venda de produtos. As **despesas** são os valores que saem e podem ser **fixas** (repetem-se todo mês, como aluguel, escola e assinaturas) ou **variáveis** (mudam de valor, como alimentação, transporte e lazer). Também é útil separar despesas essenciais das dispensáveis. Receita bruta é o total recebido; receita líquida é o que sobra após descontos obrigatórios.\n\nA regra 50-30-20 é uma referência usada em educação financeira: cerca de 50% da renda para necessidades, 30% para desejos e 20% para poupança e metas. Ela é flexível e pode ser adaptada à realidade de cada família. Mais importante do que seguir percentuais exatos é criar o hábito de registrar, revisar o orçamento no fim do mês, identificar gastos que podem ser reduzidos e definir metas claras.",
+      "formulas": [
+        "Receita líquida = receita bruta − descontos obrigatórios.",
+        "Saldo do mês = receitas − despesas fixas − despesas variáveis.",
+        "Despesa fixa tem valor ou ocorrência regular; despesa variável muda conforme o uso.",
+        "Regra 50-30-20: 50% necessidades, 30% desejos e 20% poupança/metas (referência flexível)."
+      ],
+      "examples": [
+        "Uma família com renda líquida de R$ 2.000,00 gasta R$ 1.100,00 em necessidades, R$ 500,00 em desejos e guarda R$ 400,00. A poupança representa 20% da renda.",
+        "Um estudante anota a mesada de R$ 60,00 e os gastos com lanche, transporte e lazer. No fim do mês, percebe que gasta mais com lanches do que imaginava e decide levar lanche de casa duas vezes por semana."
+      ],
+      "keyPoints": [
+        "Orçamento é o registro planejado de receitas e despesas.",
+        "Receita bruta é o total recebido; líquida é após descontos obrigatórios.",
+        "Despesas fixas se repetem; variáveis mudam de valor.",
+        "A regra 50-30-20 é uma referência, não uma obrigação rígida.",
+        "Registrar e revisar os gastos revela oportunidades de economia."
+      ],
+      "exercises": [
+        {
+          "id": "fin-7ef-01-ex1",
+          "prompt": "Qual das alternativas abaixo é um exemplo de DESPESA VARIÁVEL no orçamento familiar?",
+          "options": [
+            "Aluguel da casa",
+            "Assinatura mensal fixa de internet",
+            "Conta de energia elétrica, que muda conforme o consumo",
+            "Parcela fixa de um financiamento"
+          ],
+          "answer": 2,
+          "explanation": "A conta de energia varia conforme o consumo de cada mês, por isso é uma despesa variável. Aluguel, assinatura e parcela fixa de financiamento tendem a ter valor previsível e se repetem mensalmente, sendo despesas fixas."
+        },
+        {
+          "id": "fin-7ef-01-ex2",
+          "prompt": "Uma família tem renda líquida de R$ 2.000,00. No mês, gastou R$ 1.100,00 com necessidades e R$ 500,00 com desejos. Quanto sobrou e qual é esse valor em porcentagem da renda?",
+          "options": [
+            "R$ 200,00, ou 10% da renda.",
+            "R$ 400,00, ou 20% da renda.",
+            "R$ 500,00, ou 25% da renda.",
+            "R$ 900,00, ou 45% da renda."
+          ],
+          "answer": 1,
+          "explanation": "As despesas somam 1.100 + 500 = R$ 1.600,00. A sobra é 2.000 − 1.600 = R$ 400,00. Em porcentagem, 400 ÷ 2.000 = 0,20 = 20% da renda, exatamente a parcela de poupança sugerida pela regra 50-30-20."
+        }
+      ]
+    },
+    {
+      "id": "fin-7ef-02",
+      "title": "Poupança e juros: como o tempo faz o dinheiro crescer",
+      "summary": "**Poupar** é separar parte do dinheiro que se recebe para usá-lo no futuro, seja para uma emergência, um objetivo ou uma compra planejada. Quando esse dinheiro é guardado em uma aplicação financeira, ele pode render **juros**, que é a remuneração pelo uso do capital durante certo tempo. Quem empresta dinheiro a um banco (aplica) recebe juros; quem pega dinheiro emprestado (toma crédito) paga juros.\n\nNo regime de **juros simples**, a taxa incide sempre sobre o capital inicial. Se uma pessoa aplica R$ 200,00 a 2% ao mês durante 3 meses, os juros de cada mês são 2% de 200, ou seja, R$ 4,00. Em 3 meses, os juros somam R$ 12,00 e o montante final é R$ 212,00. A fórmula é J = C × i × t, em que C é o capital inicial, i é a taxa em decimal e t é o tempo. Taxa e tempo devem estar na mesma unidade: taxa ao mês com tempo em meses, taxa ao ano com tempo em anos.\n\nO tempo é um fator poderoso: quanto antes uma pessoa começa a guardar, mais tempo o dinheiro tem para render. Guardar pequenas quantias todos os meses costuma funcionar melhor do que esperar sobrar no fim do mês. A poupança também serve como reserva para imprevistos, evitando empréstimos caros.",
+      "formulas": [
+        "Juros simples: J = C × i × t, com i em decimal e t na mesma unidade da taxa.",
+        "Montante: M = C + J = C × (1 + i × t).",
+        "Taxa percentual para decimal: 2% = 2 ÷ 100 = 0,02.",
+        "Poupar primeiro: reservar uma parte da renda antes de fazer os gastos do mês."
+      ],
+      "examples": [
+        "R$ 500,00 a 1% ao mês por 4 meses rendem J = 500 × 0,01 × 4 = R$ 20,00. O montante é R$ 520,00.",
+        "Uma estudante guarda R$ 15,00 por semana durante 10 semanas e acumula R$ 150,00, sem contar eventuais rendimentos, para comprar um material esportivo."
+      ],
+      "keyPoints": [
+        "Poupar é reservar parte da renda para objetivos futuros e emergências.",
+        "Juros são a remuneração do capital ao longo do tempo.",
+        "Em juros simples, J = C × i × t e taxa e tempo devem estar na mesma unidade.",
+        "Converter a taxa percentual em decimal é essencial: 2% = 0,02.",
+        "Constância e tempo ajudam mais do que guardar apenas sobras ocasionais."
+      ],
+      "exercises": [
+        {
+          "id": "fin-7ef-02-ex1",
+          "prompt": "Uma pessoa aplica R$ 200,00 a juros simples de 2% ao mês durante 3 meses. Qual é o valor dos juros obtidos ao final desse período?",
+          "options": [
+            "R$ 4,00",
+            "R$ 6,00",
+            "R$ 12,00",
+            "R$ 212,00"
+          ],
+          "answer": 2,
+          "explanation": "Usamos J = C × i × t: C = 200, i = 2% = 0,02 e t = 3 meses. Então J = 200 × 0,02 × 3 = R$ 12,00. O valor R$ 212,00 seria o montante (capital + juros), não os juros."
+        },
+        {
+          "id": "fin-7ef-02-ex2",
+          "prompt": "Em juros simples, quais fatores determinam o valor dos juros de uma aplicação?",
+          "options": [
+            "Apenas a sorte no sorteio mensal da instituição financeira.",
+            "O capital inicial, a taxa de juros e o tempo de aplicação.",
+            "Somente o número de meses, independentemente do valor e da taxa.",
+            "A quantidade de produtos comprados com o dinheiro emprestado."
+          ],
+          "answer": 1,
+          "explanation": "A fórmula J = C × i × t mostra que os juros dependem do capital inicial (C), da taxa (i) e do tempo (t). Quanto maiores forem esses fatores, mantidos os demais, maior será o rendimento. Sorte e tipo de consumo não fazem parte do cálculo."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "subjectId": "quimica",
+  "year": "6ef",
+  "modules": [
+    {
+      "id": "qui-6ef-01",
+      "title": "Matéria, massa e volume",
+      "summary": "Matéria é tudo o que tem massa e ocupa lugar no espaço. Uma porção limitada de matéria é um corpo; quando esse corpo tem uma função, chamamos de objeto. A massa mede a quantidade de matéria e não deve ser confundida com peso, que depende da gravidade. Já o volume é o espaço ocupado, medido em litros, mililitros, centímetros cúbicos ou metros cúbicos. As unidades mais usadas no laboratório são o grama, o quilograma, o litro e o mililitro.\n\nToda matéria apresenta propriedades gerais, como massa, volume, inércia e impenetrabilidade, e propriedades específicas, como densidade, cor, ponto de fusão e solubilidade. A densidade relaciona massa e volume: d = m/V. A água tem densidade próxima de 1 g/cm³, e por isso um material com densidade maior que 1 g/cm³ afunda nela. A matéria pode aparecer em três estados físicos principais: sólido, líquido e gasoso, que mudam conforme a temperatura e a pressão.\n\nPara medir corretamente, usamos balança para massa e proveta ou pipeta para volume de líquidos. Na leitura de uma proveta, observa-se o fundo do menisco, que é a curvatura da superfície do líquido. Em um sistema fechado, a massa total se conserva durante mudanças de estado, como o gelo derretendo dentro de um recipiente tampado.",
+      "formulas": [
+        "d = m/V",
+        "m = d × V",
+        "1 L = 1.000 mL = 1.000 cm³",
+        "1 kg = 1.000 g"
+      ],
+      "examples": [
+        "Uma amostra de alumínio tem massa de 270 g e volume de 100 cm³. Aplicando d = m/V: d = 270/100 = 2,7 g/cm³. Como 2,7 g/cm³ é maior que 1 g/cm³, a amostra afunda na água.",
+        "Um recipiente vazio tem massa de 40 g. Ao colocar 100 mL de água, cuja densidade é 1 g/mL, a massa de água é m = d × V = 1 × 100 = 100 g. A massa total do conjunto passa a ser 40 + 100 = 140 g."
+      ],
+      "keyPoints": [
+        "Matéria tem massa e volume; massa não é o mesmo que peso.",
+        "A densidade é a razão entre massa e volume: d = m/V.",
+        "1 L equivale a 1.000 mL ou 1.000 cm³.",
+        "Nas mudanças de estado, a matéria não desaparece: a massa se conserva em sistema fechado."
+      ],
+      "exercises": [
+        {
+          "id": "qui-6ef-01-ex1",
+          "prompt": "Um corpo tem massa de 450 g e ocupa volume de 150 cm³. Qual é a densidade desse corpo, em g/cm³?",
+          "options": [
+            "0,3 g/cm³",
+            "1,5 g/cm³",
+            "3,0 g/cm³",
+            "300 g/cm³"
+          ],
+          "answer": 2,
+          "explanation": "A densidade é d = m/V. Substituindo os valores: d = 450/150 = 3,0 g/cm³. As demais alternativas invertem a divisão ou erram a potência de dez."
+        },
+        {
+          "id": "qui-6ef-01-ex2",
+          "prompt": "Uma garrafa de refrigerante tem capacidade de 2 L. Essa capacidade corresponde a quantos mililitros?",
+          "options": [
+            "200 mL",
+            "2.000 mL",
+            "20.000 mL",
+            "200.000 mL"
+          ],
+          "answer": 1,
+          "explanation": "Como 1 L = 1.000 mL, basta multiplicar: 2 × 1.000 = 2.000 mL. Multiplicar por 100 ou por 10.000 daria um valor incorreto."
+        }
+      ]
+    },
+    {
+      "id": "qui-6ef-02",
+      "title": "Misturas e separação de materiais",
+      "summary": "Substância pura tem composição fixa e propriedades constantes, como a água destilada, que ferve a 100 °C ao nível do mar. Misturas são formadas por duas ou mais substâncias e podem ter proporções variáveis. Quando apresentam um único aspecto visual, são chamadas de homogêneas, como a água com sal dissolvido. Quando se percebem duas ou mais fases, são heterogêneas, como água com óleo ou areia com pedras.\n\nPara separar os componentes de uma mistura, escolhemos um método baseado nas propriedades em que eles diferem. Em misturas heterogêneas, usamos catação para grãos e pedras, peneiração para sólidos de tamanhos diferentes, imantação para separar ferro de outros materiais, decantação para líquidos imiscíveis ou sólido sedimentado e filtração para sólido disperso em líquido. Em misturas homogêneas, a evaporação recupera o soluto, enquanto a destilação simples separa um sólido dissolvido no líquido e recupera também o líquido.\n\nA destilação fracionada é usada quando há líquidos miscíveis com pontos de ebulição diferentes, como na separação das frações do petróleo. A cromatografia ajuda a separar pigmentos. Em todos esses processos, a massa total se conserva: separar não significa criar nem destruir matéria.",
+      "formulas": [
+        "Mistura homogênea: 1 fase; mistura heterogênea: 2 ou mais fases",
+        "Filtração: separa sólido disperso em líquido (heterogênea)",
+        "Destilação simples: separa sólido dissolvido em líquido",
+        "Destilação fracionada: separa líquidos miscíveis com pontos de ebulição diferentes"
+      ],
+      "examples": [
+        "Para separar limalha de ferro de areia, aproximamos um ímã. O ferro é atraído e a areia fica no recipiente. Esse método é a imantação e funciona porque o ferro tem propriedade magnética que a areia não tem.",
+        "Em uma mistura de água e sal, a filtração não resolve, porque o sal está dissolvido e atravessa o filtro. Se evaporarmos a água, recuperamos 10 g de sal a partir de 100 g de mistura; os outros 90 g saíram como vapor de água."
+      ],
+      "keyPoints": [
+        "Substância pura tem composição fixa; mistura tem proporção variável.",
+        "Mistura homogênea tem uma fase; heterogênea tem duas ou mais.",
+        "O método de separação depende das propriedades que diferem entre os componentes.",
+        "Destilação simples recupera o líquido; evaporação deixa apenas o sólido."
+      ],
+      "exercises": [
+        {
+          "id": "qui-6ef-02-ex1",
+          "prompt": "Qual método é mais adequado para separar completamente o sal dissolvido em água e recuperar também a água?",
+          "options": [
+            "Destilação simples",
+            "Catação",
+            "Peneiração",
+            "Imantação"
+          ],
+          "answer": 0,
+          "explanation": "A água e o sal formam uma mistura homogênea. Na destilação simples, a água evapora e é condensada em outro recipiente, enquanto o sal fica no balão. Catação, peneiração e imantação servem para misturas heterogêneas de sólidos."
+        },
+        {
+          "id": "qui-6ef-02-ex2",
+          "prompt": "Ao misturar óleo e água, formam-se duas camadas que não se misturam. Qual processo separa esses líquidos imiscíveis?",
+          "options": [
+            "Destilação fracionada",
+            "Filtração",
+            "Peneiração",
+            "Decantação"
+          ],
+          "answer": 3,
+          "explanation": "Líquidos imiscíveis separam-se por decantação: o mais denso fica embaixo e o outro em cima; depois se abre a torneira ou se usa um funil de separação. Não é preciso ferver os líquidos, como na destilação, nem há sólidos para filtrar ou peneirar."
+        }
+      ]
+    }
+  ]
+}

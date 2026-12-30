@@ -1,0 +1,85 @@
+{
+  "subjectId": "espanhol",
+  "year": "1em",
+  "modules": [
+    {
+      "id": "esp-1em-01",
+      "title": "Pretérito imperfecto e indefinido: descrever e narrar no passado",
+      "summary": "No espanhol, dois tempos do passado dividem o trabalho de contar histórias. O **pretérito imperfecto** descreve cenários, pessoas, lugares, emoções e hábitos no passado. Verbos em *-ar* recebem *-aba, -abas, -aba, -ábamos, -abais, -aban* (*hablaba, hablabas, hablaba...*); verbos em *-er* e *-ir* recebem *-ía, -ías, -ía, -íamos, -íais, -ían* (*comía, vivía*). São irregulares apenas três verbos: *ser* (*era, eras, era, éramos, erais, eran*), *ir* (*iba, ibas, iba, íbamos, ibais, iban*) e *ver* (*veía, veías, veía...*).\n\nO **pretérito indefinido** conta ações concluídas que fazem a história avançar: *Ayer fui al cine, compré las entradas y la película empezó a las ocho* (Ontem fui ao cinema, comprei os ingressos e o filme começou às oito). Já o imperfecto aparece em descrições e rotinas: *Cuando era niño, mi abuelo me llevaba al parque todos los domingos. La casa era grande y tenía un jardín enorme* (Quando eu era criança, meu avô me levava ao parque todos os domingos).\n\nOs dois tempos costumam aparecer juntos: *Mientras estudiábamos, empezó a llover* (Enquanto estudávamos, começou a chover) — o imperfecto é o cenário, o indefinido é o fato que interrompe. Pistas de tempo: *antes, siempre, todos los días, cuando era niño* pedem imperfecto; *ayer, la semana pasada, una vez, de repente, en 2020* pedem indefinido.",
+      "formulas": [
+        "Imperfecto -ar: -aba, -abas, -aba, -ábamos, -abais, -aban (hablaba, hablabas...)",
+        "Imperfecto -er/-ir: -ía, -ías, -ía, -íamos, -íais, -ían (comía, vivía)",
+        "Irregulares: ser → era; ir → iba; ver → veía",
+        "Imperfecto descreve e cria o cenário; indefinido faz a ação avançar"
+      ],
+      "examples": [
+        "'Cuando era niño, jugaba al fútbol todos los sábados.' — Quando eu era criança, jogava futebol todos os sábados.",
+        "'Mientras estudiábamos, empezó a llover.' — Enquanto estudávamos, começou a chover."
+      ],
+      "keyPoints": [
+        "Imperfecto: descrição, hábito e cenário no passado (era, tenía, jugaba).",
+        "Indefinido: ação concluída que avança a narrativa (fui, compré, empezó).",
+        "Só ser, ir e ver são irregulares no imperfecto: era, iba, veía.",
+        "Antes/siempre/todos los días → imperfecto; ayer/de repente/una vez → indefinido."
+      ],
+      "exercises": [
+        {
+          "id": "esp-1em-01-ex1",
+          "prompt": "Complete: 'Cuando ___ niña, ___ al parque todos los domingos.'",
+          "options": ["fui / iba", "era / iba", "era / fui", "fui / fue"],
+          "answer": 1,
+          "explanation": "'Cuando era niña' descreve uma situação/hábito no passado (imperfecto de 'ser' = 'era'), e 'iba' é o imperfecto de 'ir', adequado ao hábito repetido 'todos los domingos'. 'Fui' e 'fue' são indefinido."
+        },
+        {
+          "id": "esp-1em-01-ex2",
+          "prompt": "Qual tempo verbal é mais adequado para descrever o cenário e os hábitos de uma história no passado?",
+          "options": [
+            "O pretérito indefinido, pois marca ações concluídas.",
+            "O futuro simples, pois prevê o que vai acontecer.",
+            "O pretérito imperfecto, pois descreve e apresenta hábitos.",
+            "O imperativo, pois dá ordens."
+          ],
+          "answer": 2,
+          "explanation": "O pretérito imperfecto pinta o cenário: descreve pessoas, lugares, estados e hábitos do passado ('La casa era grande', 'jugaba todos los días'). O indefinido serve para as ações concluídas que fazem a história avançar."
+        }
+      ]
+    },
+    {
+      "id": "esp-1em-02",
+      "title": "Futuro y condicional simple: planos, previsões e hipóteses",
+      "summary": "O **futuro simple** é formado acrescentando terminações ao infinitivo inteiro: *hablaré, hablarás, hablará, hablaremos, hablaréis, hablarán*. Para *-er* e *-ir*: *comeré, comerás...*, *viviré, vivirás...*. Ele expressa planos e previsões: *El próximo verano viajaremos a Chile* (No próximo verão viajaremos para o Chile); *Mañana hablaré con la profesora* (Amanhã falarei com a professora). Também serve para suposições sobre o presente: *Serán las ocho* (Devem ser oito horas). Alguns verbos têm raiz irregular: *tener → tendr-, poder → podr-, hacer → har-, decir → dir-, querer → querr-, venir → vendr-, poner → pondr-, salir → saldr-*.\n\nO **condicional simple** usa a mesma base do futuro, mas com as terminações do imperfecto de *-er/-ir*: *hablaría, hablarías, hablaría, hablaríamos, hablaríais, hablarían*; *comería*; *viviría*. As raízes irregulares continuam iguais: *tendría, podría, haría, diría, querría, vendría*. Usamos o condicional para hipóteses e para pedidos educados: *¿Podrías ayudarme con la tarea?* (Você poderia me ajudar com a tarefa?); *Me gustaría visitar Machu Picchu* (Eu gostaria de visitar Machu Picchu); *Yo en tu lugar hablaría con ella* (Eu, no seu lugar, falaria com ela).\n\nPara o futuro próximo, o espanhol também usa **ir a + infinitivo**: *Voy a estudiar para el examen* (Vou estudar para a prova), forma muito comum na fala do dia a dia.",
+      "formulas": [
+        "Futuro: infinitivo + é, ás, á, emos, éis, án (hablaré, comerás, vivirá)",
+        "Condicional: infinitivo + ía, ías, ía, íamos, íais, ían (hablaría, comerías)",
+        "Raízes irregulares: tener→tendr-, poder→podr-, hacer→har-, decir→dir-, querer→querr-, venir→vendr-",
+        "Cortesia: ¿Podrías ayudarme? / Me gustaría un café. / Futuro próximo: ir a + infinitivo"
+      ],
+      "examples": [
+        "'El próximo verano viajaremos a Chile.' — No próximo verão viajaremos para o Chile.",
+        "'¿Podrías ayudarme con la tarea?' — Você poderia me ajudar com a tarefa?"
+      ],
+      "keyPoints": [
+        "O futuro simple é o infinitivo + terminações (hablaré, comerás, vivirá).",
+        "O condicional usa a mesma base + terminações -ía (hablaría, comerías).",
+        "Tener, poder, hacer, decir, querer e venir têm raízes irregulares (tendr-, podr-...).",
+        "O condicional serve para pedidos educados e hipóteses: ¿Podrías...? / Me gustaría..."
+      ],
+      "exercises": [
+        {
+          "id": "esp-1em-02-ex1",
+          "prompt": "Complete: 'El próximo año ___ (viajar) a España y ___ (visitar) Madrid.'",
+          "options": ["viajo / visito", "viajaré / visitaré", "viajaría / visitaría", "viajar / visitar"],
+          "answer": 1,
+          "explanation": "'El próximo año' indica um plano futuro, então usamos o futuro simple: 'viajaré' e 'visitaré'. O presente não expressa bem esse plano distante, e o condicional ('viajaría') seria uma hipótese, não um plano definido."
+        },
+        {
+          "id": "esp-1em-02-ex2",
+          "prompt": "Qual frase é um pedido educado em espanhol?",
+          "options": ["Ayúdame ahora.", "Puedes ayudarme.", "¿Podrías ayudarme, por favor?", "Te ayudo mañana."],
+          "answer": 2,
+          "explanation": "O condicional 'podrías' + 'por favor' torna o pedido cortês: '¿Podrías ayudarme, por favor?' (Você poderia me ajudar, por favor?). 'Ayúdame ahora' é uma ordem direta; '¿Puedes ayudarme?' é mais informal; 'Te ayudo mañana' é uma oferta de ajuda, não um pedido."
+        }
+      ]
+    }
+  ]
+}

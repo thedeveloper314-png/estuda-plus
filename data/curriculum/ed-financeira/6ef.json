@@ -1,0 +1,102 @@
+{
+  "subjectId": "ed-financeira",
+  "year": "6ef",
+  "modules": [
+    {
+      "id": "fin-6ef-01",
+      "title": "Dinheiro e consumo consciente: necessidades, desejos e escolhas",
+      "summary": "O dinheiro é um instrumento criado para facilitar as trocas. Ele cumpre três funções principais: serve como meio de pagamento, como unidade de medida do valor das coisas e como reserva de valor, isto é, permite guardar poder de compra para o futuro. Antes de gastar, é importante entender que os recursos são limitados e que toda escolha tem um **custo de oportunidade**: aquilo de que abrimos mão ao escolher outra alternativa.\n\nConsumir de forma consciente não significa deixar de comprar, mas diferenciar **necessidades** de **desejos**. Necessidades são básicas para viver com dignidade, como alimentação adequada, moradia, saúde, educação e transporte. Desejos são vontades que vão além do essencial e mudam com moda, publicidade e comparação com outras pessoas. Um tênis pode ser necessidade se o atual estiver furado; um segundo par da marca da moda pode ser desejo.\n\nA publicidade utiliza cores, músicas, influenciadores e promoções para despertar o consumo por impulso. Para resistir, vale fazer perguntas antes de comprar: eu realmente preciso disso? Já tenho algo parecido? Cabe no meu orçamento? Posso esperar alguns dias? Planejar as compras, pesquisar preços e cuidar dos produtos também faz parte do consumo responsável, que considera o desperdício e os impactos no meio ambiente.",
+      "formulas": [
+        "Funções do dinheiro: meio de pagamento, unidade de medida e reserva de valor.",
+        "Custo de oportunidade = valor da melhor alternativa de que você abre mão.",
+        "Decisão consciente: parar → perguntar se é necessário → comparar preços → verificar o orçamento → decidir.",
+        "Consumo responsável: comprar o necessário, evitar desperdício e cuidar do que já tem."
+      ],
+      "examples": [
+        "Com R$ 80 disponíveis, uma pessoa pode comprar um jogo ou um tênis para a aula de educação física. Se escolher o jogo, o tênis deixa de ser comprado: esse é o custo de oportunidade da escolha.",
+        "Ao ver uma promoção de lanche por impulso, um estudante compara com o lanche que trouxe de casa e percebe que pode guardar o dinheiro para uma necessidade maior."
+      ],
+      "keyPoints": [
+        "O dinheiro serve para pagar, medir valores e guardar poder de compra.",
+        "Custo de oportunidade é o que se deixa de ter ao fazer uma escolha.",
+        "Necessidades são essenciais para a vida; desejos vão além do básico.",
+        "A publicidade estimula o consumo por impulso.",
+        "Consumo consciente envolve planejamento, comparação e responsabilidade ambiental."
+      ],
+      "exercises": [
+        {
+          "id": "fin-6ef-01-ex1",
+          "prompt": "Uma estudante recebe R$ 50 de mesada e precisa escolher entre ir ao cinema com os amigos ou comprar um livro que vai usar na escola. Ela escolhe o livro. O que ela deixou de ter ao fazer essa escolha representa:",
+          "options": [
+            "O custo de oportunidade da decisão.",
+            "Um imposto sobre o livro.",
+            "O lucro de uma empresa.",
+            "A inflação do mês."
+          ],
+          "answer": 0,
+          "explanation": "Custo de oportunidade é o valor da melhor alternativa abandonada. Ao escolher o livro, a estudante abre mão do cinema com os amigos. Imposto, lucro e inflação são outros conceitos econômicos."
+        },
+        {
+          "id": "fin-6ef-01-ex2",
+          "prompt": "Qual atitude mostra um consumo mais consciente antes de comprar um fone de ouvido novo?",
+          "options": [
+            "Comprar imediatamente porque uma influenciadora mostrou o produto.",
+            "Verificar se o fone atual ainda funciona, comparar preços e conferir se a compra cabe no orçamento.",
+            "Parcelar em muitas vezes sem pensar no valor total.",
+            "Comprar dois modelos para escolher depois em casa."
+          ],
+          "answer": 1,
+          "explanation": "Avaliar a real necessidade, comparar alternativas e respeitar o orçamento são práticas de consumo consciente. Comprar por influência, parcelar sem calcular o total ou comprar por impulso tendem a gerar arrependimento e dívidas."
+        }
+      ]
+    },
+    {
+      "id": "fin-6ef-02",
+      "title": "Troco, porcentagem e primeiros passos no orçamento pessoal",
+      "summary": "Operações simples do dia a dia ajudam a manter as finanças organizadas. O **troco** é a diferença entre o valor pago e o preço total da compra: se uma compra custa R$ 18,00 e você paga com uma nota de R$ 20,00, o troco é R$ 2,00. Uma estimativa mental ajuda a perceber erros: arredondar os preços para cima e depois ajustar é mais rápido do que fazer todas as contas exatas.\n\nA **porcentagem** representa uma parte de 100. Assim, 10% é o mesmo que 10/100 ou 0,10. Para calcular 10% de um valor, basta dividir por 10; 1% é dividir por 100; 5% é a metade de 10%. Um desconto de 20% em um produto de R$ 50,00 é R$ 10,00, e o preço final fica R$ 40,00. Já um acréscimo funciona em sentido contrário.\n\nO **orçamento pessoal** é um registro das entradas e saídas de dinheiro em determinado período. Para começar, liste o que recebe (mesada, presentes, pequenos trabalhos) e o que gasta (lanches, transporte, lazer, presentes). A sobra é a diferença entre entradas e saídas. Não parece muito, mas anotar durante um mês revela para onde o dinheiro vai e ajuda a definir metas, como guardar parte da mesada todo mês.",
+      "formulas": [
+        "Troco = valor pago − preço total da compra.",
+        "p% de N = (p ÷ 100) × N; 10% = dividir por 10; 1% = dividir por 100.",
+        "Preço final = preço inicial × (1 − desconto/100) ou × (1 + acréscimo/100).",
+        "Saldo do orçamento = total de entradas − total de saídas."
+      ],
+      "examples": [
+        "Em uma lanchonete, um suco custa R$ 6,50 e um sanduíche R$ 11,50. O total é R$ 18,00; pagando com R$ 20,00, o troco é R$ 2,00.",
+        "Uma bicicleta de R$ 800,00 está com 15% de desconto: 15% de 800 = 120, então o preço final é R$ 680,00."
+      ],
+      "keyPoints": [
+        "Troco = valor pago − preço total.",
+        "Porcentagem é uma razão com denominador 100.",
+        "Para calcular 10%, 1% e 5%, use divisões simples e combine os resultados.",
+        "Desconto ou acréscimo percentual multiplica o preço por um fator.",
+        "Orçamento pessoal registra entradas e saídas para mostrar a sobra real."
+      ],
+      "exercises": [
+        {
+          "id": "fin-6ef-02-ex1",
+          "prompt": "Uma estudante compra um caderno por R$ 12,50, uma caneta por R$ 3,50 e uma régua por R$ 4,00. Ela paga com uma nota de R$ 20,00. Qual é o troco correto?",
+          "options": [
+            "R$ 0,00",
+            "R$ 0,50",
+            "R$ 1,00",
+            "R$ 2,00"
+          ],
+          "answer": 0,
+          "explanation": "O total da compra é 12,50 + 3,50 + 4,00 = R$ 20,00. Como ela pagou exatamente R$ 20,00, não há troco: R$ 0,00. Para conferir: 12,50 + 3,50 = 16,00 e 16,00 + 4,00 = 20,00."
+        },
+        {
+          "id": "fin-6ef-02-ex2",
+          "prompt": "Uma camiseta custa R$ 80,00 e está com desconto de 25%. Qual é o novo preço?",
+          "options": [
+            "R$ 20,00",
+            "R$ 55,00",
+            "R$ 60,00",
+            "R$ 75,00"
+          ],
+          "answer": 2,
+          "explanation": "25% de 80 é 25/100 × 80 = 20. Esse é o valor do desconto, não o preço final. Subtraindo: 80 − 20 = R$ 60,00. Também é possível multiplicar direto por 0,75: 80 × 0,75 = 60."
+        }
+      ]
+    }
+  ]
+}

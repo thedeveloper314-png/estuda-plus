@@ -1,0 +1,95 @@
+{
+  "subjectId": "historia",
+  "year": "6ef",
+  "modules": [
+    {
+      "id": "his-6ef-01",
+      "title": "Povos originários da América e do Brasil",
+      "summary": "Antes da chegada dos europeus, em 1500, o continente americano era habitado por milhões de pessoas organizadas em sociedades muito diversas. No atual México e na América Central, os **maias** construíram cidades-Estado e desenvolveram escrita, astronomia e matemática; os **astecas**, com capital em Tenochtitlán, formaram um grande império que cobrava tributos dos povos dominados. Na região andina, os **incas** organizaram o maior império da América pré-colombiana, com estradas, mensageiros e agricultura adaptada às terras altas.\n\nNo Brasil, os primeiros habitantes chegaram há pelo menos 12 mil anos, como indicam sítios arqueológicos como o de Lagoa Santa (MG). Os **sambaquis** são montes de conchas, restos de alimentos e objetos deixados por povos litorâneos, verdadeiros arquivos para a arqueologia. Muitos grupos, como os **tupi-guarani**, viviam da caça, da pesca, da coleta e da agricultura, e ocupavam o litoral quando os portugueses chegaram.\n\nEssas sociedades possuíam línguas, crenças, festas, técnicas e formas próprias de organizar o trabalho e o território. Conhecê-las ajuda a combater a ideia equivocada de um continente 'vazio' ou de povos 'atrasados'. Muitos desses conhecimentos e povos permanecem vivos até hoje.",
+      "formulas": [
+        "Povos originários = diversidade de línguas, crenças e formas de organização social",
+        "Sociedades complexas: escrita, astronomia, obras públicas e Estados (maias, astecas, incas)",
+        "Fontes para o período sem escrita: arqueologia, sambaquis, cerâmica e pinturas rupestres"
+      ],
+      "examples": [
+        "Os incas usavam a mita, um sistema de trabalho rotativo para obras e serviços do Estado, e construíram estradas que ligavam os Andes.",
+        "Um sambaqui encontrado no litoral brasileiro conta a história de grupos que viveram da pesca: suas conchas e objetos são fontes materiais estudadas pela arqueologia."
+      ],
+      "keyPoints": [
+        "Antes de 1500, a América era habitada por sociedades diversas e complexas.",
+        "Maias (Mesoamérica), astecas (México) e incas (Andes) tinham cidades, Estados e conhecimentos próprios.",
+        "No Brasil, sítios arqueológicos e sambaquis indicam ocupação de milhares de anos.",
+        "Os tupi-guarani ocupavam o litoral e falavam línguas do tronco tupi."
+      ],
+      "exercises": [
+        {
+          "id": "his-6ef-01-ex1",
+          "prompt": "Qual povo pré-colombiano formou um grande império na região dos Andes, com capital em Cusco e uma extensa rede de estradas?",
+          "options": ["Maias", "Astecas", "Incas", "Tupi-guarani"],
+          "answer": 2,
+          "explanation": "Os incas organizaram o maior império da América pré-colombiana, na região andina, com capital em Cusco. Os maias formaram cidades-Estado na Mesoamérica, os astecas criaram um império no México com capital em Tenochtitlán e os tupi-guarani eram povos que viviam no litoral do Brasil."
+        },
+        {
+          "id": "his-6ef-01-ex2",
+          "prompt": "No litoral do Brasil, os sambaquis são:",
+          "options": [
+            "Cidades construídas por povos tupis antes de 1500",
+            "Montes de conchas, restos de alimentos e objetos deixados por povos litorâneos, importantes fontes arqueológicas",
+            "Mapas feitos por navegadores europeus no século XVI",
+            "Fortalezas construídas por povos incas na Amazônia"
+          ],
+          "answer": 1,
+          "explanation": "Sambaquis são depósitos formados ao longo de milhares de anos por grupos litorâneos, com conchas, ossos e objetos. Por guardarem informação sobre alimentação e hábitos desses povos, são fontes fundamentais para a arqueologia."
+        }
+      ]
+    },
+    {
+      "id": "his-6ef-02",
+      "title": "Grécia Antiga: a polis e a invenção da cidadania",
+      "summary": "A Grécia Antiga nunca foi um país único: era formada por centenas de **cidades-Estado** (poleis), cada uma com leis, moeda e governo próprios. Atenas e Esparta foram as mais poderosas. As poleis tinham área urbana, zona rural e, em alguns casos, portos e colônias espalhadas pelo Mediterrâneo.\n\nAtenas ficou conhecida por desenvolver, entre os séculos VI e V a.C., a **democracia direta**: os cidadãos se reuniam na Assembleia (Eclésia) para votar leis e escolher cargos públicos. Mas a cidadania era restrita: só homens livres, adultos e filhos de pai e mãe atenienses participavam. Mulheres, estrangeiros (metecos) e pessoas escravizadas estavam excluídos. A democracia também conviveu com a escravidão e com o imperialismo, quando Atenas passou a cobrar tributos de cidades aliadas.\n\nEsparta tinha governo oligárquico e sociedade militarizada, comandada por dois reis, um conselho de anciãos e uma assembleia. Na cultura, os gregos desenvolveram a filosofia com Sócrates, Platão e Aristóteles, além do teatro, dos Jogos Olímpicos e de uma mitologia rica. As Guerras Médicas, contra os persas, e a Guerra do Peloponeso, entre Atenas e Esparta (431–404 a.C.), marcaram esse período.",
+      "formulas": [
+        "Cidade-Estado (polis) = território + leis + governo próprios",
+        "Democracia ateniense direta: cidadãos votam, mas a maioria da população é excluída",
+        "Cidadão em Atenas: homem livre, adulto, filho de pai e mãe atenienses",
+        "Guerras Médicas (gregos × persas) → Guerra do Peloponeso (Atenas × Esparta, 431–404 a.C.)"
+      ],
+      "examples": [
+        "Em Atenas, um estrangeiro rico que morasse e trabalhasse na cidade não era cidadão: era meteco e não podia votar.",
+        "A palavra 'democracia' vem do grego demos (povo) + kratos (poder); em Atenas, porém, 'povo' significava apenas os cidadãos."
+      ],
+      "keyPoints": [
+        "A Grécia Antiga era composta de cidades-Estado independentes, como Atenas e Esparta.",
+        "A democracia ateniense era direta, mas excluía mulheres, metecos e escravizados.",
+        "Esparta tinha governo oligárquico e sociedade militarizada.",
+        "Os gregos deixaram a filosofia, o teatro, os Jogos Olímpicos e a mitologia.",
+        "A Guerra do Peloponeso (431–404 a.C.) enfraqueceu as poleis."
+      ],
+      "exercises": [
+        {
+          "id": "his-6ef-02-ex1",
+          "prompt": "Na democracia ateniense, quem podia participar da Assembleia e votar nas leis?",
+          "options": [
+            "Todos os habitantes da cidade, sem distinção",
+            "Mulheres livres e proprietárias de terras",
+            "Homens livres, adultos e filhos de pai e mãe atenienses",
+            "Todos os homens livres, inclusive os estrangeiros"
+          ],
+          "answer": 2,
+          "explanation": "A democracia ateniense era direta, mas restrita: participavam apenas homens livres, adultos, filhos de pai e mãe atenienses. Mulheres, metecos (estrangeiros) e pessoas escravizadas ficavam de fora, o que mostra que a cidadania era excludente."
+        },
+        {
+          "id": "his-6ef-02-ex2",
+          "prompt": "Sobre Atenas e Esparta na Grécia Antiga, qual alternativa está correta?",
+          "options": [
+            "Ambas adotaram a democracia direta e aboliram a escravidão.",
+            "Esparta tinha governo oligárquico e sociedade militarizada, enquanto Atenas desenvolveu a democracia direta.",
+            "Atenas era uma monarquia absoluta e Esparta uma república democrática.",
+            "As duas cidades formavam um único Estado centralizado."
+          ],
+          "answer": 1,
+          "explanation": "Atenas é lembrada pela democracia direta entre seus cidadãos, enquanto Esparta manteve um governo oligárquico, controlado por poucos, e uma sociedade voltada para a guerra. As duas eram cidades-Estado independentes e rivais."
+        }
+      ]
+    }
+  ]
+}

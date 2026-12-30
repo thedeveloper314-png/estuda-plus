@@ -1,0 +1,100 @@
+{
+  "subjectId": "portugues",
+  "year": "6ef",
+  "modules": [
+    {
+      "id": "por-6ef-01",
+      "title": "Leitura e interpretação: ideia principal, narrativa e inferência",
+      "summary": "Interpretar um texto é ir além de localizar palavras: é compreender o que está escrito (informação explícita) e deduzir o que fica nas entrelinhas (informação implícita). Para isso, o leitor usa pistas do próprio texto — palavras, repetições, imagens e escolhas do autor — e evita respostas que dependem apenas de conhecimentos externos.\n\nEntre os textos narrativos, o conto, a fábula, a crônica e a lenda contam uma história com narrador, personagens, tempo, espaço, conflito, clímax e desfecho. A fábula, por exemplo, costuma terminar com uma moral que resume seu ensinamento. Já a crônica parte de um fato cotidiano e o comenta com humor ou reflexão.\n\nPara encontrar a ideia principal, pergunte: sobre o que o texto fala (tema) e o que ele quer dizer sobre isso. Depois, separe as ideias secundárias, que apenas explicam ou exemplificam a principal. Distinguir fatos (dados verificáveis) de opiniões (juízos de quem escreve) também é essencial na leitura crítica.\n\nNa prova, releia o trecho antes de marcar a alternativa. Desconfie de opções que afirmam algo que o texto não diz, mesmo que seja verdade no mundo real.",
+      "formulas": [
+        "Tema = assunto geral; ideia principal = o que o texto diz sobre esse tema.",
+        "Narrativa: situação inicial → conflito → clímax → desfecho.",
+        "Inferência = deduzir o que não está escrito com base em pistas do texto.",
+        "Fato: 'Choveu 80 mm em uma hora'. Opinião: 'Foi a maior chuva da história'."
+      ],
+      "examples": [
+        "Leia: 'Um corvo pousou no galho com o bico cheio de comida. Uma raposa, com fome, elogiou o canto dele. Ao abrir o bico para cantar, o corvo deixou a comida cair e a raposa a apanhou.' A ideia principal não é o canto do corvo, mas o ensinamento: a vaidade e a bajulação podem fazer alguém perder o que tem.",
+        "Em 'O menino olhou para o céu escuro e correu para dentro de casa', o texto não diz que ele sentiu medo, mas o céu escuro e a corrida sem palavras permitem inferir preocupação."
+      ],
+      "keyPoints": [
+        "Interpretar exige localizar informações explícitas e inferir o implícito com base no texto.",
+        "A ideia principal resume o que o texto quer dizer sobre o tema; as ideias secundárias apenas sustentam ou exemplificam.",
+        "Fábulas, contos, crônicas e lendas são gêneros narrativos com personagens, conflito e desfecho.",
+        "Na prova, elimine alternativas que trazem informações ausentes no texto."
+      ],
+      "exercises": [
+        {
+          "id": "por-6ef-01-ex1",
+          "prompt": "Leia a fábula: 'Um corvo, com o bico cheio de comida, pousou em um galho. Uma raposa, com fome, quis o alimento e passou a elogiar o belo canto do corvo. Quando o corvo abriu o bico para cantar, a comida caiu e a raposa a apanhou.' Qual alternativa contém a ideia principal do texto?",
+          "options": [
+            "O corvo cantava tão bem que agradou a raposa.",
+            "A vaidade e a bajulação podem fazer alguém perder o que tem.",
+            "As raposas são animais mais fortes que os corvos.",
+            "O corvo construiu um ninho no galho mais alto da árvore."
+          ],
+          "answer": 1,
+          "explanation": "A fábula mostra que o corvo perdeu a comida porque acreditou no elogio interesseiro da raposa. A alternativa B resume esse ensinamento (a moral). A alternativa A contradiz o texto, pois o corvo nem chegou a cantar; C traz uma comparação que o texto não faz; D inventa um ninho que não aparece na história."
+        },
+        {
+          "id": "por-6ef-01-ex2",
+          "prompt": "No trecho 'O menino olhou para o céu escuro e, sem dizer nada, correu para dentro de casa', qual informação pode ser inferida, ou seja, deduzida a partir das pistas do texto e não afirmada diretamente?",
+          "options": [
+            "O menino ficou preocupado ou assustado com algo no céu, pois o céu escuro e a corrida silenciosa sugerem isso.",
+            "O menino foi jantar com a família.",
+            "O menino não escutou quando a mãe o chamou.",
+            "Naquele momento já estava chovendo forte."
+          ],
+          "answer": 0,
+          "explanation": "O texto diz apenas que o céu estava escuro e que o menino correu sem falar. Desse conjunto de pistas, o leitor deduz preocupação ou susto (alternativa A). As demais alternativas acrescentam informações que não têm apoio no trecho: jantar, mãe e chuva não aparecem no texto. Céu escuro não significa, por si só, chuva."
+        }
+      ]
+    },
+    {
+      "id": "por-6ef-02",
+      "title": "Substantivo, adjetivo e artigo: palavras que nomeiam e determinam",
+      "summary": "Substantivos, adjetivos e artigos aparecem juntos quase o tempo todo. O substantivo nomeia pessoas, lugares, objetos, sentimentos e ideias: cadeira, amizade, Brasil, aluno. Ele se classifica em comum ou próprio, concreto ou abstrato, simples ou composto, primitivo ou derivado, além dos coletivos (matilha, arquipélago), e se flexiona em gênero, número e grau.\n\nO adjetivo caracteriza o substantivo, indicando qualidade, estado, origem ou aspecto: casa ampla, menino feliz, comida brasileira. Pode aparecer como locução adjetiva, formada em geral por preposição + substantivo: em 'amor de mãe', a expressão 'de mãe' equivale a 'materno'. O adjetivo concorda em gênero e número com o substantivo que modifica.\n\nO artigo determina o substantivo. Os definidos (o, a, os, as) indicam um ser conhecido ou já identificado; os indefinidos (um, uma, uns, umas) apresentam um ser não especificado. Compare: 'Comprei o livro' (um livro específico) e 'Comprei um livro' (um livro qualquer). O artigo também pode substantivar outras classes: 'O saber é importante'.\n\nUma mesma palavra pode mudar de classe conforme o uso: em 'o jantar está pronto', jantar é substantivo; em 'vou jantar', é verbo. Por isso, classifique sempre pela função que a palavra exerce na frase, nunca pela palavra isolada.",
+      "formulas": [
+        "Substantivo = nomeia seres; adjetivo = caracteriza o substantivo; artigo = determina o substantivo.",
+        "Substantivo próprio → inicial maiúscula (Brasil, Maria); comum → minúscula (país, menina).",
+        "Locução adjetiva = preposição + substantivo com valor de adjetivo ('amor de mãe' = amor materno).",
+        "Artigo definido (o, a, os, as) = ser definido; indefinido (um, uma, uns, umas) = ser indefinido."
+      ],
+      "examples": [
+        "'A cidade pequena amanheceu coberta de neblina.' Cidade é substantivo comum e concreto; pequena é adjetivo que caracteriza cidade; a é artigo definido que determina cidade.",
+        "'O saber é um tesouro.' Aqui saber é um verbo substantivado pelo artigo o e passa a funcionar como substantivo abstrato."
+      ],
+      "keyPoints": [
+        "Substantivo nomeia; adjetivo caracteriza; artigo determina o substantivo.",
+        "O artigo definido indica ser conhecido; o indefinido, ser não especificado.",
+        "A locução adjetiva tem valor de adjetivo ('de mãe' = materno).",
+        "A classe de uma palavra depende do contexto: 'o jantar' (substantivo) x 'vou jantar' (verbo)."
+      ],
+      "exercises": [
+        {
+          "id": "por-6ef-02-ex1",
+          "prompt": "Na frase 'As crianças curiosas descobriram um caminho antigo', quais palavras exercem a função de adjetivo?",
+          "options": [
+            "crianças e caminho",
+            "descobriram e antigo",
+            "curiosas e antigo",
+            "As e um"
+          ],
+          "answer": 2,
+          "explanation": "Adjetivo é a palavra que caracteriza o substantivo: curiosas caracteriza crianças; antigo caracteriza caminho. Em A, crianças e caminho são substantivos; em B, descobriram é verbo; em D, As e um são artigos, que apenas determinam os substantivos."
+        },
+        {
+          "id": "por-6ef-02-ex2",
+          "prompt": "Em qual alternativa a palavra em destaque entre parênteses é um substantivo?",
+          "options": [
+            "O professor (antigo) da escola aposentou-se neste ano.",
+            "O (jantar) será servido às oito horas.",
+            "A aluna (estudou) muito para a prova.",
+            "Ele caminhou (lentamente) até a praia."
+          ],
+          "answer": 1,
+          "explanation": "Em 'O jantar será servido às oito horas', jantar está determinado pelo artigo o e nomeia uma refeição, por isso é substantivo. Em A, antigo é adjetivo; em C, estudou é verbo; em D, lentamente é advérbio, pois modifica o verbo caminhou."
+        }
+      ]
+    }
+  ]
+}

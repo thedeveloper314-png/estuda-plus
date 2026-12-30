@@ -1,0 +1,85 @@
+{
+  "subjectId": "espanhol",
+  "year": "prevest",
+  "modules": [
+    {
+      "id": "esp-prevest-01",
+      "title": "Leitura no ENEM de Espanhol: gêneros, multimodalidade e inferência",
+      "summary": "Na prova de Espanhol do ENEM e dos principais vestibulares, o texto é o centro da questão. Os **gêneros** mais recorrentes são notícias, crônicas, tirinhas (*historietas*), charges, anúncios publicitários, cartazes, receitas, e-mails, posts de redes sociais, infográficos e textos literários, com destaque para a poesia hispano-americana. Muitas questões trazem textos **multimodais** (texto + imagem) e pedem a intenção comunicativa, o público-alvo, o tom (humor, ironia, crítica) ou a relação entre a imagem e as palavras.\n\nUm roteiro eficiente: observe título, fonte, imagem e formato; faça **skimming** para captar o tema; leia o comando com atenção; localize o trecho exato no texto (**scanning**); e só então compare as alternativas. Desconfie de alternativas com generalizações ('sempre', 'nunca', 'todos') e das que traduzem os **heterossemânticos** de forma literal: *embarazada* é grávida, *taller* é oficina, *largo* é comprido, *vaso* é copo, *rato* é momento.\n\nEm textos humorísticos, a piada costuma estar em um duplo sentido ou no contraste entre texto e imagem. Em questões sobre a língua, o alvo é o **efeito de sentido no contexto**, e não a regra isolada. Quando o enunciado pergunta 'qual é o objetivo do texto?' ou 'o que o autor quer dizer?', a resposta correta costuma ser uma **paráfrase fiel** do texto, nunca uma opinião sua ou uma informação que o texto não traz.",
+      "formulas": [
+        "Roteiro: título/imagem/fonte → skimming → comando → scanning do trecho → comparação com as alternativas",
+        "Perguntas frequentes: ideia principal, intenção, público-alvo, tom e sentido de palavra no contexto",
+        "Multimodalidade: relacione imagem, legenda e texto; humor e ironia costumam estar no contraste",
+        "Elimine absolutismos (siempre, nunca, todos) e traduções literais de heterossemânticos"
+      ],
+      "examples": [
+        "'En una historieta, la sonrisa del personaje puede crear un sentido opuesto al del texto.' — Em uma tirinha, o sorriso do personagem pode criar um sentido oposto ao do texto.",
+        "'Título, imagen y primera línea suelen indicar el tema central de la noticia.' — Título, imagem e primeira linha geralmente indicam o tema central da notícia."
+      ],
+      "keyPoints": [
+        "Identifique gênero, fonte, imagem e público-alvo antes de ler o texto inteiro.",
+        "Skimming para o tema geral; scanning para a informação que a questão pede.",
+        "Textos multimodais exigem relacionar imagem e palavras.",
+        "A resposta certa parafraseia o texto; distratores trazem extremos ou opinião pessoal."
+      ],
+      "exercises": [
+        {
+          "id": "esp-prevest-01-ex1",
+          "prompt": "Um anúncio publicitário usa a frase 'Ponte en tus zapatos' para vender tênis. O objetivo principal desse texto é:",
+          "options": [
+            "informar sobre um problema social",
+            "ensinar gramática do espanhol",
+            "persuadir o leitor a comprar o produto",
+            "relatar um fato histórico"
+          ],
+          "answer": 2,
+          "explanation": "O anúncio publicitário tem função persuasiva: convencer o leitor a comprar o produto. A imagem e o jogo de palavras ('pôr-se nos seus sapatos') servem para chamar a atenção, não para informar ou ensinar."
+        },
+        {
+          "id": "esp-prevest-01-ex2",
+          "prompt": "Em uma tirinha, o personagem diz '¡Qué rato tan agradable!' enquanto conversa com um amigo. Nesse contexto, 'rato' significa:",
+          "options": ["animal roedor", "momento agradável", "lugar tranquilo", "comida típica"],
+          "answer": 1,
+          "explanation": "'Rato' em espanhol significa 'momento, instante', então '¡Qué rato tan agradable!' quer dizer 'Que momento agradável!'. O animal roedor é 'ratón'. Esse é um heterossemântico clássico."
+        }
+      ]
+    },
+    {
+      "id": "esp-prevest-02",
+      "title": "Marcadores discursivos e coesão em espanhol para a prova",
+      "summary": "Os **marcadores discursivos** (conectores) mostram como as ideias de um texto se relacionam e aparecem muito no ENEM e nos vestibulares. **Adição**: *además, también, incluso, asimismo, por añadidura*. **Contraste**: *pero, sino, sin embargo, no obstante, aunque, a pesar de, mientras que*. Muito cuidado com *sino* (= mas sim), que aparece depois de uma negação: *No es difícil, sino largo* (Não é difícil, mas sim comprido). **Consequência**: *por eso, por lo tanto, por consiguiente, así que, de modo que*. **Causa**: *porque, ya que, pues*. **Explicação**: *es decir, o sea, en otras palabras*. **Exemplo**: *por ejemplo, tales como*. **Condição**: *si, a menos que* (+ subjuntivo).\n\nA **coesão** também depende de palavras que retomam outras: *este, ese, aquel, el cual, cuyo, ello, esto*. As questões costumam perguntar o que um conector indica ou qual preenche uma lacuna. Para responder, leia a relação entre as duas ideias: se a segunda contraria a primeira, escolha um conector de contraste; se completa ou soma, um de adição; se é resultado, um de consequência. Fique atento à estrutura: *aunque* + oração, *a pesar de* + substantivo ou infinitivo, *para que* + subjuntivo.\n\nPor fim, *porque* (porque), *por qué* (por quê, em perguntas), *el porqué* (o porquê, substantivo) e *por que* (pelo qual) têm grafias e usos diferentes. Esses conectores costumam decidir a alternativa correta.",
+      "formulas": [
+        "Adição: además, asimismo, incluso. Contraste: pero, sino, sin embargo, no obstante, aunque",
+        "sino = mas sim (após negação): No es rojo, sino azul.",
+        "Consequência: por eso, por lo tanto, así que. Causa: porque, ya que, pues. Explicação: es decir, o sea",
+        "Estrutura: aunque + oração; a pesar de + substantivo/infinitivo; para que + subjuntivo"
+      ],
+      "examples": [
+        "'No estudio por obligación, sino porque me gusta.' — Não estudo por obrigação, mas sim porque gosto.",
+        "'Llegó tarde; sin embargo, trajo el trabajo completo.' — Chegou tarde; no entanto, trouxe o trabalho completo."
+      ],
+      "keyPoints": [
+        "Classifique o conector pela relação entre as ideias: adição, contraste, causa, consequência, explicação, condição.",
+        "'sino' = mas sim, depois de negação; 'pero' = mas.",
+        "'aunque' + verbo conjugado; 'a pesar de' + substantivo ou infinitivo.",
+        "porque = porque; por qué = por quê; el porqué = o porquê."
+      ],
+      "exercises": [
+        {
+          "id": "esp-prevest-02-ex1",
+          "prompt": "Escolha o conector adequado: 'No es un error grave, ___ un detalle sin importancia.'",
+          "options": ["pero", "aunque", "sino", "por eso"],
+          "answer": 2,
+          "explanation": "A estrutura é 'no es X, sino Y' (não é X, mas sim Y): depois de uma negação, 'sino' introduz a ideia que substitui a anterior. 'Pero' não segue essa estrutura de substituição, 'aunque' marca concessão e 'por eso' indica consequência."
+        },
+        {
+          "id": "esp-prevest-02-ex2",
+          "prompt": "No trecho 'Era muy tarde; por lo tanto, decidimos volver a casa', a expressão 'por lo tanto' indica:",
+          "options": ["oposição", "consequência", "explicação", "exemplo"],
+          "answer": 1,
+          "explanation": "'Por lo tanto' significa 'portanto' e introduz uma consequência: o fato de ser muito tarde levou à decisão de voltar para casa. Oposição seria 'sin embargo/pero'; explicação, 'es decir/o sea'; exemplo, 'por ejemplo'."
+        }
+      ]
+    }
+  ]
+}

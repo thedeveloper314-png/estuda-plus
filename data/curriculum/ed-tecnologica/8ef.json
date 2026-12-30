@@ -1,0 +1,102 @@
+{
+  "subjectId": "ed-tecnologica",
+  "year": "8ef",
+  "modules": [
+    {
+      "id": "tec-8ef-01",
+      "title": "Fake news, desinformação e checagem de fatos",
+      "summary": "A internet facilita a circulação de informações, mas também de conteúdos falsos ou enganosos. **Desinformação** é a informação falsa criada ou compartilhada para enganar, manipular opiniões ou obter vantagens. Às vezes, uma notícia verdadeira é distorcida, tirada de contexto ou acompanhada de uma imagem antiga. O título apelativo e a vontade de compartilhar rápido ajudam essas mensagens a se espalhar antes que alguém confira.\n\nPara checar uma informação, siga alguns passos: identifique **quem publicou** (autor ou instituição conhecida?), observe a **data**, leia a matéria inteira em vez de apenas o título, procure a fonte original de fotos e vídeos e busque o assunto em veículos confiáveis e agências de checagem. Desconfie de textos com muitos exageros, letras maiúsculas, erros graves de português e apelos emocionais como 'compartilhe antes que apaguem'.\n\nOs algoritmos das redes sociais tendem a mostrar conteúdos parecidos com aqueles com que interagimos, criando bolhas de opinião. Por isso, é importante seguir fontes variadas e aprender a identificar interesses por trás de uma publicação. Não compartilhar algo duvidoso já interrompe a corrente de desinformação. Em trabalhos escolares, citar a fonte e verificar os dados também é uma forma de respeitar a autoria e produzir conhecimento confiável.",
+      "formulas": [
+        "Antes de compartilhar: quem publicou? quando? qual a fonte original? outras fontes confirmam?",
+        "Checagem de imagem: busca reversa + contexto + data + local.",
+        "Título apelativo, exagero e pedido urgente de compartilhamento são sinais de alerta.",
+        "Fonte confiável apresenta autoria, data, método ou referência e permite verificar a informação."
+      ],
+      "examples": [
+        "Uma foto de enchente em outro país é publicada como se fosse de uma cidade brasileira. A busca reversa mostra que a imagem foi tirada anos antes e em outro lugar.",
+        "Uma mensagem diz que beber determinado produto cura uma doença. A checagem em sites de saúde e agências especializadas mostra que não há comprovação científica."
+      ],
+      "keyPoints": [
+        "Desinformação pode nascer de mentiras, exageros ou informações fora de contexto.",
+        "Checar exige verificar autor, data, fonte e outras fontes independentes.",
+        "Imagens e vídeos também podem ser antigos, editados ou usados fora de contexto.",
+        "Algoritmos criam bolhas ao priorizar conteúdos com que já interagimos.",
+        "Não compartilhar conteúdo duvidoso evita espalhar desinformação."
+      ],
+      "exercises": [
+        {
+          "id": "tec-8ef-01-ex1",
+          "prompt": "Uma publicação afirma que uma enchente devastou uma cidade brasileira nesta semana e usa uma foto muito compartilhada. Qual é o primeiro procedimento mais adequado para verificar se a imagem corresponde ao fato?",
+          "options": [
+            "Compartilhar com amigos e perguntar se alguém já viu a foto.",
+            "Contar o número de curtidas e de comentários na publicação.",
+            "Fazer busca reversa da imagem para descobrir onde e quando ela já foi publicada.",
+            "Verificar apenas se a legenda está escrita em português correto."
+          ],
+          "answer": 2,
+          "explanation": "A busca reversa procura outras ocorrências da mesma imagem e ajuda a descobrir sua origem e data. Curtidas e comentários não comprovam veracidade, e uma legenda correta pode acompanhar uma foto antiga ou de outro lugar."
+        },
+        {
+          "id": "tec-8ef-01-ex2",
+          "prompt": "Um site desconhecido publica um título alarmante, sem autor, sem data e sem citar fontes. Qual atitude é mais crítica e segura?",
+          "options": [
+            "Compartilhar imediatamente, porque a notícia parece urgente.",
+            "Aceitar o conteúdo porque histórias alarmantes costumam ser verdadeiras.",
+            "Reescrever o texto com palavras diferentes e publicar como se fosse próprio.",
+            "Não compartilhar e procurar o mesmo assunto em fontes reconhecidas e agências de checagem."
+          ],
+          "answer": 3,
+          "explanation": "A ausência de autor, data e fontes impede a verificação e é um sinal de alerta. O procedimento correto é buscar confirmação em veículos confiáveis e agências de checagem antes de divulgar qualquer informação."
+        }
+      ]
+    },
+    {
+      "id": "tec-8ef-02",
+      "title": "Planilhas eletrônicas: células, fórmulas, funções e gráficos",
+      "summary": "Uma **planilha eletrônica** organiza dados em linhas e colunas. O encontro de uma coluna com uma linha forma uma **célula**, indicada pela letra da coluna e pelo número da linha, como A1 ou C7. Um conjunto de células forma um **intervalo**, escrito como A1:A10. Planilhas são usadas para controlar gastos, calcular notas, organizar estoques e comparar resultados.\n\nPara calcular, usamos **fórmulas**, que sempre começam com o sinal de igual (=). Elas podem conter números, referências a células e operadores como +, -, * e /. Por exemplo, =B2*C2 multiplica os valores das células B2 e C2. As **funções** são fórmulas prontas, como =SOMA(B2:B10), =MÉDIA(B2:B10), =MÁXIMO(B2:B10) e =SE(B2>=6;\"Aprovado\";\"Recuperação\"). O ponto e vírgula separa os argumentos na versão em português.\n\nAs referências podem ser relativas ou absolutas. Ao copiar =B2*C2 para baixo, as referências mudam para B3*C3. Se uma célula precisa permanecer fixa, usamos o cifrão, como =B2*$E$1. Depois de organizar os dados, os **gráficos** ajudam a comunicar resultados: colunas comparam categorias, linhas mostram evolução no tempo e setores (pizza) mostram partes de um todo com poucas categorias. Um gráfico deve ter título, legendas e escala honesta.",
+      "formulas": [
+        "Toda fórmula começa com = e pode usar referências de células: =B2*C2.",
+        "SOMA, MÉDIA, MÁXIMO e MÍNIMO resumem intervalos: =MÉDIA(B2:B10).",
+        "Referência absoluta usa cifrão: $E$1 não muda ao copiar a fórmula.",
+        "Colunas comparam categorias; linhas mostram evolução; pizza mostra partes de um todo."
+      ],
+      "examples": [
+        "Para controlar a mesada, uma estudante anota os gastos em A2:A15 e usa =SOMA(A2:A15) para obter o total e =MÉDIA(A2:A15) para saber o gasto médio.",
+        "Uma professora usa =SE(C2>=6;\"Aprovado\";\"Recuperação\") para preencher automaticamente a situação de cada aluno."
+      ],
+      "keyPoints": [
+        "Célula é o cruzamento de coluna e linha; intervalo é um conjunto de células.",
+        "Fórmulas começam com = e podem usar operadores e referências.",
+        "SOMA, MÉDIA, MÁXIMO, MÍNIMO e SE são funções úteis.",
+        "O cifrão fixa uma referência absoluta ao copiar a fórmula.",
+        "O tipo de gráfico deve ser escolhido conforme a mensagem que se quer mostrar."
+      ],
+      "exercises": [
+        {
+          "id": "tec-8ef-02-ex1",
+          "prompt": "Em uma planilha, as notas de um aluno estão nas células B2, B3, B4 e B5. Qual fórmula calcula corretamente a média dessas quatro notas?",
+          "options": [
+            "MÉDIA(B2:B5)",
+            "=MÉDIA(B2:B5)",
+            "=SOMA(B2:B5)/4",
+            "=MÉDIA(B2+B5)"
+          ],
+          "answer": 1,
+          "explanation": "Toda fórmula deve começar com =, e B2:B5 representa o intervalo das quatro células. A opção sem = não é reconhecida como fórmula; =SOMA(B2:B5)/4 até daria o mesmo valor, mas não é uma função de média; =MÉDIA(B2+B5) ignora B3 e B4."
+        },
+        {
+          "id": "tec-8ef-02-ex2",
+          "prompt": "Um estudante tem o preço unitário na célula B2 e a quantidade na célula C2. O preço fixo de entrega está em E1, e ele quer copiar a fórmula para as linhas de baixo mantendo E1 sempre fixa. Qual fórmula deve usar?",
+          "options": [
+            "=B2*C2+E1",
+            "=B2*C2+E2",
+            "=B2*C2+$E$1",
+            "=B2+C2+E1"
+          ],
+          "answer": 2,
+          "explanation": "O cifrão antes da coluna e da linha ($E$1) cria uma referência absoluta, que não muda ao copiar a fórmula para baixo. Sem o cifrão, E1 passaria a E2, E3 e assim por diante."
+        }
+      ]
+    }
+  ]
+}

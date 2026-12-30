@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Estuda+ — Formando a próxima geração de quem estuda com propósito</title>
-  <meta name="description" content="Caderno de estudos gratuito com resumos de 11 matérias, flashcards com repetição espaçada, quizzes com explicações, pomodoro, planejador e caderno. Feito para o ENEM, vestibulares e para quem quer aprender de verdade.">
-  <meta name="keywords" content="site de estudos, resumos ENEM, redação ENEM, flashcards, repetição espaçada, quiz, pomodoro, cronograma de estudos, caderno digital, estudar online, vestibular, Ensino Médio, filosofia, sociologia, questões com explicação, método de estudo">
+  <meta name="description" content="Cativo Estudos: plataforma gratuita com 14 matérias, trilhas do 6º ano ao ENEM, 224 módulos com teoria e exercícios comentados, tutor Cativo IA, flashcards, quizzes, redação e planejador. Explore sem cadastro; crie uma conta para salvar seu progresso.">
+  <meta name="keywords" content="Cativo Estudos, Estuda+, site de estudos, trilhas BNCC, 6º ano ao ENEM, resumos ENEM, redação ENEM, flashcards, repetição espaçada, quiz, pomodoro, cronograma de estudos, tutor IA, Cativo IA, ed. financeira, ed. tecnológica, espanhol, projeto de vida, questões com explicação">
   <meta name="author" content="Estuda+">
   <meta name="robots" content="index, follow">
   <meta name="color-scheme" content="light dark">
@@ -20,7 +20,7 @@
   <meta property="og:site_name" content="Estuda+">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:title" content="Estuda+ — Formando a próxima geração de quem estuda com propósito">
-  <meta property="og:description" content="Resumos, flashcards com repetição espaçada, quizzes, pomodoro e planejador em um só lugar. Gratuito, sem cadastro e offline.">
+  <meta property="og:description" content="14 matérias, trilhas do 6º ano ao ENEM, 224 módulos, tutor Cativo IA, flashcards, quizzes, redação e planejador. Explore grátis; entre para salvar seu progresso.">
   <meta property="og:url" content="https://thedeveloper314-png.github.io/estuda-plus/">
   <meta property="og:image" content="https://thedeveloper314-png.github.io/estuda-plus/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -28,12 +28,12 @@
   <meta property="og:image:alt" content="Estuda+ — Caderno de estudos com resumos, flashcards e quizzes.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Estuda+ — Formando a próxima geração de quem estuda com propósito">
-  <meta name="twitter:description" content="Resumos, flashcards com repetição espaçada, quizzes, pomodoro e planejador em um só lugar. Gratuito, sem cadastro e offline.">
+  <meta name="twitter:description" content="14 matérias, trilhas do 6º ano ao ENEM, 224 módulos, tutor Cativo IA, flashcards, quizzes, redação e planejador. Explore grátis; entre para salvar seu progresso.">
   <meta name="twitter:image" content="https://thedeveloper314-png.github.io/estuda-plus/og-image.png">
   <script>
     /* Aplica o tema salvo antes da primeira pintura para evitar flash. */
     try {
-      var savedTheme = JSON.parse(localStorage.getItem("estuda_plus_v1") || "{}");
+      var savedTheme = JSON.parse(localStorage.getItem("cativo_prefs_v1") || localStorage.getItem("estuda_plus_v1") || "{}");
       if (savedTheme && savedTheme.theme === "dark") {
         document.documentElement.dataset.theme = "dark";
         document.getElementById("themeColorMeta").content = "#0c0c0b";
@@ -54,10 +54,10 @@
     "url": "https://thedeveloper314-png.github.io/estuda-plus/",
     "inLanguage": "pt-BR",
     "mainEntity": [
-      { "@type": "Question", "name": "O Estuda+ é gratuito e precisa de cadastro?", "acceptedAnswer": { "@type": "Answer", "text": "Sim, é 100% gratuito e não exige cadastro nem instalação. Basta abrir o site no computador ou celular." } },
-      { "@type": "Question", "name": "Meus dados ficam privados?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. Tarefas, anotações e progresso são armazenados apenas no localStorage do seu navegador. Você pode exportar um backup em JSON a qualquer momento na aba Progresso." } },
-      { "@type": "Question", "name": "Quais matérias estão disponíveis?", "acceptedAnswer": { "@type": "Answer", "text": "Matemática, Física, Química, Programação, Português, Redação, História, Geografia, Biologia, Inglês, Filosofia e Sociologia, com conteúdo alinhado ao Ensino Médio e ao ENEM." } },
-      { "@type": "Question", "name": "Funciona offline?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. Depois do primeiro carregamento, o service worker mantém o site disponível mesmo sem conexão." } }
+      { "@type": "Question", "name": "O Cativo Estudos é gratuito e precisa de cadastro?", "acceptedAnswer": { "@type": "Answer", "text": "Explorar todo o conteúdo é gratuito e não exige cadastro. Para salvar módulos concluídos, acertos, cronogramas e histórico do Cativo IA, é preciso criar uma conta e entrar." } },
+      { "@type": "Question", "name": "Meus dados ficam privados?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. O progresso fica vinculado à sua conta e protegido por regras de acesso no banco de dados. Sem backend configurado, o modo local de demonstração guarda tudo apenas neste navegador." } },
+      { "@type": "Question", "name": "Quais matérias e anos estão disponíveis?", "acceptedAnswer": { "@type": "Answer", "text": "São 14 matérias: Matemática, Física, Química, História, Geografia, Biologia, Inglês, Espanhol, Redação, Português, Filosofia e Sociologia, Ed. Tecnológica, Ed. Financeira e Socioemocional/Projeto de Vida, do 6º ano do Fundamental ao Pré-Vestibular/ENEM." } },
+      { "@type": "Question", "name": "Funciona offline?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. Depois do primeiro carregamento, o service worker mantém o site e os anos já visitados disponíveis mesmo sem conexão." } }
     ]
   }
   </script>
@@ -67,15 +67,15 @@
     "@type": "WebApplication",
     "@id": "https://thedeveloper314-png.github.io/estuda-plus/#app",
     "url": "https://thedeveloper314-png.github.io/estuda-plus/",
-    "name": "Estuda+",
+    "name": "Cativo Estudos (Estuda+)",
     "applicationCategory": "EducationalApplication",
     "operatingSystem": "Qualquer navegador moderno",
     "browserRequirements": "Requer JavaScript",
     "inLanguage": "pt-BR",
     "isAccessibleForFree": true,
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" },
-    "description": "Caderno de estudos com resumos de 11 matérias, flashcards com repetição espaçada, quizzes com explicações, pomodoro, planejador de tarefas e caderno digital.",
-    "featureList": ["Resumos por matéria", "Flashcards com repetição espaçada", "Quizzes com explicações", "Pomodoro", "Planejador de tarefas", "Caderno de notas", "Estatísticas de estudo", "Busca global", "Funciona offline"]
+    "description": "Plataforma de estudos com 14 matérias, trilhas do 6º ano ao ENEM, 224 módulos com teoria e exercícios comentados, tutor Cativo IA, resumos, flashcards, quizzes, redação, pomodoro e planejador.",
+    "featureList": ["Trilhas por ano escolar", "14 matérias alinhadas à BNCC", "Módulos com teoria e exercícios comentados", "Tutor Cativo IA", "Conta e progresso sincronizado", "Resumos por matéria", "Flashcards com repetição espaçada", "Quizzes com explicações", "Pomodoro", "Planejador de tarefas", "Caderno de notas", "Feedbacks", "Funciona offline"]
   }
   </script>
   <meta name="google-site-verification" content="QRmL49WwU469OKKxXFmwYcO7rjKgIPAnE9pA9XTzcTM" />
@@ -95,16 +95,24 @@
       </div>
       <button class="icon-btn sidebar-close" id="sidebarClose" aria-label="Fechar menu">✕</button>
     </div>
-    <nav class="nav" id="nav" aria-label="Seções do Estuda+">
+    <nav class="nav" id="nav" aria-label="Seções do Cativo Estudos">
       <button class="nav-item active" data-view="painel" aria-current="page"><span class="nav-num" aria-hidden="true">01</span><span class="nav-label">Início</span><span class="nav-arrow" aria-hidden="true">↗</span></button>
-      <button class="nav-item" data-view="resumos"><span class="nav-num" aria-hidden="true">02</span><span class="nav-label">Resumos</span><span class="nav-arrow" aria-hidden="true">↗</span></button>
-      <button class="nav-item" data-view="flashcards"><span class="nav-num" aria-hidden="true">03</span><span class="nav-label">Flashcards</span><span class="nav-arrow" aria-hidden="true">↗</span></button>
-      <button class="nav-item" data-view="quiz"><span class="nav-num" aria-hidden="true">04</span><span class="nav-label">Quiz</span><span class="nav-arrow" aria-hidden="true">↗</span></button>
-      <button class="nav-item" data-view="pomodoro"><span class="nav-num" aria-hidden="true">05</span><span class="nav-label">Pomodoro</span><span class="nav-arrow" aria-hidden="true">↗</span></button>
-      <button class="nav-item" data-view="planner"><span class="nav-num" aria-hidden="true">06</span><span class="nav-label">Planejador</span><span class="nav-arrow" aria-hidden="true">↗</span></button>
-      <button class="nav-item" data-view="caderno"><span class="nav-num" aria-hidden="true">07</span><span class="nav-label">Caderno</span><span class="nav-arrow" aria-hidden="true">↗</span></button>
-      <button class="nav-item" data-view="progresso"><span class="nav-num" aria-hidden="true">08</span><span class="nav-label">Progresso</span><span class="nav-arrow" aria-hidden="true">↗</span></button>
+      <button class="nav-item" data-view="trilhas"><span class="nav-num" aria-hidden="true">02</span><span class="nav-label">Trilhas</span><span class="nav-arrow" aria-hidden="true">↗</span></button>
+      <button class="nav-item" data-view="resumos"><span class="nav-num" aria-hidden="true">03</span><span class="nav-label">Resumos</span><span class="nav-arrow" aria-hidden="true">↗</span></button>
+      <button class="nav-item" data-view="flashcards"><span class="nav-num" aria-hidden="true">04</span><span class="nav-label">Flashcards</span><span class="nav-arrow" aria-hidden="true">↗</span></button>
+      <button class="nav-item" data-view="quiz"><span class="nav-num" aria-hidden="true">05</span><span class="nav-label">Quiz</span><span class="nav-arrow" aria-hidden="true">↗</span></button>
+      <button class="nav-item" data-view="pomodoro"><span class="nav-num" aria-hidden="true">06</span><span class="nav-label">Pomodoro</span><span class="nav-arrow" aria-hidden="true">↗</span></button>
+      <button class="nav-item" data-view="planner"><span class="nav-num" aria-hidden="true">07</span><span class="nav-label">Planejador</span><span class="nav-arrow" aria-hidden="true">↗</span></button>
+      <button class="nav-item" data-view="caderno"><span class="nav-num" aria-hidden="true">08</span><span class="nav-label">Caderno</span><span class="nav-arrow" aria-hidden="true">↗</span></button>
+      <button class="nav-item" data-view="progresso"><span class="nav-num" aria-hidden="true">09</span><span class="nav-label">Progresso</span><span class="nav-arrow" aria-hidden="true">↗</span></button>
     </nav>
+    <div class="sidebar-account" aria-label="Conta e ferramentas">
+      <label class="label-xs" for="yearSelectSide">ANO ESCOLAR</label>
+      <select id="yearSelectSide" class="year-select" aria-label="Ano escolar"></select>
+      <button class="btn btn-dark full" id="sidebarAuthBtn" type="button">Entrar ou criar conta</button>
+      <button class="btn btn-line full" id="sidebarTutorBtn" type="button">Cativo IA · tutor</button>
+      <button class="btn btn-line full" id="sidebarFeedbackBtn" type="button">Enviar feedback</button>
+    </div>
     <div class="sidebar-footer">
       <div class="goal-mini">
         <span class="label-xs">META DIÁRIA</span>
@@ -118,8 +126,9 @@
   <div class="app-shell">
     <header class="topbar">
       <a href="#" class="topbar-brand" data-go="painel" aria-label="Estuda+ — ir para o início">Estuda<span>+</span></a>
-      <span class="topbar-edition" aria-hidden="true">VOL. 02</span>
+      <span class="topbar-edition" aria-hidden="true">VOL. 03</span>
       <nav class="topbar-nav" aria-label="Seções">
+        <button data-go="trilhas">Trilhas</button>
         <button data-go="resumos">Resumos</button>
         <button data-go="flashcards">Flashcards</button>
         <button data-go="quiz">Quiz</button>
@@ -134,14 +143,23 @@
         <kbd aria-hidden="true">/</kbd>
       </div>
       <div class="topbar-actions">
+        <label class="year-switch" for="yearSelectTop">
+          <span class="label-xs">ANO</span>
+          <select id="yearSelectTop" class="year-select" aria-label="Ano escolar"></select>
+        </label>
         <span class="pill" id="streakPill" title="Dias seguidos estudando">0 dias</span>
         <span class="pill pill-dark" id="xpPill" title="Pontos de experiência">0 XP</span>
-        <button class="btn btn-dark topbar-cta" data-go="pomodoro">Começar ↗</button>
+        <button class="btn btn-line account-btn" id="accountBtn" type="button">Entrar</button>
       </div>
       <button class="icon-btn menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="sidebar">
         <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M3 7h18M3 12h18M3 17h18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
       </button>
     </header>
+
+    <div class="visitor-banner hidden" id="visitorBanner" role="status">
+      <p><strong>Modo visitante.</strong> Explore tudo à vontade — para salvar módulos, acertos, cronogramas e conversas com o Cativo IA, entre na sua conta.</p>
+      <button class="btn btn-dark btn-sm" id="visitorLoginBtn" type="button">Entrar ou criar conta</button>
+    </div>
 
     <main id="conteudo" class="main" tabindex="-1">
       <!-- PAINEL / CAPA EDITORIAL -->
@@ -149,7 +167,7 @@
         <div class="hero">
           <div class="hero-meta">
             <p class="label-xs" id="greetingDate"></p>
-            <p class="label-xs hero-edition">VOL. 02 <span aria-hidden="true">—</span> CADERNO DE ESTUDOS <span aria-hidden="true">—</span> EDIÇÃO AMPLIADA</p>
+            <p class="label-xs hero-edition">VOL. 03 <span aria-hidden="true">—</span> CATIVO ESTUDOS <span aria-hidden="true">—</span> TRILHAS, TUTOR IA E CONTA</p>
           </div>
           <div class="hero-grid">
             <div class="hero-main">
@@ -159,7 +177,7 @@
                   <span class="play-dot" aria-hidden="true">▶</span>
                   <span class="play-copy"><strong>Iniciar sessão de foco</strong><small>25 minutos · comece agora</small></span>
                 </button>
-                <p class="hero-caption">Resumos, memória ativa e prática em um só lugar.<br>Gratuito, sem cadastro e feito para durar.</p>
+                <p class="hero-caption">Trilhas do 6º ano ao ENEM, tutor Cativo IA e prática em um só lugar.<br>Explorar é grátis; entre para salvar seu progresso.</p>
               </div>
             </div>
             <aside class="hero-aside" aria-label="Números desta edição">
@@ -168,12 +186,13 @@
                 <span class="hero-plus" aria-hidden="true">+</span>
               </div>
               <dl class="hero-index">
-                <div><dt>Matérias</dt><dd id="heroSubjects">11</dd></div>
+                <div><dt>Matérias</dt><dd id="heroSubjects">14</dd></div>
+                <div><dt>Módulos</dt><dd id="heroModules">224</dd></div>
                 <div><dt>Resumos</dt><dd id="heroSummaries">80</dd></div>
                 <div><dt>Flashcards</dt><dd id="heroCards">470</dd></div>
                 <div><dt>Questões</dt><dd id="heroQuestions">334</dd></div>
               </dl>
-              <p class="hero-aside-note">Um caderno completo para revisar, praticar e lembrar. Do primeiro resumo à véspera da prova.</p>
+              <p class="hero-aside-note">Trilhas por ano escolar, teoria, exemplos e exercícios comentados. Do 6º ano à véspera do ENEM.</p>
             </aside>
           </div>
         </div>
@@ -201,12 +220,12 @@
             <h2 id="about-titulo" class="display-xl">Estudar com clareza <em>muda tudo.</em></h2>
             <div class="manifesto-copy">
               <p class="display-line">Método, constância e memória ativa — sem ruído, sem distração.</p>
-              <p>Reunimos <strong id="aboutSubjects">11 matérias</strong>, <strong id="aboutSummaries">80 resumos</strong>, <strong id="aboutCards">470 flashcards</strong> e <strong id="aboutQuestions">334 questões com explicação</strong> para quem prepara o ENEM, vestibulares ou simplesmente quer aprender melhor. O progresso fica no seu navegador, com backup quando você quiser.</p>
-              <ul class="manifesto-tags" aria-label="Diferenciais do Estuda+">
-                <li>Gratuito</li>
-                <li>Sem cadastro</li>
+              <p>Reunimos <strong id="aboutSubjects">14 matérias</strong>, <strong id="aboutModules">224 módulos</strong> com teoria e exercícios comentados, <strong id="aboutSummaries">80 resumos</strong>, <strong id="aboutCards">470 flashcards</strong> e <strong id="aboutQuestions">334 questões com explicação</strong> para quem está no Fundamental, no Ensino Médio ou se prepara para o ENEM. Explore como visitante; com uma conta, seu progresso, cronogramas e histórico do Cativo IA ficam salvos.</p>
+              <ul class="manifesto-tags" aria-label="Diferenciais do Cativo Estudos">
+                <li>Gratuito para explorar</li>
+                <li>14 matérias</li>
+                <li>Tutor Cativo IA</li>
                 <li>Funciona offline</li>
-                <li>Feito para durar</li>
               </ul>
             </div>
           </div>
@@ -250,9 +269,9 @@
           <div class="section-head">
             <div>
               <p class="label-xs">03 / EXPLORE AS MATÉRIAS</p>
-              <h2 id="materias-titulo" class="display-md">Onze capítulos, <em>um só caderno.</em></h2>
+              <h2 id="materias-titulo" class="display-md">Quatorze capítulos, <em>um só caderno.</em></h2>
             </div>
-            <button class="link-btn" data-go="resumos">Ver todos os resumos ↗</button>
+            <button class="link-btn" data-go="trilhas">Abrir todas as trilhas ↗</button>
           </div>
           <div class="subject-grid" id="subjectGrid"></div>
         </section>
@@ -268,8 +287,8 @@
           <div class="quick-actions">
             <button class="quick-card" data-go="flashcards"><span class="label-xs">AÇÃO 01</span><strong>Revisar flashcards</strong><small>Repetição espaçada <span aria-hidden="true">→</span></small></button>
             <button class="quick-card" data-go="quiz"><span class="label-xs">AÇÃO 02</span><strong>Fazer um quiz</strong><small>Explicação por questão <span aria-hidden="true">→</span></small></button>
-            <button class="quick-card" data-go="resumos"><span class="label-xs">AÇÃO 03</span><strong>Ler um resumo</strong><small>Conteúdo por matéria <span aria-hidden="true">→</span></small></button>
-            <button class="quick-card" data-go="caderno"><span class="label-xs">AÇÃO 04</span><strong>Escrever anotações</strong><small>Salvas no navegador <span aria-hidden="true">→</span></small></button>
+            <button class="quick-card" data-go="trilhas"><span class="label-xs">AÇÃO 03</span><strong>Estudar uma trilha</strong><small>Teoria e exercícios por ano <span aria-hidden="true">→</span></small></button>
+            <button class="quick-card" data-go="caderno"><span class="label-xs">AÇÃO 04</span><strong>Escrever anotações</strong><small>Salvas na sua conta <span aria-hidden="true">→</span></small></button>
           </div>
         </section>
 
@@ -298,13 +317,40 @@
               <p class="muted">Tudo o que você precisa saber antes de começar — ou de continuar.</p>
             </div>
             <div class="faq-list">
-              <details open><summary>O Estuda+ é gratuito e precisa de cadastro?</summary><p>Sim, é 100% gratuito e não exige cadastro nem instalação. Basta abrir o site no computador ou celular.</p></details>
-              <details><summary>Meus dados ficam privados?</summary><p>Sim. Tarefas, anotações e progresso são armazenados apenas no <code>localStorage</code> do seu navegador. Você pode exportar um backup em JSON a qualquer momento na aba Progresso.</p></details>
-              <details><summary>Quais matérias estão disponíveis?</summary><p>Matemática, Física, Química, Programação, Português, Redação, História, Geografia, Biologia, Inglês, Filosofia e Sociologia, alinhadas ao Ensino Médio e ao ENEM.</p></details>
-              <details><summary>Funciona offline?</summary><p>Sim. Depois do primeiro carregamento, o service worker mantém o site disponível mesmo sem conexão.</p></details>
+              <details open><summary>O Cativo Estudos é gratuito e precisa de cadastro?</summary><p>Explorar todo o conteúdo é gratuito e não exige cadastro. Para salvar módulos concluídos, acertos, tarefas, anotações, cronogramas e histórico do Cativo IA, é preciso criar uma conta e entrar.</p></details>
+              <details><summary>Meus dados ficam privados?</summary><p>Sim. O progresso fica vinculado à sua conta e protegido por regras de acesso no banco de dados. Sem backend configurado, o modo local de demonstração guarda tudo apenas neste navegador. Você pode exportar um backup em JSON na aba Progresso.</p></details>
+              <details><summary>Quais matérias e anos estão disponíveis?</summary><p>São 14 matérias — incluindo Espanhol, Ed. Tecnológica, Ed. Financeira e Socioemocional/Projeto de Vida — com trilhas do 6º ano do Fundamental ao Pré-Vestibular/ENEM, alinhadas à BNCC.</p></details>
+              <details><summary>Funciona offline?</summary><p>Sim. Depois do primeiro carregamento, o service worker mantém o site e os anos já visitados disponíveis mesmo sem conexão.</p></details>
             </div>
           </div>
         </section>
+      </section>
+
+      <!-- TRILHAS POR ANO -->
+      <section class="view" id="view-trilhas" aria-labelledby="titulo-trilhas">
+        <div class="page-head">
+          <div>
+            <p class="label-xs">CURRÍCULO · BNCC · POR ANO ESCOLAR</p>
+            <h1 id="titulo-trilhas">Trilhas</h1>
+          </div>
+          <div class="page-head-side">
+            <p class="subtitle" id="trilhaSubtitle">Módulos com teoria completa, exemplos, fórmulas/regras e exercícios comentados.</p>
+            <p class="page-stat" id="trilhaStats"></p>
+          </div>
+        </div>
+        <div class="trilha-toolbar">
+          <label class="trilha-year" for="yearSelectTrilhas">
+            <span class="label-xs">ANO ESCOLAR</span>
+            <select id="yearSelectTrilhas" class="year-select year-select-lg" aria-label="Selecionar ano escolar"></select>
+          </label>
+          <div class="trilha-search-wrap">
+            <label class="label-xs" for="trilhaSearch">BUSCAR TÓPICO</label>
+            <input type="search" id="trilhaSearch" placeholder="Ex.: frações, crase, fotossíntese..." aria-label="Buscar tópico nas trilhas">
+          </div>
+        </div>
+        <div class="chips trilha-chips" id="trilhaChips" role="group" aria-label="Filtrar trilhas por matéria"></div>
+        <p class="muted small trilha-progress-note" id="trilhaProgressNote"></p>
+        <div id="trilhaList" class="trilha-list" aria-live="polite"></div>
       </section>
 
       <!-- RESUMOS -->
@@ -472,13 +518,17 @@
           <div id="subjectProgress" class="progress-table"></div>
         </div>
         <div class="panel">
-          <div class="panel-head"><h2>Backup dos seus dados</h2><span class="muted small">Tudo fica no seu navegador (localStorage)</span></div>
+          <div class="panel-head"><h2>Trilhas e atividades por matéria</h2><span class="muted small" id="progressAccountNote">Progresso salvo na sua conta</span></div>
+          <div id="moduleProgressSummary" class="module-progress-summary"></div>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><h2>Backup dos seus dados</h2><span class="muted small">Conta + cópia local no navegador</span></div>
           <div class="inline">
             <button class="btn btn-line" id="exportBtn">⬇ Exportar JSON</button>
             <label class="btn btn-line file-btn">⬆ Importar JSON<input type="file" id="importInput" accept="application/json" hidden></label>
             <button class="btn btn-line-danger" id="resetBtn">Apagar meu progresso</button>
           </div>
-          <p class="muted small">Exporte antes de limpar dados do navegador ou para levar seu progresso para outro dispositivo.</p>
+          <p class="muted small">O progresso só é salvo com uma conta ativa. Exporte um backup para guardar fora do navegador.</p>
         </div>
       </section>
 
@@ -495,16 +545,17 @@
     <!-- RODAPÉ EDITORIAL -->
     <footer class="footer">
       <div class="footer-top">
-        <p class="label-xs">ESTUDA+ · CADERNO DE ESTUDOS · VOL. 02</p>
+        <p class="label-xs">CATIVO ESTUDOS · ESTUDA+ · VOL. 03</p>
         <h2>Formando a próxima <em>geração</em> de quem estuda.</h2>
       </div>
       <div class="footer-cta">
         <button class="btn btn-invert big" data-go="painel">Voltar ao início ↗</button>
-        <span>Você também pode ir direto ao <button class="link-btn" data-go="pomodoro">modo foco</button>.</span>
+        <span>Você também pode ir direto às <button class="link-btn" data-go="trilhas">trilhas por ano</button>.</span>
       </div>
       <div class="footer-index">
         <div>
           <span class="label-xs">ESTUDAR</span>
+          <button class="link-btn" data-go="trilhas">Trilhas</button>
           <button class="link-btn" data-go="resumos">Resumos</button>
           <button class="link-btn" data-go="flashcards">Flashcards</button>
           <button class="link-btn" data-go="quiz">Quiz</button>
@@ -519,26 +570,145 @@
           <span class="label-xs">ACOMPANHAR</span>
           <button class="link-btn" data-go="progresso">Progresso</button>
           <button class="link-btn" data-go="painel">Início</button>
+          <button class="link-btn" data-open-feedback="1">Enviar feedback</button>
         </div>
         <div class="footer-note">
           <span class="label-xs">SOBRE</span>
-          <p>Seus dados ficam apenas no seu navegador. Sem cadastro, sem anúncios, sem enviar nada para servidores.</p>
+          <p>Explore grátis como visitante. Com uma conta, seu progresso, cronogramas e conversas com o Cativo IA ficam salvos com segurança. Sem anúncios.</p>
         </div>
       </div>
       <div class="footer-bottom">
-        <p><strong>Estuda+</strong> — feito para estudar de forma consistente.</p>
-        <p>Gratuito · Offline · pt-BR</p>
+        <p><strong>Cativo Estudos</strong> (Estuda+) — feito para estudar de forma consistente.</p>
+        <p>Gratuito para explorar · Offline · pt-BR</p>
       </div>
     </footer>
   </div>
 
-  <div class="cookie-bar" id="cookieBar" role="region" aria-label="Aviso de armazenamento local">
-    <p>Usamos apenas armazenamento local para salvar seu progresso. Nenhum dado é enviado a servidores.</p>
+  <!-- CATIVO IA: botão flutuante e painel lateral -->
+  <button class="cativo-fab" id="cativoFab" type="button" aria-controls="cativoTutor" aria-expanded="false">
+    <span class="cativo-fab-dot" aria-hidden="true"></span> Cativo IA
+  </button>
+  <div class="drawer-backdrop" id="tutorBackdrop" hidden></div>
+  <aside class="cativo-drawer" id="cativoTutor" role="dialog" aria-modal="true" aria-labelledby="cativoTutorTitle" aria-hidden="true" hidden>
+    <header class="cativo-drawer-head">
+      <div>
+        <p class="label-xs">TUTOR MULTIFUNCIONAL · <span id="tutorYearBadge">1º ano</span></p>
+        <h2 id="cativoTutorTitle">Cativo <em>IA</em></h2>
+      </div>
+      <button class="icon-btn" id="tutorClose" type="button" aria-label="Fechar Cativo IA">✕</button>
+    </header>
+    <div class="cativo-modes" role="tablist" aria-label="Modos do Cativo IA">
+      <button class="cativo-mode active" type="button" role="tab" aria-selected="true" data-tutor-mode="professor"><span aria-hidden="true">🧑‍🏫</span><strong>Professor</strong><small>Explica, tira dúvidas e cria exercícios</small></button>
+      <button class="cativo-mode" type="button" role="tab" aria-selected="false" data-tutor-mode="auxiliador"><span aria-hidden="true">📝</span><strong>Auxiliador</strong><small>Revisa redação, resume e guia questões</small></button>
+      <button class="cativo-mode" type="button" role="tab" aria-selected="false" data-tutor-mode="organizador"><span aria-hidden="true">🗓️</span><strong>Organizador</strong><small>Monta seu cronograma de estudos</small></button>
+    </div>
+    <div class="cativo-ai-status" id="tutorStatus" role="status"></div>
+    <div class="cativo-chat" id="tutorMessages" role="log" aria-live="polite" aria-label="Conversa com o Cativo IA"></div>
+    <div class="cativo-quick" id="tutorQuick"></div>
+    <form class="cativo-form" id="tutorForm">
+      <label class="sr-only" for="tutorInput">Mensagem para o Cativo IA</label>
+      <textarea id="tutorInput" rows="2" maxlength="2000" placeholder="Digite sua dúvida ou peça um exercício..."></textarea>
+      <div class="cativo-form-actions">
+        <button class="btn btn-line btn-sm" id="tutorClear" type="button">Limpar conversa</button>
+        <button class="btn btn-dark btn-sm" id="tutorSend" type="submit">Enviar ↗</button>
+      </div>
+    </form>
+    <p class="cativo-note" id="tutorSaveNote"></p>
+  </aside>
+
+  <!-- MODAL DE CONTA -->
+  <div class="modal-backdrop" id="authModal" hidden>
+    <div class="modal auth-modal" role="dialog" aria-modal="true" aria-labelledby="authTitle" tabindex="-1">
+      <button class="icon-btn modal-close" id="authClose" type="button" aria-label="Fechar conta">✕</button>
+      <p class="label-xs">SUA CONTA · CATIVO ESTUDOS</p>
+      <h2 id="authTitle">Entre para salvar seu progresso.</h2>
+      <p class="muted small" id="authModeNote"></p>
+      <div id="authLoggedOut">
+        <div class="tabs" id="authTabs" role="tablist" aria-label="Entrar ou criar conta">
+          <button class="tab active" type="button" data-auth-tab="login" role="tab" aria-selected="true">Entrar</button>
+          <button class="tab" type="button" data-auth-tab="signup" role="tab" aria-selected="false">Criar conta</button>
+        </div>
+        <form id="authForm" class="auth-form" novalidate>
+          <label class="field"><span class="label-xs">E-MAIL</span><input type="email" id="authEmail" autocomplete="email" required placeholder="voce@exemplo.com"></label>
+          <label class="field"><span class="label-xs">SENHA</span><input type="password" id="authPassword" autocomplete="current-password" minlength="6" required placeholder="mínimo de 6 caracteres"></label>
+          <p class="form-error" id="authError" role="alert"></p>
+          <button class="btn btn-dark full" id="authSubmit" type="submit">Entrar</button>
+          <p class="form-ok hidden" id="authOk" role="status"></p>
+        </form>
+        <p class="muted small auth-hint">Ao criar uma conta, envolva seu pai, mãe ou responsável. Use apenas um e-mail que vocês controlam e não compartilhe sua senha. Não pedimos nome completo, escola, endereço nem fotos.</p>
+        <button class="link-btn" id="authForgot" type="button">Esqueci minha senha</button>
+      </div>
+      <div class="auth-account-box hidden" id="authAccountBox">
+        <p class="label-xs">CONECTADO</p>
+        <strong id="authUserEmail"></strong>
+        <p class="muted small" id="authUserMode"></p>
+        <button class="btn btn-line-danger full" id="authLogout" type="button">Sair da conta</button>
+      </div>
+      <div class="auth-account-box hidden" id="authRecoveryBox">
+        <p class="label-xs">LINK DE RECUPERAÇÃO</p>
+        <strong>Escolha uma nova senha.</strong>
+        <form id="authRecoveryForm" class="auth-form" novalidate>
+          <label class="field"><span class="label-xs">NOVA SENHA</span><input type="password" id="authNewPassword" minlength="6" autocomplete="new-password" required placeholder="mínimo de 6 caracteres"></label>
+          <p class="form-error" id="authRecoveryError" role="alert"></p>
+          <button class="btn btn-dark full" id="authRecoverySubmit" type="submit">Salvar nova senha</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL DE FEEDBACK -->
+  <div class="modal-backdrop" id="feedbackModal" hidden>
+    <div class="modal feedback-modal" role="dialog" aria-modal="true" aria-labelledby="feedbackTitle" tabindex="-1">
+      <button class="icon-btn modal-close" id="feedbackClose" type="button" aria-label="Fechar feedback">✕</button>
+      <p class="label-xs">SUA VOZ CONSTRÓI O CATIVO</p>
+      <h2 id="feedbackTitle">Envie seu feedback.</h2>
+      <p class="muted small">Sugira conteúdos, relate bugs ou avalie a plataforma. Não inclua dados pessoais.</p>
+      <form id="feedbackForm" novalidate>
+        <label class="field"><span class="label-xs">CATEGORIA</span>
+          <select id="feedbackCategory">
+            <option value="sugestao">Sugestão de conteúdo</option>
+            <option value="bug">Relatar um bug</option>
+            <option value="avaliacao">Avaliação da plataforma</option>
+            <option value="outro">Outro assunto</option>
+          </select>
+        </label>
+        <div class="field">
+          <span class="label-xs" id="feedbackStarsLabel">SUA NOTA</span>
+          <div class="star-rating" id="feedbackStars" role="radiogroup" aria-labelledby="feedbackStarsLabel">
+            <button type="button" class="star-btn" data-star="1" role="radio" aria-checked="false" aria-label="1 estrela">★</button>
+            <button type="button" class="star-btn" data-star="2" role="radio" aria-checked="false" aria-label="2 estrelas">★</button>
+            <button type="button" class="star-btn" data-star="3" role="radio" aria-checked="false" aria-label="3 estrelas">★</button>
+            <button type="button" class="star-btn" data-star="4" role="radio" aria-checked="false" aria-label="4 estrelas">★</button>
+            <button type="button" class="star-btn selected" data-star="5" role="radio" aria-checked="true" aria-label="5 estrelas">★</button>
+          </div>
+        </div>
+        <label class="field"><span class="label-xs">MENSAGEM</span>
+          <textarea id="feedbackMessage" rows="5" maxlength="1200" required placeholder="Conte o que você achou, sugira um tema ou descreva o problema..."></textarea>
+        </label>
+        <div class="feedback-meta"><span class="muted small" id="feedbackCounter">0/1200</span></div>
+        <p class="form-error" id="feedbackError" role="alert"></p>
+        <button class="btn btn-dark full" id="feedbackSubmit" type="submit">Enviar feedback</button>
+      </form>
+      <div class="feedback-success hidden" id="feedbackSuccess" role="status">
+        <p class="feedback-success-mark" aria-hidden="true">✓</p>
+        <h3>Obrigado por contribuir!</h3>
+        <p id="feedbackSuccessText" class="muted small"></p>
+        <button class="btn btn-dark full" id="feedbackDone" type="button">Fechar</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="cookie-bar" id="cookieBar" role="region" aria-label="Aviso de armazenamento e conta">
+    <p>Guardamos suas preferências neste navegador. Seu progresso só é salvo quando você está com uma conta ativa — sem anúncios e sem vender dados.</p>
     <div class="inline"><button class="btn btn-dark" id="cookieAccept">Entendi</button></div>
   </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
+  <script src="js/config.js" defer></script>
+  <script src="js/auth.js" defer></script>
+  <script src="js/progress-store.js" defer></script>
+  <script src="js/curriculum.js" defer></script>
   <script src="data/content-exatas.js" defer></script>
   <script src="data/content-humanas.js" defer></script>
   <script src="data/content-exatas-a-plus.js" defer></script>
@@ -546,6 +716,10 @@
   <script src="data/content-humanas-a-plus.js" defer></script>
   <script src="data/content-humanas-b-plus.js" defer></script>
   <script src="data/content-geral-plus.js" defer></script>
+  <script src="js/subjects.js" defer></script>
   <script src="app.js" defer></script>
+  <script src="js/tutor.js" defer></script>
+  <script src="js/feedback.js" defer></script>
+  <script src="js/cativo-ui.js" defer></script>
 </body>
 </html>

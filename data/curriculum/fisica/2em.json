@@ -1,0 +1,82 @@
+{
+  "subjectId": "fisica",
+  "year": "2em",
+  "modules": [
+    {
+      "id": "fis-2em-01",
+      "title": "Termodinâmica: leis, trabalho e máquinas térmicas",
+      "summary": "A termodinâmica estuda as relações entre calor, trabalho e energia interna de um sistema. A energia interna de um gás está ligada à agitação das partículas e, portanto, à sua temperatura. Quando um gás recebe calor (Q) e realiza trabalho (W), a variação de sua energia interna é dada pela 1ª lei da termodinâmica: ΔU = Q − W. Assim, se um gás recebe 500 J de calor e realiza 200 J de trabalho, sua energia interna aumenta 300 J. Em uma transformação isobárica (pressão constante), o trabalho é W = p · ΔV; se o volume aumenta, o gás realiza trabalho.\n\nA 2ª lei da termodinâmica limita a conversão de calor em trabalho: nenhuma máquina térmica transforma em trabalho todo o calor que recebe. Parte do calor sempre é rejeitada para uma fonte fria, e o calor flui espontaneamente do corpo quente para o frio. O rendimento de uma máquina é η = W/Q_quente = 1 − Q_fria/Q_quente, sempre menor que 100%. O máximo teórico é dado pelo ciclo de Carnot: η = 1 − T_fria/T_quente, com temperaturas em kelvin (T(K) = T(°C) + 273). Motores de carro, usinas e geladeiras são exemplos de máquinas térmicas.",
+      "formulas": [
+        "Trabalho em transformação isobárica: W = p · ΔV",
+        "1ª Lei da Termodinâmica: ΔU = Q − W",
+        "Rendimento: η = W/Q_Q = 1 − Q_F/Q_Q",
+        "Ciclo de Carnot: η = 1 − T_F/T_Q (temperaturas em kelvin; T(K) = T(°C) + 273)"
+      ],
+      "examples": [
+        "Um gás recebe 500 J de calor e realiza 200 J de trabalho: ΔU = Q − W = 500 − 200 = 300 J. Como ΔU > 0, a energia interna aumenta e a temperatura do gás sobe.",
+        "Uma máquina térmica opera entre 600 K e 300 K. O rendimento máximo (Carnot) é η = 1 − 300/600 = 0,5 = 50%. Se recebe 1 000 J da fonte quente, no máximo 500 J viram trabalho e os outros 500 J são rejeitados para a fonte fria."
+      ],
+      "keyPoints": [
+        "ΔU = Q − W: o calor recebido pode aumentar a energia interna e/ou ser convertido em trabalho.",
+        "Trabalho em transformação isobárica: W = p · ΔV.",
+        "2ª Lei: nenhuma máquina térmica tem rendimento 100%; parte do calor vai para a fonte fria.",
+        "Rendimento: η = W/Q_Q = 1 − Q_F/Q_Q; em Carnot, η = 1 − T_F/T_Q.",
+        "Nas fórmulas do ciclo de Carnot, use temperaturas em kelvin: T(K) = T(°C) + 273."
+      ],
+      "exercises": [
+        {
+          "id": "fis-2em-01-ex1",
+          "prompt": "Em uma transformação isobárica a 2 × 10⁵ Pa, o volume de um gás aumenta de 0,01 m³ para 0,04 m³. Qual é o trabalho realizado pelo gás?",
+          "options": ["600 J", "2 000 J", "6 000 J", "8 000 J"],
+          "answer": 2,
+          "explanation": "W = p · ΔV = 2 × 10⁵ · (0,04 − 0,01) = 2 × 10⁵ · 0,03 = 6 000 J. O valor 8 000 J apareceria se fosse usado o volume final 0,04 m³ em vez da variação."
+        },
+        {
+          "id": "fis-2em-01-ex2",
+          "prompt": "Uma máquina térmica recebe 800 J de calor da fonte quente e rejeita 600 J para a fonte fria em cada ciclo. Qual é o rendimento da máquina?",
+          "options": ["20%", "25%", "33%", "75%"],
+          "answer": 1,
+          "explanation": "O trabalho útil é W = Q_Q − Q_F = 800 − 600 = 200 J. O rendimento é η = W/Q_Q = 200/800 = 0,25 = 25%. O valor 75% corresponde à fração de calor rejeitada (600/800), não ao rendimento."
+        }
+      ]
+    },
+    {
+      "id": "fis-2em-02",
+      "title": "Hidrostática: pressão, empuxo e Princípio de Arquimedes",
+      "summary": "A hidrostática estuda o comportamento dos fluidos (líquidos e gases) em equilíbrio. Pressão é a força exercida perpendicularmente por unidade de área: p = F/A, medida em pascal (Pa = N/m²). A pressão atmosférica ao nível do mar vale cerca de 1,0 × 10⁵ Pa, e a pressão em um líquido em repouso cresce com a profundidade: p = p₀ + d · g · h, sendo d a densidade do líquido. Pontos de um mesmo líquido em equilíbrio situados na mesma altura têm a mesma pressão — por isso os vasos comunicantes mantêm o nível igual em todos os ramos.\n\nO princípio de Pascal afirma que uma variação de pressão aplicada a um líquido em equilíbrio é transmitida integralmente a todos os seus pontos. É o que permite a prensa hidráulica: uma força pequena aplicada em um êmbolo de área pequena produz uma força grande no êmbolo de área grande, de modo que F₁/A₁ = F₂/A₂. Todo corpo mergulhado em um fluido sofre uma força vertical para cima, o empuxo, descrita pelo princípio de Arquimedes: E = d_fluido · V_submerso · g. Se o empuxo máximo (corpo totalmente submerso) é maior que o peso, o corpo flutua; se é menor, afunda; se é igual, fica em equilíbrio.",
+      "formulas": [
+        "Pressão: p = F/A; densidade: d = m/V",
+        "Pressão na profundidade h: p = p₀ + d · g · h",
+        "Princípio de Pascal (prensa hidráulica): F₁/A₁ = F₂/A₂",
+        "Empuxo (Arquimedes): E = d_fluido · V_submerso · g"
+      ],
+      "examples": [
+        "Um mergulhador a 10 m de profundidade em água (d = 1 000 kg/m³, g = 10 m/s²) sofre pressão adicional d · g · h = 1 000 · 10 · 10 = 100 000 Pa. Somando a pressão atmosférica (≈ 100 000 Pa), a pressão total é de cerca de 200 000 Pa ≈ 2 atm.",
+        "Um bloco de 0,002 m³ (2 L) está totalmente submerso em água: E = 1 000 · 0,002 · 10 = 20 N. Se o peso do bloco é 30 N, a resultante é 10 N para baixo e ele afunda; se o peso fosse 15 N, a resultante de 5 N para cima o faria subir."
+      ],
+      "keyPoints": [
+        "Pressão é força por área (Pa = N/m²); na mesma profundidade, a pressão é a mesma em todas as direções.",
+        "p = p₀ + dgh: a pressão cresce com a profundidade, com a densidade do líquido e com g.",
+        "Pascal: uma variação de pressão se transmite integralmente aos pontos do líquido.",
+        "Empuxo é a força para cima exercida pelo fluido: E = d_fluido · V_submerso · g.",
+        "O corpo flutua se o empuxo máximo for maior ou igual ao peso; caso contrário, afunda."
+      ],
+      "exercises": [
+        {
+          "id": "fis-2em-02-ex1",
+          "prompt": "Uma força de 200 N é aplicada perpendicularmente sobre uma área de 0,5 m². Qual é a pressão exercida?",
+          "options": ["100 Pa", "200 Pa", "400 Pa", "1 000 Pa"],
+          "answer": 2,
+          "explanation": "p = F/A = 200/0,5 = 400 Pa. O valor 100 Pa viria de multiplicar 200 por 0,5, e 1 000 Pa de dividir a área pela força."
+        },
+        {
+          "id": "fis-2em-02-ex2",
+          "prompt": "Um corpo de volume 0,01 m³ está totalmente imerso em água (d = 1 000 kg/m³, g = 10 m/s²). Qual é o empuxo exercido sobre ele?",
+          "options": ["1 N", "10 N", "50 N", "100 N"],
+          "answer": 3,
+          "explanation": "E = d_fluido · V_submerso · g = 1 000 · 0,01 · 10 = 100 N. O empuxo depende da densidade do líquido, do volume submerso e de g; não depende da massa do corpo."
+        }
+      ]
+    }
+  ]
+}

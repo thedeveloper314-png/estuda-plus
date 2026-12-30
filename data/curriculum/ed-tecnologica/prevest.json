@@ -1,0 +1,102 @@
+{
+  "subjectId": "ed-tecnologica",
+  "year": "prevest",
+  "modules": [
+    {
+      "id": "tec-prevest-01",
+      "title": "Tecnologia, dados e sociedade no ENEM: desinformação, privacidade e trabalho",
+      "summary": "No ENEM, temas de tecnologia aparecem sobretudo em questões de linguagens e ciências humanas que pedem leitura crítica de textos, gráficos e situações cotidianas. Os assuntos mais recorrentes incluem desinformação e redes sociais, bolhas algorítmicas, vigilância e proteção de dados, exclusão digital, inteligência artificial, automação do trabalho e novas formas de organização econômica. A banca costuma cobrar a capacidade de relacionar o texto a conceitos como cidadania, direitos, desigualdade e consumo, e não apenas de decorar definições.\n\nA **desinformação** se espalha porque conteúdos apelativos geram engajamento e os algoritmos priorizam o que prende atenção. Combater isso envolve checagem de fatos, letramento midiático, fontes diversas e responsabilidade de plataformas e usuários. Já a **proteção de dados** ganhou importância com a Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018), que estabelece direitos dos titulares e obrigações para quem coleta e trata informações pessoais.\n\nOutro eixo é o trabalho: aplicativos e robôs aumentam a produtividade, mas podem precarizar relações, eliminar funções repetitivas e criar novas exigências de qualificação. A tecnologia não é boa nem má em si: seus efeitos dependem de quem controla os dados, de quem tem acesso aos recursos e das políticas públicas. Na prova, identifique a tese do texto, os argumentos usados, o contexto histórico e os interesses envolvidos antes de escolher a alternativa.",
+      "formulas": [
+        "Tecnologia não é neutra: envolve escolhas humanas, interesses econômicos e efeitos sociais.",
+        "Questão de linguagens: identifique tese, argumentos, recursos persuasivos e intenção do autor.",
+        "Checagem de informação: fonte, data, contexto, autor e confirmação independente.",
+        "LGPD (Lei nº 13.709/2018): proteção de dados pessoais e direitos do titular."
+      ],
+      "examples": [
+        "Um anúncio personalizado aparece após uma conversa sobre determinado produto. A questão pode explorar coleta de dados, consentimento e vigilância algorítmica, temas ligados à privacidade e à LGPD.",
+        "Um gráfico mostra que a maioria dos idosos usa menos serviços bancários digitais que os jovens. A leitura correta relaciona o dado à exclusão digital e à necessidade de políticas de inclusão."
+      ],
+      "keyPoints": [
+        "Temas de tecnologia no ENEM costumam ser cobrados de forma interdisciplinar e contextualizada.",
+        "Redes sociais e algoritmos podem ampliar desinformação e polarização.",
+        "A LGPD garante direitos sobre dados pessoais e impõe deveres a empresas e instituições.",
+        "Automação e plataformas transformam o trabalho, gerando oportunidades e precarização.",
+        "Exclusão digital e concentração de poder são dimensões sociais da tecnologia."
+      ],
+      "exercises": [
+        {
+          "id": "tec-prevest-01-ex1",
+          "prompt": "Um texto argumentativo afirma que a coleta massiva de dados pessoais permite prever comportamentos e direcionar anúncios e conteúdos políticos. Qual conceito das ciências humanas melhor resume essa prática?",
+          "options": [
+            "Vigilância algorítmica e controle da atenção.",
+            "Economia planificada estatal.",
+            "Isolamento geográfico das comunidades rurais.",
+            "Substituição completa do trabalho humano pela IA em todos os setores."
+          ],
+          "answer": 0,
+          "explanation": "A coleta contínua de dados para prever e influenciar comportamentos é tratada como vigilância algorítmica, que afeta privacidade e formação da opinião. Não se trata de economia planificada, isolamento rural nem de uma substituição total do trabalho, que seria uma generalização incorreta."
+        },
+        {
+          "id": "tec-prevest-01-ex2",
+          "prompt": "Uma reportagem mostra trabalhadores de aplicativos que escolhem seus horários, mas recebem valores definidos por algoritmos e não têm direitos trabalhistas garantidos. Qual análise é mais adequada à perspectiva sociológica cobrada no ENEM?",
+          "options": [
+            "A tecnologia eliminou completamente as desigualdades entre patrões e empregados.",
+            "A plataforma digital cria novas formas de trabalho e de controle, ao mesmo tempo que mantém relações de desigualdade e precariedade.",
+            "O trabalho por aplicativo é sempre melhor que qualquer emprego formal, pois todo mundo pode trabalhar quando quiser.",
+            "Os algoritmos são ferramentas neutras e não influenciam as relações de trabalho."
+          ],
+          "answer": 1,
+          "explanation": "A questão exige análise crítica: há flexibilidade de horários, mas o preço, a distribuição de pedidos e a avaliação são controlados pela plataforma, o que pode gerar precarização. Alternativas absolutas ('completamente', 'sempre', 'neutros') ignoram a complexidade do fenômeno."
+        }
+      ]
+    },
+    {
+      "id": "tec-prevest-02",
+      "title": "Tecnologia em matemática e ciências: dados digitais, funções e gráficos no ENEM",
+      "summary": "A tecnologia também aparece em questões de matemática e ciências naturais, geralmente ligada a dados, energia, armazenamento, transmissão de informações e crescimento de sistemas. Um ponto muito cobrado é a confusão entre **bit** e **byte**: um byte contém 8 bits. Fabricantes costumam usar múltiplos decimais (1 KB = 1.000 bytes, 1 MB = 1.000.000 bytes), enquanto sistemas operacionais frequentemente usam múltiplos binários (1 KiB = 1.024 bytes). Isso explica por que um pen drive de 8 GB pode aparecer com capacidade menor. Em transmissões, velocidades em Mbps são megabits por segundo; para baixar um arquivo em MB, é preciso converter: 1 MB = 8 Mb.\n\nOutro tema frequente é o **crescimento** de dados e usuários. Modelos lineares aumentam em quantidade fixa por período e têm a forma y = ax + b; modelos exponenciais multiplicam por um fator a cada período, como M = C(1 + i)^t, e crescem muito mais rápido a longo prazo. Gráficos, tabelas e porcentagens costumam ser usados para comparar planos de internet, consumo de energia de servidores ou alcance de informações.\n\nNa resolução, confira as unidades, estime o resultado e relacione a tecnologia a impactos ambientais quando a questão pedir. Anote os dados, identifique a grandeza pedida e escolha o cálculo mais simples.",
+      "formulas": [
+        "1 byte = 8 bits; 1 Mbps = 1 megabit por segundo = 1.000.000 bits por segundo.",
+        "Tempo de transferência ≈ tamanho do arquivo ÷ velocidade, com unidades compatíveis (converta MB em Mb).",
+        "Crescimento linear: y = ax + b; crescimento exponencial: y = a(1 + r)^t.",
+        "Resolução de imagem = largura × altura em pixels; área armazenada cresce com a resolução."
+      ],
+      "examples": [
+        "Um arquivo de 20 MB equivale a 160 Mb. Em uma conexão de 40 Mbps, o tempo ideal de download é 160 ÷ 40 = 4 segundos, sem considerar perdas e protocolos.",
+        "Uma plataforma com 1.000 usuários cresce 10% ao mês: após 2 meses, tem 1.000 × 1,10² = 1.210 usuários. Esse é um modelo exponencial, não linear."
+      ],
+      "keyPoints": [
+        "1 byte = 8 bits; converta unidades antes de calcular tempo de download.",
+        "Múltiplos decimais (1.000) e binários (1.024) explicam diferenças de capacidade exibida.",
+        "Crescimento linear soma uma constante; o exponencial multiplica por um fator.",
+        "Resolução mede pixels na largura × altura e influencia o tamanho do arquivo.",
+        "Confira unidades, faça estimativas e avalie se a resposta faz sentido."
+      ],
+      "exercises": [
+        {
+          "id": "tec-prevest-02-ex1",
+          "prompt": "Um estudante precisa baixar um arquivo de 20 MB em uma conexão cuja velocidade é de 40 Mbps. Desconsiderando perdas, qual é o tempo mínimo aproximado de download?",
+          "options": [
+            "0,5 segundo",
+            "4 segundos",
+            "32 segundos",
+            "160 segundos"
+          ],
+          "answer": 1,
+          "explanation": "Primeiro convertemos o tamanho para megabits: 20 MB = 20 × 8 = 160 Mb. Depois dividimos pela velocidade: 160 Mb ÷ 40 Mbps = 4 segundos. O valor 0,5 surgiria de uma divisão errada, e 32 e 160 ignoram a conversão entre byte e bit."
+        },
+        {
+          "id": "tec-prevest-02-ex2",
+          "prompt": "Uma rede social tem 5.000 usuários e projeta crescer 20% ao mês. Mantido esse ritmo, qual expressão representa o número de usuários após t meses e que tipo de crescimento é esse?",
+          "options": [
+            "5.000 + 20t, crescimento linear.",
+            "5.000 × (1 + 0,2t), crescimento linear.",
+            "5.000 × (1,2)^t, crescimento exponencial.",
+            "5.000 × t², crescimento quadrático."
+          ],
+          "answer": 2,
+          "explanation": "A cada mês o total é multiplicado por 1,20, então após t meses vale 5.000 × (1,2)^t. Esse é um crescimento exponencial, em que o acréscimo mensal fica cada vez maior em valor absoluto. As expressões lineares somam uma quantidade fixa e não representam um aumento percentual sobre o total atual."
+        }
+      ]
+    }
+  ]
+}

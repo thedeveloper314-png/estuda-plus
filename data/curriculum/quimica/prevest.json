@@ -1,0 +1,100 @@
+{
+  "subjectId": "quimica",
+  "year": "prevest",
+  "modules": [
+    {
+      "id": "qui-prevest-01",
+      "title": "Termoquímica: entalpia, Hess e combustíveis",
+      "summary": "A termoquímica estuda as trocas de calor nas reações. A entalpia H não pode ser medida isoladamente, mas sua variação pode: ΔH = H(produtos) − H(reagentes), a pressão constante. Quando ΔH é negativo, a reação é exotérmica e libera calor para o ambiente; quando é positivo, é endotérmica e absorve calor. A entalpia é função de estado, portanto depende apenas dos estados inicial e final.\n\nAs equações termoquímicas indicam os estados físicos e o ΔH correspondente. Se a equação for invertida, o sinal de ΔH se inverte; se for multiplicada por um número, o ΔH também é multiplicado. Pela Lei de Hess, a variação de entalpia de uma reação depende apenas dos estados inicial e final e pode ser calculada pela soma das variações das etapas, mesmo que a reação ocorra por outro caminho.\n\nNas ligações químicas, romper ligações absorve energia e formar ligações libera energia. A combustão completa de hidrocarbonetos libera calor e produz CO₂ e H₂O. Para avaliar a espontaneidade, usa-se ΔG = ΔH − TΔS: quando ΔG é negativo, o processo é espontâneo a pressão e temperatura constantes. A entropia S mede a dispersão de energia ou desordem do sistema e tende a aumentar.",
+      "formulas": [
+        "ΔH = H(produtos) − H(reagentes)",
+        "Exotérmica: ΔH < 0; endotérmica: ΔH > 0",
+        "Lei de Hess: ΔH(total) = Σ ΔH(etapas)",
+        "ΔG = ΔH − TΔS; espontâneo quando ΔG < 0"
+      ],
+      "examples": [
+        "A formação da água pode ser escrita como H₂(g) + 1/2 O₂(g) → H₂O(l), ΔH = −286 kJ/mol. Para 2 mols de água, multiplicamos tudo por 2: 2 H₂(g) + O₂(g) → 2 H₂O(l), ΔH = −572 kJ. Ao inverter a equação, o sinal muda: 2 H₂O(l) → 2 H₂(g) + O₂(g), ΔH = +572 kJ.",
+        "Pela Lei de Hess: C(s) + O₂(g) → CO₂(g), ΔH = −394 kJ; CO(g) + 1/2 O₂(g) → CO₂(g), ΔH = −283 kJ. Para obter C(s) + 1/2 O₂(g) → CO(g), invertemos a segunda equação (ΔH = +283 kJ) e somamos à primeira: ΔH = −394 + 283 = −111 kJ/mol de CO formado."
+      ],
+      "keyPoints": [
+        "ΔH negativo indica reação exotérmica; ΔH positivo indica reação endotérmica.",
+        "Inverter uma equação inverte o sinal do ΔH; multiplicar multiplica o ΔH.",
+        "Pela Lei de Hess, o ΔH total é a soma dos ΔH das etapas.",
+        "ΔG negativo indica processo espontâneo a pressão e temperatura constantes."
+      ],
+      "exercises": [
+        {
+          "id": "qui-prevest-01-ex1",
+          "prompt": "Qual das equações abaixo representa uma transformação exotérmica?",
+          "options": [
+            "H₂O(l) → H₂O(g), ΔH = +44 kJ/mol",
+            "CH₄(g) + 2 O₂(g) → CO₂(g) + 2 H₂O(l), ΔH = −890 kJ/mol",
+            "N₂(g) + O₂(g) → 2 NO(g), ΔH = +180 kJ/mol",
+            "CaCO₃(s) → CaO(s) + CO₂(g), ΔH = +178 kJ/mol"
+          ],
+          "answer": 1,
+          "explanation": "Reações exotérmicas liberam calor e têm ΔH negativo. A combustão do metano apresenta ΔH = −890 kJ/mol, portanto libera energia. As demais equações têm ΔH positivo e absorvem calor."
+        },
+        {
+          "id": "qui-prevest-01-ex2",
+          "prompt": "A combustão completa de 1 mol de etanol libera 1.368 kJ. Quanto calor é liberado na combustão completa de 0,5 mol de etanol?",
+          "options": [
+            "2.736 kJ",
+            "1.368 kJ",
+            "342 kJ",
+            "684 kJ"
+          ],
+          "answer": 3,
+          "explanation": "A energia liberada é proporcional à quantidade de matéria: 0,5 mol × 1.368 kJ/mol = 684 kJ. O valor 2.736 kJ corresponderia a 2 mols, e 342 kJ, a 0,25 mol."
+        }
+      ]
+    },
+    {
+      "id": "qui-prevest-02",
+      "title": "Eletroquímica: pilhas, eletrólise e corrosão",
+      "summary": "Na eletroquímica, estudamos reações de oxirredução que produzem ou consomem corrente elétrica. Oxidação é perda de elétrons, com aumento do número de oxidação; redução é ganho de elétrons, com diminuição do Nox. Em qualquer célula eletroquímica, a oxidação ocorre no ânodo e a redução no cátodo.\n\nA pilha é uma célula galvânica que converte energia química em energia elétrica por uma reação espontânea. Na pilha de Daniell, o zinco se oxida no ânodo, que é o polo negativo, e os elétrons seguem pelo circuito externo até o cobre, cátodo positivo, onde íons Cu²⁺ se reduzem. A diferença de potencial é calculada por ΔE° = E°(cátodo) − E°(ânodo); quando ΔE° é positivo, a reação é espontânea. A ponte salina ou membrana garante a neutralidade elétrica das soluções.\n\nA eletrólise é o processo inverso: consome energia elétrica para forçar uma reação não espontânea. Na eletrólise, o ânodo é o polo positivo e o cátodo é o negativo, mas as reações são as mesmas: oxidação no ânodo e redução no cátodo. Na eletrólise da água, formam-se H₂ no cátodo e O₂ no ânodo, na proporção de 2 volumes para 1. A corrosão do ferro é um processo eletroquímico que pode ser combatida com revestimento ou proteção catódica, usando metais mais reativos como o zinco.",
+      "formulas": [
+        "Ânodo: oxidação (perde elétrons); cátodo: redução (ganha elétrons)",
+        "ΔE° = E°(cátodo) − E°(ânodo)",
+        "Pilha: reação espontânea (ΔE° > 0); eletrólise: reação forçada",
+        "2 H₂O → 2 H₂ + O₂ (eletrólise da água)"
+      ],
+      "examples": [
+        "Na pilha de Daniell, E°(Zn²⁺/Zn) = −0,76 V e E°(Cu²⁺/Cu) = +0,34 V. O zinco tem menor potencial de redução, então oxida no ânodo; o cobre reduz no cátodo. ΔE° = 0,34 − (−0,76) = 1,10 V, valor positivo, o que confirma reação espontânea.",
+        "Na eletrólise da água, 2 H₂O → 2 H₂ + O₂. A proporção em mols é 2:1: formam-se 2 mols de H₂ para cada 1 mol de O₂. Assim, a partir de 4 mols de H₂O, obtêm-se 4 mols de H₂ e 2 mols de O₂, mantendo a proporção de volumes 2:1."
+      ],
+      "keyPoints": [
+        "Oxidação ocorre no ânodo e redução no cátodo, em pilhas e eletrólises.",
+        "Na pilha, ânodo é o polo negativo e cátodo é o positivo; na eletrólise, as polaridades se invertem.",
+        "ΔE° positivo indica reação espontânea de pilha.",
+        "Na eletrólise da água, H₂ e O₂ formam-se na proporção de 2:1 em volume."
+      ],
+      "exercises": [
+        {
+          "id": "qui-prevest-02-ex1",
+          "prompt": "Em uma pilha em funcionamento, o eletrodo onde ocorre a oxidação e sua polaridade são, respectivamente:",
+          "options": [
+            "ânodo e polo negativo",
+            "cátodo e polo positivo",
+            "ânodo e polo positivo",
+            "cátodo e polo negativo"
+          ],
+          "answer": 0,
+          "explanation": "Toda oxidação ocorre no ânodo. Na pilha, a reação espontânea fornece elétrons ao circuito externo a partir do ânodo, que funciona como polo negativo. O cátodo é o polo positivo, onde ocorre a redução."
+        },
+        {
+          "id": "qui-prevest-02-ex2",
+          "prompt": "Na eletrólise da água, qual gás se forma no cátodo e em qual proporção em relação ao gás formado no ânodo?",
+          "options": [
+            "O₂, na proporção de 1 volume para 2 de H₂",
+            "H₂, na proporção de 1 volume para 2 de O₂",
+            "H₂, na proporção de 2 volumes para 1 de O₂",
+            "O₂, na proporção de 2 volumes para 1 de H₂"
+          ],
+          "answer": 2,
+          "explanation": "No cátodo ocorre redução da água, formando H₂; no ânodo ocorre oxidação, formando O₂. A equação 2 H₂O → 2 H₂ + O₂ mostra que se formam 2 volumes de H₂ para cada 1 volume de O₂, ou seja, 2:1."
+        }
+      ]
+    }
+  ]
+}

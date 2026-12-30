@@ -1,0 +1,81 @@
+{
+  "subjectId": "matematica",
+  "year": "3em",
+  "modules": [
+    {
+      "id": "mat-3em-01",
+      "title": "Geometria analítica: distância entre pontos e equação da reta",
+      "summary": "No plano cartesiano, cada ponto é identificado por um par ordenado (x, y): x é a abscissa (eixo horizontal) e y é a ordenada (eixo vertical). A distância entre dois pontos A(x₁, y₁) e B(x₂, y₂) vem do Teorema de Pitágoras aplicado ao triângulo formado pelas diferenças das coordenadas: d = √((x₂ − x₁)² + (y₂ − y₁)²). O ponto médio do segmento AB tem coordenadas que são as médias das coordenadas de A e de B.\n\nA equação geral da reta é ax + by + c = 0. Quando b ≠ 0, escrevemos na forma reduzida y = mx + n, em que m é o coeficiente angular (inclinação) e n é o coeficiente linear (valor de y quando x = 0). Dados dois pontos, m = Δy/Δx = (y₂ − y₁)/(x₂ − x₁). Retas paralelas têm o mesmo m; perpendiculares têm m₁ · m₂ = −1. Conhecendo um ponto (x₀, y₀) e a inclinação, usamos y − y₀ = m(x − x₀). Retas verticais não têm coeficiente angular e se escrevem como x = k.",
+      "formulas": [
+        "d = √((x₂ − x₁)² + (y₂ − y₁)²)",
+        "Ponto médio: ((x₁ + x₂)/2, (y₁ + y₂)/2)",
+        "Reta reduzida: y = mx + n, com m = Δy/Δx = (y₂ − y₁)/(x₂ − x₁)",
+        "Paralelas: m₁ = m₂; perpendiculares: m₁ · m₂ = −1"
+      ],
+      "examples": [
+        "Distância entre A(1, 2) e B(4, 6): d = √((4 − 1)² + (6 − 2)²) = √(9 + 16) = √25 = 5. O ponto médio é ((1 + 4)/2, (2 + 6)/2) = (2,5; 4).",
+        "Reta que passa por A(1, 2) e B(3, 8): m = (8 − 2)/(3 − 1) = 3. Usando y − y₀ = m(x − x₀): y − 2 = 3(x − 1) → y = 3x − 1. Conferindo com B: 3 · 3 − 1 = 8."
+      ],
+      "keyPoints": [
+        "A distância entre dois pontos vem do Teorema de Pitágoras.",
+        "Em y = mx + n, m é a inclinação (variação de y por unidade de x) e n é onde a reta corta o eixo y.",
+        "Retas paralelas têm o mesmo m; perpendiculares têm m₁ · m₂ = −1.",
+        "Três pontos são colineares quando as inclinações entre eles são iguais."
+      ],
+      "exercises": [
+        {
+          "id": "mat-3em-01-ex1",
+          "prompt": "Qual é a distância entre os pontos A(−1, 2) e B(2, 6)?",
+          "options": ["3", "4", "5", "7"],
+          "answer": 2,
+          "explanation": "d = √((2 − (−1))² + (6 − 2)²) = √(3² + 4²) = √(9 + 16) = √25 = 5. As alternativas 3 e 4 são as diferenças das coordenadas, não a distância."
+        },
+        {
+          "id": "mat-3em-01-ex2",
+          "prompt": "Qual é a equação da reta que passa pelo ponto (2, 5) e tem coeficiente angular m = −2?",
+          "options": ["y = −2x + 1", "y = −2x + 5", "y = 2x + 1", "y = −2x + 9"],
+          "answer": 3,
+          "explanation": "Usando y − y₀ = m(x − x₀): y − 5 = −2(x − 2) → y − 5 = −2x + 4 → y = −2x + 9. Conferindo: para x = 2, y = −4 + 9 = 5. A opção y = −2x + 1 também tem m = −2, mas não passa por (2, 5)."
+        }
+      ]
+    },
+    {
+      "id": "mat-3em-02",
+      "title": "Estatística: medidas de tendência central e dispersão",
+      "summary": "A estatística coleta, organiza e resume dados para tirar conclusões. As medidas de tendência central indicam um valor típico do conjunto: a média aritmética é a soma dos valores dividida pela quantidade; a média ponderada multiplica cada valor pelo seu peso e divide pela soma dos pesos; a mediana é o valor central quando os dados são ordenados (média dos dois centrais se a quantidade for par); e a moda é o valor mais frequente. A mediana costuma representar melhor conjuntos com valores muito extremos, pois não é afetada por eles como a média.\n\nAs medidas de dispersão mostram o quanto os dados se espalham. A amplitude é a diferença entre o maior e o menor valor. A variância é a média dos quadrados das diferenças em relação à média, e o desvio padrão é a raiz quadrada da variância, na mesma unidade dos dados: quanto maior o desvio padrão, mais dispersos estão os valores. Exemplo: nas notas 5, 6, 7, 8 e 9, a soma é 35, a média é 7 e a mediana é 7. A variância é (4 + 1 + 0 + 1 + 4) ÷ 5 = 2 e o desvio padrão é √2 ≈ 1,41.",
+      "formulas": [
+        "Média simples: x̄ = (x₁ + x₂ + ... + xₙ)/n",
+        "Média ponderada: x̄ = (x₁p₁ + x₂p₂ + ... + xₙpₙ)/(p₁ + p₂ + ... + pₙ)",
+        "Variância: σ² = [(x₁ − x̄)² + ... + (xₙ − x̄)²]/n; desvio padrão: σ = √σ²",
+        "Amplitude: A = valor máximo − valor mínimo"
+      ],
+      "examples": [
+        "Notas 5, 6, 7, 8 e 9: média = 35 ÷ 5 = 7; mediana = 7 (valor central); amplitude = 9 − 5 = 4; variância = (4 + 1 + 0 + 1 + 4) ÷ 5 = 2; desvio padrão = √2 ≈ 1,41.",
+        "Média ponderada: notas 8 (peso 3), 6 (peso 2) e 10 (peso 1): (8 · 3 + 6 · 2 + 10 · 1)/(3 + 2 + 1) = (24 + 12 + 10)/6 = 46/6 ≈ 7,67."
+      ],
+      "keyPoints": [
+        "Média, mediana e moda resumem o centro dos dados.",
+        "Na média ponderada, multiplica-se cada valor pelo seu peso e divide-se pela soma dos pesos.",
+        "Variância e desvio padrão medem o espalhamento em torno da média.",
+        "O desvio padrão está na mesma unidade dos dados; quanto maior, mais dispersos eles são.",
+        "A mediana é pouco afetada por valores extremos (outliers)."
+      ],
+      "exercises": [
+        {
+          "id": "mat-3em-02-ex1",
+          "prompt": "Um aluno tirou 6, 7 e 8 nas três primeiras provas. Qual nota ele precisa na quarta prova para que a média das quatro seja 7,5?",
+          "options": ["7,5", "8,0", "8,5", "9,0"],
+          "answer": 3,
+          "explanation": "A soma das quatro notas deve ser 4 × 7,5 = 30. As três primeiras somam 6 + 7 + 8 = 21, então a quarta nota deve ser 30 − 21 = 9,0. Conferindo: (6 + 7 + 8 + 9) ÷ 4 = 30 ÷ 4 = 7,5."
+        },
+        {
+          "id": "mat-3em-02-ex2",
+          "prompt": "Os dados 2, 3, 3, 4 e 8 têm média 4. Quais são a mediana e a moda desse conjunto?",
+          "options": ["3 e 3", "4 e 3", "3 e 4", "4 e 4"],
+          "answer": 0,
+          "explanation": "Os dados já estão em ordem e o valor central (3º de 5) é 3, logo a mediana é 3. O valor que mais aparece é 3 (duas vezes), então a moda é 3. A média 4 é puxada para cima pelo valor extremo 8, mas não interfere na mediana nem na moda."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "subjectId": "ed-financeira",
+  "year": "2em",
+  "modules": [
+    {
+      "id": "fin-2em-01",
+      "title": "Inflação e poder de compra: cálculo, causas e efeitos",
+      "summary": "**Inflação** é o aumento generalizado e contínuo dos preços de bens e serviços em determinado período. Quando a inflação ocorre, o dinheiro perde **poder de compra**: com a mesma quantia compra-se menos do que antes. Se uma cesta de produtos custava R$ 100,00 e passa a custar R$ 110,00, houve inflação de 10% nesse período. No Brasil, o IPCA, calculado pelo IBGE, é o principal índice usado para medir a inflação oficial; ele acompanha a variação de preços de uma cesta de consumo das famílias.\n\nAs causas da inflação são discutidas pela economia. Ela pode surgir quando a demanda cresce mais que a oferta de produtos (inflação de demanda), quando custos de produção aumentam, como energia e matérias-primas (inflação de custos), ou quando há excesso de moeda em circulação. Inflação alta e persistente distorce decisões e prejudica quem recebe renda fixa sem correção.\n\nPara comparar valores ao longo do tempo, é preciso calcular a **taxa real**, que desconta a inflação. Se um investimento rendeu 10% em um ano e a inflação foi de 6%, o ganho real não é simplesmente 4%, mas aproximadamente 3,8%, pois os fatores se multiplicam. A fórmula exata é (1 + i_real) = (1 + i_nominal) ÷ (1 + inflação).",
+      "formulas": [
+        "Poder de compra real = valor nominal ÷ (1 + inflação). Ex.: R$ 100,00 com inflação de 10% equivalem a cerca de R$ 90,91 de poder de compra anterior.",
+        "Taxa real: (1 + i_real) = (1 + i_nominal) ÷ (1 + inflação); aproximação: i_real ≈ i_nominal − inflação.",
+        "Inflação acumulada em vários períodos: (1 + π1) × (1 + π2) × ... − 1.",
+        "Variação percentual de preço = (preço final − preço inicial) ÷ preço inicial × 100%."
+      ],
+      "examples": [
+        "Se os preços subiram 10% e o salário nominal aumentou 6%, o poder de compra caiu: (1,06 ÷ 1,10) − 1 ≈ −0,0364, ou seja, perda real de aproximadamente 3,6%.",
+        "Um produto que custava R$ 80,00 sofreu aumento de 25%. Seu novo preço é 80 × 1,25 = R$ 100,00. Para voltar aos R$ 80,00, seria necessário um desconto de 20%, pois 100 × 0,80 = 80."
+      ],
+      "keyPoints": [
+        "Inflação é o aumento generalizado e contínuo de preços, que reduz o poder de compra.",
+        "O IPCA é o principal índice oficial de inflação no Brasil.",
+        "Causas incluem pressão de demanda, aumento de custos e expansão monetária.",
+        "Taxa real desconta a inflação: (1 + i_real) = (1 + i_nominal) ÷ (1 + π).",
+        "Inflações acumuladas se multiplicam, não se somam."
+      ],
+      "exercises": [
+        {
+          "id": "fin-2em-01-ex1",
+          "prompt": "Em um ano, os preços subiram 8% e o salário de uma pessoa teve aumento nominal de 6%. Qual foi a variação aproximada do poder de compra desse salário?",
+          "options": [
+            "Aumento de 2%.",
+            "Aumento de 14%.",
+            "Queda de aproximadamente 1,85%.",
+            "Queda de 8%."
+          ],
+          "answer": 2,
+          "explanation": "O poder de compra varia segundo (1 + 0,06) ÷ (1 + 0,08) − 1 = 1,06 ÷ 1,08 − 1 ≈ −0,0185. Houve queda de aproximadamente 1,85%. Subtrair 8% − 6% = 2% é uma aproximação incorreta para a taxa real."
+        },
+        {
+          "id": "fin-2em-01-ex2",
+          "prompt": "Se a inflação foi de 10% em um semestre e de 20% no semestre seguinte, qual foi a inflação acumulada no ano?",
+          "options": [
+            "30%",
+            "32%",
+            "20%",
+            "12%"
+          ],
+          "answer": 1,
+          "explanation": "As inflações se acumulam de forma multiplicativa: 1,10 × 1,20 = 1,32, o que corresponde a 32% no ano. Somar 10% + 20% = 30% ignora o fato de a segunda inflação incidir sobre preços já aumentados."
+        }
+      ]
+    },
+    {
+      "id": "fin-2em-02",
+      "title": "Investimentos: renda fixa, renda variável, risco e retorno",
+      "summary": "Investir é aplicar recursos para obter rendimentos no futuro, abrindo mão de consumir parte da renda hoje. Antes de investir, é fundamental organizar o orçamento, quitar dívidas caras, como cartão de crédito e cheque especial, e montar a reserva de emergência. Só depois faz sentido buscar aplicações com maior potencial de retorno e maior risco.\n\nOs investimentos são divididos em dois grandes grupos. Na **renda fixa**, as regras de remuneração são conhecidas no momento da aplicação: o investidor empresta dinheiro ao governo ou a uma instituição e recebe juros, que podem ser prefixados (taxa combinada), pós-fixados (ligados ao CDI ou à Selic) ou híbridos (inflação mais taxa). Exemplos: Tesouro Direto, CDBs e LCIs. Na **renda variável**, o retorno não é garantido e depende do mercado, como ocorre com ações, fundos imobiliários, ETFs e moedas estrangeiras. Embora a renda fixa tenha regras mais previsíveis, ela também envolve riscos, como crédito, liquidez e marcação a mercado.\n\nRisco e retorno costumam caminhar juntos: para aceitar mais incerteza, o investidor espera ganhar mais. A **diversificação** entre tipos de ativos e prazos reduz o risco específico, mas não elimina o risco de mercado. Também importam a liquidez (facilidade de resgatar), os custos, os impostos e o horizonte de cada objetivo. Rentabilidade passada não garante resultado futuro; decisões exigem informação e cautela.",
+      "formulas": [
+        "Faça primeiro: orçamento equilibrado + reserva de emergência + dívidas caras controladas.",
+        "Risco e retorno esperado caminham juntos: maior retorno potencial costuma exigir maior risco.",
+        "Renda fixa = regras de remuneração conhecidas; renda variável = preço e retorno oscilam no mercado.",
+        "Diversificação reduz riscos específicos, mas não elimina o risco de mercado."
+      ],
+      "examples": [
+        "Um título prefixado promete taxa fixa até o vencimento; se o investidor precisar vendê-lo antes, o preço pode variar conforme os juros do mercado.",
+        "Quem investe tudo em ações de uma única empresa corre risco específico alto. Distribuir os recursos entre renda fixa e diferentes ações reduz o impacto de um problema isolado."
+      ],
+      "keyPoints": [
+        "Investir exige reserva de emergência e controle de dívidas caras antes.",
+        "Renda fixa tem regras de remuneração conhecidas; renda variável oscila conforme o mercado.",
+        "Risco e retorno esperado costumam estar relacionados.",
+        "A renda fixa também tem riscos: crédito, liquidez e marcação a mercado.",
+        "Diversificação e diversidade de prazos ajudam, mas não eliminam todos os riscos."
+      ],
+      "exercises": [
+        {
+          "id": "fin-2em-02-ex1",
+          "prompt": "Qual dos investimentos abaixo é classificado como RENDA FIXA?",
+          "options": [
+            "Ações de uma empresa na bolsa de valores",
+            "Um CDB emitido por um banco",
+            "Um fundo de ações",
+            "Moeda estrangeira comprada no mercado à vista"
+          ],
+          "answer": 1,
+          "explanation": "O CDB (Certificado de Depósito Bancário) é uma renda fixa: o investidor empresta dinheiro ao banco e recebe juros conforme regras combinadas. Ações, fundos de ações e moedas estrangeiras têm preços que oscilam no mercado e são exemplos de renda variável."
+        },
+        {
+          "id": "fin-2em-02-ex2",
+          "prompt": "O que significa LIQUIDEZ em um investimento?",
+          "options": [
+            "O valor máximo que o investimento pode render em um ano.",
+            "A garantia de que nunca haverá perdas.",
+            "A facilidade e a rapidez com que o investimento pode ser resgatado sem perda significativa de valor.",
+            "O imposto cobrado sobre os rendimentos."
+          ],
+          "answer": 2,
+          "explanation": "Liquidez é a facilidade de transformar um investimento em dinheiro disponível. Uma aplicação com resgate diário tem alta liquidez; um imóvel ou um título com vencimento distante tem baixa liquidez. Liquidez não é garantia de rentabilidade nem se confunde com imposto."
+        }
+      ]
+    }
+  ]
+}

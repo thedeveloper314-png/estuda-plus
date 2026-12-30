@@ -1,0 +1,100 @@
+{
+  "subjectId": "portugues",
+  "year": "8ef",
+  "modules": [
+    {
+      "id": "por-8ef-01",
+      "title": "Sujeito e predicado: tipos de sujeito e concordância verbal",
+      "summary": "A oração costuma se organizar em torno de dois termos principais: o sujeito, sobre o qual se declara algo, e o predicado, aquilo que se declara sobre o sujeito. Para encontrar o sujeito, pergunte ao verbo: quem? ou o quê? Em 'Os alunos chegaram cedo', o sujeito é 'os alunos' (núcleo: alunos) e o predicado é 'chegaram cedo'.\n\nO sujeito pode ser simples (um só núcleo: 'A menina cantou'), composto (dois ou mais núcleos: 'Ana e Bia cantaram'), oculto ou elíptico (não aparece, mas é identificado pela terminação do verbo: 'Chegamos cedo' = nós) e indeterminado (não se sabe quem pratica a ação: 'Falaram mal de nós'; 'Precisa-se de voluntários').\n\nHá também orações sem sujeito, com sujeito inexistente. Isso ocorre com verbos impessoais, como haver (no sentido de existir), fazer (tempo decorrido) e os que indicam fenômenos da natureza: 'Havia muitos livros na estante'; 'Faz dois anos que ele partiu'; 'Choveu muito ontem'. Esses verbos ficam sempre na 3ª pessoa do singular.\n\nNa concordância verbal, o verbo concorda com o sujeito em número e pessoa. Sujeito composto pede verbo no plural ('João e Maria estudam'), e sujeito simples concorda com seu núcleo ('A turma estudou').",
+      "formulas": [
+        "Sujeito + predicado: pergunte ao verbo 'quem?' ou 'o quê?'.",
+        "Sujeito inexistente: haver (= existir), fazer (= tempo), fenômenos da natureza → verbo no singular.",
+        "Sujeito composto → verbo no plural. Sujeito simples → concorda com o núcleo.",
+        "Sujeito indeterminado: verbo na 3ª pessoa do plural sem sujeito expresso, ou verbo + se."
+      ],
+      "examples": [
+        "'Havia muitos alunos na sala.' O verbo haver indica existência, é impessoal e não tem sujeito; 'muitos alunos' é objeto direto. Por isso, o verbo fica no singular: 'Havia', e não 'Haviam'.",
+        "'Chegaram os convidados.' Sujeito simples 'os convidados' (núcleo: convidados); o verbo concorda com ele no plural."
+      ],
+      "keyPoints": [
+        "Sujeito é o termo sobre o qual o verbo declara algo; predicado é o que se declara.",
+        "Sujeito pode ser simples, composto, oculto, indeterminado ou inexistente.",
+        "'Haver' (= existir) e 'fazer' (= tempo) são impessoais e ficam no singular.",
+        "Na concordância verbal, o verbo concorda com o sujeito em número e pessoa."
+      ],
+      "exercises": [
+        {
+          "id": "por-8ef-01-ex1",
+          "prompt": "Em qual alternativa a oração apresenta sujeito inexistente?",
+          "options": [
+            "As crianças brincavam no parque.",
+            "Faz muito frio nesta cidade em julho.",
+            "Os alunos estudaram para a prova.",
+            "Eles viajaram nas férias."
+          ],
+          "answer": 1,
+          "explanation": "Em 'Faz muito frio', o verbo fazer indica tempo ou fenômeno meteorológico e é impessoal, portanto a oração não tem sujeito. Em A, o sujeito é 'as crianças'; em C, 'os alunos'; em D, 'eles' (sujeito simples)."
+        },
+        {
+          "id": "por-8ef-01-ex2",
+          "prompt": "Na frase 'Precisa-se de voluntários para o projeto social', o tipo de sujeito é:",
+          "options": [
+            "Inexistente, porque o verbo está no singular.",
+            "Simples, com núcleo 'voluntários'.",
+            "Indeterminado, pois o verbo vem acompanhado do pronome 'se' e não se identifica quem pratica a ação.",
+            "Oculto, porque se refere a 'nós'."
+          ],
+          "answer": 2,
+          "explanation": "Nesse caso, o 'se' é índice de indeterminação do sujeito: o verbo é transitivo indireto (precisa-se de algo) e não se sabe quem precisa. Por isso, o sujeito é indeterminado. 'Voluntários' é complemento (objeto indireto), e não sujeito; a oração não é impessoal nem tem sujeito oculto."
+        }
+      ]
+    },
+    {
+      "id": "por-8ef-02",
+      "title": "Figuras de linguagem: comparação, metáfora, metonímia, personificação e hipérbole",
+      "summary": "As figuras de linguagem são recursos expressivos que ampliam o sentido das palavras, levando-as do sentido literal (denotativo) para o figurado (conotativo). Elas aparecem na literatura, nas músicas, nas propagandas e no cotidiano, e reconhecê-las ajuda a compreender melhor o que um texto quer dizer.\n\nA comparação aproxima dois elementos com a presença de um conectivo: 'Seus olhos são como estrelas' (como é conectivo). A metáfora faz a mesma aproximação sem conectivo: 'Seus olhos são estrelas' ou 'O tempo é um ladrão'. A diferença, portanto, não está na semelhança entre os elementos, mas na presença ou não da palavra de ligação.\n\nA metonímia substitui um termo por outro que mantém com ele uma relação de proximidade ou contiguidade: autor pela obra ('Li Machado de Assis'), o recipiente pelo conteúdo ('Bebi um copo'), a parte pelo todo ('Precisamos de mais mãos na obra'). Já a personificação, ou prosopopeia, atribui ações ou características humanas a seres inanimados, animais ou ideias: 'O vento sussurrava segredos'.\n\nA hipérbole é o exagero proposital para dar ênfase: 'Chorei rios de lágrimas', 'Esperei uma eternidade'. Para identificar a figura, observe a relação entre as palavras: semelhança explícita é comparação; semelhança implícita é metáfora; proximidade é metonímia; traço humano em ser não humano é personificação; exagero é hipérbole.",
+      "formulas": [
+        "Comparação = semelhança com conectivo ('como', 'tal qual', 'feito'). Metáfora = semelhança sem conectivo.",
+        "Metonímia = substituição por proximidade (autor pela obra, recipiente pelo conteúdo, parte pelo todo).",
+        "Personificação (prosopopeia) = características humanas em seres não humanos.",
+        "Hipérbole = exagero intencional."
+      ],
+      "examples": [
+        "'A menina é agitada como um furacão' (comparação, há 'como') x 'A menina é um furacão' (metáfora, não há conectivo).",
+        "'O país inteiro assistiu à final' (metonímia: o país está pelo conjunto de pessoas do país) x 'O país acordou sorrindo' (personificação: atribui ação humana ao país)."
+      ],
+      "keyPoints": [
+        "Figuras de linguagem usam o sentido figurado para criar efeito expressivo.",
+        "Comparação tem conectivo explícito; metáfora não tem.",
+        "Metonímia substitui por proximidade; personificação dá traços humanos ao que não é humano.",
+        "Hipérbole é exagero proposital, como 'chorei rios de lágrimas'."
+      ],
+      "exercises": [
+        {
+          "id": "por-8ef-02-ex1",
+          "prompt": "Qual figura de linguagem aparece na frase 'O vento sussurrava segredos entre as folhas'?",
+          "options": [
+            "Hipérbole",
+            "Personificação (prosopopeia)",
+            "Metonímia",
+            "Comparação"
+          ],
+          "answer": 1,
+          "explanation": "A frase atribui ao vento uma ação humana (sussurrar segredos), o que caracteriza a personificação ou prosopopeia. Não é hipérbole, pois não há exagero; não é metonímia, pois não há substituição por proximidade; não é comparação, pois não há conectivo nem confronto explícito entre dois elementos."
+        },
+        {
+          "id": "por-8ef-02-ex2",
+          "prompt": "Leia: 'Comprei um Machado de Assis na feira de livros.' Nesse trecho, o nome do autor foi usado no lugar do livro que ele escreveu. Essa figura de linguagem é chamada de:",
+          "options": [
+            "Metáfora",
+            "Hipérbole",
+            "Personificação",
+            "Metonímia"
+          ],
+          "answer": 3,
+          "explanation": "Usar o autor pelo livro (ou a obra pelo autor) é uma metonímia, pois há uma relação de proximidade entre os dois termos, não de semelhança. Metáfora seria uma comparação implícita ('o livro era um tesouro'); hipérbole seria um exagero; personificação daria traços humanos a um ser não humano."
+        }
+      ]
+    }
+  ]
+}

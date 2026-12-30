@@ -1,0 +1,87 @@
+{
+  "subjectId": "matematica",
+  "year": "9ef",
+  "modules": [
+    {
+      "id": "mat-9ef-01",
+      "title": "Equações do 2º grau: Bhaskara e soma-produto",
+      "summary": "Uma equação do 2º grau tem a forma ax² + bx + c = 0, com a ≠ 0, pois se a fosse zero ela viraria uma equação do 1º grau. Para resolvê-la, calculamos primeiro o discriminante Δ = b² − 4ac, que informa quantas raízes reais existem: se Δ > 0, há duas raízes reais distintas; se Δ = 0, há uma única raiz real (raiz dupla); se Δ < 0, não existe raiz real. Quando Δ ≥ 0, aplicamos a fórmula de Bhaskara, x = (−b ± √Δ)/(2a).\n\nAlgumas equações incompletas podem ser resolvidas mais rápido. Se c = 0, colocamos x em evidência: ax² + bx = x(ax + b) = 0, o que dá x = 0 ou x = −b/a. Se b = 0, isolamos o x²: ax² + c = 0 → x² = −c/a. Também é muito útil a relação entre as raízes e os coeficientes: a soma das raízes é x₁ + x₂ = −b/a e o produto é x₁ · x₂ = c/a. Com ela, podemos conferir as respostas ou descobrir uma equação a partir de suas raízes, sem fazer todas as contas de Bhaskara.",
+      "formulas": [
+        "Δ = b² − 4ac",
+        "x = (−b ± √Δ)/(2a)",
+        "Soma das raízes: x₁ + x₂ = −b/a; produto: x₁ · x₂ = c/a",
+        "Equação incompleta com c = 0: ax² + bx = x(ax + b) = 0 → x = 0 ou x = −b/a"
+      ],
+      "examples": [
+        "Resolva x² − 5x + 6 = 0. Temos Δ = (−5)² − 4 · 1 · 6 = 25 − 24 = 1 e √Δ = 1. Então x = (5 ± 1)/2, logo x₁ = 3 e x₂ = 2. Conferindo com soma e produto: 3 + 2 = 5 = −(−5)/1 e 3 · 2 = 6 = 6/1.",
+        "Resolva 2x² − 8x = 0. Colocando x em evidência: 2x(x − 4) = 0, portanto x = 0 ou x = 4. Pela fórmula: Δ = (−8)² − 4 · 2 · 0 = 64, x = (8 ± 8)/4, que dá 4 ou 0, como esperado."
+      ],
+      "keyPoints": [
+        "Δ > 0: duas raízes reais distintas; Δ = 0: uma raiz real dupla; Δ < 0: nenhuma raiz real.",
+        "Fórmula de Bhaskara: x = (−b ± √Δ)/(2a).",
+        "Soma das raízes = −b/a e produto das raízes = c/a.",
+        "Quando c = 0, colocar x em evidência é mais rápido do que usar Bhaskara.",
+        "Quando b = 0, isola-se o x²: x² = −c/a."
+      ],
+      "exercises": [
+        {
+          "id": "mat-9ef-01-ex1",
+          "prompt": "Qual é o valor do discriminante da equação 2x² − 6x + 1 = 0 e o que ele indica sobre as raízes?",
+          "options": [
+            "Δ = 28 e a equação não tem raízes reais",
+            "Δ = 44 e a equação tem duas raízes reais distintas",
+            "Δ = 28 e a equação tem duas raízes reais distintas",
+            "Δ = 28 e a equação tem uma raiz real dupla"
+          ],
+          "answer": 2,
+          "explanation": "Δ = b² − 4ac = (−6)² − 4 · 2 · 1 = 36 − 8 = 28. Como Δ > 0, a equação tem duas raízes reais distintas. O valor 44 aparece se errarmos o sinal de −4ac, e Δ > 0 nunca indica raiz dupla nem ausência de raízes reais."
+        },
+        {
+          "id": "mat-9ef-01-ex2",
+          "prompt": "As raízes da equação x² − 7x + 10 = 0 são:",
+          "options": ["−2 e −5", "1 e 10", "−1 e 10", "2 e 5"],
+          "answer": 3,
+          "explanation": "Calculando Δ = (−7)² − 4 · 1 · 10 = 49 − 40 = 9, temos x = (7 ± 3)/2, ou seja, x = 5 ou x = 2. Conferindo: soma 2 + 5 = 7 e produto 2 · 5 = 10. As alternativas com 1 e 10 ou com sinais negativos não satisfazem a soma e o produto."
+        }
+      ]
+    },
+    {
+      "id": "mat-9ef-02",
+      "title": "Teorema de Pitágoras: aplicações no triângulo retângulo",
+      "summary": "Um triângulo retângulo tem um ângulo de 90°. Os lados que formam esse ângulo são os catetos, e o lado oposto a ele é a hipotenusa, sempre o maior dos três lados. O Teorema de Pitágoras afirma que, em todo triângulo retângulo, o quadrado da hipotenusa é igual à soma dos quadrados dos catetos: a² = b² + c². Para achar a hipotenusa, calculamos a raiz da soma dos quadrados dos catetos; para achar um cateto, usamos a raiz da diferença entre o quadrado da hipotenusa e o quadrado do outro cateto.\n\nO teorema só vale para triângulos retângulos, e a relação é recíproca: se em um triângulo vale a² = b² + c² (sendo a o maior lado), então ele é retângulo. Alguns conjuntos de inteiros satisfazem a relação, os chamados ternos pitagóricos, como 3-4-5, 5-12-13 e 8-15-17, além de seus múltiplos (6-8-10, 9-12-15, 12-16-20). O teorema aparece em problemas de escadas apoiadas em paredes, diagonais de terrenos e telas, alturas de construções e distâncias entre pontos. Uma dica é sempre identificar primeiro a hipotenusa, que fica de frente para o ângulo reto.",
+      "formulas": [
+        "a² = b² + c² (a = hipotenusa; b e c = catetos)",
+        "a = √(b² + c²) e b = √(a² − c²)",
+        "Diagonal do quadrado de lado l: d = l√2",
+        "Altura do triângulo equilátero de lado l: h = (l√3)/2"
+      ],
+      "examples": [
+        "Um triângulo retângulo tem catetos de 6 cm e 8 cm. A hipotenusa mede √(6² + 8²) = √(36 + 64) = √100 = 10 cm. É um múltiplo do terno 3-4-5 (multiplicado por 2).",
+        "Uma escada de 5 m está apoiada em uma parede e sua base fica a 3 m da parede. A altura alcançada é o outro cateto: 5² = 3² + b² → 25 = 9 + b² → b² = 16 → b = 4 m."
+      ],
+      "keyPoints": [
+        "O teorema vale apenas para triângulos retângulos, e a hipotenusa é o lado oposto ao ângulo reto.",
+        "a² = b² + c²: somam-se os quadrados dos catetos para obter o quadrado da hipotenusa.",
+        "Para achar a hipotenusa, use a raiz da soma; para achar um cateto, use a raiz da diferença.",
+        "Ternos pitagóricos: 3-4-5, 5-12-13, 8-15-17 e seus múltiplos.",
+        "A diagonal do quadrado é d = l√2."
+      ],
+      "exercises": [
+        {
+          "id": "mat-9ef-02-ex1",
+          "prompt": "Uma tela retangular tem 50 cm de diagonal e 30 cm de largura. Qual é a altura dessa tela?",
+          "options": ["20 cm", "35 cm", "40 cm", "45 cm"],
+          "answer": 2,
+          "explanation": "A diagonal é a hipotenusa: 50² = 30² + h² → 2500 = 900 + h² → h² = 1600 → h = 40 cm. O triângulo 30-40-50 é um múltiplo do terno 3-4-5 (fator 10)."
+        },
+        {
+          "id": "mat-9ef-02-ex2",
+          "prompt": "Um terreno retangular tem 12 m por 5 m. Qual é o comprimento da diagonal desse terreno?",
+          "options": ["13 m", "17 m", "15 m", "12,5 m"],
+          "answer": 0,
+          "explanation": "A diagonal é a hipotenusa de um triângulo retângulo de catetos 12 m e 5 m: d = √(12² + 5²) = √(144 + 25) = √169 = 13 m. Somar 12 + 5 = 17 não funciona, porque a diagonal não é a soma dos lados."
+        }
+      ]
+    }
+  ]
+}

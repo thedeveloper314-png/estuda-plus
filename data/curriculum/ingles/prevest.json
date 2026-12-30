@@ -1,0 +1,90 @@
+{
+  "subjectId": "ingles",
+  "year": "prevest",
+  "modules": [
+    {
+      "id": "ing-prevest-01",
+      "title": "Leitura em inglês no ENEM: estratégias e falsos cognatos",
+      "summary": "A prova de Inglês do ENEM não exige tradução palavra por palavra: cobra **estratégias de leitura**. O primeiro passo é identificar o **gênero** e a **função** do texto (charge, anúncio, tirinha, notícia, post, infográfico). Títulos, imagens, legendas, o primeiro e o último parágrafo costumam revelar o tema. Use **skimming** (leitura rápida do todo para captar a ideia geral) e **scanning** (busca de informações específicas, como nomes, números, datas e palavras-chave). Palavras parecidas com o português ajudam muito — *technology, problem, important, university* —, mas cuidado com os **falsos cognatos**: *actually* = na verdade (não 'atualmente'); *push* = empurrar (não 'puxar'); *library* = biblioteca (não 'livraria'); *parents* = pais (não 'parentes'); *pretend* = fingir; *embarrassed* = envergonhado; *lecture* = palestra.\n\nQuando surge uma palavra desconhecida, tente inferir o sentido pelo **contexto**, pelos conectivos e pelo radical (ex.: *teacher, teaching*) e pelo tipo de palavra. As questões do ENEM costumam pedir a **ideia principal**, a **intenção do autor**, o **sentido de uma expressão no texto** e **inferências**. Desconfie de alternativas com 'sempre', 'nunca', 'todos' ou que extrapolam o que o texto realmente afirma: costumam ser distratores. A resposta correta geralmente **parafraseia** o texto, em vez de copiar frases inteiras literalmente.",
+      "formulas": [
+        "Skimming: leitura rápida de títulos, 1º e último parágrafos para a ideia geral",
+        "Scanning: procurar nomes, números, datas e palavras-chave específicas",
+        "Falsos cognatos: actually = na verdade; push = empurrar; library = biblioteca; parents = pais; pretend = fingir",
+        "A resposta correta está ancorada em um trecho do texto e costuma parafraseá-lo"
+      ],
+      "examples": [
+        "'The library is next to the city hall.' — A biblioteca fica ao lado da prefeitura. (library = biblioteca, e não livraria)",
+        "'Actually, I don't agree with you.' — Na verdade, eu não concordo com você. (actually = na verdade, e não atualmente)"
+      ],
+      "keyPoints": [
+        "Skimming busca a ideia geral; scanning busca uma informação específica.",
+        "Falsos cognatos frequentes: actually, push, library, parents, pretend, embarrassed.",
+        "Gênero, imagens e gráficos fazem parte do sentido do texto.",
+        "Alternativas radicais ou que extrapolam o texto costumam estar erradas."
+      ],
+      "exercises": [
+        {
+          "id": "ing-prevest-01-ex1",
+          "prompt": "Em um anúncio de emprego, você passa os olhos rapidamente para localizar a palavra 'salary' e o número de vagas. Qual estratégia de leitura você está usando?",
+          "options": ["Skimming", "Scanning", "Tradução literal", "Leitura em voz alta"],
+          "answer": 1,
+          "explanation": "'Scanning' é a busca de informações específicas no texto, como um número ou uma palavra-chave. 'Skimming' serve para obter a ideia geral, e as outras opções não são estratégias de leitura voltadas à prova."
+        },
+        {
+          "id": "ing-prevest-01-ex2",
+          "prompt": "No trecho 'She actually found the lecture interesting', os termos 'actually' e 'lecture' significam, respectivamente:",
+          "options": [
+            "atualmente / leitura",
+            "na verdade / palestra",
+            "atualmente / palestra",
+            "na verdade / leitura"
+          ],
+          "answer": 1,
+          "explanation": "'Actually' é um falso cognato e significa 'na verdade' (não 'atualmente', que é 'currently/nowadays'). 'Lecture' significa 'palestra' (não 'leitura', que é 'reading'). Por isso a frase quer dizer: 'Ela achou a palestra interessante, na verdade.'"
+        }
+      ]
+    },
+    {
+      "id": "ing-prevest-02",
+      "title": "Conectivos e coesão: as pistas que organizam o texto",
+      "summary": "Os **conectivos** (*linking words*) ligam ideias e mostram a relação lógica entre elas; reconhecê-los ajuda a responder sem traduzir tudo. Para **adicionar** informação: *and, besides, moreover, furthermore, in addition* (além disso, ademais). Para **contrastar**: *but, however, nevertheless, although, though, even though, despite, in spite of*. Atenção à estrutura: *although / though / even though* + sujeito + verbo (*Although it was raining, we went out*); *despite / in spite of* + substantivo ou gerúndio (*Despite the rain, we went out*). *However* costuma aparecer entre vírgulas ou iniciando a frase (*It was expensive; however, we bought it*).\n\nPara **causa**: *because, since, as* (porque, já que). Para **consequência**: *so* (então), *therefore, thus, as a result* (portanto, como resultado). Para **finalidade**: *to, in order to, so that*. Para **condição**: *if, unless* (a menos que). Para **exemplificar**: *for example, for instance, such as*. Para **alternativa**: *or, otherwise* (caso contrário).\n\nA **coesão** também aparece nas palavras que retomam outras: *it, they, this, these, such* e *the former / the latter* (o primeiro / o último). Em questões do ENEM, o conectivo costuma ser a chave da alternativa correta: se o texto diz *however*, a ideia seguinte contraria a anterior, e não a confirma. Treine identificar a relação antes de traduzir palavra por palavra.",
+      "formulas": [
+        "Contraste: although/though + oração; despite/in spite of + substantivo ou -ing; however entre vírgulas",
+        "Adição: besides, moreover, furthermore, in addition. Causa: because, since, as. Consequência: therefore, thus, as a result",
+        "Condição: if, unless (= if not). Alternativa: otherwise (= caso contrário)",
+        "Referência: it, they, this, these, such, the former / the latter"
+      ],
+      "examples": [
+        "'Although the film was long, it was exciting.' — Embora o filme fosse longo, foi emocionante. (although + sujeito + verbo)",
+        "'Despite the heavy traffic, we arrived on time.' — Apesar do trânsito pesado, chegamos na hora. (despite + substantivo)"
+      ],
+      "keyPoints": [
+        "however marca contraste; therefore marca consequência; moreover marca adição.",
+        "although + sujeito + verbo; despite / in spite of + substantivo ou gerúndio.",
+        "unless = se não; otherwise = caso contrário.",
+        "Pronomes como it, this, they e such retomam ideias já apresentadas."
+      ],
+      "exercises": [
+        {
+          "id": "ing-prevest-02-ex1",
+          "prompt": "Complete a frase: '___ it was very cold, we decided to go to the beach.'",
+          "options": ["Although", "Despite", "However", "Because"],
+          "answer": 0,
+          "explanation": "A frase depois da lacuna tem sujeito e verbo ('it was very cold'), então o conectivo de contraste adequado é 'Although'. 'Despite' exigiria um substantivo ou gerúndio ('Despite the cold...'); 'However' não liga as duas orações dessa forma; 'Because' inverteria a lógica."
+        },
+        {
+          "id": "ing-prevest-02-ex2",
+          "prompt": "No trecho 'The app is free; however, it shows many ads', a palavra 'however' indica que as duas ideias:",
+          "options": [
+            "somam-se e se complementam",
+            "se opõem, apresentando um contraste",
+            "indicam causa e consequência",
+            "apresentam exemplos concretos"
+          ],
+          "answer": 1,
+          "explanation": "'However' (contudo, entretanto) introduz uma ideia contrária à anterior: o aplicativo é gratuito, mas, em contrapartida, mostra muitos anúncios. Não indica soma, causa ou exemplo."
+        }
+      ]
+    }
+  ]
+}

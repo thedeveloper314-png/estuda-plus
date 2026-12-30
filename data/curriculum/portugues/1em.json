@@ -1,0 +1,100 @@
+{
+  "subjectId": "portugues",
+  "year": "1em",
+  "modules": [
+    {
+      "id": "por-1em-01",
+      "title": "Formação de palavras: morfemas, derivação e composição",
+      "summary": "As palavras podem ser primitivas (não derivam de outra no português, como 'pedra' e 'flor') ou derivadas (formadas a partir de outra, como 'pedreiro' e 'florista'). A menor unidade com significado de uma palavra é o morfema. O radical guarda o sentido básico; os afixos (prefixos e sufixos) modificam esse sentido; as desinências indicam gênero, número, pessoa, tempo e modo.\n\nA derivação ocorre quando se acrescenta um afixo à palavra primitiva. Na derivação prefixal, coloca-se um prefixo antes do radical: 'infeliz' (in- + feliz). Na sufixal, acrescenta-se um sufixo depois: 'felizmente' (feliz + -mente). Na parassintética, prefixo e sufixo entram ao mesmo tempo: 'entardecer' (en- + tarde + -ecer). Há ainda a derivação regressiva ('o debate', formado a partir de 'debater') e a imprópria, quando uma palavra muda de classe: 'o jantar' (verbo usado como substantivo).\n\nA composição forma palavras novas a partir de duas ou mais palavras. Na justaposição, as palavras mantêm sua forma: 'guarda-chuva', 'passatempo'. Na aglutinação, os elementos se fundem, com perda de fonema: 'planalto' (plano + alto) e 'aguardente' (água + ardente).\n\nPara identificar o processo, compare a palavra com sua base e teste: se prefixo e sufixo só funcionam juntos, é parassintética; se há duas palavras unidas, é composição.",
+      "formulas": [
+        "Morfema = menor unidade portadora de significado. Radical = sentido básico.",
+        "Derivação: prefixal (in-), sufixal (-mente), parassintética (prefixo + sufixo ao mesmo tempo), regressiva e imprópria.",
+        "Parassintética: retirar prefixo e sufixo ao mesmo tempo deixa a palavra sem sentido (entardecer: *tardecer, *entarde).",
+        "Composição: justaposição (mantém as palavras: guarda-chuva) x aglutinação (fusão: planalto)."
+      ],
+      "examples": [
+        "'Infelizmente' = in- (prefixo de negação) + feliz (radical) + -mente (sufixo). A palavra pode ser formada por derivação prefixal e sufixal, pois 'infeliz' e 'felizmente' já existem na língua.",
+        "'Entardecer' = en- + tarde + -ecer. Não existem 'tardecer' nem 'entarde', portanto a derivação é parassintética."
+      ],
+      "keyPoints": [
+        "Palavras derivadas nascem de outra palavra; primitivas não derivam de nada no português.",
+        "Prefixos vêm antes do radical; sufixos, depois.",
+        "Na parassintética, prefixo e sufixo são acrescentados simultaneamente.",
+        "Na composição por justaposição as palavras se mantêm; na aglutinação, elas se fundem."
+      ],
+      "exercises": [
+        {
+          "id": "por-1em-01-ex1",
+          "prompt": "Qual alternativa apresenta uma palavra formada por derivação parassintética?",
+          "options": [
+            "Infeliz",
+            "Entardecer",
+            "Guarda-chuva",
+            "Felizmente"
+          ],
+          "answer": 1,
+          "explanation": "'Entardecer' vem de 'tarde' e recebe ao mesmo tempo o prefixo en- e o sufixo -ecer. Como 'tardecer' e 'entarde' não existem, a derivação é parassintética. 'Infeliz' é derivação prefixal; 'felizmente' é sufixal; 'guarda-chuva' é composição por justaposição."
+        },
+        {
+          "id": "por-1em-01-ex2",
+          "prompt": "A palavra 'planalto' (formada de 'plano' + 'alto') resulta de qual processo de formação de palavras?",
+          "options": [
+            "Derivação prefixal.",
+            "Composição por justaposição.",
+            "Derivação parassintética.",
+            "Composição por aglutinação."
+          ],
+          "answer": 3,
+          "explanation": "'Planalto' surge da união de duas palavras ('plano' + 'alto') com perda de fonema (a redução de 'plano' para 'plan-'), o que caracteriza a composição por aglutinação. Na justaposição, as palavras manteriam sua forma ('guarda-chuva'). Não é derivação, pois há duas bases e não afixos."
+        }
+      ]
+    },
+    {
+      "id": "por-1em-02",
+      "title": "Funções da linguagem e leitura de textos multimodais",
+      "summary": "A linguagem não serve apenas para informar: ela pode expressar sentimentos, convencer, testar o contato, explicar o próprio código ou chamar a atenção pela forma. As funções da linguagem, estudadas a partir do linguista Roman Jakobson, indicam qual elemento da comunicação está em destaque em cada texto.\n\nNa função referencial (ou denotativa), o foco é o contexto ou o fato: é a linguagem das notícias e dos livros didáticos. Na emotiva (ou expressiva), destaca-se o emissor, com marcas de primeira pessoa e emoções, como em diários e poemas líricos. Na apelativa (ou conativa), o foco é o receptor: trata-se de convencer ou orientar alguém, com verbos no imperativo e vocativos, típica da propaganda. Na fática, o objetivo é testar ou manter o contato ('Alô?', 'Tudo bem?'). Na metalinguística, a linguagem fala de si mesma, como em definições de dicionário e aulas de gramática. Na poética, o foco é a mensagem e sua forma, como em poemas, slogans e jogos de palavras.\n\nHoje, muitos textos são multimodais: combinam palavras, imagens, sons, cores e layout. Para ler uma charge, um meme, um infográfico ou um anúncio, é preciso integrar todos esses elementos, pois o sentido nasce da relação entre eles. Ignorar a imagem ou o contexto pode levar a uma interpretação incompleta.",
+      "formulas": [
+        "Referencial → contexto/fato; Emotiva → emissor; Apelativa → receptor.",
+        "Fática → contato; Metalinguística → código; Poética → mensagem (forma).",
+        "Apelativa costuma usar imperativo, vocativo e 2ª pessoa.",
+        "Texto multimodal = palavra + imagem + som + cores + layout; leia tudo em conjunto."
+      ],
+      "examples": [
+        "'Compre agora e ganhe 30% de desconto! Últimas unidades!' → função apelativa, pois o verbo no imperativo e o apelo direto buscam convencer o receptor.",
+        "Definição de dicionário: 'Sintaxe: parte da gramática que estuda a disposição das palavras na frase.' → função metalinguística, pois a linguagem explica o próprio código linguístico."
+      ],
+      "keyPoints": [
+        "As funções da linguagem indicam qual elemento da comunicação está em destaque.",
+        "Notícias tendem à função referencial; propagandas, à apelativa; poemas, à poética.",
+        "A função metalinguística aparece quando a linguagem explica a si mesma.",
+        "Em textos multimodais, palavras, imagens e layout se completam na construção do sentido."
+      ],
+      "exercises": [
+        {
+          "id": "por-1em-02-ex1",
+          "prompt": "Leia o anúncio: 'Compre agora e ganhe 30% de desconto! Últimas unidades!' Qual função da linguagem predomina nesse texto?",
+          "options": [
+            "Emotiva, pois expressa os sentimentos de quem escreve.",
+            "Fática, pois serve apenas para testar o canal de comunicação.",
+            "Apelativa (conativa), pois busca convencer ou orientar o receptor, com verbos no imperativo.",
+            "Metalinguística, pois explica o próprio código da língua."
+          ],
+          "answer": 2,
+          "explanation": "O uso do imperativo 'Compre' e o apelo direto ao leitor ('ganhe 30%') têm como foco o receptor, tentando convencê-lo a agir. Por isso, a função é apelativa ou conativa. Emotiva destacaria o emissor; fática testaria o contato; metalinguística explicaria a própria linguagem."
+        },
+        {
+          "id": "por-1em-02-ex2",
+          "prompt": "Em um dicionário, aparece o verbete: 'Sintaxe: parte da gramática que estuda a disposição das palavras na frase.' Qual função da linguagem predomina nesse trecho?",
+          "options": [
+            "Referencial, porque informa dados objetivos da realidade.",
+            "Poética, porque valoriza a sonoridade e a forma das palavras.",
+            "Fática, porque testa se o leitor está acompanhando a mensagem.",
+            "Metalinguística, porque a linguagem é usada para explicar a própria linguagem."
+          ],
+          "answer": 3,
+          "explanation": "Ao definir um termo da própria língua, o dicionário usa a linguagem para falar de si mesma, o que caracteriza a função metalinguística. A função referencial informaria fatos do mundo; a poética destacaria a forma; a fática, o contato."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "subjectId": "matematica",
+  "year": "8ef",
+  "modules": [
+    {
+      "id": "mat-8ef-01",
+      "title": "Potenciação e radiciação: propriedades e raiz quadrada",
+      "summary": "A potenciação é uma multiplicação de fatores iguais: 2⁵ = 2 · 2 · 2 · 2 · 2 = 32, onde 2 é a base e 5 é o expoente. As propriedades das potências permitem simplificar contas sem desenvolver tudo: ao multiplicar potências de mesma base, conservamos a base e somamos os expoentes; ao dividir, subtraímos os expoentes; numa potência de potência, multiplicamos os expoentes; e a potência de um produto é o produto das potências. Além disso, todo número diferente de zero elevado a zero é igual a 1, e um expoente negativo indica o inverso da potência: a⁻ⁿ = 1/aⁿ.\n\nA radiciação é a operação inversa da potenciação: √36 = 6 porque 6² = 36. Os quadrados perfeitos (1, 4, 9, 16, 25, 36, 49, 64, 81, 100, ...) têm raiz quadrada exata. Para números que não são quadrados perfeitos, estimamos a raiz entre dois inteiros consecutivos: √50 está entre 7 e 8, pois 7² = 49 e 8² = 64, bem próximo de 7,07. As propriedades dos radicais ajudam a simplificar expressões, mas atenção: a raiz não se distribui sobre a soma, ou seja, √(a + b) é diferente de √a + √b.",
+      "formulas": [
+        "aᵐ · aⁿ = aᵐ⁺ⁿ e aᵐ ÷ aⁿ = aᵐ⁻ⁿ (a ≠ 0)",
+        "(aᵐ)ⁿ = aᵐ·ⁿ e (a · b)ⁿ = aⁿ · bⁿ",
+        "a⁰ = 1 (a ≠ 0) e a⁻ⁿ = 1/aⁿ (a ≠ 0)",
+        "√(a · b) = √a · √b e √(a/b) = √a/√b (a, b ≥ 0, b ≠ 0)"
+      ],
+      "examples": [
+        "Simplifique (2³ · 2⁴) ÷ 2⁵. Na multiplicação somamos os expoentes: 2³ · 2⁴ = 2⁷. Na divisão subtraímos: 2⁷ ÷ 2⁵ = 2² = 4.",
+        "Calcule √144 + √81. Como 12² = 144 e 9² = 81, temos 12 + 9 = 21. Cuidado: √(144 + 81) = √225 = 15, diferente de 21 — a raiz não se distribui na soma."
+      ],
+      "keyPoints": [
+        "Multiplicação de potências de mesma base: conserva-se a base e somam-se os expoentes.",
+        "Potência de potência: multiplicam-se os expoentes.",
+        "Todo número diferente de zero elevado a zero é igual a 1.",
+        "A raiz quadrada é a operação inversa da potência de expoente 2.",
+        "√(a + b) ≠ √a + √b: a raiz não se distribui na soma."
+      ],
+      "exercises": [
+        {
+          "id": "mat-8ef-01-ex1",
+          "prompt": "Qual é o valor da expressão (3²)³ ÷ 3⁴?",
+          "options": ["3", "9", "27", "81"],
+          "answer": 1,
+          "explanation": "(3²)³ = 3⁶, pois multiplicamos os expoentes. Então 3⁶ ÷ 3⁴ = 3² = 9. Quem soma os expoentes em vez de multiplicá-los em (3²)³ chega a 3⁵ ÷ 3⁴ = 3, que é uma das alternativas erradas."
+        },
+        {
+          "id": "mat-8ef-01-ex2",
+          "prompt": "Uma sala quadrada tem 100 m² de área. Qual é a medida do lado dessa sala e qual seria o novo lado se a área fosse quadruplicada?",
+          "options": ["10 m e 20 m", "10 m e 40 m", "25 m e 50 m", "50 m e 100 m"],
+          "answer": 0,
+          "explanation": "A área do quadrado é l², logo l = √100 = 10 m. Quadruplicando a área: 4 × 100 = 400 m² e o novo lado é √400 = 20 m. O lado dobra, mas a área fica 4 vezes maior, pois a área depende do quadrado do lado."
+        }
+      ]
+    },
+    {
+      "id": "mat-8ef-02",
+      "title": "Ângulos e triângulos: classificações e soma dos ângulos",
+      "summary": "Um ângulo é a abertura formada por duas semirretas com a mesma origem. Medimos ângulos em graus (°): o ângulo reto tem 90°, o agudo é menor que 90°, o obtuso está entre 90° e 180° e o raso tem 180°. Dois ângulos são complementares quando somam 90° e suplementares quando somam 180°. Quando duas retas se cruzam, os ângulos opostos pelo vértice são iguais.\n\nA soma dos ângulos internos de qualquer triângulo é sempre 180°: disso decorre que um triângulo não pode ter dois ângulos retos e que, se um ângulo é reto, os outros dois são complementares. Quanto aos lados, um triângulo é equilátero quando tem os três lados iguais (e os três ângulos iguais, de 60° cada), isósceles quando tem dois lados iguais (os ângulos da base também são iguais) e escaleno quando os três lados são diferentes. O ângulo externo de um triângulo é igual à soma dos dois ângulos internos não adjacentes a ele. Para um polígono de n lados, a soma dos ângulos internos é (n − 2) · 180°; no quadrilátero, por exemplo, é 360°.",
+      "formulas": [
+        "Ângulos complementares: a + b = 90°; suplementares: a + b = 180°",
+        "Soma dos ângulos internos de um triângulo: 180°",
+        "Ângulo externo do triângulo = soma dos dois ângulos internos não adjacentes",
+        "Soma dos ângulos internos de um polígono de n lados: S = (n − 2) · 180°"
+      ],
+      "examples": [
+        "Um triângulo tem ângulos internos medindo 2x, 3x e 4x. Como 2x + 3x + 4x = 180°, vem 9x = 180° e x = 20°. Os ângulos são 40°, 60° e 80°: todos agudos, logo o triângulo é acutângulo.",
+        "Num triângulo isósceles, os dois ângulos da base medem 50° cada. O terceiro ângulo vale 180° − 50° − 50° = 80°. O ângulo externo adjacente a esse ângulo do vértice mede 180° − 80° = 100°, que também é a soma 50° + 50° dos internos não adjacentes."
+      ],
+      "keyPoints": [
+        "Agudo < 90°, reto = 90°, obtuso entre 90° e 180°, raso = 180°.",
+        "A soma dos ângulos internos de qualquer triângulo é 180°.",
+        "Equilátero: todos os ângulos medem 60°. Isósceles: os ângulos da base são iguais.",
+        "Cada ângulo externo é a soma dos dois internos não adjacentes a ele.",
+        "Polígono de n lados: S = (n − 2) · 180°, sendo 360° no quadrilátero."
+      ],
+      "exercises": [
+        {
+          "id": "mat-8ef-02-ex1",
+          "prompt": "Em um triângulo, dois ângulos internos medem 35° e 65°. Qual é a medida do terceiro ângulo e como se classifica esse triângulo quanto aos ângulos?",
+          "options": [
+            "70° e acutângulo",
+            "80° e retângulo",
+            "80° e acutângulo",
+            "100° e obtusângulo"
+          ],
+          "answer": 2,
+          "explanation": "O terceiro ângulo é 180° − 35° − 65° = 80°. Como os três ângulos (35°, 65° e 80°) são menores que 90°, o triângulo é acutângulo."
+        },
+        {
+          "id": "mat-8ef-02-ex2",
+          "prompt": "Qual é a soma dos ângulos internos de um pentágono e quanto mede cada ângulo interno se o pentágono for regular?",
+          "options": [
+            "360° e 72°",
+            "540° e 108°",
+            "720° e 144°",
+            "540° e 90°"
+          ],
+          "answer": 1,
+          "explanation": "Com n = 5: S = (5 − 2) · 180° = 3 · 180° = 540°. Sendo regular, os 5 ângulos são iguais: 540° ÷ 5 = 108° cada."
+        }
+      ]
+    }
+  ]
+}

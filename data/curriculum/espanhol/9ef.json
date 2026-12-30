@@ -1,0 +1,90 @@
+{
+  "subjectId": "espanhol",
+  "year": "9ef",
+  "modules": [
+    {
+      "id": "esp-9ef-01",
+      "title": "Pretérito indefinido: narrar o que aconteceu",
+      "summary": "O **pretérito indefinido** (pretérito perfeito simples em português) é usado para ações concluídas em um momento específico do passado: *Ayer fui al cine* (Ontem fui ao cinema); *El año pasado viajamos a Argentina* (No ano passado viajamos para a Argentina). Marcadores comuns: *ayer* (ontem), *anteayer* (anteontem), *la semana pasada* (semana passada), *el mes pasado*, *el año pasado*, *hace dos años* (há dois anos) e *en 2020*.\n\nOs verbos **regulares** têm terminações próprias. Para *-ar*: *-é, -aste, -ó, -amos, -asteis, -aron* (*hablé, hablaste, habló, hablamos, hablasteis, hablaron*). Para *-er* e *-ir*: *-í, -iste, -ió, -imos, -isteis, -ieron* (*comí, comiste, comió, comimos, comisteis, comieron*; *viví, viviste, vivió, vivimos, vivisteis, vivieron*). Observe os acentos em *hablé, habló, comí, comió*.\n\nMuitos verbos são **irregulares** e precisam ser memorizados: *ser* e *ir* têm a mesma conjugação (*fui, fuiste, fue, fuimos, fuisteis, fueron*); *estar* (*estuve, estuviste, estuvo...*), *tener* (*tuve, tuviste, tuvo...*), *hacer* (*hice, hiciste, hizo, hicimos, hicisteis, hicieron*), *poder* (*pude...*), *poner* (*puse...*) e *venir* (*vine...*). Exemplo: *Ayer hice la tarea y luego fui a jugar fútbol con mis amigos* (Ontem fiz a lição e depois fui jogar futebol com meus amigos).",
+      "formulas": [
+        "-ar: -é, -aste, -ó, -amos, -asteis, -aron (hablé, hablaste, habló...)",
+        "-er/-ir: -í, -iste, -ió, -imos, -isteis, -ieron (comí, comiste; viví, viviste)",
+        "Irregulares: ser/ir → fui; estar → estuve; tener → tuve; hacer → hice; poder → pude; poner → puse",
+        "Marcadores: ayer, la semana pasada, el año pasado, hace dos años, en 2020"
+      ],
+      "examples": [
+        "'Ayer fui al cine con mis amigos y vimos una película muy buena.' — Ontem fui ao cinema com meus amigos e vimos um filme muito bom.",
+        "'El año pasado viajamos a Argentina.' — No ano passado viajamos para a Argentina."
+      ],
+      "keyPoints": [
+        "O indefinido indica ação concluída em um momento específico do passado.",
+        "Terminações: -ar → -é, -aste, -ó...; -er/-ir → -í, -iste, -ió...",
+        "Ser e ir têm a mesma forma: fui, fuiste, fue, fuimos, fuisteis, fueron.",
+        "Acentos diferenciam pessoas e tempos: hablo (presente) / habló (passado)."
+      ],
+      "exercises": [
+        {
+          "id": "esp-9ef-01-ex1",
+          "prompt": "Complete: 'Ayer ___ al cine y ___ una película excelente.'",
+          "options": ["voy / veo", "fui / vi", "fui / veo", "vas / vi"],
+          "answer": 1,
+          "explanation": "'Ayer' exige o pretérito indefinido. O passado de 'ir' é 'fui' e o de 'ver' é 'vi': 'Ayer fui al cine y vi una película excelente.' As outras opções misturam presente e passado ou usam a pessoa errada."
+        },
+        {
+          "id": "esp-9ef-01-ex2",
+          "prompt": "Qual frase está correta no pretérito indefinido?",
+          "options": [
+            "Juan comió paella anoche.",
+            "Juan comó paella anoche.",
+            "Juan comieron paella anoche.",
+            "Juan come paella anoche."
+          ],
+          "answer": 0,
+          "explanation": "No pretérito indefinido, 'comer' com 'Juan' (ele) fica 'comió', com acento na última sílaba: 'Juan comió paella anoche' (Juan comeu paella ontem à noite). 'Comó' tem acento errado, 'comieron' é plural e 'come' é presente."
+        }
+      ]
+    },
+    {
+      "id": "esp-9ef-02",
+      "title": "De compras: roupas, cores, preços e demonstrativos",
+      "summary": "Para fazer compras em espanhol precisamos de vocabulário de **roupas** (*la camisa* = camisa, *la camiseta* = camiseta, *el pantalón* = calça, *los vaqueros* = jeans, *la falda* = saia, *el vestido* = vestido, *la chaqueta* = jaqueta, *el abrigo* = casaco, *los zapatos* = sapatos, *las zapatillas* = tênis, *los calcetines* = meias, *la gorra* = boné), de **cores** (*rojo, azul, verde, negro, blanco, amarillo, naranja, morado, gris, marrón, rosa*) e de **preços**: *¿Cuánto cuesta esta camiseta? — Cuesta veinte euros.* No plural: *¿Cuánto cuestan estos zapatos? — Cuestan cincuenta euros.*\n\nOs **demonstrativos** indicam a distância do objeto em relação a quem fala: *este, esta, estos, estas* (perto de mim); *ese, esa, esos, esas* (perto de você); *aquel, aquella, aquellos, aquellas* (longe de nós dois). Eles concordam em gênero e número com o substantivo: *esta falda, estos pantalones, aquellas camisetas*. As cores também concordam: *una camisa roja, unos zapatos negros*.\n\nExpressões úteis na loja: *¿Me lo puedo probar?* (Posso experimentar?), *¿Tiene una talla más grande?* (Tem um tamanho maior?), *Me queda bien* (Serve bem em mim), *Es muy caro / Es barato* (É muito caro / É barato) e *Me llevo esta camisa* (Vou levar esta camisa). Lembre que para sapato usamos *número* (*el número 38*) e para roupa *talla*.",
+      "formulas": [
+        "Demonstrativos: este/esta/estos/estas (perto); ese/esa/esos/esas (aí); aquel/aquella/aquellos/aquellas (longe)",
+        "Cor concorda com o substantivo: una falda roja / unos zapatos negros",
+        "¿Cuánto cuesta...? / ¿Cuánto cuestan...? — Cuesta... / Cuestan...",
+        "Na loja: ¿Me lo puedo probar? / Me queda bien. / Me llevo este pantalón."
+      ],
+      "examples": [
+        "'¿Cuánto cuestan estos zapatos? — Cuestan cincuenta y nueve euros.' — Quanto custam estes sapatos? — Custam cinquenta e nove euros.",
+        "'Me llevo esta camiseta roja, por favor.' — Vou levar esta camiseta vermelha, por favor."
+      ],
+      "keyPoints": [
+        "este indica perto de quem fala; ese, perto de quem ouve; aquel, longe dos dois.",
+        "Os demonstrativos concordam em gênero e número: esta falda, aquellos zapatos.",
+        "As cores também concordam: camisa roja, pantalones negros.",
+        "Use cuesta para um item e cuestan para vários."
+      ],
+      "exercises": [
+        {
+          "id": "esp-9ef-02-ex1",
+          "prompt": "Complete: '¿Cuánto ___ ___ zapatos?'",
+          "options": ["cuesta / esta", "cuestan / estos", "cuestan / estas", "cuesta / estos"],
+          "answer": 1,
+          "explanation": "'Zapatos' é masculino plural, então o demonstrativo é 'estos' e o verbo 'costar' fica 'cuestan'. 'Esta/estas' são femininos e 'cuesta' é singular."
+        },
+        {
+          "id": "esp-9ef-02-ex2",
+          "prompt": "Qual frase está correta em espanhol?",
+          "options": [
+            "Quiero aquella falda roja.",
+            "Quiero aquella falda rojo.",
+            "Quiero aquel falda roja.",
+            "Quiero aquella roja falda."
+          ],
+          "answer": 0,
+          "explanation": "'Falda' é feminino singular, então o demonstrativo é 'aquella' e a cor concorda: 'roja'. Além disso, em espanhol o adjetivo costuma vir depois do substantivo, como em 'aquella falda roja'."
+        }
+      ]
+    }
+  ]
+}

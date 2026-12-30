@@ -1,0 +1,102 @@
+{
+  "subjectId": "ed-financeira",
+  "year": "prevest",
+  "modules": [
+    {
+      "id": "fin-prevest-01",
+      "title": "Porcentagem e matemática financeira no ENEM: estratégias de cálculo",
+      "summary": "A educação financeira aparece no ENEM sobretudo em questões de matemática que envolvem porcentagem, proporção, juros, descontos e comparação de ofertas. O primeiro passo é identificar qual é a **base** do cálculo: aumento e desconto sempre incidem sobre um valor de referência, e dois percentuais sucessivos não podem ser somados. Para aplicar um aumento de p%, multiplica-se por (1 + p/100); para um desconto, por (1 − p/100). Variações percentuais são calculadas por (valor final − valor inicial) ÷ valor inicial × 100%.\n\nEm **juros simples**, o juro incide sempre sobre o capital inicial: J = C × i × t e M = C × (1 + i × t). Em **juros compostos**, os juros são incorporados ao capital a cada período: M = C × (1 + i)^t. Antes de aplicar a fórmula, converta a taxa percentual em decimal (10% = 0,10) e deixe taxa e tempo na mesma unidade. Em prazos longos, os juros compostos crescem muito mais rápido que os simples.\n\nMuitas questões podem ser resolvidas por estimativa. Retire os dados, verifique se a pergunta pede total, parcela, juro ou taxa e elimine alternativas com ordem de grandeza absurda. Em tabelas e gráficos, compare valores absolutos e percentuais com cuidado.",
+      "formulas": [
+        "p% de N = (p/100) × N; aumento: N × (1 + p/100); desconto: N × (1 − p/100).",
+        "Variação percentual = (valor final − valor inicial) ÷ valor inicial × 100%.",
+        "Juros simples: J = C × i × t e M = C × (1 + i × t).",
+        "Juros compostos: M = C × (1 + i)^t; taxa e tempo na mesma unidade."
+      ],
+      "examples": [
+        "Um produto passou de R$ 250,00 para R$ 200,00. A variação é (200 − 250) ÷ 250 = −0,20 = −20%, ou seja, desconto de 20%.",
+        "Um capital de R$ 2.000,00 a 5% ao mês por 2 meses, em juros compostos, vira 2.000 × (1,05)^2 = 2.000 × 1,1025 = R$ 2.205,00."
+      ],
+      "keyPoints": [
+        "Identifique a base correta de cada porcentagem antes de calcular.",
+        "Descontos e aumentos sucessivos multiplicam fatores; não se somam.",
+        "Taxa decimal e unidades compatíveis evitam erros em juros.",
+        "Juros compostos crescem mais rápido que simples no longo prazo.",
+        "Estimar a ordem de grandeza ajuda a eliminar alternativas absurdas."
+      ],
+      "exercises": [
+        {
+          "id": "fin-prevest-01-ex1",
+          "prompt": "Um produto que custava R$ 250,00 passou a ser vendido por R$ 200,00. Qual foi a porcentagem de desconto?",
+          "options": [
+            "10%",
+            "20%",
+            "25%",
+            "50%"
+          ],
+          "answer": 1,
+          "explanation": "O desconto em reais foi 250 − 200 = R$ 50,00. Em relação ao preço inicial, 50 ÷ 250 = 0,20 = 20%. O valor 25% apareceria se a base fosse o preço final (50 ÷ 200), o que está incorreto."
+        },
+        {
+          "id": "fin-prevest-01-ex2",
+          "prompt": "Um capital de R$ 2.000,00 é aplicado a juros compostos de 5% ao mês durante 2 meses. Qual é o montante final?",
+          "options": [
+            "R$ 2.100,00",
+            "R$ 2.200,00",
+            "R$ 2.205,00",
+            "R$ 2.400,00"
+          ],
+          "answer": 2,
+          "explanation": "M = C × (1 + i)^t = 2.000 × (1,05)^2 = 2.000 × 1,1025 = R$ 2.205,00. O valor R$ 2.200,00 seria o montante em juros simples, e R$ 2.100,00 corresponderia a apenas um mês."
+        }
+      ]
+    },
+    {
+      "id": "fin-prevest-02",
+      "title": "Estatística, consumo e cidadania financeira no ENEM",
+      "summary": "Além de contas, o ENEM cobra a leitura crítica de dados e de situações de consumo. Em estatística, aparecem média, mediana, moda, amplitude, desvio padrão e leitura de gráficos e tabelas. A **média ponderada** é comum quando cada valor tem um peso diferente: soma-se o produto de cada valor pelo seu peso e divide-se pela soma dos pesos. A **mediana** é o valor central após ordenar os dados e sofre menos influência de valores extremos do que a média. O **desvio padrão** indica o quanto os dados se afastam da média.\n\nEssas ferramentas ajudam a analisar situações de consumo: comparar custo total de um parcelamento com o à vista, calcular o preço por unidade, avaliar juros e inflação no orçamento e interpretar pesquisas de preços. Um gráfico com eixo cortado pode exagerar uma diferença; uma amostra pequena pode não representar a população; e uma taxa percentual sem base pode levar a conclusões erradas. Verifique sempre fonte, escala, unidade e contexto.\n\nA **cidadania financeira** aparece em questões sobre orçamento familiar, crédito responsável, endividamento, sistemas de pagamento, impostos e direitos do consumidor. O Código de Defesa do Consumidor garante informações claras, proteção contra publicidade enganosa e direito de arrependimento em compras fora do estabelecimento, como pela internet. Saber comparar ofertas, exigir nota fiscal e planejar os gastos fortalece a autonomia do consumidor.",
+      "formulas": [
+        "Média ponderada = soma dos produtos (valor × peso) ÷ soma dos pesos.",
+        "Mediana = valor central após ordenar os dados; com quantidade par, média dos dois centrais.",
+        "Desvio padrão mede a dispersão dos dados em relação à média.",
+        "Custo total de uma compra parcelada = valor da parcela × número de parcelas."
+      ],
+      "examples": [
+        "Um mercado oferece 3 kg de arroz por R$ 21,00 e 5 kg por R$ 32,50. O preço por quilo é R$ 7,00 e R$ 6,50, respectivamente; a segunda oferta é mais vantajosa.",
+        "Um produto custa R$ 400,00 à vista, ou 4 parcelas de R$ 110,00. O total parcelado é R$ 440,00, ou seja, R$ 40,00 a mais, o que representa 10% sobre o preço à vista."
+      ],
+      "keyPoints": [
+        "Média ponderada considera o peso de cada valor.",
+        "A mediana resiste mais a valores extremos que a média.",
+        "Desvio padrão e amplitude medem dispersão dos dados.",
+        "Gráficos e porcentagens precisam ser lidos com base, escala e fonte.",
+        "Comparar custo total e preço por unidade fortalece o consumo consciente."
+      ],
+      "exercises": [
+        {
+          "id": "fin-prevest-02-ex1",
+          "prompt": "Um aluno teve nota 6 em uma prova com peso 2, nota 8 em outra com peso 3 e nota 9 em uma terceira com peso 5. Qual é a média ponderada desse aluno?",
+          "options": [
+            "7,7",
+            "8,0",
+            "8,1",
+            "8,5"
+          ],
+          "answer": 2,
+          "explanation": "Multiplicando cada nota pelo peso: 6×2 = 12, 8×3 = 24 e 9×5 = 45. A soma é 81, e a soma dos pesos é 2 + 3 + 5 = 10. Logo, a média ponderada é 81 ÷ 10 = 8,1. A média simples seria 7,67, que ignora os pesos."
+        },
+        {
+          "id": "fin-prevest-02-ex2",
+          "prompt": "Em um conjunto de rendas mensais, uma única pessoa recebe um valor extremamente alto, muito acima das demais. Qual medida de tendência central tende a ser mais influenciada por esse valor extremo?",
+          "options": [
+            "A mediana.",
+            "A média aritmética.",
+            "A moda.",
+            "A frequência absoluta."
+          ],
+          "answer": 1,
+          "explanation": "A média aritmética soma todos os valores e divide pela quantidade, por isso um valor muito alto puxa o resultado para cima. A mediana depende apenas da posição central após a ordenação e sofre menos com extremos; a moda é o valor mais frequente e a frequência absoluta é uma contagem."
+        }
+      ]
+    }
+  ]
+}

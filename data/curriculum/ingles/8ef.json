@@ -1,0 +1,90 @@
+{
+  "subjectId": "ingles",
+  "year": "8ef",
+  "modules": [
+    {
+      "id": "ing-8ef-01",
+      "title": "Past Simple: fatos e ações concluídas no passado",
+      "summary": "O **Past Simple** (passado simples) é usado para ações concluídas em um momento definido do passado. Marcadores de tempo muito comuns: *yesterday* (ontem), *last night/week/year* (ontem à noite/na semana passada/ano passado), *two days ago* (dois dias atrás) e *in 2010*. O verbo *to be* tem formas próprias: *I/He/She/It was* e *You/We/They were*: *I was at home last night* (Eu estava em casa ontem à noite); *They were tired after the game* (Eles estavam cansados depois do jogo).\n\nOs **verbos regulares** recebem *-ed*: *play → played, work → worked*. Verbos terminados em *-e* recebem só *-d* (*live → lived*); consoante + *y* troca *y* por *-ied* (*study → studied*); e alguns dobram a consoante final (*stop → stopped*). Já os **verbos irregulares** têm forma própria e precisam ser memorizados: *go → went, see → saw, eat → ate, have → had, buy → bought, make → made, take → took, come → came, write → wrote*.\n\nNa **negativa** usamos *didn't* + verbo base: *I didn't go to the party* (Eu não fui à festa). Na **pergunta** usamos *Did* + sujeito + verbo base: *Did you see the movie?* — *Yes, I did. / No, I didn't.* Observe que o verbo volta à forma base depois de *did/didn't*: *Did she go?...*, e não *Did she went?*",
+      "formulas": [
+        "To be no passado: I/He/She/It was; You/We/They were",
+        "Regular: +ed (played); -e → +d (lived); consoante + y → ied (studied)",
+        "Negativa: didn't + verbo base (He didn't study.)",
+        "Pergunta: Did + sujeito + verbo base? (Did you like it?)"
+      ],
+      "examples": [
+        "'We went to the park and had a great time.' — Nós fomos ao parque e nos divertimos muito.",
+        "'Did you watch the game last night?' — 'No, I didn't.' — Você assistiu ao jogo ontem à noite? — Não."
+      ],
+      "keyPoints": [
+        "Past Simple indica ação concluída: yesterday, last week, two days ago.",
+        "Depois de did/didn't o verbo fica sempre na forma base.",
+        "Verbos irregulares não recebem -ed: go → went, eat → ate, have → had.",
+        "was para I/he/she/it; were para you/we/they."
+      ],
+      "exercises": [
+        {
+          "id": "ing-8ef-01-ex1",
+          "prompt": "Complete a frase: 'We ___ to the park yesterday and we ___ a great time.'",
+          "options": ["go / have", "went / have", "went / had", "goes / had"],
+          "answer": 2,
+          "explanation": "'Yesterday' pede Past Simple. O passado irregular de 'go' é 'went' e o de 'have' é 'had': 'We went to the park yesterday and we had a great time.' As demais opções misturam formas do presente com o passado."
+        },
+        {
+          "id": "ing-8ef-01-ex2",
+          "prompt": "Qual frase está correta no Past Simple?",
+          "options": [
+            "I didn't went to school yesterday.",
+            "Did you saw the movie?",
+            "She didn't studied for the test.",
+            "He didn't study for the test."
+          ],
+          "answer": 3,
+          "explanation": "Depois de 'didn't' e de 'did' o verbo volta à forma base. Por isso a correta é 'He didn't study for the test.' As outras mantêm o verbo no passado ('went', 'saw', 'studied'), o que não acontece em inglês."
+        }
+      ]
+    },
+    {
+      "id": "ing-8ef-02",
+      "title": "Lugares da cidade, preposições de lugar e direções",
+      "summary": "Quando andamos pela cidade ou perguntamos onde fica algo, precisamos de **nomes de lugares**, **preposições de lugar** e **expressões para pedir e dar direções**. Lugares comuns: *bank* (banco), *pharmacy* (farmácia), *supermarket* (supermercado), *bakery* (padaria), *museum* (museu), *library* (biblioteca), *park* (parque), *hospital* (hospital), *bus station* (rodoviária), *post office* (correios) e *market* (feira/mercado).\n\nAs preposições localizam esses lugares: *next to* (ao lado de), *between... and...* (entre... e...), *across from* (do outro lado da rua, em frente a), *in front of* (em frente a), *behind* (atrás de), *near* (perto de) e *on the corner of* (na esquina de). Exemplos: *The pharmacy is next to the bank* (A farmácia fica ao lado do banco); *There is a park between the school and the museum* (Há um parque entre a escola e o museu); *The supermarket is across from the hospital* (O supermercado fica em frente ao hospital).\n\nPara **pedir informação**, dizemos *Excuse me, how do I get to the museum?* (Com licença, como eu chego ao museu?) ou *Is there a pharmacy near here?* (Há uma farmácia por perto?). Para **dar direções**: *Go straight ahead* (Siga em frente), *turn left* (vire à esquerda), *turn right* (vire à direita), *It's on your left/right* (Fica à sua esquerda/direita), *It's about five minutes on foot* (Fica a uns cinco minutos a pé).",
+      "formulas": [
+        "next to (ao lado de) / between A and B (entre A e B) / across from (em frente a, do outro lado)",
+        "in front of (em frente a) / behind (atrás de) / near (perto de) / on the corner of (na esquina de)",
+        "Perguntas: Where is the...? / Is there a... near here? / How do I get to...?",
+        "Direções: Go straight ahead. / Turn left. / Turn right. / It's on your right."
+      ],
+      "examples": [
+        "'Excuse me, is there a pharmacy near here?' — 'Yes, it's across from the park.' — Com licença, há uma farmácia por perto? — Sim, fica em frente ao parque.",
+        "'Go straight ahead and turn right at the bank.' — Siga em frente e vire à direita no banco."
+      ],
+      "keyPoints": [
+        "between precisa de dois elementos: between the bank and the school.",
+        "across from = do outro lado da rua; in front of = em frente a.",
+        "Para pedir informação: Excuse me, how do I get to...?",
+        "Turn left/right não leva preposição; 'on the left/right' indica o lado."
+      ],
+      "exercises": [
+        {
+          "id": "ing-8ef-02-ex1",
+          "prompt": "Complete: 'The supermarket is ___ the bank and the pharmacy.'",
+          "options": ["on", "under", "across", "between"],
+          "answer": 3,
+          "explanation": "A estrutura 'between A and B' significa 'entre A e B'. Como há dois lugares citados e a ligação com 'and', a opção correta é 'between'. 'Across' precisaria de 'from' (across from = em frente a) e 'on'/'under' não formam o sentido pedido."
+        },
+        {
+          "id": "ing-8ef-02-ex2",
+          "prompt": "Qual frase traduz corretamente 'A farmácia fica ao lado do banco'?",
+          "options": [
+            "The pharmacy is behind the bank.",
+            "The pharmacy is next to the bank.",
+            "The pharmacy is under the bank.",
+            "The pharmacy is between the bank."
+          ],
+          "answer": 1,
+          "explanation": "'Ao lado de' é 'next to', então 'The pharmacy is next to the bank.' 'Behind' é atrás, 'under' é embaixo e 'between' precisa de dois elementos ligados por 'and'."
+        }
+      ]
+    }
+  ]
+}

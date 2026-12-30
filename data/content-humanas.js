@@ -8,11 +8,74 @@ window.STUDY_DATA.subjects.push(
   { id: "historia", name: "História", icon: "🏛️", color: "#f59e0b", description: "História do Brasil e mundial, das revoluções à contemporaneidade." },
   { id: "geografia", name: "Geografia", icon: "🌍", color: "#10b981", description: "Relevo, clima, hidrografia, demografia, urbanização e globalização." },
   { id: "biologia", name: "Biologia", icon: "🧬", color: "#3b82f6", description: "Citologia, metabolismo, genética, ecologia e evolução." },
-  { id: "ingles", name: "Inglês", icon: "🇬🇧", color: "#8b5cf6", description: "Tempos verbais, conectivos, vocabulário e estratégias de leitura para o ENEM." }
+  { id: "ingles", name: "Inglês", icon: "🇬🇧", color: "#8b5cf6", description: "Tempos verbais, conectivos, vocabulário e estratégias de leitura para o ENEM." },
+  { id: "redacao", name: "Redação", icon: "✍️", color: "#6b7280", description: "Técnicas de argumentação, estrutura dissertativa e prática para vestibulares." }
 );
 
 // ============================================================
-// RESUMOS — PORTUGUÊS
+// RESUMOS — GEOGRAFIA
+// ============================================================
+window.STUDY_DATA.summaries.push({
+  id: "geo-5ef",
+  subjectId: "geografia",
+  title: "O Espaço Geográfico Brasileiro",
+  body: "O **espaço geográfico brasileiro** é a organização resultante da interação entre elementos naturais (relevo, clima, vegetação) e atividades humanas. O território, com vastas dimensões, apresenta divisões político-administrativas que facilitam a gestão. A *cartografia* é a ferramenta básica para representar esse espaço, utilizando mapas, escalas e convenções.\n\n**Brasil: localização e dimensões.** Situado na América do Sul, o Brasil possui extensas fronteiras e clima majoritariamente tropical. A diversidade geográfica é marcada por grandes rios, planaltos e planícies. A organização do espaço ocorre conforme a ocupação histórica, partindo do litoral para o interior, o que define hoje a concentração populacional.\n\n**Divisão regional.** O IBGE divide o país em cinco grandes regiões (Norte, Nordeste, Centro-Oeste, Sudeste e Sul), baseando-se em aspectos sociais, econômicos e físicos. Cada região possui dinâmicas próprias, influenciadas pelos recursos naturais disponíveis e pela infraestrutura instalada. A compreensão do nosso espaço passa por entender a relação entre o homem e o ambiente, buscando sempre o desenvolvimento sustentável e o respeito às diferenças culturais que compõem a identidade do povo brasileiro.\n\n**Dica de estudo.** Ao estudar mapas, sempre observe a escala, a legenda e a fonte. A escala indica a redução do terreno no mapa, enquanto a legenda explica os símbolos utilizados.",
+  keyPoints: ["O Brasil situa-se majoritariamente na América do Sul.", "O IBGE divide o Brasil em cinco grandes regiões.", "O espaço geográfico é a interação entre natureza e sociedade.", "Cartografia é essencial para visualizar o território."],
+  tags: ["Geografia", "Brasil", "Ensino Fundamental"]
+});
+
+// ============================================================
+// FLASHCARDS — GEOGRAFIA
+// ============================================================
+window.STUDY_DATA.decks.push({
+  id: "deck-geo-5ef",
+  subjectId: "geografia",
+  title: "O Espaço Geográfico Brasileiro",
+  cards: [
+    { front: "O que é o espaço geográfico?", back: "É a transformação da natureza resultante das atividades humanas ao longo do tempo." },
+    { front: "Quais são as cinco regiões do Brasil segundo o IBGE?", back: "Norte, Nordeste, Centro-Oeste, Sudeste e Sul." },
+    { front: "O que é cartografia?", back: "É o conjunto de técnicas utilizadas para a representação da superfície terrestre em mapas e globos." },
+    { front: "Qual o clima predominante no Brasil?", back: "Clima tropical." },
+    { front: "O que indica a escala de um mapa?", back: "A relação de proporção entre o tamanho real e o tamanho representado no papel." },
+    { front: "O que é o território brasileiro?", back: "É a base física sobre a qual o Estado brasileiro exerce a sua soberania." },
+    { front: "Onde se concentra a maior parte da população brasileira?", back: "Historicamente, na região litorânea." },
+    { front: "Para que serve a legenda de um mapa?", back: "Para explicar o significado de cores, símbolos e linhas presentes no mapa." },
+    { front: "Quais são os elementos naturais do espaço geográfico?", back: "Relevo, clima, vegetação e hidrografia." },
+    { front: "Qual a importância da organização do espaço geográfico?", back: "Facilita a administração do território, a gestão dos recursos e a vida em sociedade." }
+  ]
+});
+
+// ============================================================
+// QUESTIONÁRIOS — GEOGRAFIA
+// ============================================================
+window.STUDY_DATA.quizzes.push({
+  id: "quiz-geo-5ef",
+  subjectId: "geografia",
+  title: "O Espaço Geográfico Brasileiro",
+  questions: [
+    { prompt: "Como é definido o espaço geográfico?", options: ["Pela natureza isolada do homem.", "Pela interação entre elementos naturais e ações humanas.", "Apenas pelas divisões políticas.", "Pelo clima predominante."], answer: 1, explanation: "O espaço geográfico é o resultado direto da transformação humana sobre a natureza." },
+    { prompt: "Qual instituição realiza a divisão regional do Brasil?", options: ["IBGE", "ONU", "Ministério da Educação", "Forças Armadas"], answer: 0, explanation: "O Instituto Brasileiro de Geografia e Estatística (IBGE) é o responsável oficial pela regionalização do território brasileiro." },
+    { prompt: "A escala de um mapa serve para:", options: ["Dar cor aos países.", "Indicar a proporção entre o real e o desenho.", "Mostrar a capital do país.", "Explicar os nomes das cidades."], answer: 1, explanation: "A escala é fundamental para entender a dimensão do que está sendo representado." },
+    { prompt: "Qual é a região brasileira que abriga a maior parte do litoral e da população histórica?", options: ["Norte", "Centro-Oeste", "Sudeste", "Sul"], answer: 2, explanation: "A região Sudeste concentra a maior parte da população e a história do desenvolvimento econômico litorâneo." },
+    { prompt: "O que encontramos na legenda de um mapa?", options: ["O título da obra.", "A explicação dos símbolos e cores.", "A escala de redução.", "A fonte do mapa."], answer: 1, explanation: "A legenda é indispensável para interpretar as informações visuais de um mapa." },
+    { prompt: "O clima predominante no Brasil é o:", options: ["Polar", "Tropical", "Desértico", "Temperado"], answer: 1, explanation: "Devido à sua localização latitudinal, o Brasil possui clima majoritariamente tropical." },
+    { prompt: "O que forma o espaço geográfico?", options: ["Natureza e sociedade.", "Apenas montanhas.", "Apenas cidades.", "Apenas rios."], answer: 0, explanation: "A combinação de elementos naturais e sociais cria o espaço geográfico." },
+    { prompt: "Por que organizamos o território em regiões?", options: ["Para deixar o mapa bonito.", "Para facilitar a gestão, planejamento e o estudo das dinâmicas.", "Porque as pessoas exigiram.", "Para separar os animais."], answer: 1, explanation: "A regionalização é uma ferramenta de gestão e análise científica." }
+  ]
+});
+
+// ============================================================
+// RESUMOS — REDAÇÃO
+// ============================================================
+window.STUDY_DATA.summaries.push({
+  id: "red-dissertativo",
+  subjectId: "redacao",
+  title: "Estrutura do Texto Dissertativo-Argumentativo",
+  body: "O **texto dissertativo-argumentativo** é o formato padrão exigido na maioria dos vestibulares e no ENEM. Ele se baseia na apresentação de uma tese (opinião) sobre um tema proposto, defendida através de argumentos lógicos e dados. A estrutura clássica é composta por introdução, desenvolvimento e conclusão.\n\n**Introdução.** Deve apresentar o tema de forma clara e declarar a tese (ponto de vista). Uma boa introdução utiliza o repertório sociocultural (citações, dados históricos, notícias) para contextualizar o leitor e demonstrar conhecimento prévio.\n\n**Desenvolvimento.** É a parte central, onde os argumentos são expostos. Recomenda-se trabalhar dois ou três parágrafos, cada um focado em um argumento diferente, sempre conectados entre si por elementos coesivos (conjunções, pronomes). Utilize fatos, comparações e dados para sustentar suas ideias.\n\n**Conclusão.** No ENEM, é fundamental apresentar uma proposta de intervenção, que deve conter agente, ação, meio/modo, efeito e detalhamento. Nos demais vestibulares, a conclusão reafirma a tese à luz dos argumentos discutidos.\n\n**Dica de redação.** Mantenha a clareza e a objetividade. Não use a primeira pessoa ('eu acho') para fortalecer a impessoalidade e a autoridade do seu texto.",
+  keyPoints: ["Estrutura: Introdução (tese), Desenvolvimento (argumentos) e Conclusão (proposta).", "No ENEM, a conclusão exige uma proposta de intervenção completa.", "Use conectivos para manter a coesão entre os parágrafos.", "Evite a primeira pessoa para manter a impessoalidade."],
+  tags: ["Redação", "ENEM", "Argumentação"]
+});
+
 // ============================================================
 window.STUDY_DATA.summaries.push({
   id: "port-figuras",

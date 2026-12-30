@@ -1,0 +1,100 @@
+{
+  "subjectId": "quimica",
+  "year": "8ef",
+  "modules": [
+    {
+      "id": "qui-8ef-01",
+      "title": "Átomos, elementos e tabela periódica",
+      "summary": "Toda matéria é formada por átomos. O átomo tem um núcleo pequeno e denso, com prótons de carga positiva e nêutrons sem carga, e uma eletrosfera onde ficam os elétrons, de carga negativa. O número atômico Z é a quantidade de prótons e identifica o elemento químico. O número de massa A é a soma de prótons e nêutrons: A = Z + n. Em um átomo neutro, o número de elétrons é igual ao de prótons.\n\nO modelo atômico evoluiu: Dalton imaginou esferas maciças; Thomson propôs elétrons espalhados em uma carga positiva; Rutherford descobriu o núcleo; Bohr sugeriu níveis de energia. Atualmente, os elétrons são descritos por orbitais, regiões de probabilidade. Isótopos são átomos do mesmo elemento com números de nêutrons diferentes, como o carbono-12 e o carbono-14. Íons se formam quando o átomo ganha elétrons (ânion, carga negativa) ou perde elétrons (cátion, carga positiva).\n\nA tabela periódica organiza os elementos por número atômico crescente. As linhas horizontais são os períodos e as colunas verticais são os grupos ou famílias. Elementos do mesmo grupo têm propriedades químicas semelhantes porque possuem o mesmo número de elétrons na camada de valência. Metais ficam à esquerda e no centro, não metais à direita e os gases nobres na última coluna.",
+      "formulas": [
+        "Z = número de prótons = número de elétrons (átomo neutro)",
+        "A = Z + n",
+        "Cátion: perde elétrons (carga positiva); ânion: ganha elétrons (carga negativa)",
+        "Distribuição simplificada até Z = 20: K = 2, L = 8, M = 8, N = 2"
+      ],
+      "examples": [
+        "O cloro tem Z = 17 e A = 35. Seus nêutrons são n = A − Z = 35 − 17 = 18. Como é neutro, tem 17 elétrons. A distribuição em camadas é 2, 8, 7: há 7 elétrons na camada de valência, por isso o cloro fica no grupo 17 e tende a ganhar 1 elétron, formando Cl⁻.",
+        "O sódio tem Z = 11 e distribuição 2, 8, 1. Ao perder o elétron da camada de valência, forma o cátion Na⁺, que fica com 11 prótons e 10 elétrons, ou seja, carga total +1."
+      ],
+      "keyPoints": [
+        "Z é o número de prótons e identifica o elemento; A = Z + n.",
+        "Isótopos têm mesmo Z e diferentes números de nêutrons.",
+        "A tabela periódica é organizada por número atômico crescente.",
+        "Elementos de um mesmo grupo têm o mesmo número de elétrons na camada de valência."
+      ],
+      "exercises": [
+        {
+          "id": "qui-8ef-01-ex1",
+          "prompt": "Um átomo neutro tem número atômico 20 e número de massa 40. Quantos nêutrons ele possui?",
+          "options": [
+            "18",
+            "22",
+            "20",
+            "40"
+          ],
+          "answer": 2,
+          "explanation": "Usamos n = A − Z. Logo, n = 40 − 20 = 20. A alternativa 40 seria o próprio número de massa, e as outras resultam de soma ou subtração incorreta."
+        },
+        {
+          "id": "qui-8ef-01-ex2",
+          "prompt": "Uma espécie química tem 12 prótons, 12 nêutrons e 10 elétrons. Qual é essa espécie?",
+          "options": [
+            "Neônio (Ne)",
+            "Magnésio metálico (Mg)",
+            "Íon sódio (Na⁺)",
+            "Íon magnésio (Mg²⁺)"
+          ],
+          "answer": 3,
+          "explanation": "12 prótons identificam o magnésio (Z = 12). Como há 10 elétrons, o átomo neutro perdeu 2 elétrons, resultando em carga +2: Mg²⁺. O neônio tem Z = 10 e o sódio tem Z = 11."
+        }
+      ]
+    },
+    {
+      "id": "qui-8ef-02",
+      "title": "Ligações químicas e propriedades das substâncias",
+      "summary": "Os átomos se ligam para alcançar maior estabilidade, geralmente com oito elétrons na camada de valência, a regra do octeto. Na ligação iônica, um metal cede elétrons a um não metal, formando íons que se atraem por forças eletrostáticas. É o caso do cloreto de sódio, NaCl, formado por Na⁺ e Cl⁻. Sólidos iônicos têm altos pontos de fusão e ebulição e conduzem corrente quando fundidos ou dissolvidos em água, pois os íons ficam livres para se movimentar.\n\nNa ligação covalente, átomos de não metais compartilham elétrons. Ela forma moléculas como H₂O, CO₂ e O₂. Substâncias moleculares geralmente têm pontos de fusão mais baixos que as iônicas, pois as forças entre moléculas são mais fracas que as ligações dentro delas. Já na ligação metálica, cátions ficam organizados em uma rede envolta por elétrons livres, os chamados elétrons deslocalizados. Por isso metais conduzem calor e eletricidade, são maleáveis e dúcteis.\n\nA fórmula de um composto iônico deve ter carga total zero. Assim, Ca²⁺ e Cl⁻ formam CaCl₂, com um íon cálcio para cada dois cloretos. Já Al³⁺ e O²⁻ formam Al₂O₃, porque 2 × (+3) + 3 × (−2) = 0.",
+      "formulas": [
+        "Ligação iônica: metal + não metal, com transferência de elétrons",
+        "Ligação covalente: não metal + não metal, com compartilhamento de elétrons",
+        "Ligação metálica: metal + metal, com elétrons deslocalizados",
+        "Neutralidade iônica: soma das cargas dos íons = 0"
+      ],
+      "examples": [
+        "Para formar o cloreto de cálcio, juntamos Ca²⁺ e Cl⁻. Como as cargas são +2 e −1, são necessários dois Cl⁻ para cada Ca²⁺: (+2) + 2 × (−1) = 0. A fórmula fica CaCl₂.",
+        "No óxido de alumínio, Al³⁺ e O²⁻ precisam se combinar de modo que as cargas se anulem. O mínimo múltiplo comum entre 3 e 2 é 6: dois Al³⁺ dão +6 e três O²⁻ dão −6. A fórmula é Al₂O₃."
+      ],
+      "keyPoints": [
+        "Iônica: transferência de elétrons entre metal e não metal.",
+        "Covalente: compartilhamento de elétrons entre não metais.",
+        "Metálica: cátions fixos e elétrons livres, o que explica a condução elétrica.",
+        "A carga total de um composto iônico é zero."
+      ],
+      "exercises": [
+        {
+          "id": "qui-8ef-02-ex1",
+          "prompt": "Qual dos compostos abaixo é formado principalmente por ligação iônica?",
+          "options": [
+            "CO₂",
+            "KCl",
+            "CH₄",
+            "O₂"
+          ],
+          "answer": 1,
+          "explanation": "KCl é formado pelo metal potássio (K) e pelo não metal cloro (Cl), com transferência de elétron do K para o Cl e formação de K⁺ e Cl⁻. CO₂, CH₄ e O₂ são formados apenas por não metais e têm ligações covalentes."
+        },
+        {
+          "id": "qui-8ef-02-ex2",
+          "prompt": "Qual propriedade dos metais é explicada pela existência de elétrons livres em sua estrutura?",
+          "options": [
+            "Boa condução de eletricidade no estado sólido",
+            "Altíssima solubilidade em água em qualquer caso",
+            "Formação de moléculas discretas de baixo ponto de fusão",
+            "Fragilidade, quebrando-se como o vidro"
+          ],
+          "answer": 0,
+          "explanation": "Os elétrons deslocalizados podem se mover pelo metal, transportando carga, por isso os metais conduzem eletricidade no estado sólido. Eles também explicam a maleabilidade e a ductilidade, e não a fragilidade. Muitos metais não são solúveis em água."
+        }
+      ]
+    }
+  ]
+}

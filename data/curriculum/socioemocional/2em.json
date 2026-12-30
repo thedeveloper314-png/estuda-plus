@@ -1,0 +1,100 @@
+{
+  "subjectId": "socioemocional",
+  "year": "2em",
+  "modules": [
+    {
+      "id": "soc-2em-01",
+      "title": "Metas, hábitos e persistência diante de desafios",
+      "summary": "Uma meta é onde você quer chegar; um hábito é o comportamento que você repete para chegar lá. A motivação sobe em um dia e cai no outro, mas o hábito sustenta o esforço nos dias difíceis. Por isso, em vez de esperar 'vontade', vale construir um sistema: um plano simples que funcione mesmo quando o entusiasmo some.\n\nPara criar um hábito, comece pequeno. Uma meta de dois minutos, como revisar dez minutos depois do jantar, é fácil de cumprir e pode crescer com o tempo. Ajuda ligar o hábito novo a algo que você já faz, preparar o ambiente, deixando o material à vista e o celular longe, e acompanhar o progresso em um calendário. Falhar faz parte: a regra é tentar não falhar duas vezes seguidas.\n\nMetas funcionam melhor quando são específicas, divididas em curtas, médias e longas, e revisadas com o tempo. Também vale antecipar obstáculos com planos do tipo 'se chover e eu não puder correr, então farei a rotina de exercícios em casa'. Persistência não é nunca errar: é retomar depois do erro, pedir feedback e ajustar a estratégia. Segundo a psicóloga Carol Dweck, pessoas com 'mentalidade de crescimento' encaram a habilidade como algo que se desenvolve com esforço e método, e não como um talento fixo.",
+      "formulas": [
+        "Meta = onde quero chegar; hábito = o que repito para chegar lá",
+        "Hábito: começar pequeno + ligar a uma rotina existente + ajustar o ambiente",
+        "Intenção de implementação: 'Se acontecer X, então farei Y'",
+        "Regra do erro: não falhar duas vezes seguidas"
+      ],
+      "examples": [
+        "Para ler mais, uma pessoa define a meta de 12 livros por ano e o hábito de ler 10 páginas antes de dormir, com o livro sobre o travesseiro.",
+        "Um estudante que precisa melhorar em matemática antecipa: 'Se eu tiver dúvida no exercício, então anoto a pergunta e levo para o professor na aula seguinte'."
+      ],
+      "keyPoints": [
+        "Motivação oscila; hábitos e sistemas sustentam o progresso.",
+        "Comece pequeno e ligue o hábito novo a uma rotina que já existe.",
+        "Metas específicas e planos 'se... então' ajudam a superar obstáculos.",
+        "Persistir é retomar depois do erro e ajustar a estratégia."
+      ],
+      "exercises": [
+        {
+          "id": "soc-2em-01-ex1",
+          "prompt": "Qual estratégia ajuda a criar um hábito de estudo?",
+          "options": [
+            "Esperar ter muita motivação todos os dias.",
+            "Prometer estudar cinco horas desde o primeiro dia.",
+            "Depender apenas de força de vontade, sem preparar o ambiente.",
+            "Começar com uma meta pequena, como 10 minutos após o jantar, e aumentar aos poucos."
+          ],
+          "answer": 3,
+          "explanation": "Hábitos se firmam com passos pequenos, repetição e ambiente favorável. Depender de motivação diária, começar com uma carga exagerada e não preparar o ambiente tornam a manutenção muito mais difícil."
+        },
+        {
+          "id": "soc-2em-01-ex2",
+          "prompt": "Um estudante não conseguiu seguir a rotina de estudos durante três dias e se sentiu desanimado. Qual interpretação é mais útil?",
+          "options": [
+            "Ele nunca vai conseguir manter uma rotina.",
+            "Desistir do objetivo é a única saída.",
+            "Oscilações fazem parte do processo; ele pode retomar com um passo pequeno e ajustar o plano.",
+            "Ele deve se punir estudando a noite inteira para compensar."
+          ],
+          "answer": 2,
+          "explanation": "Recaídas são normais na construção de hábitos; retomar com um passo pequeno e revisar o plano é mais eficaz do que se punir ou desistir. Rotular-se como incapaz ou estudar a noite inteira só aumenta o cansaço e o desânimo."
+        }
+      ]
+    },
+    {
+      "id": "soc-2em-02",
+      "title": "Habilidades socioemocionais e trabalho em equipe",
+      "summary": "Habilidades socioemocionais são capacidades que usamos para lidar com as próprias emoções, compreender os outros e agir de forma conjunta. Entre elas estão o autoconhecimento, a autorregulação, a empatia, a colaboração, a comunicação, a resiliência e a abertura ao novo. Não são traços fixos de personalidade: podem ser desenvolvidas com prática, feedback e reflexão.\n\nNo trabalho em equipe, essas habilidades aparecem de forma concreta. Uma equipe funciona quando há objetivos comuns, papéis e responsabilidades claros, comunicação honesta e divisão justa de tarefas. Combinados precisam responder a quatro perguntas: o que fazer, quem faz, até quando e como será verificado. Quando alguém não consegue cumprir a parte, avisar o grupo a tempo é uma atitude de responsabilidade, não uma fraqueza.\n\nReuniões produtivas têm pauta, escuta ativa e registro das decisões. Discordâncias são saudáveis quando focam no problema, e não na pessoa. Para dar feedback útil, descreva o comportamento observado, explique o impacto que ele causou e sugira uma melhoria possível, sem rótulos nem acusações.\n\nLiderança não é mandar: é facilitar o trabalho coletivo, reconhecer as contribuições dos outros e ajudar o grupo a alcançar resultados dos quais todos possam se orgulhar.",
+      "formulas": [
+        "Habilidades socioemocionais: autoconhecimento, autorregulação, empatia, colaboração, comunicação, resiliência",
+        "Equipe = objetivos comuns + papéis claros + comunicação + responsabilidade",
+        "Feedback útil: comportamento observado + impacto + sugestão",
+        "Combinado bom: o que + quem + quando + como verificar"
+      ],
+      "examples": [
+        "Um grupo de quatro alunos divide um seminário: cada um fica responsável por uma parte, com data de entrega parcial e revisão conjunta antes da apresentação.",
+        "Se um colega atrasa a parte dele, o grupo conversa sobre o problema e o prazo, em vez de espalhar reclamações para a turma."
+      ],
+      "keyPoints": [
+        "Habilidades socioemocionais podem ser desenvolvidas.",
+        "Equipes precisam de combinados claros e responsabilidade.",
+        "Feedback adequado fala sobre comportamento e impacto, não sobre rótulos.",
+        "Liderança é facilitar o trabalho coletivo."
+      ],
+      "exercises": [
+        {
+          "id": "soc-2em-02-ex1",
+          "prompt": "Em um trabalho em grupo, qual atitude demonstra colaboração?",
+          "options": [
+            "Cumprir a parte combinada no prazo e avisar o grupo se algo impedir a entrega.",
+            "Fazer tudo sozinho e reclamar que ninguém ajuda.",
+            "Deixar a tarefa para o último dia sem avisar.",
+            "Ignorar as ideias dos colegas e impor a sua."
+          ],
+          "answer": 0,
+          "explanation": "Colaborar é assumir sua parte e manter o grupo informado. Fazer tudo sozinho e reclamar, atrasar sem avisar ou impor ideias desorganiza o trabalho coletivo e desrespeita os colegas."
+        },
+        {
+          "id": "soc-2em-02-ex2",
+          "prompt": "Qual é uma forma adequada de dar feedback a um colega de equipe?",
+          "options": [
+            "Dizer em público que ele é incompetente.",
+            "Descrever o que percebeu, explicar o impacto e sugerir o que pode melhorar.",
+            "Fofocar sobre o erro dele com outros colegas.",
+            "Ficar em silêncio e reclamar depois com o professor."
+          ],
+          "answer": 1,
+          "explanation": "O feedback útil descreve o comportamento observado, o efeito que ele teve e uma sugestão prática, preservando a dignidade do outro. Rotular, expor em público, fofocar ou reclamar pelas costas não ajuda a melhorar o trabalho nem a relação."
+        }
+      ]
+    }
+  ]
+}

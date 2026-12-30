@@ -1,0 +1,99 @@
+{
+  "subjectId": "geografia",
+  "year": "1em",
+  "modules": [
+    {
+      "id": "geo-1em-01",
+      "title": "Climatologia: elementos, fatores climáticos e tipos de clima",
+      "summary": "O **clima** é o conjunto de condições atmosféricas predominantes em uma região ao longo de décadas. Os **elementos do clima** são temperatura, umidade, pressão atmosférica, ventos e precipitação. Os **fatores climáticos** explicam a distribuição desses elementos: latitude (inclinação dos raios solares), altitude (temperatura cai cerca de 6,5 °C a cada 1.000 m), continentalidade/maritimidade (continentes aquecem e resfriam mais rápido que oceanos), correntes marítimas (quentes ou frias influenciam a temperatura e a chuva costeira), relevo (barreira orográfica provoca chuvas no lado de barlavento e seca no de sotavento) e ação humana (ilhas de calor urbanas, desmatamento).\n\nOs **principais tipos climáticos** do mundo, segundo Köppen, incluem: equatorial (quente e úmido o ano todo, floresta tropical), tropical (estações seca e chuvosa definidas, savanas/cerrado), subtropical (quatro estações, chuvas bem distribuídas), desértico (muito seco, grande amplitude térmica), mediterrâneo (verão seco e quente, inverno chuvoso e ameno), temperado (quatro estações marcadas), continental (invernos rigorosos, verões quentes) e polar (frio o ano todo, tundra/geleiras).\n\nNo Brasil, predominam climas equatorial (Norte), tropical (Centro-Oeste, Nordeste interior, Sudeste interior), subtropical (Sul e partes do Sudeste), semiárido (sertão nordestino) e tropical de altitude (serras do Sudeste e Sul). O **El Niño** (aquecimento do Pacífico Equatorial) e a **La Niña** (resfriamento) alteram o regime de chuvas: El Niño traz mais chuva ao Sul e seca no Nordeste; La Niña inverte o padrão.",
+      "formulas": [
+        "Elementos: temperatura, umidade, pressão, ventos, precipitação",
+        "Fatores: latitude, altitude (~ -6,5 °C/1.000 m), continentalidade/maritimidade, correntes marítimas, relevo (barreira orográfica), ação humana",
+        "Tipos (Köppen): equatorial, tropical, subtropical, desértico, mediterrâneo, temperado, continental, polar",
+        "Brasil: equatorial (Norte), tropical (Centro), subtropical (Sul), semiárido (Sertão), tropical de altitude (Serras)",
+        "El Niño: + chuva Sul, seca Nordeste; La Niña: padrão inverso"
+      ],
+      "examples": [
+        "Porto Alegre (subtropical) tem verões quentes e invernos frios com geadas; Manaus (equatorial) é quente e chuvoso o ano todo; Petrolina (semiárido) tem chuvas irregulares e alta evapotranspiração.",
+        "A Serra do Mar bloqueia ventúmidos do oceano, causando chuvas orográficas no litoral (Bertioga) e seca no planalto (São Paulo) — efeito Foehn."
+      ],
+      "keyPoints": [
+        "Clima = média de tempo atmosférico por décadas; tempo = estado momentâneo.",
+        "Fatores climáticos (latitude, altitude, continentalidade, correntes, relevo, ação humana) explicam a distribuição dos elementos.",
+        "Classificação de Köppen é a mais usada: equatorial, tropical, subtropical, desértico, mediterrâneo, temperado, continental, polar.",
+        "Brasil tem grande diversidade climática: equatorial, tropical, subtropical, semiárido e tropical de altitude.",
+        "El Niño e La Niña são oscilações do Pacífico que alteram chuvas no Brasil e no mundo."
+      ],
+      "exercises": [
+        {
+          "id": "geo-1em-01-ex1",
+          "prompt": "O fenômeno El Niño consiste no aquecimento anômalo das águas do Pacífico Equatorial e, no Brasil, costuma provocar:",
+          "options": [
+            "Seca no Sul e chuvas abundantes no Nordeste",
+            "Chuvas acima da média no Sul e seca no Nordeste",
+            "Neve no Nordeste e calor extremo no Sul",
+            "Nenhuma alteração significativa no regime de chuvas brasileiro"
+          ],
+          "answer": 1,
+          "explanation": "El Niño aquece o Pacífico Equatorial, deslocando a Zona de Convergência Intertropical. No Brasil, isso costuma trazer chuvas excessivas para a região Sul e secas para o Nordeste. La Niña (resfriamento) tende a inverter esse padrão."
+        },
+        {
+          "id": "geo-1em-01-ex2",
+          "prompt": "A diferença de temperatura entre o topo de uma montanha de 2.000 m e o nível do mar, considerando o gradiente adiabático médio de 6,5 °C por 1.000 m, é aproximadamente:",
+          "options": ["3,25 °C", "6,5 °C", "13 °C", "19,5 °C"],
+          "answer": 2,
+          "explanation": "A temperatura cai cerca de 6,5 °C a cada 1.000 m de altitude. Em 2.000 m, a queda é 2 × 6,5 = 13 °C. Esse gradiente é uma média; o valor real varia com a umidade do ar."
+        }
+      ]
+    },
+    {
+      "id": "geo-1em-02",
+      "title": "Geologia e geomorfologia: estrutura da Terra, placas tectônicas e relevo",
+      "summary": "A **Terra** tem estrutura interna em camadas: **crosta** (fina, sólida, continental e oceânica), **manto** (sólido, mas com comportamento plástico em longo prazo, convecção) e **núcleo** (externo líquido, interno sólido, ferro-níquel, gerador do campo magnético). A **teoria das placas tectônicas** explica que a litosfera (crosta + manto superior rígido) está fragmentada em placas que se movem sobre a astenosfera. Os **limites de placas** são: **divergentes** (placas se afastam, dorsais oceânicas, vulcanismo basáltico, expansão do fundo oceânico), **convergentes** (placas colidem: subdução com fosso e arco vulcânico, ou colisão continental formando cadeias de montanhas) e **transformantes** (placas deslizam lateralmente, falhas como a de San Andreas, terremotos rasos).\n\nO **relevo** resulta da interação entre **forças endógenas** (tectonismo, vulcanismo, terremotos) e **forças exógenas** (intemperismo físico e químico, erosão, transporte e sedimentação por água, vento, gelo e gravidade). O **ciclo geográfico** (Davis) descreve a evolução do relevo: juventude (vales em V, corredeiras), maturidade (vales amplos, meandros) e velhice (planícies de inundação, peneplanície). No Brasil, o relevo é predominantemente **planáltico** (Planalto Brasileiro, Planalto das Guianas, Planalto Meridional), com planícies litorâneas e amazônicas e depressões (Sertaneja, Peripheral).",
+      "formulas": [
+        "Estrutura: crosta (continental ~30-70 km, oceânica ~5-10 km) → manto (convecção) → núcleo (externo líquido, interno sólido, Fe-Ni)",
+        "Placas tectônicas: litosfera sobre astenosfera; limites divergentes (dorsais), convergentes (subdução/colisão), transformantes (falhas)",
+        "Vulcanismo e terremotos concentrados nos limites de placas (Anel de Fogo do Pacífico)",
+        "Forças endógenas (tectonismo, vulcanismo) criam; forças exógenas (intemperismo, erosão) desgastam e modelam",
+        "Brasil: planaltos predominantes + planícies (Amazônica, Litorânea, Pantanal) + depressões"
+      ],
+      "examples": [
+        "A cordilheira dos Andes formou-se pela convergência da placa de Nazca (oceânica) sob a Sul-Americana (continental) — subdução com vulcanismo e terremotos.",
+        "O Grand Canyon (EUA) é resultado de milhões de anos de erosão fluvial do rio Colorado sobre rochas sedimentares, ilustrando a ação exógena."
+      ],
+      "keyPoints": [
+        "A Terra tem crosta, manto e núcleo; a litosfera move-se sobre a astenosfera em placas tectônicas.",
+        "Limites divergentes criam crosta nova (dorsais); convergentes destroem (subdução) ou formam montanhas (colisão); transformantes geram falhas e terremotos.",
+        "Vulcões e terremotos concentram-se nos limites de placas (ex.: Anel de Fogo).",
+        "Relevo = forças endógenas (constroem) + exógenas (desgastam). Intemperismo físico (geada, raízes) e químico (água, ácidos) preparam a erosão.",
+        "O Brasil é país de planaltos: Planalto Brasileiro, Guianas, Meridional; planícies na Amazônia, litoral e Pantanal."
+      ],
+      "exercises": [
+        {
+          "id": "geo-1em-02-ex1",
+          "prompt": "No limite convergente entre uma placa oceânica e uma continental, ocorre:",
+          "options": [
+            "Afastamento das placas e formação de dorsais",
+            "Subdução da placa oceânica sob a continental, com fosso oceânico e arco vulcânico",
+            "Deslizamento lateral das placas sem vulcanismo",
+            "Formação de nova crosta oceânica basáltica"
+          ],
+          "answer": 1,
+          "explanation": "A placa oceânica, mais densa, mergulha sob a continental (subdução), formando um fosso oceânico e, no continente, um arco vulcânico (ex.: Andes). Dorsais ocorrem em limites divergentes; falhas transformantes, em deslizamento lateral."
+        },
+        {
+          "id": "geo-1em-02-ex2",
+          "prompt": "O intemperismo químico difere do físico porque:",
+          "options": [
+            "Apenas quebra a rocha em pedaços menores sem alterar sua composição mineralógica",
+            "Altera a composição química dos minerais da rocha por meio de reações com água, oxigênio e ácidos",
+            "Ocorre exclusivamente em regiões polares",
+            "Não depende da presença de água"
+          ],
+          "answer": 1,
+          "explanation": "Intemperismo físico fragmenta a rocha sem mudar sua composição (ex.: geada, raízes, choque térmico). O químico transforma minerais por reações com água, O₂, CO₂, ácidos orgânicos (ex.: feldspato → argila). Ambos atuam juntos na natureza."
+        }
+      ]
+    }
+  ]
+}

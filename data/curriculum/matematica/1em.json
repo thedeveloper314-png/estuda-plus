@@ -1,0 +1,87 @@
+{
+  "subjectId": "matematica",
+  "year": "1em",
+  "modules": [
+    {
+      "id": "mat-1em-01",
+      "title": "Função afim: coeficientes, gráfico e problemas",
+      "summary": "Uma função afim é toda função do tipo f(x) = ax + b, com a e b números reais e a ≠ 0. O domínio é o conjunto dos números reais e o gráfico é sempre uma reta. O coeficiente a é a taxa de variação: quando a > 0, a função é crescente (y aumenta quando x aumenta); quando a < 0, é decrescente; se a = 0, a função é constante (não é mais afim, e sim uma função constante). O coeficiente b é o valor de f(0), isto é, o ponto em que a reta corta o eixo y.\n\nA raiz (ou zero) da função é o valor de x para o qual f(x) = 0, obtido por x = −b/a; no gráfico, é onde a reta corta o eixo x. Conhecendo dois pontos, a taxa de variação é a = Δy/Δx = (y₂ − y₁)/(x₂ − x₁). Quando b = 0, f(x) = ax é uma proporcionalidade direta que passa pela origem. No cotidiano, a função afim modela a corrida de táxi (bandeirada fixa mais valor por quilômetro) e o custo de produção (custo fixo mais custo variável).",
+      "formulas": [
+        "f(x) = ax + b, com a ≠ 0",
+        "Taxa de variação: a = Δy/Δx = (f(x₂) − f(x₁))/(x₂ − x₁)",
+        "Raiz (zero da função): x = −b/a",
+        "Se a > 0, f é crescente; se a < 0, f é decrescente; b = f(0) é onde a reta corta o eixo y."
+      ],
+      "examples": [
+        "Um táxi cobra R$ 5,00 de bandeirada e R$ 2,50 por quilômetro rodado: f(x) = 2,5x + 5, com x em km e f(x) em reais. Para 8 km: f(8) = 2,5 · 8 + 5 = 20 + 5 = R$ 25,00. A taxa de variação 2,5 indica que cada quilômetro a mais aumenta R$ 2,50.",
+        "Para f(x) = −3x + 12: a raiz é x = −12/(−3) = 4 e f(0) = 12. Como a = −3 < 0, a função é decrescente: f(1) = 9, f(2) = 6, f(3) = 3, ou seja, y cai 3 unidades a cada aumento de 1 em x."
+      ],
+      "keyPoints": [
+        "f(x) = ax + b tem domínio real e gráfico em forma de reta.",
+        "a é a taxa de variação (inclinação) e b é o valor de f(0).",
+        "a > 0: crescente; a < 0: decrescente; a = 0: constante.",
+        "A raiz é x = −b/a e corresponde ao ponto onde o gráfico corta o eixo x.",
+        "Entre dois pontos, a = (y₂ − y₁)/(x₂ − x₁)."
+      ],
+      "exercises": [
+        {
+          "id": "mat-1em-01-ex1",
+          "prompt": "Uma empresa cobra R$ 80,00 fixos mais R$ 3,00 por peça produzida. Qual é o custo de 25 peças e quantas peças são produzidas com R$ 200,00?",
+          "options": [
+            "R$ 83,00 e 60 peças",
+            "R$ 155,00 e 60 peças",
+            "R$ 155,00 e 40 peças",
+            "R$ 160,00 e 40 peças"
+          ],
+          "answer": 2,
+          "explanation": "O custo é C(x) = 80 + 3x. Para x = 25: C(25) = 80 + 75 = R$ 155,00. Para C(x) = 200: 80 + 3x = 200 → 3x = 120 → x = 40 peças. Os R$ 80,00 são fixos e não podem ser multiplicados por cada peça."
+        },
+        {
+          "id": "mat-1em-01-ex2",
+          "prompt": "A função afim f(x) = ax + b passa pelos pontos (1, 7) e (3, 13). Qual é o valor de f(5)?",
+          "options": ["16", "19", "21", "25"],
+          "answer": 1,
+          "explanation": "A taxa de variação é a = (13 − 7)/(3 − 1) = 6/2 = 3. Usando o ponto (1, 7): 7 = 3 · 1 + b → b = 4. Assim, f(x) = 3x + 4 e f(5) = 3 · 5 + 4 = 19. Como os pontos avançam 2 unidades em x e 6 em y, a cada 1 de x o y sobe 3."
+        }
+      ]
+    },
+    {
+      "id": "mat-1em-02",
+      "title": "Trigonometria no triângulo retângulo: seno, cosseno e tangente",
+      "summary": "Num triângulo retângulo, as razões entre os lados dependem apenas do ângulo agudo escolhido, e não do tamanho do triângulo. São as razões trigonométricas: em relação a um ângulo θ, o seno é a razão entre o cateto oposto e a hipotenusa, o cosseno é a razão entre o cateto adjacente e a hipotenusa, e a tangente é a razão entre o cateto oposto e o cateto adjacente. Lembre que a hipotenusa é o lado de frente para o ângulo reto e é sempre o maior lado.\n\nOs ângulos de 30°, 45° e 60° aparecem muito nas provas e têm valores notáveis. Para 30°: sen = 1/2, cos = √3/2 e tan = √3/3. Para 45°: sen = cos = √2/2 e tan = 1. Para 60°: sen = √3/2, cos = 1/2 e tan = √3. Para outros ângulos, usamos calculadora ou tabela. Duas relações importantes são tan θ = sen θ/cos θ e sen²θ + cos²θ = 1, lembrando que sen²θ significa (sen θ)². As aplicações típicas são calcular a altura de um prédio a partir de uma distância no chão e o comprimento de uma rampa em função do ângulo de inclinação.",
+      "formulas": [
+        "sen θ = cateto oposto/hipotenusa; cos θ = cateto adjacente/hipotenusa; tan θ = cateto oposto/cateto adjacente",
+        "tan θ = sen θ/cos θ e sen²θ + cos²θ = 1",
+        "Valores notáveis: sen 30° = 1/2, sen 45° = √2/2, sen 60° = √3/2; cos 60° = 1/2, cos 45° = √2/2, cos 30° = √3/2",
+        "Tangentes: tan 30° = √3/3, tan 45° = 1, tan 60° = √3"
+      ],
+      "examples": [
+        "Um triângulo retângulo tem hipotenusa de 10 cm e um ângulo agudo de 30°. O cateto oposto a esse ângulo mede 10 · sen 30° = 10 · 1/2 = 5 cm, e o cateto adjacente mede 10 · cos 30° = 10 · √3/2 ≈ 8,66 cm. Conferindo com Pitágoras: 5² + 8,66² ≈ 25 + 75 = 100 = 10².",
+        "Uma pessoa está a 20 m da base de uma torre e vê o topo sob um ângulo de 60° com a horizontal. A altura h da torre é o cateto oposto e a distância de 20 m é o cateto adjacente: tan 60° = h/20 → h = 20 · √3 ≈ 20 · 1,73 = 34,6 m."
+      ],
+      "keyPoints": [
+        "Seno = oposto/hipotenusa; cosseno = adjacente/hipotenusa; tangente = oposto/adjacente.",
+        "A hipotenusa é o maior lado e fica oposta ao ângulo reto.",
+        "sen²θ + cos²θ = 1 e tan θ = sen θ/cos θ.",
+        "Valores notáveis: 30°, 45° e 60° aparecem com muita frequência em problemas.",
+        "A tangente é útil para relacionar altura e distância horizontal."
+      ],
+      "exercises": [
+        {
+          "id": "mat-1em-02-ex1",
+          "prompt": "Uma rampa com inclinação de 30° tem 8 m de comprimento (medidos ao longo da rampa). Qual é a altura máxima que ela atinge?",
+          "options": ["2 m", "4 m", "4√3 m ≈ 6,93 m", "8 m"],
+          "answer": 1,
+          "explanation": "O comprimento da rampa é a hipotenusa (8 m) e a altura é o cateto oposto ao ângulo de 30°: h = 8 · sen 30° = 8 · 1/2 = 4 m. O valor 6,93 m corresponde ao cateto adjacente (8 · cos 30°), que é a distância horizontal."
+        },
+        {
+          "id": "mat-1em-02-ex2",
+          "prompt": "Um mastro vertical projeta uma sombra de 6 m quando os raios do sol formam 60° com o solo. Qual é a altura do mastro? (use √3 ≈ 1,73)",
+          "options": ["3,46 m", "6 m", "10,4 m", "12 m"],
+          "answer": 2,
+          "explanation": "A altura é o cateto oposto e a sombra é o cateto adjacente: tan 60° = h/6 → h = 6 · √3 ≈ 6 · 1,73 = 10,38 m ≈ 10,4 m. Usar sen 60° em vez de tangente trocaria a relação entre os catetos."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "subjectId": "ingles",
+  "year": "7ef",
+  "modules": [
+    {
+      "id": "ing-7ef-01",
+      "title": "Present Simple: rotina diária e advérbios de frequência",
+      "summary": "O **Present Simple** (presente simples) é usado para falar de **rotinas**, hábitos, gostos e verdades gerais. Com *I, you, we, they* o verbo fica na forma base: *I study in the morning* (Eu estudo de manhã). Com *he, she, it* acrescentamos *-s*: *She works at a hospital* (Ela trabalha em um hospital). Verbos terminados em *-o, -ch, -sh, -x, -ss, -z* recebem *-es* (*go → goes, watch → watches*), e os terminados em consoante + *y* trocam o *y* por *-ies* (*study → studies*).\n\nNa **negativa** usamos *don't* ou *doesn't* + verbo base: *I don't wake up early* (Eu não acordo cedo); *He doesn't have breakfast at home* (Ele não toma café da manhã em casa). Na **pergunta** usamos *Do* ou *Does* + sujeito + verbo base: *Do you have lunch at school?* (Você almoça na escola?); *Does your sister play volleyball?* (Sua irmã joga vôlei?).\n\nOs **advérbios de frequência** indicam com que frequência algo acontece: *always* (sempre), *usually* (geralmente), *often*, *sometimes*, *never* (nunca). Eles vêm antes do verbo principal (*I usually brush my teeth after breakfast*) e depois do verbo *to be* (*She is never late*). Verbos de rotina comuns: *wake up* (acordar), *have breakfast/lunch/dinner* (tomar café da manhã/almoço/jantar), *go to school/work* (ir à escola/ao trabalho), *do homework* (fazer a lição) e *go to bed* (ir dormir).",
+      "formulas": [
+        "Afirmativa: I/You/We/They work; He/She/It works (study → studies, go → goes, watch → watches)",
+        "Negativa: don't / doesn't + verbo base (She doesn't work here.)",
+        "Pergunta: Do/Does + sujeito + verbo base? (Does he play soccer?)",
+        "Advérbios: always, usually, often, sometimes, never — antes do verbo principal e depois do to be"
+      ],
+      "examples": [
+        "'I get up at six o'clock and have breakfast.' — Eu me levanto às seis horas e tomo café da manhã.",
+        "'Does your brother go to school by bus?' — Seu irmão vai para a escola de ônibus?"
+      ],
+      "keyPoints": [
+        "He/she/it pede -s no verbo na afirmativa (She eats...).",
+        "Em negativas e perguntas, o verbo volta à forma base: Does he eat? / He doesn't eat.",
+        "O advérbio de frequência fica antes do verbo principal: I always study.",
+        "Depois do verbo to be, o advérbio vem depois: He is usually late."
+      ],
+      "exercises": [
+        {
+          "id": "ing-7ef-01-ex1",
+          "prompt": "Complete a frase: 'My sister ___ to school at seven o'clock every day.'",
+          "options": ["go", "goes", "going", "is go"],
+          "answer": 1,
+          "explanation": "O sujeito 'My sister' equivale a 'she' (terceira pessoa do singular), então o verbo 'go' recebe -es: 'goes'. 'go' seria usado com I/you/we/they; 'going' precisaria do verbo to be (is going) e 'is go' não existe em inglês."
+        },
+        {
+          "id": "ing-7ef-01-ex2",
+          "prompt": "Qual frase está correta no Present Simple?",
+          "options": [
+            "She don't likes coffee.",
+            "She doesn't likes coffee.",
+            "She not like coffee.",
+            "She doesn't like coffee."
+          ],
+          "answer": 3,
+          "explanation": "Na negativa com he/she/it usamos 'doesn't' + verbo na forma base, sem -s: 'She doesn't like coffee.' (Ela não gosta de café). As outras opções erram ao usar 'don't' com she, ao manter o -s depois de 'doesn't' ou ao esquecer o auxiliar."
+        }
+      ]
+    },
+    {
+      "id": "ing-7ef-02",
+      "title": "Família, adjetivos possessivos e o caso possessivo ('s)",
+      "summary": "Para falar da **família**, usamos palavras como *mother* (mãe), *father* (pai), *parents* (pais), *brother* (irmão), *sister* (irmã), *son* (filho), *daughter* (filha), *grandparents* (avós), *aunt* (tia), *uncle* (tio), *cousin* (primo/prima), *husband* (marido) e *wife* (esposa). Usamos *have* com *I, you, we, they* e *has* com *he, she, it*: *I have two brothers* (Eu tenho dois irmãos); *My father has a sister* (Meu pai tem uma irmã).\n\nOs **adjetivos possessivos** indicam a quem algo pertence: *my* (meu/minha), *your* (seu/sua), *his* (dele), *her* (dela), *its* (dele/dela, para coisas e animais), *our* (nosso/nossa), *their* (deles/delas). Eles vêm sempre antes do substantivo e não mudam no plural: *my cousin / my cousins*. Atenção: *his* ou *her* depende de quem possui, não do objeto: *Ana and her brother* (Ana e o irmão dela); *Pedro and his sister* (Pedro e a irmã dele).\n\nO **caso possessivo** (*possessive 's*) mostra que algo pertence a alguém: colocamos *'s* depois do nome do dono. *Maria's father* = o pai da Maria; *My brother's bike* = a bicicleta do meu irmão. Quando o dono está no plural e já termina em *-s*, normalmente usamos apenas o apóstrofo: *my parents' house* (a casa dos meus pais). Com duas pessoas, o *'s* vai no último nome: *Pedro and Ana's school* (a escola de Pedro e Ana).",
+      "formulas": [
+        "have/has: I/You/We/They have; He/She/It has",
+        "Possessivos: my, your, his, her, its, our, their + substantivo (sem artigo)",
+        "Caso possessivo: dono + 's + coisa possuída (my mother's car = o carro da minha mãe)",
+        "Plural em -s: só apóstrofo (my parents' house = a casa dos meus pais)"
+      ],
+      "examples": [
+        "'My aunt's husband is my uncle.' — O marido da minha tia é meu tio.",
+        "'Her parents have a big house in Minas Gerais.' — Os pais dela têm uma casa grande em Minas Gerais."
+      ],
+      "keyPoints": [
+        "He/she/it usa has; os demais sujeitos usam have.",
+        "His = dele; her = dela; its (sem apóstrofo) = de coisa ou animal.",
+        "O 's vem depois do dono: Pedro's bike = a bicicleta do Pedro.",
+        "No plural terminado em s, usa-se normalmente só o apóstrofo: my parents' house."
+      ],
+      "exercises": [
+        {
+          "id": "ing-7ef-02-ex1",
+          "prompt": "Complete: 'This is Ana. ___ father is a doctor and ___ parents live in Salvador.'",
+          "options": ["His / her", "Her / her", "She / her", "Her / his"],
+          "answer": 1,
+          "explanation": "Ana é uma mulher, então usamos 'her' (dela) tanto para o pai quanto para os pais: 'Her father... and her parents...'. 'His' seria para um possuidor masculino, 'She' é pronome sujeito (não possessivo) e 'her / his' mistura os dois."
+        },
+        {
+          "id": "ing-7ef-02-ex2",
+          "prompt": "Qual frase significa 'A bicicleta do meu irmão é nova'?",
+          "options": [
+            "My brother's bike is new.",
+            "My brothers bike is new.",
+            "The bike of my brother is new.",
+            "Mine brother's bike is new."
+          ],
+          "answer": 0,
+          "explanation": "O caso possessivo coloca 's depois do dono: 'My brother's bike is new.' Sem o apóstrofo, 'brothers' fica plural; 'the bike of my brother' é uma estrutura pouco natural em inglês; e 'mine' é pronome possessivo (meu), usado sozinho, nunca antes de substantivo."
+        }
+      ]
+    }
+  ]
+}

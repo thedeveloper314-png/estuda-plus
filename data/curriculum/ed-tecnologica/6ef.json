@@ -1,0 +1,102 @@
+{
+  "subjectId": "ed-tecnologica",
+  "year": "6ef",
+  "modules": [
+    {
+      "id": "tec-6ef-01",
+      "title": "Letramento digital: dispositivos, arquivos e hábitos conscientes",
+      "summary": "Letramento digital é a capacidade de usar as tecnologias com autonomia, senso crítico e responsabilidade. Todo dispositivo digital funciona com **hardware** (a parte física, como tela, teclado, memória e processador) e **software** (as instruções e os programas que dizem ao equipamento o que fazer). Em um celular, por exemplo, a tela e a bateria são hardware; o sistema operacional e o aplicativo de mensagens são software. O funcionamento segue um fluxo simples: a entrada recebe dados, o processamento transforma esses dados e a saída apresenta o resultado.\n\nGuardar bem os arquivos também faz parte do letramento digital. Nomes claros, pastas organizadas e cópias de segurança evitam perder trabalhos da escola e fotos importantes. Extensões como .docx, .jpg e .mp4 indicam o tipo de arquivo, e a nuvem permite acessar cópias em outro aparelho, desde que a conta esteja protegida. Cada acesso deixa uma **pegada digital**: publicações, curtidas, pesquisas e mensagens podem permanecer online por muito tempo.\n\nPor isso, o uso consciente envolve equilíbrio: definir horários longe das telas, fazer pausas, cuidar da postura, proteger a privacidade e conferir a origem das informações antes de compartilhar. A tecnologia deve ampliar a aprendizagem e a comunicação, não substituir o sono, o convívio e o movimento.",
+      "formulas": [
+        "Entrada → processamento → saída: fluxo básico de qualquer sistema digital.",
+        "Hardware é a parte física; software é o conjunto de programas e instruções.",
+        "Organização de arquivos: nome claro + pasta adequada + cópia de segurança.",
+        "Antes de compartilhar: verifique autoria, privacidade e necessidade."
+      ],
+      "examples": [
+        "Ao digitar uma mensagem no celular, o teclado (entrada) envia os toques ao processador, e a tela (saída) mostra o texto.",
+        "Para entregar um trabalho escolar, salvar o arquivo com nome e data em uma pasta específica e manter uma cópia na nuvem reduz o risco de perda."
+      ],
+      "keyPoints": [
+        "Hardware é o equipamento físico; software é o programa que o faz funcionar.",
+        "Todo sistema digital recebe entrada, processa dados e produz saída.",
+        "Arquivos bem nomeados e com backup são mais fáceis de encontrar e recuperar.",
+        "A pegada digital é o rastro deixado pelas ações online e pode durar anos.",
+        "Uso consciente inclui pausas, ergonomia, privacidade e checagem do que se compartilha."
+      ],
+      "exercises": [
+        {
+          "id": "tec-6ef-01-ex1",
+          "prompt": "Um estudante lista os componentes de um computador para uma aula. Qual dos itens abaixo é um exemplo de SOFTWARE?",
+          "options": [
+            "Teclado",
+            "Memória RAM",
+            "Sistema operacional",
+            "Monitor"
+          ],
+          "answer": 2,
+          "explanation": "O sistema operacional é um programa, isto é, software que gerencia o hardware e permite abrir outros aplicativos. Teclado, memória RAM e monitor são componentes físicos (hardware)."
+        },
+        {
+          "id": "tec-6ef-01-ex2",
+          "prompt": "Marina precisa criar uma senha para o e-mail da escola. Qual atitude é mais segura?",
+          "options": [
+            "Anotar a senha em um papel colado na tela do computador.",
+            "Usar o próprio nome seguido da data de nascimento.",
+            "Usar a mesma senha em todos os sites para não esquecer.",
+            "Criar uma frase longa, com letras, números e símbolos, usada só nesse site."
+          ],
+          "answer": 3,
+          "explanation": "Senhas longas, diferentes para cada conta e com variedade de caracteres são mais difíceis de adivinhar. Anotar em local exposto, usar dados pessoais ou repetir a mesma senha facilita o acesso de outras pessoas."
+        }
+      ]
+    },
+    {
+      "id": "tec-6ef-02",
+      "title": "Pensamento computacional: decompor problemas e criar algoritmos",
+      "summary": "O **pensamento computacional** é uma maneira organizada de resolver problemas, usada por programadores e por qualquer pessoa. Ele se apoia em quatro ideias: **decomposição** (dividir um problema grande em partes menores), **reconhecimento de padrões** (perceber repetições ou semelhanças), **abstração** (destacar o que é essencial e ignorar detalhes irrelevantes) e **algoritmo** (montar uma sequência de passos para chegar à solução).\n\nUm **algoritmo** é uma sequência finita de instruções ordenadas, precisas e executáveis que resolve uma tarefa. Receitas de bolo, manuais de montagem e rotas são algoritmos do cotidiano. Em um algoritmo, importa a ordem: escovar os dentes antes de colocar o creme dental na escova não funciona. Também é preciso definir entradas (os dados necessários), o processamento (o que fazer com eles) e a saída (o resultado esperado).\n\nPara planejar, usamos fluxogramas e a programação em blocos. Neles aparecem a **sequência** (comandos um após o outro), a **decisão** (se uma condição é verdadeira, faça algo; senão, faça outra coisa) e a **repetição** (executar o mesmo trecho várias vezes). Testar o algoritmo e corrigir erros faz parte do processo, chamado depuração.",
+      "formulas": [
+        "Decompor → reconhecer padrões → abstrair → criar algoritmo.",
+        "Algoritmo: instruções finitas, ordenadas, precisas e executáveis.",
+        "Fluxograma: retângulo = processo; losango = decisão; paralelogramo = entrada ou saída.",
+        "Programação em blocos: sequência, decisão (se... então) e repetição (repita... vezes)."
+      ],
+      "examples": [
+        "Para organizar a mochila, o algoritmo pode ser: separar os materiais por aula; colocar primeiro os livros maiores; conferir a lista; guardar o estojo na parte da frente.",
+        "Um fluxograma de semáforo: se o sinal estiver verde, siga; senão, pare e aguarde até ficar verde."
+      ],
+      "keyPoints": [
+        "Pensamento computacional usa decomposição, padrões, abstração e algoritmos.",
+        "Algoritmo é uma sequência ordenada e precisa de passos para resolver um problema.",
+        "Fluxogramas representam processos e decisões visualmente.",
+        "A ordem dos comandos altera o resultado de um algoritmo.",
+        "Testar e corrigir erros é uma etapa normal da criação de algoritmos."
+      ],
+      "exercises": [
+        {
+          "id": "tec-6ef-02-ex1",
+          "prompt": "Em um fluxograma, qual símbolo é usado para representar uma DECISÃO, ou seja, uma pergunta com caminhos de sim e não?",
+          "options": [
+            "Retângulo",
+            "Losango",
+            "Paralelogramo",
+            "Círculo"
+          ],
+          "answer": 1,
+          "explanation": "O losango indica uma decisão, pois possui uma entrada e duas saídas possíveis (sim e não). O retângulo representa um processo, o paralelogramo uma entrada ou saída e o círculo indica início ou fim."
+        },
+        {
+          "id": "tec-6ef-02-ex2",
+          "prompt": "Ao criar um algoritmo para cadastrar os 30 alunos de uma turma, a mesma sequência de perguntas precisa ser feita 30 vezes. Qual estrutura de controle é mais adequada para executar esse bloco sem copiá-lo 30 vezes?",
+          "options": [
+            "Abstração",
+            "Decomposição",
+            "Repetição",
+            "Entrada de dados"
+          ],
+          "answer": 2,
+          "explanation": "A repetição permite executar o mesmo bloco de comandos várias vezes, substituindo a cópia manual do trecho. A decomposição e a abstração ajudam a planejar, mas quem evita repetir a escrita é a estrutura de repetição."
+        }
+      ]
+    }
+  ]
+}

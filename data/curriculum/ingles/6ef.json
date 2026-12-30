@@ -1,0 +1,85 @@
+{
+  "subjectId": "ingles",
+  "year": "6ef",
+  "modules": [
+    {
+      "id": "ing-6ef-01",
+      "title": "Saudações, apresentações e o verbo to be",
+      "summary": "Para começar uma conversa em inglês, usamos as **saudações** (greetings) de acordo com o momento do dia: *Good morning!* (Bom dia!), *Good afternoon!* (Boa tarde!) e *Good evening!* (Boa noite, ao chegar). Para se despedir, dizemos *Goodbye!* ou *Bye!* (Tchau!) e *Good night!* (Boa noite, ao dormir). Ao se apresentar, perguntamos *What's your name?* (Qual é o seu nome?) e respondemos *My name is Ana* ou *I'm Ana* (Meu nome é Ana / Eu sou Ana). Para saber como a pessoa está, usamos *How are you?* (Como você está?), e as respostas mais comuns são *I'm fine, thank you* (Estou bem, obrigado) e *I'm okay* (Estou bem).\n\nO verbo **to be** (ser/estar) é o mais usado nas apresentações e muda conforme a pessoa: *I am* (eu sou/estou), *you are* (você é/está), *he/she/it is* (ele/ela/isso é/está), *we are* (nós somos/estamos) e *they are* (eles/elas são/estão). Na fala e na escrita informais, usamos as contrações *I'm, you're, he's, she's, it's, we're, they're*. Para perguntar a idade, dizemos *How old are you?* (Quantos anos você tem?) e respondemos *I'm fourteen years old* (Eu tenho catorze anos) — em inglês, a idade usa o verbo *to be*, não o verbo *ter*. Para perguntar a origem: *Where are you from?* (De onde você é?) — *I'm from Brazil* (Eu sou do Brasil).",
+      "formulas": [
+        "Saudações: Good morning / Good afternoon / Good evening (ao chegar); Good night (ao dormir)",
+        "Verbo to be: I am / You are / He-She-It is / We are / They are",
+        "Contrações: I'm, you're, he's, she's, it's, we're, they're",
+        "Perguntas úteis: What's your name? / How are you? / How old are you? / Where are you from?"
+      ],
+      "examples": [
+        "'Hello! My name is Lucas. I'm from Brazil.' — Olá! Meu nome é Lucas. Sou do Brasil.",
+        "'A: How are you? B: I'm fine, thank you.' — A: Como você está? B: Estou bem, obrigado."
+      ],
+      "keyPoints": [
+        "Good evening é usado ao chegar à noite; good night, ao dormir.",
+        "O verbo to be muda com a pessoa: I am, he is, they are.",
+        "As contrações (I'm, she's, they're) são muito usadas na fala.",
+        "Idade em inglês usa to be: I'm twelve years old (não 'I have twelve')."
+      ],
+      "exercises": [
+        {
+          "id": "ing-6ef-01-ex1",
+          "prompt": "Complete a apresentação: 'Hello! ___ name is Maria. I ___ from Brazil.'",
+          "options": ["My / am", "I / is", "Me / are", "Mine / be"],
+          "answer": 0,
+          "explanation": "A forma correta é 'My name is Maria' (Meu nome é Maria) e 'I am from Brazil' (Eu sou do Brasil). 'My' é o possessivo de I; 'I' vem sempre com 'am' no verbo to be. As demais opções erram o possessivo ou a conjugação."
+        },
+        {
+          "id": "ing-6ef-01-ex2",
+          "prompt": "Qual é a resposta adequada para a pergunta 'How are you?'",
+          "options": ["I'm from Brazil.", "My name is Pedro.", "I'm fine, thank you.", "I'm twelve years old."],
+          "answer": 2,
+          "explanation": "'How are you?' pergunta como a pessoa está, e a resposta natural é 'I'm fine, thank you.' (Estou bem, obrigado). As outras opções respondem a 'Where are you from?', 'What's your name?' e 'How old are you?'."
+        }
+      ]
+    },
+    {
+      "id": "ing-6ef-02",
+      "title": "Sala de aula e objetos escolares: a/an, plural e there is/there are",
+      "summary": "Na sala de aula, encontramos muitos objetos do dia a dia: *book* (livro), *notebook* (caderno), *pen* (caneta), *pencil* (lápis), *eraser* (borracha), *ruler* (régua), *backpack* (mochila), *pencil case* (estojo), *desk* (mesa/carteira), *chair* (cadeira), *board* (quadro) e *dictionary* (dicionário). Para falar de **uma** coisa usamos *a* antes de som de consoante: *a book, a ruler*. Antes de som de vogal usamos *an*: *an eraser, an apple, an English book*.\n\nPara formar o **plural**, normalmente acrescentamos *-s*: *book → books*. Depois de *-s, -ss, -x, -ch, -sh, -o* acrescentamos *-es*: *box → boxes, watch → watches, bus → buses*. Palavras terminadas em consoante + *y* trocam o *y* por *-ies*: *dictionary → dictionaries*. Alguns plurais são irregulares e precisam ser memorizados: *child → children, man → men, woman → women, person → people, tooth → teeth*.\n\nPara dizer que algo existe, usamos **there is** para o singular e **there are** para o plural: *There is a book on the desk* (Há um livro sobre a mesa); *There are ten desks in the classroom* (Há dez mesas na sala). A pergunta é *Is there...?* ou *Are there...?*, e a resposta curta é *Yes, there is / No, there isn't*. As preposições *in* (em/dentro de), *on* (sobre), *under* (embaixo de) e *next to* (ao lado de) indicam onde os objetos estão.",
+      "formulas": [
+        "a + som de consoante (a book, a ruler); an + som de vogal (an eraser, an English book)",
+        "There is + singular (There is a pencil on the desk.); There are + plural (There are ten desks.)",
+        "Plural: +s; -s/-ss/-x/-ch/-sh/-o → +es; consoante + y → -ies",
+        "Pergunta: Is there...? Yes, there is. / Are there...? Yes, there are."
+      ],
+      "examples": [
+        "'There is an eraser under the chair.' — Há uma borracha embaixo da cadeira.",
+        "'Are there two dictionaries on the desk?' — Há dois dicionários sobre a mesa?"
+      ],
+      "keyPoints": [
+        "Usamos 'an' antes de som de vogal: an eraser, an English book.",
+        "There is para uma coisa; there are para duas ou mais.",
+        "Plurais irregulares importantes: child/children, man/men, woman/women, person/people.",
+        "Preposições de lugar: in (em), on (sobre), under (embaixo de), next to (ao lado de)."
+      ],
+      "exercises": [
+        {
+          "id": "ing-6ef-02-ex1",
+          "prompt": "Escolha a frase correta:",
+          "options": [
+            "There is two notebooks in my backpack.",
+            "There are a pencil on the desk.",
+            "There is an eraser in the pencil case.",
+            "There are an English book on the table."
+          ],
+          "answer": 2,
+          "explanation": "'An eraser' está no singular e começa com som de vogal, então o correto é 'There is an eraser in the pencil case.' As outras frases erram a concordância: 'two notebooks' pede 'are', 'a pencil' pede 'is' e 'an English book' pede 'is'."
+        },
+        {
+          "id": "ing-6ef-02-ex2",
+          "prompt": "Qual opção traz o plural correto de 'dictionary', 'box' e 'child'?",
+          "options": ["dictionarys, boxs, childs", "dictionaris, boxies, childrens", "dictionaries, boxes, child", "dictionaries, boxes, children"],
+          "answer": 3,
+          "explanation": "'Dictionary' termina em consoante + y, então vira 'dictionaries'; 'box' termina em -x e recebe -es ('boxes'); 'child' tem plural irregular ('children'). Só a última opção acerta todos."
+        }
+      ]
+    }
+  ]
+}

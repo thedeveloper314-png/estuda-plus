@@ -1,0 +1,102 @@
+{
+  "subjectId": "ed-financeira",
+  "year": "9ef",
+  "modules": [
+    {
+      "id": "fin-9ef-01",
+      "title": "Crédito e consumo: cartão de crédito, parcelamento e juros do rotativo",
+      "summary": "**Crédito** é a possibilidade de usar dinheiro emprestado para comprar agora e pagar depois. Ele pode ajudar em situações planejadas, como a compra de um bem durável, mas custa caro quando é usado sem controle. No cartão de crédito, as compras do período formam uma **fatura** com data de vencimento. Se o cliente paga apenas o valor mínimo, o restante fica no **rotativo**, modalidade com juros geralmente muito altos sobre o saldo devedor, mês após mês.\n\nO **parcelamento** divide a compra em prestações. Quando há juros, o preço total fica maior que o valor à vista. Exemplo: um celular custa R$ 1.200,00 à vista ou 12 parcelas de R$ 120,00, totalizando R$ 1.440,00. A diferença de R$ 240,00 corresponde a 20%. Mesmo quando a loja diz que o parcelamento é sem juros, é preciso comparar com o desconto oferecido no pagamento à vista.\n\nTambém é importante analisar o **CET** (Custo Efetivo Total), que reúne juros, tarifas, seguros e impostos e mostra o custo real do crédito. Antes de assumir uma dívida, pergunte: essa compra é necessária? Cabe no orçamento mensal? Existe uma alternativa mais barata? Atrasar a fatura gera juros, multa e pode comprometer a renda dos meses seguintes, criando uma bola de neve; planejar a compra com antecedência é mais barato do que recorrer ao crédito emergencial.",
+      "formulas": [
+        "Fatura = compras do período + encargos e juros de faturas anteriores.",
+        "Pagamento mínimo deixa o saldo restante no rotativo, com juros sobre o valor não pago.",
+        "Custo total parcelado = valor da parcela × número de parcelas; compare com o preço à vista.",
+        "CET = custo total do crédito, incluindo juros, tarifas, seguros e tributos."
+      ],
+      "examples": [
+        "Um produto de R$ 1.000,00 em 10 parcelas de R$ 120,00 custa R$ 1.200,00 no total, ou seja, R$ 200,00 a mais que o pagamento à vista (aumento de 20%).",
+        "Uma pessoa recebe R$ 1.500,00 por mês e tem uma parcela de R$ 600,00. Comprometer 40% da renda com uma dívida deixa pouco espaço para as despesas essenciais e aumenta o risco de atraso."
+      ],
+      "keyPoints": [
+        "Crédito antecipa consumo, mas transfere o pagamento para o futuro e pode custar caro.",
+        "Pagar apenas o mínimo da fatura mantém a dívida no rotativo, com juros elevados.",
+        "Parcelas menores não significam preço menor: compare o total parcelado com o valor à vista.",
+        "O CET revela o custo real do crédito além da taxa de juros anunciada.",
+        "O comprometimento da renda deve ser avaliado antes de assumir qualquer dívida."
+      ],
+      "exercises": [
+        {
+          "id": "fin-9ef-01-ex1",
+          "prompt": "Um celular custa R$ 1.200,00 à vista ou em 12 parcelas de R$ 120,00. Quanto a mais o cliente paga no parcelamento em relação ao preço à vista?",
+          "options": [
+            "R$ 120,00",
+            "R$ 240,00",
+            "R$ 1.440,00",
+            "R$ 20,00"
+          ],
+          "answer": 1,
+          "explanation": "O total parcelado é 12 × R$ 120,00 = R$ 1.440,00. A diferença em relação ao valor à vista é 1.440 − 1.200 = R$ 240,00, o que representa 20% de acréscimo sobre R$ 1.200,00."
+        },
+        {
+          "id": "fin-9ef-01-ex2",
+          "prompt": "O que acontece quando um consumidor paga apenas o valor mínimo da fatura do cartão de crédito?",
+          "options": [
+            "O saldo restante é perdoado pelo banco.",
+            "O saldo restante vai para o rotativo e passa a render juros para o consumidor.",
+            "O saldo restante vai para o rotativo e passa a ser cobrado com juros, elevando a dívida.",
+            "A fatura do mês seguinte é automaticamente cancelada."
+          ],
+          "answer": 2,
+          "explanation": "Ao pagar o mínimo, o valor não pago permanece como saldo devedor no rotativo do cartão, onde incidem juros e encargos geralmente elevados. Isso faz a dívida crescer e não é perdoado nem cancela a fatura seguinte."
+        }
+      ]
+    },
+    {
+      "id": "fin-9ef-02",
+      "title": "Impostos e cidadania fiscal: o que são tributos e como aparecem nos preços",
+      "summary": "**Tributo** é uma prestação obrigatória em dinheiro, instituída por lei, que não constitui punição por ato ilícito. Ele é cobrado pelo Estado para financiar serviços públicos, como saúde, educação, segurança, transporte e infraestrutura. Não se deve confundir tributo com multa: a multa é uma sanção por descumprimento de regra, enquanto o tributo financia o funcionamento da sociedade. Entre as espécies de tributo no Brasil estão os impostos, as taxas e as contribuições de melhoria.\n\nOs tributos podem ser **diretos** ou **indiretos**. Impostos diretos incidem sobre renda, patrimônio ou riqueza, como o Imposto de Renda e o IPTU. Impostos indiretos incidem sobre bens e serviços e aparecem embutidos no preço final, como o ICMS, que incide sobre circulação de mercadorias e sobre serviços de transporte interestadual e intermunicipal e de comunicação, o ISS, sobre serviços, e o IPI, sobre produtos industrializados. Quem compra uma mercadoria não vê o valor do ICMS separado na nota, mas ele está incluído no preço.\n\nA **nota fiscal** registra a operação e ajuda a garantir direitos do consumidor, além de contribuir para a arrecadação e o combate à sonegação. O sistema tributário brasileiro é complexo. Por isso, acompanhar a arrecadação e cobrar sua aplicação em serviços públicos de qualidade é um exercício de cidadania fiscal. Sonegar imposto é crime e prejudica toda a coletividade.",
+      "formulas": [
+        "Tributo: prestação obrigatória em dinheiro, instituída em lei, que não é sanção de ato ilícito.",
+        "Imposto direto: incide sobre renda ou patrimônio (ex.: Imposto de Renda, IPTU).",
+        "Imposto indireto: embutido no preço de bens e serviços (ex.: ICMS, ISS, IPI).",
+        "Espécies tributárias principais: impostos, taxas e contribuições de melhoria."
+      ],
+      "examples": [
+        "Ao pagar uma conta de luz, o consumidor paga ICMS e outros encargos embutidos no valor. Ao comprar um serviço de um cabeleireiro, há ISS incidente sobre o serviço.",
+        "Uma pessoa que possui um imóvel urbano paga IPTU ao município; esse imposto ajuda a financiar limpeza urbana, iluminação e outros serviços locais."
+      ],
+      "keyPoints": [
+        "Tributo não é multa: é instituído por lei para financiar serviços públicos.",
+        "Impostos diretos incidem sobre renda e patrimônio; indiretos, sobre consumo.",
+        "ICMS, ISS e IPI são exemplos de impostos indiretos embutidos nos preços.",
+        "A nota fiscal registra a operação e sustenta direitos do consumidor.",
+        "Cidadania fiscal inclui acompanhar a arrecadação e cobrar a aplicação dos recursos."
+      ],
+      "exercises": [
+        {
+          "id": "fin-9ef-02-ex1",
+          "prompt": "Qual alternativa diferencia corretamente tributo de multa?",
+          "options": [
+            "Tributo é uma punição por infringir uma lei; multa é um pagamento voluntário.",
+            "Tributo e multa são sinônimos, pois ambos são pagos ao governo.",
+            "Tributo é instituído por lei para financiar serviços públicos; multa é uma sanção por descumprimento de norma.",
+            "Tributo só é pago por empresas; multa só é paga por pessoas físicas."
+          ],
+          "answer": 2,
+          "explanation": "O tributo é uma prestação obrigatória criada em lei para custear as atividades do Estado e não decorre de uma infração. A multa é uma penalidade aplicada quando alguém descumpre uma obrigação legal. Ambos podem ser pagos por pessoas físicas ou jurídicas."
+        },
+        {
+          "id": "fin-9ef-02-ex2",
+          "prompt": "Um consumidor compra um produto industrializado em uma loja e observa que o preço final inclui impostos como ICMS e IPI, sem que eles apareçam destacados separadamente no cupom. Esses impostos são classificados como:",
+          "options": [
+            "Impostos diretos, porque são pagos diretamente ao governo pelo consumidor.",
+            "Contribuições de melhoria, porque valorizam o imóvel do comprador.",
+            "Taxas, porque correspondem ao uso de um serviço público específico.",
+            "Impostos indiretos, porque incidem sobre bens e serviços e estão embutidos no preço."
+          ],
+          "answer": 3,
+          "explanation": "ICMS e IPI são impostos indiretos: incidem sobre a circulação de mercadorias ou sobre produtos industrializados e são embutidos no preço pago pelo consumidor. Não são contribuições de melhoria nem taxas por uso de serviço específico, e não são classificados como diretos."
+        }
+      ]
+    }
+  ]
+}

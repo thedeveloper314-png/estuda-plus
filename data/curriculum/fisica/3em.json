@@ -1,0 +1,92 @@
+{
+  "subjectId": "fisica",
+  "year": "3em",
+  "modules": [
+    {
+      "id": "fis-3em-01",
+      "title": "Circuitos elétricos: Lei de Ohm, resistores e associação",
+      "summary": "Um circuito elétrico é um caminho fechado pelo qual a corrente elétrica pode passar. A tensão elétrica U (em volts, V) é a energia que a fonte fornece por unidade de carga; a corrente i (em ampères, A) é o fluxo de carga; e a resistência R (em ohms, Ω) mede a dificuldade que o condutor oferece à passagem da corrente. A primeira lei de Ohm relaciona essas grandezas: U = R · i. Assim, um resistor de 20 Ω sob tensão de 6 V é percorrido por corrente de 0,3 A.\n\nA potência elétrica indica a energia transformada por unidade de tempo e pode ser calculada por P = U · i, P = R · i² ou P = U²/R. Em resistores, essa energia se dissipa como calor (efeito Joule), como no chuveiro e no ferro de passar. Os resistores podem ser associados em série — a corrente é a mesma, a tensão se divide e a resistência equivalente é a soma — ou em paralelo — a tensão é a mesma, a corrente se divide e a resistência equivalente é menor que a de cada resistor. Amperímetros são ligados em série e voltímetros em paralelo com o trecho medido. O consumo de energia das contas de luz é medido em quilowatt-hora (kWh).",
+      "formulas": [
+        "Lei de Ohm: U = R · i",
+        "Potência: P = U · i = R · i² = U²/R",
+        "Série: R_eq = R₁ + R₂ + ...; paralelo: 1/R_eq = 1/R₁ + 1/R₂ + ...",
+        "Dois resistores em paralelo: R_eq = (R₁ · R₂)/(R₁ + R₂)"
+      ],
+      "examples": [
+        "Um resistor de 20 Ω submetido a 6 V: i = U/R = 6/20 = 0,3 A e P = U · i = 6 · 0,3 = 1,8 W.",
+        "Dois resistores de 6 Ω e 3 Ω: em série, R_eq = 6 + 3 = 9 Ω; em paralelo, R_eq = (6 · 3)/(6 + 3) = 18/9 = 2 Ω. Em paralelo a resistência equivalente é menor que a do menor resistor, pois há mais caminhos para a corrente."
+      ],
+      "keyPoints": [
+        "Lei de Ohm: U = R · i (U em volts, R em ohms, i em ampères).",
+        "Potência elétrica: P = U · i = R · i² = U²/R; em resistores, ela se dissipa como calor (efeito Joule).",
+        "Em série: mesma corrente e resistências se somam. Em paralelo: mesma tensão e resistência equivalente é menor que a de cada resistor.",
+        "Amperímetro liga-se em série; voltímetro, em paralelo.",
+        "Consumo de energia: E = P · Δt, em Wh ou kWh."
+      ],
+      "exercises": [
+        {
+          "id": "fis-3em-01-ex1",
+          "prompt": "Um chuveiro ligado a 220 V puxa corrente de 20 A. Qual é a resistência do chuveiro e a potência que ele consome?",
+          "options": ["4 400 Ω e 11 W", "22 Ω e 220 W", "11 Ω e 1 100 W", "11 Ω e 4 400 W"],
+          "answer": 3,
+          "explanation": "Pela lei de Ohm: R = U/i = 220/20 = 11 Ω. A potência é P = U · i = 220 · 20 = 4 400 W. Atenção: R · i não é fórmula de potência; usando P = R · i² = 11 · 400 = 4 400 W, o resultado se confirma."
+        },
+        {
+          "id": "fis-3em-01-ex2",
+          "prompt": "Dois resistores de 4 Ω e 12 Ω são associados em paralelo. Qual é a resistência equivalente da associação?",
+          "options": ["16 Ω", "8 Ω", "3 Ω", "48 Ω"],
+          "answer": 2,
+          "explanation": "Para dois resistores em paralelo: R_eq = (R₁ · R₂)/(R₁ + R₂) = (4 · 12)/(4 + 12) = 48/16 = 3 Ω. O valor 16 Ω seria a associação em série; em paralelo a equivalente é sempre menor que a do menor resistor (4 Ω)."
+        }
+      ]
+    },
+    {
+      "id": "fis-3em-02",
+      "title": "Física moderna: efeito fotoelétrico, átomo e dualidade",
+      "summary": "Até o final do século XIX, a física clássica parecia explicar tudo. Mas ao investigar a luz, o átomo e a radiação, os cientistas encontraram fenômenos que as ideias antigas não resolviam, dando origem à física moderna. Em 1900, Max Planck propôs que a energia é trocada em pacotes discretos, os quanta, com energia proporcional à frequência da radiação: E = h · f, sendo h a constante de Planck (≈ 6,6 × 10⁻³⁴ J·s). Em 1905, Einstein usou essa ideia para explicar o efeito fotoelétrico: elétrons só são arrancados de um metal quando a luz tem frequência alta o suficiente para que cada fóton tenha a energia mínima necessária (a função trabalho). Aumentar apenas a intensidade da luz não resolve se a frequência for baixa.\n\nPara o átomo, Rutherford mostrou que a carga positiva está concentrada em um núcleo pequeno e que grande parte do átomo é vazia. Bohr completou o modelo propondo que os elétrons ocupam níveis de energia quantizados e emitem ou absorvem fótons ao saltar entre eles. Além disso, a matéria e a radiação apresentam dualidade onda-partícula, e a relatividade restrita mostrou que a velocidade da luz no vácuo (c ≈ 3,0 × 10⁸ m/s) é a mesma para todos os observadores, relacionando massa e energia por E = m · c².",
+      "formulas": [
+        "Energia do fóton: E = h · f (h ≈ 6,6 × 10⁻³⁴ J·s)",
+        "Efeito fotoelétrico: o elétron é arrancado se h · f for maior que a função trabalho do metal.",
+        "Dualidade onda-partícula: λ = h/(m · v)",
+        "Relatividade: E = m · c² (c ≈ 3,0 × 10⁸ m/s)"
+      ],
+      "examples": [
+        "Um fóton de luz azul tem f ≈ 6 × 10¹⁴ Hz. Sua energia é E = h · f = 6,6 × 10⁻³⁴ · 6 × 10¹⁴ ≈ 4,0 × 10⁻¹⁹ J. Dobrar a intensidade aumenta o número de fótons, mas não a energia de cada um: por isso luz vermelha, de frequência menor, não arranca elétrons de um metal cuja função trabalho seja maior que a energia dos fótons vermelhos.",
+        "No modelo de Bohr, ao saltar de um nível mais energético para outro menos energético, o elétron emite um fóton com energia igual à diferença entre os níveis: ΔE = h · f. É por isso que cada elemento químico emite um conjunto próprio de cores, como nas chamas coloridas dos fogos de artifício."
+      ],
+      "keyPoints": [
+        "Planck: a energia é trocada em quantidades discretas (quanta), com E = h · f.",
+        "Efeito fotoelétrico: só ocorre se a frequência da luz for suficiente; a intensidade controla a quantidade de elétrons, não a energia de cada um.",
+        "Bohr: elétrons em níveis de energia quantizados; saltos emitem ou absorvem fótons.",
+        "Dualidade onda-partícula: elétrons e outras partículas também apresentam comportamento ondulatório.",
+        "Relatividade restrita: c é constante para todos os observadores e E = m · c²."
+      ],
+      "exercises": [
+        {
+          "id": "fis-3em-02-ex1",
+          "prompt": "Segundo a explicação de Einstein para o efeito fotoelétrico, o que determina se os elétrons serão arrancados de uma placa metálica?",
+          "options": [
+            "A intensidade total da luz, seja qual for a frequência",
+            "O tempo de iluminação, exclusivamente",
+            "A frequência da luz, pois cada fóton precisa ter energia suficiente para vencer a função trabalho",
+            "A cor do metal, apenas"
+          ],
+          "answer": 2,
+          "explanation": "Cada elétron é arrancado por um único fóton: se a energia do fóton (h · f) for menor que a função trabalho do metal, nada acontece, por mais intensa que seja a luz. A intensidade aumenta apenas o número de fótons e, quando a frequência é suficiente, o número de elétrons emitidos."
+        },
+        {
+          "id": "fis-3em-02-ex2",
+          "prompt": "No modelo atômico de Bohr, quando um elétron passa de um nível de maior energia para outro de menor energia, ele:",
+          "options": [
+            "Absorve um fóton de energia igual à diferença entre os níveis",
+            "Emite um fóton de energia igual à diferença entre os níveis",
+            "Permanece no mesmo nível de energia",
+            "Perde massa e se transforma em próton"
+          ],
+          "answer": 1,
+          "explanation": "Ao descer para um nível menos energético, o elétron devolve energia emitindo um fóton cuja energia é exatamente a diferença entre os níveis (ΔE = h · f). Quando sobe de nível, o processo é o inverso: ele absorve um fóton."
+        }
+      ]
+    }
+  ]
+}

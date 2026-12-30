@@ -1,0 +1,100 @@
+{
+  "subjectId": "redacao",
+  "year": "1em",
+  "modules": [
+    {
+      "id": "red-1em-01",
+      "title": "Dissertação-argumentativa: estrutura, tese e Competências 1 e 2 do ENEM",
+      "summary": "A redação do ENEM é uma dissertação-argumentativa: um texto em prosa, com até 30 linhas, em que o participante defende um ponto de vista sobre um tema social e propõe uma solução. Diferentemente de uma opinião solta, a dissertação exige que cada afirmação seja explicada e comprovada com argumentos e repertório.\n\nA estrutura clássica tem três partes. Na introdução, o autor contextualiza o tema (com um dado histórico, uma lei ou um fato atual), apresenta o problema e formula a tese, que é a posição que será defendida. No desenvolvimento, geralmente em dois parágrafos, cada um sustenta uma ideia com argumento e repertório. Na conclusão, retoma-se a tese e apresenta-se a proposta de intervenção.\n\nO ENEM avalia o texto em cinco competências. A Competência 1 mede o domínio da norma culta: ortografia, acentuação, pontuação, concordância, regência e registro formal. A Competência 2 avalia a compreensão do tema e o uso de repertório sociocultural legitimado e produtivo. Fugir ao tema (tangenciar) ou copiar os textos motivadores prejudica gravemente a nota.\n\nA tese deve ser clara, específica e defensável, aparecendo já no primeiro parágrafo. Evite fórmulas vazias como 'desde os tempos remotos' e opiniões genéricas como 'isso é muito ruim': prefira afirmar com precisão qual é o problema e por que ele precisa ser enfrentado.",
+      "formulas": [
+        "Introdução = contexto (repertório) + apresentação do problema + tese.",
+        "Desenvolvimento = argumento + repertório + análise + fechamento.",
+        "Conclusão = retomada da tese + proposta de intervenção.",
+        "C1 = norma culta. C2 = compreensão do tema + repertório legitimado e produtivo."
+      ],
+      "examples": [
+        "Introdução: 'A Constituição Federal de 1988 garante a educação como direito de todos. Contudo, dados do IBGE revelam que milhões de brasileiros ainda não concluíram o ensino básico. Esse cenário exige políticas públicas que garantam a permanência dos estudantes na escola.' Contexto, problema e tese em um só parágrafo.",
+        "Tese fraca: 'O lixo é um problema muito ruim.' Tese adequada: 'O descarte inadequado de resíduos sólidos agrava problemas ambientais e de saúde pública nas cidades brasileiras.'"
+      ],
+      "keyPoints": [
+        "A redação do ENEM é dissertativa-argumentativa, com até 30 linhas, e defende uma tese com argumentos.",
+        "A introdução contextualiza o tema e apresenta a tese; a conclusão traz a proposta de intervenção.",
+        "A Competência 1 avalia a norma culta; a Competência 2, o tema e o repertório.",
+        "Evite fórmulas prontas e opiniões vagas: seja específico desde a introdução."
+      ],
+      "exercises": [
+        {
+          "id": "red-1em-01-ex1",
+          "prompt": "Leia a introdução de uma redação: 'A Constituição Federal de 1988 garante a educação como direito de todos. Contudo, dados do IBGE revelam que milhões de brasileiros ainda não concluíram o ensino básico. Esse cenário exige políticas públicas que garantam a permanência dos estudantes na escola.' Sobre essa introdução, é correto afirmar que:",
+          "options": [
+            "não apresenta tese, pois apenas reproduz dados estatísticos.",
+            "contextualiza o tema com repertório (Constituição e IBGE) e apresenta uma tese sobre a necessidade de políticas de permanência escolar.",
+            "foge ao tema proposto e por isso seria penalizada na Competência 2.",
+            "já apresenta a proposta de intervenção completa, com os cinco elementos exigidos."
+          ],
+          "answer": 1,
+          "explanation": "A introdução usa a Constituição e os dados do IBGE como repertório para contextualizar o problema e termina com uma tese clara: a necessidade de políticas que garantam a permanência dos estudantes. Não há proposta de intervenção completa (que fica na conclusão), nem fuga ao tema, e a tese está presente no último período."
+        },
+        {
+          "id": "red-1em-01-ex2",
+          "prompt": "De acordo com a Competência 2 do ENEM, o participante deve:",
+          "options": [
+            "usar apenas a norma culta, sem se preocupar com o tema.",
+            "copiar os textos motivadores para ganhar tempo na prova.",
+            "fugir do tema sempre que não conhecer o assunto.",
+            "compreender a proposta de redação e aplicar conceitos de várias áreas do conhecimento para desenvolver o tema."
+          ],
+          "answer": 3,
+          "explanation": "A Competência 2 avalia se o participante entendeu a proposta e conseguiu desenvolver o tema com repertório sociocultural legitimado e produtivo, demonstrando domínio de conceitos de diferentes áreas. Copiar os textos motivadores zera ou reduz a nota; fugir ao tema compromete a competência; usar a norma culta é exigência da Competência 1."
+        }
+      ]
+    },
+    {
+      "id": "red-1em-02",
+      "title": "Coesão e coerência dissertativas: conectivos e progressão textual (C3 e C4)",
+      "summary": "Uma dissertação não é uma coleção de frases soltas: as ideias precisam estar ligadas e organizadas em uma ordem que faça sentido. É isso que as Competências 3 e 4 do ENEM avaliam. A Competência 3 trata do projeto de texto: selecionar, relacionar, organizar e interpretar informações em defesa de um ponto de vista. A Competência 4 avalia a coesão, ou seja, o uso adequado de conectivos, pronomes e outros recursos de ligação.\n\nA coesão referencial evita repetições desnecessárias: um termo citado pode ser retomado por pronome ('eles', 'esse problema'), por sinônimo ('os jovens' → 'os estudantes') ou por expressão-resumo ('esse cenário'). A coesão sequencial indica a relação entre as ideias: adição (ademais, além disso), oposição (entretanto, contudo, todavia), causa (uma vez que, já que), consequência (por conseguinte, por isso), conclusão (em síntese, portanto) e exemplificação (por exemplo, isto é).\n\nA coerência é o sentido global: cada parágrafo deve avançar a discussão, sem repetir a mesma ideia nem mudar de assunto de forma brusca. Um texto coeso pode ser incoerente se defender ideias contraditórias; por isso, revise o projeto de texto antes da linguagem.\n\nEvite marcas de oralidade ('aí', 'tipo', 'pra'), excesso de 'e' no início de frases e conectivos usados com sentido errado, como 'entretanto' para acrescentar.",
+      "formulas": [
+        "C3 = projeto de texto (ideias organizadas e encadeadas). C4 = coesão (conectivos e retomadas).",
+        "Adição: ademais, além disso. Oposição: entretanto, contudo. Causa: uma vez que. Consequência: por conseguinte.",
+        "Conclusão: em síntese, portanto. Exemplo: por exemplo, isto é.",
+        "Cada parágrafo deve avançar uma etapa: introduzir, argumentar, concluir."
+      ],
+      "examples": [
+        "'A tecnologia ampliou o acesso à informação. Entretanto, criou problemas como a disseminação de notícias falsas.' O conectivo 'Entretanto' marca oposição entre benefício e problema.",
+        "'Os jovens estão cada vez mais conectados. Eles buscam informação e interação nas redes sociais.' O pronome 'Eles' retoma 'os jovens', evitando repetição (coesão referencial)."
+      ],
+      "keyPoints": [
+        "A Competência 3 exige organização das ideias em defesa de um ponto de vista.",
+        "A Competência 4 avalia conectivos e retomadas ao longo do texto.",
+        "Use conectivos conforme a relação de sentido: adição, oposição, causa, consequência, conclusão.",
+        "Coesão refere-se às ligações entre as partes; coerência, ao sentido global do texto."
+      ],
+      "exercises": [
+        {
+          "id": "red-1em-02-ex1",
+          "prompt": "Leia o trecho: 'A tecnologia ampliou o acesso à informação. ________, ela também criou problemas como a disseminação de notícias falsas.' Qual conectivo completa adequadamente a lacuna, marcando oposição ao que foi afirmado antes?",
+          "options": [
+            "Além disso",
+            "Portanto",
+            "Entretanto",
+            "Por exemplo"
+          ],
+          "answer": 2,
+          "explanation": "'Entretanto' introduz uma oposição: o primeiro período destaca um benefício da tecnologia, e o segundo apresenta um problema contrário. 'Além disso' indicaria adição; 'Portanto', conclusão; 'Por exemplo', exemplificação — nenhum deles marca o contraste de forma adequada."
+        },
+        {
+          "id": "red-1em-02-ex2",
+          "prompt": "Na frase 'Os jovens estão cada vez mais conectados. Eles buscam informação e interação nas redes sociais.', qual mecanismo de coesão foi usado para retomar o termo 'os jovens'?",
+          "options": [
+            "Coesão referencial por meio do pronome pessoal 'Eles'.",
+            "Coesão sequencial por meio de um conectivo de causa.",
+            "Coesão lexical por meio de repetição exata do substantivo.",
+            "Coesão por elipse do verbo."
+          ],
+          "answer": 0,
+          "explanation": "O pronome 'Eles' substitui 'os jovens', retomando a referência sem repetir a expressão: isso é coesão referencial. Não há conectivo de causa entre as frases, o substantivo não foi repetido, e não há verbo elíptico (oculto pelo contexto)."
+        }
+      ]
+    }
+  ]
+}

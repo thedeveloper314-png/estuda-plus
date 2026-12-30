@@ -1,0 +1,102 @@
+{
+  "subjectId": "ed-tecnologica",
+  "year": "3em",
+  "modules": [
+    {
+      "id": "tec-3em-01",
+      "title": "Automação e programação aplicada: APIs, arquivos e tarefas repetitivas",
+      "summary": "**Automação** é usar programas para executar tarefas repetitivas com menos esforço humano e mais consistência. Renomear centenas de arquivos, consolidar planilhas, enviar lembretes ou coletar dados de um site são exemplos. Um bom script de automação tem entradas claras, regras bem definidas, tratamento de erros e registros de execução (logs) para que se possa descobrir o que deu certo ou errado.\n\nMuitos serviços oferecem **APIs** (interfaces de programação de aplicações) que permitem obter e enviar dados de forma estruturada. Em uma API web, o cliente faz uma requisição HTTP a um endereço e o servidor responde, geralmente em JSON, um formato de texto com pares de chave e valor. Os métodos mais comuns são GET (ler dados), POST (criar), PUT/PATCH (atualizar) e DELETE (remover). É importante respeitar limites de uso, tratar respostas de erro e nunca expor chaves de acesso no código.\n\nArquivos locais também podem ser automatizados. Python oferece recursos para ler e gravar arquivos de texto, CSV e JSON; o módulo csv, por exemplo, transforma linhas em listas. Antes de automatizar, vale perguntar se a tarefa é realmente repetitiva e se o tempo de desenvolvimento compensa. Credenciais devem ficar em variáveis de ambiente, e backups são indispensáveis antes de alterar muitos arquivos de uma vez.",
+      "formulas": [
+        "Automação: entradas definidas → regras → execução repetível → registro em logs.",
+        "API REST: requisição HTTP do cliente → resposta do servidor, muitas vezes em JSON.",
+        "GET lê; POST cria; PUT/PATCH atualizam; DELETE remove.",
+        "Credenciais em variáveis de ambiente; nunca escreva chaves ou senhas diretamente no código."
+      ],
+      "examples": [
+        "Um script em Python percorre uma pasta, lê o nome de cada foto e acrescenta a data de modificação ao nome, registrando em um arquivo de log quantos arquivos foram renomeados.",
+        "Uma API de biblioteca devolve, em JSON, título, autor e quantidade disponível de um livro. O programa faz um GET, lê os campos e trata o erro 404 quando o livro não é encontrado."
+      ],
+      "keyPoints": [
+        "Automação é mais útil em tarefas repetitivas, padronizadas e de grande volume.",
+        "APIs permitem integração entre sistemas por requisições e respostas estruturadas.",
+        "JSON é um formato leve de troca de dados baseado em pares chave-valor.",
+        "GET, POST, PUT/PATCH e DELETE correspondem a operações de leitura, criação, atualização e remoção.",
+        "Segurança e logs são indispensáveis: proteja credenciais e registre o que o script fez."
+      ],
+      "exercises": [
+        {
+          "id": "tec-3em-01-ex1",
+          "prompt": "Um aplicativo de tarefas deseja cadastrar uma nova atividade em um servidor por meio de uma API REST. Qual método HTTP é mais adequado para essa operação?",
+          "options": [
+            "GET",
+            "DELETE",
+            "POST",
+            "HEAD"
+          ],
+          "answer": 2,
+          "explanation": "O método POST é usado para criar um novo recurso no servidor, enviando os dados da atividade no corpo da requisição. GET apenas lê dados, DELETE remove um recurso existente e HEAD obtém apenas os cabeçalhos da resposta."
+        },
+        {
+          "id": "tec-3em-01-ex2",
+          "prompt": "Ao publicar um script que consulta uma API de previsão do tempo em um repositório público, qual prática de segurança é correta para a chave de acesso?",
+          "options": [
+            "Escrever a chave diretamente no código para facilitar a leitura.",
+            "Guardar a chave em um arquivo separado e enviá-lo junto com o script para todos os usuários.",
+            "Publicar a chave nos comentários do código, pois ela não tem valor.",
+            "Ler a chave de uma variável de ambiente e não incluí-la no repositório."
+          ],
+          "answer": 3,
+          "explanation": "Variáveis de ambiente mantêm as credenciais fora do código-fonte, reduzindo o risco de vazamento em repositórios públicos. Chaves no código, em comentários ou em arquivos compartilhados podem ser copiadas por qualquer pessoa."
+        }
+      ]
+    },
+    {
+      "id": "tec-3em-02",
+      "title": "Inteligência artificial, ética e sociedade: usos, riscos e responsabilidade",
+      "summary": "**Inteligência artificial** (IA) é um conjunto de técnicas computacionais que permitem a máquinas realizar tarefas associadas à inteligência humana, como reconhecer imagens, traduzir textos, recomendar conteúdos ou gerar respostas. A maior parte dos sistemas atuais é de **aprendizado de máquina**: o programa identifica padrões em grandes conjuntos de dados e usa esses padrões para fazer previsões ou gerar conteúdo. A IA não pensa como uma pessoa nem tem consciência; ela depende dos dados e das escolhas de quem a desenvolve.\n\nSe os dados de treinamento contiverem preconceitos ou lacunas, os resultados podem reproduzir discriminações. Além disso, modelos generativos podem inventar informações com aparência convincente, as chamadas alucinações, e produzir textos, imagens ou vozes sem respeitar direitos autorais ou a privacidade das pessoas. Por isso, respostas de IA devem ser verificadas em fontes confiáveis, especialmente em saúde, direito, escola e notícias.\n\nA IA já está presente em diagnósticos médicos, sistemas de recomendação, correção de textos, transporte e automação do trabalho, criando oportunidades e desafios. Discutir seu uso exige transparência sobre quando e como ela é empregada, proteção de dados pessoais, supervisão humana em decisões importantes e combate à exclusão digital. A tecnologia não é neutra: suas consequências dependem das escolhas humanas, das leis e da participação da sociedade.",
+      "formulas": [
+        "IA treinada com dados → modelo → previsões, classificações ou gerações.",
+        "Dados enviesados podem gerar resultados injustos e discriminatórios.",
+        "Resposta plausível não é prova: verifique fatos, fontes e cálculos.",
+        "Uso responsável: transparência, privacidade, supervisão humana e responsabilidade."
+      ],
+      "examples": [
+        "Um serviço de atendimento usa IA para sugerir respostas a clientes, mas mantém atendentes humanos para casos sensíveis e para revisar informações antes do envio.",
+        "Um estudante usa um chatbot para entender um conceito de física, confere a explicação no livro didático e escreve a resposta com as próprias palavras, sem copiar cegamente possíveis erros."
+      ],
+      "keyPoints": [
+        "IA aprende padrões a partir de dados e não tem consciência como um ser humano.",
+        "Dados incompletos ou preconceituosos podem gerar decisões injustas.",
+        "Modelos generativos podem inventar informações; é preciso verificar.",
+        "Privacidade, direitos autorais e transparência são questões centrais.",
+        "A IA deve apoiar decisões humanas, com responsabilidade e supervisão em casos críticos."
+      ],
+      "exercises": [
+        {
+          "id": "tec-3em-02-ex1",
+          "prompt": "Um sistema de IA usado para triagem de currículos foi treinado com dados históricos de contratações de uma empresa que, por décadas, contratou quase apenas homens em determinada função. O sistema passou a rejeitar mais currículos de mulheres. Qual explicação é mais adequada para esse problema?",
+          "options": [
+            "A IA desenvolveu consciência própria e decidiu escolher homens.",
+            "O modelo aprendeu padrões enviesados presentes nos dados de treinamento.",
+            "O sistema não pode ser avaliado, pois decisões de IA são sempre imparciais.",
+            "O problema ocorre apenas porque os currículos estavam em formato de texto."
+          ],
+          "answer": 1,
+          "explanation": "O aprendizado de máquina reproduz padrões estatísticos dos dados usados no treinamento. Se o histórico favorece homens, o modelo pode tratar o gênero como um sinal de sucesso e discriminar mulheres, o que exige auditoria dos dados e do modelo."
+        },
+        {
+          "id": "tec-3em-02-ex2",
+          "prompt": "Para um trabalho escolar, um estudante pede a um chatbot uma lista de referências bibliográficas. Qual atitude é mais responsável?",
+          "options": [
+            "Copiar as referências diretamente, pois a IA sempre apresenta fontes reais.",
+            "Usar as referências sem conferir, desde que o texto pareça acadêmico.",
+            "Pedir que a IA invente livros que combinem com o tema, para parecer mais completo.",
+            "Conferir cada referência em bibliotecas e sites confiáveis e usar apenas as que realmente existem e tratam do tema."
+          ],
+          "answer": 3,
+          "explanation": "Modelos generativos podem criar referências falsas com aparência convincente. A verificação em catálogos, bibliotecas e bases confiáveis garante que a fonte existe, é pertinente ao tema e pode ser consultada pelo leitor."
+        }
+      ]
+    }
+  ]
+}

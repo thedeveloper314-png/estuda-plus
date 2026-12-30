@@ -2,7 +2,9 @@
   "use strict";
 
   const DATA = window.STUDY_DATA || { subjects: [], summaries: [], decks: [], quizzes: [] };
-  const STORAGE_KEY = "estuda_plus_v1";
+  if (window.CativoSubjects) window.CativoSubjects.normalizeData(DATA);
+  const STORAGE_KEY = "estuda_plus_v1"; // dado legado: importado uma única vez ao entrar em uma conta
+  const PREFS_KEY = "cativo_prefs_v1";
   const BOX_INTERVALS = [0, 1, 3, 7, 14, 30];
   const LETTERS = ["A", "B", "C", "D", "E", "F"];
 
@@ -136,7 +138,23 @@
       notes: [],
       pomodoroCycles: 0,
       cookieAccepted: false,
+      completedModules: {},
+      moduleProgress: {},
+      chatHistory: [],
+      schedules: [],
     };
+  }
+
+  function loadPrefs() {
+    try {
+      const p = JSON.parse(localStorage.getItem(PREFS_KEY) || "{}");
+      return {
+        theme: p.theme === "dark" ? "dark" : "light",
+        year: window.CativoSubjects && CativoSubjects.yearIds.includes(p.year) ? p.year : "1em",
+        cookieAccepted: p.cookieAccepted === true,
+        legacyClaimed: p.legacyClaimed === true,
+      };
+    } catch (e) { return { theme: "light", year: "1em", cookieAccepted: false, legacyClaimed: false }; }
   }
 
   // Migração segura: normaliza dados corrompidos ou de versões antigas.
@@ -201,20 +219,143 @@
           updatedAt: num(n.updatedAt, Date.now()),
         }));
     }
+    if (raw.completedModules && typeof raw.completedModules === "object" && !Array.isArray(raw.completedModules)) {
+      for (const [k, v] of Object.entries(raw.completedModules)) if (v) base.completedModules[k] = true;
+    }
+    if (raw.moduleProgress && typeof raw.moduleProgress === "object" && !Array.isArray(raw.moduleProgress)) {
+      for (const [k, v] of Object.entries(raw.moduleProgress)) {
+        if (!v || typeof v !== "object") continue;
+        const answers = {};
+        if (v.answers && typeof v.answers === "object" && !Array.isArray(v.answers)) {
+          for (const [ex, opt] of Object.entries(v.answers)) {
+            const n = Math.round(Number(opt));
+            if (Number.isFinite(n) && n >= 0 && n <= 9) answers[ex] = n;
+          }
+        }
+        base.moduleProgress[k] = {
+          answers,
+          correct: Math.max(0, Math.round(num(v.correct))),
+          total: Math.max(0, Math.round(num(v.total))),
+          completed: v.completed === true,
+          updatedAt: num(v.updatedAt, Date.now()),
+        };
+      }
+    }
+    if (Array.isArray(raw.chatHistory)) {
+      base.chatHistory = raw.chatHistory.filter((m) => m && typeof m === "object" && typeof m.content === "string")
+        .slice(-80).map((m) => ({
+          role: m.role === "assistant" ? "assistant" : "user",
+          content: m.content.slice(0, 8000),
+          mode: ["professor", "auxiliador", "organizador"].includes(m.mode) ? m.mode : "professor",
+          at: num(m.at, Date.now()),
+        }));
+    }
+    if (Array.isArray(raw.schedules)) {
+      base.schedules = raw.schedules.filter((s) => s && typeof s === "object" && Array.isArray(s.items))
+        .slice(-20).map((s) => ({
+          id: typeof s.id === "string" && s.id ? s.id : uid(),
+          title: String(s.title || "Cronograma de estudos").slice(0, 160),
+          year: String(s.year || "").slice(0, 20),
+          items: s.items.slice(0, 40),
+          createdAt: num(s.createdAt, Date.now()),
+        }));
+    }
     return base;
   }
 
+  let prefs = loadPrefs();
+  let selectedYear = prefs.year;
   let state = defaultState();
-  try {
-    const saved = localStorage.getItem(STORAGE_KEY);
-    if (saved) state = sanitizeState(JSON.parse(saved));
-  } catch (e) {
-    console.warn("Não foi possível ler o progresso salvo:", e);
+  state.theme = prefs.theme;
+  state.cookieAccepted = prefs.cookieAccepted;
+
+  function hasProgressData(s) {
+    return !!(
+      s.xp || Object.keys(s.activityByDate || {}).length || Object.keys(s.completedSummaries || {}).length ||
+      Object.keys(s.cardSchedule || {}).length || Object.keys(s.quizBest || {}).length ||
+      (s.tasks || []).length || (s.notes || []).length || Object.keys(s.completedModules || {}).length ||
+      Object.keys(s.moduleProgress || {}).length || (s.chatHistory || []).length || (s.schedules || []).length
+    );
   }
+
+  function savePrefs() {
+    try {
+      localStorage.setItem(PREFS_KEY, JSON.stringify({
+        theme: state.theme, year: selectedYear, cookieAccepted: state.cookieAccepted, legacyClaimed: prefs.legacyClaimed,
+      }));
+    } catch (e) { /* armazenamento indisponível */ }
+  }
+
+  function sanitizeForUser(raw) {
+    const next = sanitizeState(raw);
+    next.theme = state.theme;
+    next.cookieAccepted = state.cookieAccepted;
+    return next;
+  }
+
+  // Estado da conta: cache local do usuário → dado legado do Estuda+ (uma vez) → sessão visitante → estado novo.
+  // Em contas reais com Supabase, se ainda não há cache local, espera a nuvem antes de gravar (evita sobrescrever).
+  let hydrating = false;
+  let hydrateTimer = null;
+  let pendingVisitorState = null;
+
+  function stateForAccount(user, currentVisitorState, opts = {}) {
+    const stored = window.CativoProgressStore ? CativoProgressStore.load(user.id) : null;
+    if (stored && stored.state) return sanitizeForUser(stored.state);
+    let legacyState = null;
+    if (!prefs.legacyClaimed) {
+      prefs.legacyClaimed = true;
+      try {
+        const legacy = localStorage.getItem(STORAGE_KEY);
+        if (legacy) legacyState = sanitizeForUser(JSON.parse(legacy));
+      } catch (e) { /* legado inválido */ }
+    }
+    if (legacyState) return legacyState;
+    if (!opts.skipVisitor && currentVisitorState && hasProgressData(currentVisitorState)) {
+      return sanitizeForUser(currentVisitorState);
+    }
+    const fresh = defaultState();
+    fresh.theme = state.theme;
+    fresh.cookieAccepted = state.cookieAccepted;
+    return fresh;
+  }
+
+  function beginHydrationIfNeeded(user, visitorState) {
+    const remote = !!(window.CativoProgressStore && CativoProgressStore.hasRemote && CativoProgressStore.hasRemote());
+    const hasLocal = !!(window.CativoProgressStore && CativoProgressStore.peek(user.id));
+    if (!remote || user.demo || String(user.id).startsWith("demo-") || hasLocal) {
+      hydrating = false;
+      clearTimeout(hydrateTimer);
+      return false;
+    }
+    hydrating = true;
+    pendingVisitorState = visitorState && hasProgressData(visitorState) ? visitorState : null;
+    clearTimeout(hydrateTimer);
+    hydrateTimer = setTimeout(() => {
+      if (!hydrating) return;
+      hydrating = false;
+      const u = window.CativoAuth ? CativoAuth.getUser() : null;
+      if (u && u.id === user.id && window.CativoProgressStore) CativoProgressStore.save(u.id, state, true);
+    }, 2200);
+    return true;
+  }
+
+  const initialUser = window.CativoAuth ? CativoAuth.getUser() : null;
+  if (initialUser) {
+    const needs = beginHydrationIfNeeded(initialUser, null);
+    state = stateForAccount(initialUser, null, { skipVisitor: needs });
+  }
+
   let saveTimer = null;
   const persist = () => {
-    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }
-    catch (e) { toast("Sem espaço para salvar no navegador."); }
+    savePrefs();
+    const user = window.CativoAuth ? CativoAuth.getUser() : null;
+    if (!user) {
+      window.dispatchEvent(new CustomEvent("cativo:visitor-save-attempt"));
+      return;
+    }
+    if (hydrating) return; // aguardando a nuvem para não sobrescrever o progresso existente
+    if (window.CativoProgressStore) CativoProgressStore.save(user.id, state);
   };
   const save = () => { clearTimeout(saveTimer); saveTimer = null; persist(); };
   const scheduleSave = () => { clearTimeout(saveTimer); saveTimer = setTimeout(() => { saveTimer = null; persist(); }, 350); };
@@ -261,6 +402,7 @@
   /* ---------------- Navegação ---------------- */
   const VIEW_TITLES = {
     painel: "Estuda+ — Formando a próxima geração de quem estuda com propósito",
+    trilhas: "Trilhas por ano — Estuda+",
     resumos: "Resumos — Estuda+",
     flashcards: "Flashcards — Estuda+",
     quiz: "Quiz — Estuda+",
@@ -314,6 +456,7 @@
     setSidebar(false);
     ensureView(name);
     // A view de Resumos pode ser aberta com matéria ou resumo pré-selecionados (Início e busca global).
+    window.dispatchEvent(new CustomEvent("cativo:view", { detail: { name, opts } }));
     if (name === "resumos") { renderResumoChips(); renderSummaries(); }
     if (name === "painel") { renderStats(); renderSubjects(); }
     if (name === "quiz" && !quizState) renderQuizHistory();
@@ -377,11 +520,14 @@
     // Mantém os números editoriais sempre coerentes com o conteúdo carregado.
     const totalCards = DATA.decks.reduce((a, d) => a + (d.cards?.length || 0), 0);
     const totalQuestions = DATA.quizzes.reduce((a, q) => a + (q.questions?.length || 0), 0);
+    const totalModules = window.CativoCurriculum ? CativoCurriculum.totalModules() : 0;
     $("#aboutSubjects").textContent = `${DATA.subjects.length} ${DATA.subjects.length === 1 ? "matéria" : "matérias"}`;
+    if ($("#aboutModules")) $("#aboutModules").textContent = `${totalModules} módulos`;
     $("#aboutSummaries").textContent = `${DATA.summaries.length} ${DATA.summaries.length === 1 ? "resumo" : "resumos"}`;
     $("#aboutCards").textContent = `${totalCards} flashcards`;
     $("#aboutQuestions").textContent = `${totalQuestions} questões com explicação`;
     countUp($("#heroSubjects"), DATA.subjects.length);
+    if ($("#heroModules")) countUp($("#heroModules"), totalModules);
     countUp($("#heroSummaries"), DATA.summaries.length);
     countUp($("#heroCards"), totalCards);
     countUp($("#heroQuestions"), totalQuestions);
@@ -421,16 +567,22 @@
   });
 
   let subjectsStaggered = false;
+  function subjectsForYear() {
+    return window.CativoSubjects ? CativoSubjects.availableForYear(selectedYear) : DATA.subjects;
+  }
   function renderSubjects() {
-    $("#subjectGrid").innerHTML = DATA.subjects.map((s, i) => {
+    const list = subjectsForYear();
+    const yearLabel = window.CativoSubjects ? CativoSubjects.yearById(selectedYear).label : "";
+    $("#subjectGrid").innerHTML = list.map((s, i) => {
       const summaries = DATA.summaries.filter((x) => x.subjectId === s.id).length;
-      const cards = DATA.decks.filter((x) => x.subjectId === s.id).reduce((a, d) => a + (d.cards?.length || 0), 0);
-      const questions = DATA.quizzes.filter((x) => x.subjectId === s.id).reduce((a, q) => a + (q.questions?.length || 0), 0);
-      return `<button class="subject-card" data-subject-go="${esc(s.id)}" style="--subject-color:${safeColor(s.color)}" aria-label="Ver resumos de ${esc(s.name)}: ${summaries} resumos, ${cards} flashcards e ${questions} questões">
+      const modules = window.CativoCurriculum ? CativoCurriculum.countFor(s.id, selectedYear) : 0;
+      const color = safeColor(s.color);
+      const fg = window.CativoSubjects ? CativoSubjects.contrastText(s.color) : "#ffffff";
+      return `<button class="subject-card" data-subject-go="${esc(s.id)}" data-subject-trilha="${esc(s.id)}" style="--subject-color:${color};--subject-fg:${fg}" aria-label="${esc(s.name)}: ${modules} módulos em ${esc(yearLabel)}, ${summaries} resumos. Abrir trilha do ano">
         <span class="subject-top"><span class="subject-index" aria-hidden="true">${String(i + 1).padStart(2, "0")}</span><span class="subject-mark subject-emoji" aria-hidden="true">${esc(s.icon)}</span></span>
         <span class="subject-title">${esc(s.name)}</span>
         <span class="subject-desc">${esc(s.description || "")}</span>
-        <span class="subject-meta">${summaries} resumos<br>${cards} flashcards<br>${questions} questões</span>
+        <span class="subject-meta"><span class="subject-color-chip" style="background:${color};color:${fg}">${modules} módulos · ${esc(yearLabel)}</span>${summaries} resumos · ${DATA.decks.filter((x) => x.subjectId === s.id).reduce((a, d) => a + (d.cards?.length || 0), 0)} cards</span>
       </button>`;
     }).join("");
     if (!subjectsStaggered) { subjectsStaggered = true; revealAll(".subject-card", $("#subjectGrid"), 55); }
@@ -438,6 +590,10 @@
   document.addEventListener("click", (e) => {
     const b = e.target.closest("[data-subject-go]");
     if (!b) return;
+    if (b.dataset.subjectTrilha) {
+      window.dispatchEvent(new CustomEvent("cativo:open-trilha", { detail: { subjectId: b.dataset.subjectTrilha } }));
+      return;
+    }
     activeSummarySubject = b.dataset.subjectGo;
     openSummaryId = null;
     showView("resumos", { focus: true });
@@ -449,7 +605,10 @@
   let summariesStaggered = false;
 
   function renderResumoChips() {
-    const opts = [{ id: "todas", name: "Todas", icon: "✨" }, ...DATA.subjects];
+    const allowed = subjectsForYear();
+    const allowedIds = new Set(allowed.map((s) => s.id));
+    if (activeSummarySubject !== "todas" && !allowedIds.has(activeSummarySubject)) activeSummarySubject = "todas";
+    const opts = [{ id: "todas", name: "Todas", icon: "✨" }, ...allowed];
     $("#resumoChips").innerHTML = opts.map((s) =>
       `<button class="chip ${activeSummarySubject === s.id ? "active" : ""}" data-sum-subject="${esc(s.id)}" aria-pressed="${activeSummarySubject === s.id}"><span aria-hidden="true">${esc(s.icon || "")}</span> ${esc(s.name)}</button>`).join("");
   }
@@ -463,7 +622,9 @@
 
   function renderSummaries() {
     const q = ($("#resumoSearch").value || "").toLowerCase().trim();
+    const allowedIds = new Set(subjectsForYear().map((s) => s.id));
     const list = DATA.summaries.filter((s) =>
+      allowedIds.has(s.subjectId) &&
       (activeSummarySubject === "todas" || s.subjectId === activeSummarySubject) &&
       (!q || (s.title + " " + s.body + " " + (s.keyPoints || []).join(" ") + " " + (s.tags || []).join(" ")).toLowerCase().includes(q)));
 
@@ -905,7 +1066,10 @@
     n.subjectId = $("#noteSubject").value;
     n.updatedAt = Date.now();
     scheduleSave();
-    $("#noteStatus").textContent = "Salvo automaticamente às " + new Date().toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
+    const logged = !!(window.CativoAuth && CativoAuth.getUser());
+    $("#noteStatus").textContent = logged
+      ? "Salvo automaticamente às " + new Date().toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" })
+      : "Entre na sua conta para salvar esta nota";
     renderNotes({ skipEditor: true });
   }
   $("#newNoteBtn").addEventListener("click", () => {
@@ -1067,10 +1231,143 @@
     if (openSummaryId && !byId(DATA.summaries, openSummaryId)) openSummaryId = null;
     renderedViews.clear();
     ensureView(currentView);
+    window.dispatchEvent(new CustomEvent("cativo:view", { detail: { name: currentView, afterRenderAll: true } }));
     $("#themeToggle").setAttribute("aria-label", state.theme === "dark" ? "Ativar modo claro" : "Ativar modo escuro");
     if (state.cookieAccepted) $("#cookieBar")?.classList.add("hidden");
     else $("#cookieBar")?.classList.remove("hidden");
   }
+
+  /* ---------------- Ano escolar, conta e pontes para os módulos Cativo ---------------- */
+  function setSelectedYear(year) {
+    if (!window.CativoSubjects) return;
+    const y = CativoSubjects.yearById(year);
+    if (!y || y.id === selectedYear) return;
+    selectedYear = y.id;
+    prefs.year = selectedYear;
+    savePrefs();
+    subjectsStaggered = false;
+    renderStats();
+    renderSubjects();
+    renderResumoChips();
+    renderSummaries();
+    if (renderedViews.has("progresso")) renderProgress();
+    window.dispatchEvent(new CustomEvent("cativo:year-change", { detail: { year: selectedYear } }));
+  }
+
+  function pushChat(entry, persistRemote = true) {
+    const msg = {
+      role: entry.role === "assistant" ? "assistant" : "user",
+      content: String(entry.content || "").slice(0, 8000),
+      mode: ["professor", "auxiliador", "organizador"].includes(entry.mode) ? entry.mode : "professor",
+      at: Date.now(),
+    };
+    state.chatHistory.push(msg);
+    if (state.chatHistory.length > 80) state.chatHistory = state.chatHistory.slice(-80);
+    save();
+    const user = window.CativoAuth ? CativoAuth.getUser() : null;
+    if (persistRemote && user && window.CativoProgressStore) CativoProgressStore.recordChat(user.id, { ...msg, year: selectedYear });
+    return msg;
+  }
+
+  function addSchedule(schedule) {
+    const item = {
+      id: uid(),
+      title: String(schedule.title || "Cronograma de estudos").slice(0, 160),
+      year: selectedYear,
+      items: Array.isArray(schedule.items) ? schedule.items.slice(0, 40) : [],
+      createdAt: Date.now(),
+    };
+    state.schedules.push(item);
+    if (state.schedules.length > 20) state.schedules = state.schedules.slice(-20);
+    save();
+    const user = window.CativoAuth ? CativoAuth.getUser() : null;
+    if (user && window.CativoProgressStore) CativoProgressStore.saveScheduleRemote(user.id, item);
+    return item;
+  }
+
+  function handleAuthChange(detail) {
+    const user = detail.user;
+    if (user) {
+      if (detail.reason === "expired") {
+        // Sessão expirada: mantém o estado em memória até a pessoa entrar de novo.
+        renderAll();
+        window.dispatchEvent(new CustomEvent("cativo:auth-applied", { detail }));
+        return;
+      }
+      const visitor = state;
+      const waiting = beginHydrationIfNeeded(user, visitor);
+      state = stateForAccount(user, visitor, { skipVisitor: waiting });
+      savePrefs();
+      if (!waiting) persist();
+      renderAll();
+      window.dispatchEvent(new CustomEvent("cativo:auth-applied", { detail }));
+      toast(detail.reason === "signup" ? "Conta criada! Seu progresso agora é salvo." : "Você entrou. Seu progresso agora é salvo.");
+    } else {
+      hydrating = false;
+      pendingVisitorState = null;
+      clearTimeout(hydrateTimer);
+      const theme = state.theme;
+      const cookie = state.cookieAccepted;
+      state = defaultState();
+      state.theme = theme;
+      state.cookieAccepted = cookie;
+      renderAll();
+      window.dispatchEvent(new CustomEvent("cativo:auth-applied", { detail }));
+      if (detail.reason === "signout") toast("Você saiu. O progresso desta sessão não será salvo.");
+    }
+  }
+
+  if (window.CativoAuth) CativoAuth.onChange(handleAuthChange);
+  window.addEventListener("cativo:remote-progress", (e) => {
+    const user = window.CativoAuth ? CativoAuth.getUser() : null;
+    if (!user || !e.detail || e.detail.userId !== user.id) return;
+    if (saveTimer) { clearTimeout(saveTimer); saveTimer = null; }
+    clearTimeout(hydrateTimer);
+    hydrating = false;
+    pendingVisitorState = null;
+    state = sanitizeForUser(e.detail.state);
+    savePrefs();
+    renderAll();
+    toast("Progresso sincronizado com a nuvem.");
+  });
+  window.addEventListener("cativo:remote-empty", (e) => {
+    const user = window.CativoAuth ? CativoAuth.getUser() : null;
+    if (!user || !hydrating || !e.detail || e.detail.userId !== user.id) return;
+    clearTimeout(hydrateTimer);
+    hydrating = false;
+    if (pendingVisitorState && hasProgressData(pendingVisitorState)) {
+      state = sanitizeForUser(pendingVisitorState);
+      pendingVisitorState = null;
+      renderAll();
+      if (window.CativoProgressStore) CativoProgressStore.save(user.id, state, true);
+    } else {
+      // Nuvem vazia: envia o estado inicial da conta (tema, meta etc. já saneados).
+      if (window.CativoProgressStore) CativoProgressStore.save(user.id, state, true);
+    }
+  });
+
+  window.CativoApp = {
+    getYear: () => selectedYear,
+    setYear: setSelectedYear,
+    getYearLabel: () => (window.CativoSubjects ? CativoSubjects.yearById(selectedYear).label : ""),
+    getState: () => state,
+    getUser: () => (window.CativoAuth ? CativoAuth.getUser() : null),
+    isLoggedIn: () => !!(window.CativoAuth && CativoAuth.getUser()),
+    save, persist, toast, addActivity, showView, pushChat, addSchedule,
+    subjectOf, subjectsForYear,
+    subjectColor: (id) => safeColor(subjectOf(id).color),
+    esc, rich, richInline, mdInline, uid, safeColor,
+    openSummary: (subjectId, summaryId) => {
+      activeSummarySubject = subjectId || "todas";
+      openSummaryId = summaryId || null;
+      $("#resumoSearch").value = "";
+      showView("resumos", { focus: true });
+    },
+    renderAll, renderSubjects,
+    completeModule: (moduleId) => { if (window.CativoUI && CativoUI.completeModule) CativoUI.completeModule(moduleId); },
+  };
+
+  savePrefs();
   renderAll();
 
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {

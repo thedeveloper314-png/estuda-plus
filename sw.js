@@ -1,6 +1,9 @@
-const CACHE = "estuda-plus-v6";
+const CACHE = "estuda-plus-v7";
 const ASSETS = [
   "./", "./index.html", "./styles.css", "./app.js", "./favicon.svg", "./og-image.png", "./manifest.json",
+  "./js/config.js", "./js/auth.js", "./js/progress-store.js", "./js/curriculum.js", "./js/subjects.js",
+  "./js/tutor.js", "./js/feedback.js", "./js/cativo-ui.js",
+  "./data/curriculum/manifest.json",
   "./data/content-exatas.js", "./data/content-humanas.js",
   "./data/content-exatas-a-plus.js", "./data/content-exatas-b-plus.js",
   "./data/content-humanas-a-plus.js", "./data/content-humanas-b-plus.js",

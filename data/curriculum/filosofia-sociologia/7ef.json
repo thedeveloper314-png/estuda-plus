@@ -1,0 +1,100 @@
+{
+  "subjectId": "filosofia-sociologia",
+  "year": "7ef",
+  "modules": [
+    {
+      "id": "fil-7ef-01",
+      "title": "Ética e moral: o que é agir bem?",
+      "summary": "Ética e moral são palavras parecidas, mas com sentidos diferentes. Moral é o conjunto de regras, valores e costumes que um grupo considera certo e errado em determinado momento: o que se espera de alguém em casa, na escola ou na comunidade. Ética é a reflexão crítica sobre essas regras: por que consideramos algo certo? Existem valores que valem para todos, em qualquer lugar?\n\nOs filósofos chamam de ética também o estudo do agir humano. Algumas perguntas centrais são: o que é uma boa ação? O que é justiça? Devemos avaliar a ação pelas consequências ou pelo dever? Para pensadores como Kant, certas ações são erradas independentemente do resultado, porque desrespeitam as pessoas. Já as éticas consequencialistas avaliam a ação pelos seus efeitos, como fazer o maior bem possível.\n\nNa prática, ética não é uma lista pronta de proibições. É aprender a justificar escolhas e perceber que a moral muda com o tempo e entre culturas: a escravidão já foi legal no Brasil e hoje é crime. Isso não significa que tudo é permitido, e sim que devemos examinar nossos valores com razão e empatia.",
+      "formulas": [
+        "Moral = conjunto de normas e valores de um grupo; Ética = reflexão crítica sobre a moral",
+        "Perguntas da ética: O que devo fazer? Por que devo? Que tipo de pessoa quero ser?",
+        "Ética deontológica (Kant): a ação é avaliada pelo dever e pelo respeito às pessoas",
+        "Ética consequencialista: a ação é avaliada pelas suas consequências"
+      ],
+      "examples": [
+        "Copiar um trabalho pode parecer normal para um grupo de alunos, mas a ética pergunta se isso é justo com quem estudou e com a confiança do professor.",
+        "A escravidão foi permitida por lei no Brasil até 1888 e hoje é considerada crime contra a humanidade: mostra que a moral e as leis mudam, e que a reflexão ética ajuda a questioná-las."
+      ],
+      "keyPoints": [
+        "Moral é o costume do grupo; ética é a reflexão sobre ele.",
+        "Kant avalia a ação pelo dever e pelo respeito às pessoas.",
+        "Éticas consequencialistas avaliam pelos resultados.",
+        "Valores morais mudam com o tempo e podem ser criticados com razão."
+      ],
+      "exercises": [
+        {
+          "id": "fil-7ef-01-ex1",
+          "prompt": "Em uma turma, alguns alunos dizem que 'copiar o dever de casa é normal porque todos fazem'. Qual afirmação diferencia corretamente moral e ética?",
+          "options": [
+            "Moral e ética são a mesma coisa: as duas só repetem o que o grupo faz.",
+            "A moral descreve o que o grupo costuma considerar certo; a ética examina se esse costume é justificável.",
+            "A ética manda seguir sempre a opinião da maioria.",
+            "A moral é individual e a ética é o que a lei decide."
+          ],
+          "answer": 1,
+          "explanation": "A moral é o conjunto de costumes e valores de um grupo; a ética é a reflexão que pergunta se esses costumes são justificáveis. Por isso nem a maioria nem a lei decidem sozinhas o que é eticamente certo."
+        },
+        {
+          "id": "fil-7ef-01-ex2",
+          "prompt": "Na filosofia, a ética deontológica, associada a Kant, caracteriza-se por:",
+          "options": [
+            "avaliar a ação apenas pelas consequências para a maioria.",
+            "defender que nenhuma regra pode orientar a ação humana.",
+            "considerar correto o que dá prazer imediato.",
+            "avaliar a ação pelo dever e pelo respeito às pessoas, não apenas pelos resultados."
+          ],
+          "answer": 3,
+          "explanation": "Para Kant, a ação moral é avaliada pelo dever e pelo respeito às pessoas, independentemente do resultado. Avaliar só pelas consequências é a marca das éticas consequencialistas, que são uma alternativa a essa visão."
+        }
+      ]
+    },
+    {
+      "id": "fil-7ef-02",
+      "title": "Diversidade cultural e respeito às diferenças",
+      "summary": "Cultura é tudo o que aprendemos em sociedade: língua, comida, festas, religião, valores, brincadeiras e jeitos de trabalhar. Não nascemos com uma cultura pronta; aprendemos com a família, com a comunidade e com a escola, e também a transformamos com o tempo.\n\nO Brasil é um país plural. Povos indígenas, africanos, europeus, asiáticos e árabes participaram da sua formação, e as regiões desenvolveram tradições próprias, como o frevo e o maracatu no Nordeste, a folia de reis no Sudeste e o tacacá no Norte. Reconhecer essa diversidade é diferente de achar que existe uma cultura única e melhor que as outras.\n\nO etnocentrismo é o hábito de julgar outras culturas com as lentes da própria, tratando o próprio jeito como o certo. O relativismo cultural propõe entender cada prática dentro do seu contexto e da sua história. Isso não significa aceitar tudo: violações de direitos humanos, como o trabalho infantil, devem ser criticadas.\n\nPreconceito é uma opinião antecipada sobre alguém ou um grupo; discriminação é a ação que prejudica essa pessoa. A Constituição garante igualdade a todos, e a Lei nº 11.645/2008 tornou obrigatório o ensino de história e cultura afro-brasileira e indígena nas escolas.",
+      "formulas": [
+        "Cultura = conjunto de jeitos, saberes e valores aprendidos em sociedade",
+        "Etnocentrismo: 'o meu jeito é o certo'; relativismo cultural: 'preciso entender o outro no contexto dele'",
+        "Preconceito = opinião antecipada; discriminação = ação que prejudica",
+        "Constituição de 1988 e Lei nº 11.645/2008: igualdade e valorização da diversidade"
+      ],
+      "examples": [
+        "Chamar a comida de outra região de 'esquisita' antes de conhecê-la é uma atitude etnocentrista; experimentar e perguntar sobre a origem é uma atitude de respeito.",
+        "Imitar de forma ofensiva o sotaque de um colega é discriminação, mesmo que seja feito como brincadeira."
+      ],
+      "keyPoints": [
+        "Cultura é aprendida e transformada ao longo do tempo.",
+        "O Brasil é formado por muitas matrizes culturais e regionais.",
+        "Etnocentrismo julga o outro pela própria cultura; relativismo procura entender o contexto.",
+        "Preconceito é opinião antecipada; discriminação é ação que prejudica."
+      ],
+      "exercises": [
+        {
+          "id": "fil-7ef-02-ex1",
+          "prompt": "Uma pessoa afirma: 'Quem fala com sotaque do Nordeste fala errado'. Esse pensamento é exemplo de:",
+          "options": [
+            "etnocentrismo e preconceito, por julgar a fala do outro como inferior a partir do próprio grupo",
+            "relativismo cultural, por respeitar as diferenças regionais",
+            "cidadania, por defender a unidade da língua nacional",
+            "democracia, por valorizar a opinião da maioria"
+          ],
+          "answer": 0,
+          "explanation": "A fala regional é uma variedade legítima da língua portuguesa. Tratá-la como erro a partir do próprio modo de falar é etnocentrismo e preconceito linguístico, não relativismo nem exercício de cidadania."
+        },
+        {
+          "id": "fil-7ef-02-ex2",
+          "prompt": "O que significa praticar o relativismo cultural?",
+          "options": [
+            "Concordar com tudo o que outra cultura faz, sem nenhuma crítica.",
+            "Achar que todas as culturas são exatamente iguais.",
+            "Procurar entender práticas de outro grupo pelo contexto e pela história, sem julgá-las automaticamente superiores ou inferiores.",
+            "Abrir mão dos próprios valores ao conhecer outras culturas."
+          ],
+          "answer": 2,
+          "explanation": "Relativismo cultural é esforço de compreensão: analisar uma prática dentro do seu contexto histórico e social. Não obriga a concordar com tudo nem a abandonar valores, e também não afirma que todas as culturas são iguais; por isso violações de direitos humanos continuam sendo criticáveis."
+        }
+      ]
+    }
+  ]
+}

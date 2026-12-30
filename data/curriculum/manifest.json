@@ -1,0 +1,212 @@
+{
+  "subjects": [
+    {
+      "id": "biologia",
+      "counts": {
+        "6ef": 2,
+        "7ef": 2,
+        "8ef": 2,
+        "9ef": 2,
+        "1em": 2,
+        "2em": 2,
+        "3em": 2,
+        "prevest": 2
+      },
+      "total": 16
+    },
+    {
+      "id": "ed-financeira",
+      "counts": {
+        "6ef": 2,
+        "7ef": 2,
+        "8ef": 2,
+        "9ef": 2,
+        "1em": 2,
+        "2em": 2,
+        "3em": 2,
+        "prevest": 2
+      },
+      "total": 16
+    },
+    {
+      "id": "ed-tecnologica",
+      "counts": {
+        "6ef": 2,
+        "7ef": 2,
+        "8ef": 2,
+        "9ef": 2,
+        "1em": 2,
+        "2em": 2,
+        "3em": 2,
+        "prevest": 2
+      },
+      "total": 16
+    },
+    {
+      "id": "espanhol",
+      "counts": {
+        "6ef": 2,
+        "7ef": 2,
+        "8ef": 2,
+        "9ef": 2,
+        "1em": 2,
+        "2em": 2,
+        "3em": 2,
+        "prevest": 2
+      },
+      "total": 16
+    },
+    {
+      "id": "filosofia-sociologia",
+      "counts": {
+        "6ef": 2,
+        "7ef": 2,
+        "8ef": 2,
+        "9ef": 2,
+        "1em": 2,
+        "2em": 2,
+        "3em": 2,
+        "prevest": 2
+      },
+      "total": 16
+    },
+    {
+      "id": "fisica",
+      "counts": {
+        "6ef": 2,
+        "7ef": 2,
+        "8ef": 2,
+        "9ef": 2,
+        "1em": 2,
+        "2em": 2,
+        "3em": 2,
+        "prevest": 2
+      },
+      "total": 16
+    },
+    {
+      "id": "geografia",
+      "counts": {
+        "6ef": 2,
+        "7ef": 2,
+        "8ef": 2,
+        "9ef": 2,
+        "1em": 2,
+        "2em": 2,
+        "3em": 2,
+        "prevest": 2
+      },
+      "total": 16
+    },
+    {
+      "id": "historia",
+      "counts": {
+        "6ef": 2,
+        "7ef": 2,
+        "8ef": 2,
+        "9ef": 2,
+        "1em": 2,
+        "2em": 2,
+        "3em": 2,
+        "prevest": 2
+      },
+      "total": 16
+    },
+    {
+      "id": "ingles",
+      "counts": {
+        "6ef": 2,
+        "7ef": 2,
+        "8ef": 2,
+        "9ef": 2,
+        "1em": 2,
+        "2em": 2,
+        "3em": 2,
+        "prevest": 2
+      },
+      "total": 16
+    },
+    {
+      "id": "matematica",
+      "counts": {
+        "6ef": 2,
+        "7ef": 2,
+        "8ef": 2,
+        "9ef": 2,
+        "1em": 2,
+        "2em": 2,
+        "3em": 2,
+        "prevest": 2
+      },
+      "total": 16
+    },
+    {
+      "id": "portugues",
+      "counts": {
+        "6ef": 2,
+        "7ef": 2,
+        "8ef": 2,
+        "9ef": 2,
+        "1em": 2,
+        "2em": 2,
+        "3em": 2,
+        "prevest": 2
+      },
+      "total": 16
+    },
+    {
+      "id": "quimica",
+      "counts": {
+        "6ef": 2,
+        "7ef": 2,
+        "8ef": 2,
+        "9ef": 2,
+        "1em": 2,
+        "2em": 2,
+        "3em": 2,
+        "prevest": 2
+      },
+      "total": 16
+    },
+    {
+      "id": "redacao",
+      "counts": {
+        "6ef": 2,
+        "7ef": 2,
+        "8ef": 2,
+        "9ef": 2,
+        "1em": 2,
+        "2em": 2,
+        "3em": 2,
+        "prevest": 2
+      },
+      "total": 16
+    },
+    {
+      "id": "socioemocional",
+      "counts": {
+        "6ef": 2,
+        "7ef": 2,
+        "8ef": 2,
+        "9ef": 2,
+        "1em": 2,
+        "2em": 2,
+        "3em": 2,
+        "prevest": 2
+      },
+      "total": 16
+    }
+  ],
+  "totalModules": 224,
+  "years": [
+    "6ef",
+    "7ef",
+    "8ef",
+    "9ef",
+    "1em",
+    "2em",
+    "3em",
+    "prevest"
+  ],
+  "generatedAt": "2026-12-30T03:46:09.079Z"
+}

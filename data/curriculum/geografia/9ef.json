@@ -1,0 +1,104 @@
+{
+  "subjectId": "geografia",
+  "year": "9ef",
+  "modules": [
+    {
+      "id": "geo-9ef-01",
+      "title": "Indústria e sociedade: revoluções, setores e tecnologias",
+      "summary": "A **indústria** transformou a produção, o trabalho e a paisagem do planeta. A **Primeira Revolução Industrial** (final do século XVIII, Inglaterra) trouxe a máquina a vapor, o carvão e a fábrica têxtil; a **Segunda** (final do século XIX) introduziu eletricidade, petróleo, aço, linha de montagem e química pesada; a **Terceira** (após a Segunda Guerra) avançou em eletrônica, informática, biotecnologia, telecomunicações e automação. Hoje fala-se em **Indústria 4.0**: internet das coisas, robótica, impressão 3D e dados em tempo real.\n\nOs setores industriais dividem-se em **bens de capital** (máquinas e equipamentos), **bens intermediários** (aço, químicos, papel) e **bens de consumo** (duráveis como automóveis e não duráveis como alimentos e roupas). A localização das fábricas considera matérias-primas, energia, mão de obra, mercado consumidor, transportes e incentivos fiscais. No Brasil, a industrialização acelerou-se a partir de 1930, com o parque siderúrgico de Volta Redonda, o complexo petroquímico do ABC paulista e polos como Manaus (zona franca) e o Nordeste (Suape, Camaçari).\n\nA produção industrial gera impactos: poluição atmosférica, hídrica e do solo, geração de resíduos sólidos e emissão de gases de efeito estufa. A **economia circular**, a logística reversa e a energia renovável são caminhos para uma indústria mais sustentável.",
+      "formulas": [
+        "Primeira: vapor, carvão, têxtil; Segunda: eletricidade, petróleo, aço, linha de montagem; Terceira: eletrônica, TI, biotecnologia, automação",
+        "Setores: bens de capital + bens intermediários + bens de consumo (duráveis e não duráveis)",
+        "Localização: matéria-prima + energia + mão de obra + mercado + transporte + incentivos",
+        "Indústria 4.0: IoT, robótica, impressão 3D, big data, gêmeos digitais",
+        "Sustentabilidade: economia circular, logística reversa, energia limpa"
+      ],
+      "examples": [
+        "O complexo siderúrgico de Volta Redonda (RJ) foi instalado próximo a minério de ferro (Minas Gerais), energia (usinas hidrelétricas) e porto (Rio de Janeiro), seguindo fatores clássicos de localização.",
+        "Uma fábrica de smartphones (bem de consumo durável) depende de chips (bem intermediário) e de máquinas de precisão (bem de capital); a cadeia toda envolve diferentes setores."
+      ],
+      "keyPoints": [
+        "Três revoluções industriais mudaram a produção: vapor (séc. XVIII), eletricidade/petróleo (séc. XIX), eletrônica/TI (pós-1945).",
+        "Indústria 4.0 integra IoT, robótica, impressão 3D e análise de dados em tempo real.",
+        "Setores industriais: bens de capital, intermediários e de consumo.",
+        "No Brasil, a industrialização ganhou força a partir de 1930 com Vargas e depois com o II PND e polos regionais.",
+        "Poluição e resíduos industriais exigem economia circular, logística reversa e energia renovável."
+      ],
+      "exercises": [
+        {
+          "id": "geo-9ef-01-ex1",
+          "prompt": "A Terceira Revolução Industrial, iniciada após a Segunda Guerra Mundial, caracterizou-se principalmente pelo desenvolvimento de:",
+          "options": [
+            "Máquina a vapor e carvão mineral",
+            "Eletricidade, petróleo e linha de montagem",
+            "Eletrônica, informática, biotecnologia e telecomunicações",
+            "Apenas indústria têxtil e siderúrgica"
+          ],
+          "answer": 2,
+          "explanation": "A Primeira usou vapor e carvão; a Segunda, eletricidade, petróleo e linha de montagem; a Terceira (pós-1945) trouxe eletrônica, computação, biotecnologia e telecom. A Indústria 4.0 é um desdobramento contemporâneo."
+        },
+        {
+          "id": "geo-9ef-01-ex2",
+          "prompt": "Uma indústria que produz chapas de aço para ser vendida a fabricantes de automóveis e eletrodomésticos é classificada como:",
+          "options": [
+            "Indústria de bens de consumo duráveis",
+            "Indústria de bens de consumo não duráveis",
+            "Indústria de bens intermediários",
+            "Indústria de bens de capital"
+          ],
+          "answer": 2,
+          "explanation": "Chapas de aço são insumos para outras indústrias (automóveis, linha branca), por isso são bens intermediários. Bens de capital são máquinas e equipamentos; bens de consumo vão direto ao consumidor final."
+        }
+      ]
+    },
+    {
+      "id": "geo-9ef-02",
+      "title": "Agricultura mundial: sistemas, biomas e desafios socioambientais",
+      "summary": "A **agricultura** é a base da segurança alimentar e movimenta cadeias globais. Os principais sistemas são: **agricultura familiar** (mão de obra da família, diversificada, para autoconsumo e mercados locais), **agricultura patronal/empresarial** (capital intensivo, monocultura, alta tecnologia, voltada à exportação) e **agricultura de plantation** (monocultura tropical de grande escala, historicamente ligada ao trabalho escravo e hoje mecanizada).\n\nA **Revolução Verde** (anos 1960–1970) introduziu sementes melhoradas, irrigação, fertilizantes e agrotóxicos, elevando a produtividade, mas também gerando dependência de insumos, erosão, contaminação de águas e perda de biodiversidade. Hoje, a **agroecologia**, a **integração lavoura-pecuária-floresta (ILPF)** e a **agricultura de precisão** (GPS, sensores, drones) buscam produzir mais com menos impacto.\n\nO Brasil é potência agrícola: lidera em soja, milho, café, açúcar, carne bovina e de frango. O avanço da fronteira agrícola sobre o **Cerrado** e a **Amazônia** pressiona biomas, povos tradicionais e o clima. O **Código Florestal (Lei 12.651/2012)** define Áreas de Preservação Permanente (APPs) e Reserva Legal, mas o desmatamento ilegal persiste. A **soja** e a **pecuária** são os principais vetores de conversão de vegetação nativa.",
+      "formulas": [
+        "Sistemas: familiar (diversificada, mão de obra familiar) × patronal/empresarial (monocultura, capital intensivo, exportação) × plantation (monocultura tropical, grande escala)",
+        "Revolução Verde: sementes melhoradas + irrigação + fertilizantes + agrotóxicos → ganho de produtividade + impactos ambientais",
+        "Novas abordagens: agroecologia, ILPF, agricultura de precisão (GPS, sensores, drones)",
+        "Brasil: líder em soja, milho, café, açúcar, carne bovina e de frango",
+        "Código Florestal (Lei 12.651/2012): APPs + Reserva Legal; vetores de desmatamento: soja e pecuária"
+      ],
+      "examples": [
+        "Uma propriedade de 50 hectares no Sul do Brasil com milho, feijão, horta, criação de galinhas e venda na feira local é agricultura familiar. Uma fazenda de 5.000 hectares de soja no Cerrado, toda mecanizada e voltada à exportação, é agricultura patronal.",
+        "A ILPF alterna lavoura, pasto e árvores na mesma área ao longo do tempo: a cultura fixa nitrogênio, o pasto alimenta o gado e as árvores sombreiam e sequestram carbono."
+      ],
+      "keyPoints": [
+        "Agricultura familiar produz diversidade com mão de obra da família; patronal é monocultura mecanizada para exportação.",
+        "A Revolução Verde aumentou a produção, mas trouxe dependência de insumos e impactos ambientais.",
+        "Agroecologia, ILPF e agricultura de precisão são alternativas mais sustentáveis.",
+        "O Brasil é potência global em grãos e carnes; a expansão pressiona Cerrado e Amazônia.",
+        "O Código Florestal (2012) estabelece APPs e Reserva Legal; o desmatamento ilegal ainda é desafio."
+      ],
+      "exercises": [
+        {
+          "id": "geo-9ef-02-ex1",
+          "prompt": "Qual das seguintes práticas é característica da agricultura de precisão?",
+          "options": [
+            "Uso intensivo de agrotóxicos em toda a lavoura de forma uniforme",
+            "Aplicação de insumos (fertilizantes, defensivos) em taxa variável, guiada por GPS e sensores",
+            "Substituição total de máquinas por trabalho manual",
+            "Plantio apenas de uma única cultura por década"
+          ],
+          "answer": 1,
+          "explanation": "A agricultura de precisão usa GPS, sensores, drones e mapas de solo para aplicar insumos apenas onde e na quantidade necessária, reduzindo desperdício e impacto ambiental. Aplicação uniforme de agrotóxicos é prática convencional, não de precisão."
+        },
+        {
+          "id": "geo-9ef-02-ex2",
+          "prompt": "O Código Florestal Brasileiro (Lei 12.651/2012) estabelece duas categorias principais de áreas protegidas nas propriedades rurais:",
+          "options": [
+            "Parques nacionais e reservas biológicas",
+            "Áreas de Preservação Permanente (APPs) e Reserva Legal",
+            "Terras indígenas e unidades de conservação de uso sustentável",
+            "Áreas de vazante e áreas de restinga apenas"
+          ],
+          "answer": 1,
+          "explanation": "APPs protegem topos de morro, encostas, margens de rios, nascentes e restingas. A Reserva Legal é a porcentagem da propriedade (20% a 80% conforme o bioma) que deve ser mantida com vegetação nativa. Parques e terras indígenas são categorias distintas, não definidas no imóvel rural pelo Código Florestal."
+        }
+      ]
+    }
+  ]
+}

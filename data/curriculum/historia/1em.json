@@ -1,0 +1,92 @@
+{
+  "subjectId": "historia",
+  "year": "1em",
+  "modules": [
+    {
+      "id": "his-1em-01",
+      "title": "Roma Antiga: da República ao Império",
+      "summary": "Segundo a tradição, Roma foi fundada em 753 a.C. e viveu uma monarquia até 509 a.C., quando se tornou **República**. O poder ficou dividido entre magistrados (cônsules, pretores), o Senado, dominado pelos patrícios, e as assembleias populares. A luta entre patrícios e plebeus garantiu aos plebeus conquistas como o tribuno da plebe e a Lei das Doze Tábuas (451–450 a.C.).\n\nA expansão romana pela Itália e pelo Mediterrâneo ocorreu por meio das Guerras Púnicas contra Cartago (264–146 a.C.) e de campanhas na Grécia, no Egito e na Gália. As conquistas trouxeram riqueza, escravizados e tensões sociais, que explodiram em revoltas como a de Espártaco (73–71 a.C.). Generais ambiciosos, como Júlio César e Otávio, disputaram o poder.\n\nEm 27 a.C., Otávio recebeu o título de **Augusto** e inaugurou o **Império**, com a chamada Paz Romana. O período conheceu o Direito romano, amplas estradas e aquedutos e a difusão do cristianismo, perseguido até o século IV. No século IV, o Império se dividiu em Ocidente e Oriente; o Ocidente caiu em 476, com as invasões germânicas, enquanto o Oriente (Bizâncio) sobreviveu até 1453.",
+      "formulas": [
+        "Monarquia (753–509 a.C.) → República (509–27 a.C.) → Império (27 a.C.–476 d.C.)",
+        "República: magistrados + Senado + assembleias; conflito patrícios × plebeus",
+        "Guerras Púnicas (264–146 a.C.): Roma vence Cartago e domina o Mediterrâneo",
+        "Crise do século III → divisão do Império → queda do Ocidente (476)"
+      ],
+      "examples": [
+        "A Lei das Doze Tábuas foi o primeiro código escrito de Roma: ao tornar públicas as leis, reduziu o controle exclusivo dos patrícios sobre a interpretação do direito.",
+        "O Direito romano, com noções como propriedade, contrato e cidadania, influenciou os códigos civis europeus e o Código Civil brasileiro."
+      ],
+      "keyPoints": [
+        "Roma passou de monarquia a República (509 a.C.) e depois a Império (27 a.C.).",
+        "Na República, patrícios e plebeus disputaram direitos; a Lei das Doze Tábuas é de 451–450 a.C.",
+        "As Guerras Púnicas (264–146 a.C.) consolidaram o domínio romano no Mediterrâneo.",
+        "Augusto inaugurou o Império em 27 a.C., dando início à Paz Romana.",
+        "O Império Ocidental caiu em 476; o Oriental (Bizâncio) durou até 1453."
+      ],
+      "exercises": [
+        {
+          "id": "his-1em-01-ex1",
+          "prompt": "A Lei das Doze Tábuas (451–450 a.C.) teve importância porque:",
+          "options": [
+            "Criou a democracia ateniense",
+            "Tornou públicas por escrito as leis de Roma, limitando a interpretação exclusiva dos patrícios",
+            "Aboliu a escravidão em Roma",
+            "Dividiu o Império em Ocidente e Oriente"
+          ],
+          "answer": 1,
+          "explanation": "Antes das Doze Tábuas, as leis eram transmitidas por tradição e interpretadas pelos patrícios. Ao serem escritas e expostas, passaram a ser conhecidas por todos, o que representou uma conquista dos plebeus."
+        },
+        {
+          "id": "his-1em-01-ex2",
+          "prompt": "Qual líder inaugurou o período imperial romano em 27 a.C., recebendo o título de Augusto?",
+          "options": ["Júlio César", "Nero", "Constantino", "Otávio"],
+          "answer": 3,
+          "explanation": "Otávio, herdeiro de Júlio César, venceu as disputas pelo poder e recebeu do Senado o título de Augusto em 27 a.C., iniciando o Império. Júlio César foi ditador e foi assassinado em 44 a.C., antes da formação do Império."
+        }
+      ]
+    },
+    {
+      "id": "his-1em-02",
+      "title": "Idade Média: sociedade feudal, Igreja e crise",
+      "summary": "Após a queda do Império Romano do Ocidente, em 476, o território europeu se fragmentou em reinos germânicos. Entre os séculos IX e XI consolidou-se o **feudalismo**, sistema em que a terra (senhorio) era a principal fonte de riqueza e de poder. A sociedade feudal era hierarquizada em três ordens: os que oravam (clero), os que lutavam (nobreza) e os que trabalhavam (camponeses, livres ou servos). Os servos estavam presos à terra e deviam ao senhor a **corveia**, a talha e outros tributos.\n\nA **Igreja Católica** tinha enorme poder: possuía terras, orientava a vida cultural, cobrava o dízimo e organizava a educação, além de influenciar reis e senhores. A partir do século XI, o comércio renasceu, surgiram as feiras, as cidades (burgos) e uma nova classe, a burguesia. As Cruzadas (1096–1291) e a expansão comercial ampliaram contatos entre Europa, Oriente e mundo islâmico.\n\nNo século XIV, fome, peste negra (1347–1351), guerras como a Guerra dos Cem Anos (1337–1453) e revoluções camponesas abalaram a ordem feudal, abrindo caminho para transformações que levariam à Idade Moderna.",
+      "formulas": [
+        "Sociedade feudal: clero (ora) + nobreza (luta) + camponeses e servos (trabalha)",
+        "Servidão: corveia (trabalho gratuito) + talha (parte da produção) + uso da terra",
+        "Igreja medieval: terras, dízimo, cultura e influência política",
+        "Séc. XI: renascimento comercial → feiras, burgos e burguesia; séc. XIV: crise (peste negra, 1347–1351)"
+      ],
+      "examples": [
+        "Um servo trabalhava alguns dias por semana nas terras do senhor, sem receber salário (corveia), e ainda entregava parte do que produzia nas suas próprias terras (talha).",
+        "A Peste Negra reduziu drasticamente a população europeia e gerou falta de mão de obra, o que aumentou as tensões entre senhores e camponeses."
+      ],
+      "keyPoints": [
+        "O feudalismo se consolidou entre os séculos IX e XI, com a terra como base da riqueza.",
+        "A sociedade era dividida em clero, nobreza e camponeses (livres e servos).",
+        "A Igreja Católica tinha terras, cobrava o dízimo e controlava a cultura.",
+        "A partir do século XI, o comércio e as cidades renasceram, fortalecendo a burguesia.",
+        "A crise do século XIV (peste negra, fome e guerras) abalou o feudalismo."
+      ],
+      "exercises": [
+        {
+          "id": "his-1em-02-ex1",
+          "prompt": "No feudalismo, a corveia consistia em:",
+          "options": [
+            "Pagamento de dízimo à Igreja",
+            "Trabalho gratuito do servo nas terras do senhor",
+            "Imposto pago pelo burguês ao rei",
+            "Parte da produção que o senhor entregava ao servo"
+          ],
+          "answer": 1,
+          "explanation": "A corveia era uma obrigação de trabalho não remunerado do servo nas terras do senhor. O dízimo era o tributo destinado à Igreja, e a talha era a parte da produção do servo entregue ao senhor."
+        },
+        {
+          "id": "his-1em-02-ex2",
+          "prompt": "Qual acontecimento do século XIV contribuiu decisivamente para a crise do feudalismo ao reduzir drasticamente a população europeia?",
+          "options": ["As Cruzadas", "A Revolução Francesa", "A Peste Negra", "A Queda de Constantinopla"],
+          "answer": 2,
+          "explanation": "A Peste Negra (1347–1351) matou milhões de pessoas na Europa, provocando escassez de mão de obra e conflitos entre camponeses e senhores. As Cruzadas foram dos séculos XI a XIII, a Revolução Francesa é de 1789 e a Queda de Constantinopla ocorreu em 1453."
+        }
+      ]
+    }
+  ]
+}

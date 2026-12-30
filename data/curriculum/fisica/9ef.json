@@ -1,0 +1,97 @@
+{
+  "subjectId": "fisica",
+  "year": "9ef",
+  "modules": [
+    {
+      "id": "fis-9ef-01",
+      "title": "Eletromagnetismo: ímãs, campo magnético e indução",
+      "summary": "Os ímãs são corpos que exercem forças de atração ou repulsão sobre outros ímãs e sobre metais como o ferro. Cada ímã tem dois polos, norte e sul, que são inseparáveis: se dividirmos um ímã ao meio, cada pedaço terá novamente um polo norte e um polo sul. Polos de mesmo nome se repelem e polos de nomes diferentes se atraem. A região ao redor do ímã em que essas forças atuam é o campo magnético, representado por linhas que saem do polo norte e entram no polo sul. A Terra funciona como um grande ímã, e é por isso que a agulha da bússola se orienta na direção norte-sul.\n\nO magnetismo e a eletricidade estão ligados. Em 1820, Oersted percebeu que uma corrente elétrica desviava a agulha de uma bússola: toda corrente cria um campo magnético ao seu redor. Esse princípio é usado em eletroímãs, motores, alto-falantes e guindastes que levantam sucata de ferro. O caminho inverso também existe: a indução eletromagnética, estudada por Faraday, mostra que um campo magnético variável pode gerar corrente elétrica em uma bobina. É esse princípio que faz funcionar dínamos, geradores das usinas e transformadores, permitindo produzir e distribuir energia elétrica em larga escala.",
+      "formulas": [
+        "Ímãs: polos de mesmo nome se repelem; polos de nomes diferentes se atraem.",
+        "Campo magnético: região em torno de um ímã ou de uma corrente onde forças magnéticas atuam; as linhas saem do norte e entram no sul.",
+        "Corrente elétrica gera campo magnético (experimento de Oersted); a regra da mão direita indica o sentido desse campo.",
+        "Indução eletromagnética: campo magnético variável em uma bobina gera corrente elétrica (Faraday)."
+      ],
+      "examples": [
+        "Uma bússola aponta para o norte porque sua agulha é um pequeno ímã que se alinha com o campo magnético da Terra. Se um ímã forte é aproximado, a agulha desvia: o campo do ímã se soma ao terrestre e o supera.",
+        "Num dínamo de bicicleta, ao girar a roda, um ímã gira dentro ou perto de uma bobina. O campo magnético variável no tempo induz uma corrente elétrica no circuito, acendendo a lâmpada. O mesmo princípio, em escala maior, está nos geradores das usinas."
+      ],
+      "keyPoints": [
+        "Não existe polo magnético isolado: cada pedaço de ímã tem polo norte e polo sul.",
+        "A Terra funciona como um grande ímã; a bússola se orienta pelo campo magnético terrestre.",
+        "Toda corrente elétrica cria um campo magnético ao seu redor.",
+        "A indução eletromagnética (Faraday) converte energia mecânica em energia elétrica nos geradores.",
+        "Eletroímãs, motores e alto-falantes usam o efeito magnético da corrente."
+      ],
+      "exercises": [
+        {
+          "id": "fis-9ef-01-ex1",
+          "prompt": "Ao aproximar dois ímãs, as extremidades voltadas uma para a outra se repelem. O que se pode concluir?",
+          "options": [
+            "São polos diferentes (norte-sul)",
+            "São polos iguais (norte-norte ou sul-sul)",
+            "Um dos ímãs não tem polo magnético",
+            "O magnetismo do ímã não depende dos polos"
+          ],
+          "answer": 1,
+          "explanation": "Polos de mesmo nome se repelem e polos de nomes diferentes se atraem. Como houve repulsão, as extremidades próximas são polos iguais: ou dois polos norte, ou dois polos sul."
+        },
+        {
+          "id": "fis-9ef-01-ex2",
+          "prompt": "Em uma usina, a água em movimento faz girar uma turbina ligada a um gerador. Qual é a função do gerador?",
+          "options": [
+            "Criar energia elétrica a partir do nada",
+            "Armazenar energia elétrica em ímãs",
+            "Converter energia mecânica do movimento em energia elétrica por indução eletromagnética",
+            "Transformar eletricidade em calor por condução"
+          ],
+          "answer": 2,
+          "explanation": "O gerador aproveita a indução eletromagnética: o movimento da turbina faz girar ímãs ou bobinas, criando um campo magnético variável que induz corrente elétrica. Não se cria energia do nada; a fonte é a energia mecânica do movimento (no caso, da água)."
+        }
+      ]
+    },
+    {
+      "id": "fis-9ef-02",
+      "title": "Gravidade e sistema solar: massa, peso e forças à distância",
+      "summary": "Todos os corpos com massa se atraem. Essa atração é a força gravitacional, descrita por Isaac Newton: ela é proporcional às massas dos dois corpos e inversamente proporcional ao quadrado da distância entre eles. Por isso a força diminui depressa quando afastamos os corpos: dobrando a distância, ela fica quatro vezes menor. É a gravidade que mantém nossos pés no chão, a Lua girando ao redor da Terra, os planetas ao redor do Sol e as galáxias unidas.\n\nÉ importante não confundir massa com peso. A massa é a quantidade de matéria do corpo e é medida em quilogramas (kg); não muda de um lugar para outro. O peso é a força gravitacional que atua sobre o corpo, é medido em newtons (N) e depende da gravidade do lugar: P = m · g. Na Terra, g ≈ 9,8 m/s² (quase sempre aproximado por 10 m/s²); na Lua, g ≈ 1,6 m/s². Assim, uma pessoa de 60 kg continua com 60 kg na Lua, mas seu peso cai de cerca de 600 N para 96 N. Sem a resistência do ar, todos os corpos caem com a mesma aceleração, independentemente da massa, como mostrou Galileu.",
+      "formulas": [
+        "Lei da gravitação universal: F = G · M · m/d², com G ≈ 6,67 × 10⁻¹¹ N·m²/kg²",
+        "Peso: P = m · g (P em newtons, m em kg, g em m/s²)",
+        "Na Terra, g ≈ 9,8 m/s² (≈ 10 m/s²); na Lua, g ≈ 1,6 m/s²",
+        "F é inversamente proporcional ao quadrado da distância: dobrando d, F fica 4 vezes menor."
+      ],
+      "examples": [
+        "Uma pessoa de 60 kg tem peso na Terra P = m · g = 60 · 10 = 600 N (com g ≈ 10 m/s²). Na Lua, P = 60 · 1,6 = 96 N. A massa continua 60 kg nos dois lugares, pois não depende da gravidade local.",
+        "Se a distância entre dois corpos fosse triplicada, mantendo as massas, a força gravitacional ficaria (1/3)² = 1/9 da original, pois F é inversamente proporcional ao quadrado da distância."
+      ],
+      "keyPoints": [
+        "Massa é quantidade de matéria (kg) e não muda de planeta para planeta; peso é força (N) e depende da gravidade local.",
+        "P = m · g; na Terra g ≈ 9,8 m/s² (≈ 10 m/s²).",
+        "Gravitação: F = G · M · m/d² — aumenta com as massas e diminui com o quadrado da distância.",
+        "A gravidade mantém os planetas em órbita e a Lua presa à Terra.",
+        "Sem resistência do ar, corpos de massas diferentes caem com a mesma aceleração."
+      ],
+      "exercises": [
+        {
+          "id": "fis-9ef-02-ex1",
+          "prompt": "Um astronauta de 80 kg está na superfície da Lua, onde g ≈ 1,6 m/s². Qual é a massa e qual é o peso dele na Lua?",
+          "options": ["128 kg e 80 N", "80 kg e 800 N", "80 kg e 128 N", "12,8 kg e 800 N"],
+          "answer": 2,
+          "explanation": "A massa é a mesma em qualquer lugar: 80 kg. O peso é P = m · g = 80 · 1,6 = 128 N. Os 800 N seriam o peso dessa pessoa na Terra, com g ≈ 10 m/s²."
+        },
+        {
+          "id": "fis-9ef-02-ex2",
+          "prompt": "Se a distância entre a Terra e a Lua fosse dobrada, mantendo as massas, a força gravitacional entre elas ficaria:",
+          "options": [
+            "4 vezes maior",
+            "2 vezes maior",
+            "2 vezes menor",
+            "4 vezes menor"
+          ],
+          "answer": 3,
+          "explanation": "A força gravitacional é inversamente proporcional ao quadrado da distância (F ∝ 1/d²). Dobrando d, o denominador fica 2² = 4 vezes maior, então a força cai para 1/4, ou seja, fica 4 vezes menor."
+        }
+      ]
+    }
+  ]
+}

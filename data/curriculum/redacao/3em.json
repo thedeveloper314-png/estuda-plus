@@ -1,0 +1,100 @@
+{
+  "subjectId": "redacao",
+  "year": "3em",
+  "modules": [
+    {
+      "id": "red-3em-01",
+      "title": "Proposta de intervenção: os cinco elementos e o detalhamento (Competência 5)",
+      "summary": "A Competência 5 do ENEM avalia a elaboração de uma proposta de intervenção para o problema discutido na redação, respeitando os direitos humanos. Não basta sugerir 'mais investimento' ou 'conscientização': a proposta precisa apresentar elementos claros, estar ligada ao tema e ser viável.\n\nOs cinco elementos são: agente (quem executa a ação), ação (o que será feito), meio ou modo (como será feito), finalidade (para que será feito) e detalhamento (uma informação que explica ou comprova um dos elementos). O agente pode ser um órgão público (Ministério da Educação, prefeitura), uma instituição (escolas, universidades, ONGs), a mídia ou a família. A ação deve ser específica; o meio pode ser campanhas, parcerias, verbas, políticas públicas, programas; a finalidade costuma vir introduzida por 'a fim de', 'com o objetivo de', 'para'.\n\nO detalhamento é o que diferencia propostas maduras: especificar o público-alvo ('estudantes do ensino médio da rede pública'), a forma de financiamento, a parceria ou o prazo. Ele pode aparecer como um quinto elemento distinto ou estar incorporado aos demais.\n\nEvite propostas vagas ('o governo deve agir'), soluções que violem direitos humanos ou que não tenham relação com o problema discutido no texto.",
+      "formulas": [
+        "Elementos: agente (quem) + ação (o quê) + meio (como) + finalidade (para quê) + detalhamento.",
+        "Fórmula: 'O Ministério da Educação deve criar... por meio de..., a fim de..., considerando...'",
+        "A proposta precisa estar ligada ao tema, ser viável e respeitar os direitos humanos.",
+        "Detalhamento: público-alvo, financiamento, parceria, prazo ou explicação de um elemento."
+      ],
+      "examples": [
+        "Proposta completa: 'O Ministério da Educação deve ampliar a oferta de ensino integral nas escolas públicas, por meio de parcerias com os estados e da destinação de verbas federais, a fim de reduzir a evasão escolar, priorizando bairros de maior vulnerabilidade social.'",
+        "Proposta incompleta: 'O governo deve resolver o problema da evasão escolar.' Não especifica ação, meio, finalidade nem detalhamento, por isso recebe avaliação baixa na Competência 5."
+      ],
+      "keyPoints": [
+        "A Competência 5 exige proposta de intervenção ligada ao tema e respeitosa aos direitos humanos.",
+        "Os cinco elementos são: agente, ação, meio, finalidade e detalhamento.",
+        "Quanto mais específica e viável a proposta, melhor; evite soluções vagas.",
+        "Cada elemento pode aparecer em uma mesma frase, desde que identificável."
+      ],
+      "exercises": [
+        {
+          "id": "red-3em-01-ex1",
+          "prompt": "Leia a proposta: 'O Ministério da Educação deve ampliar a oferta de ensino integral por meio de parcerias com os estados, a fim de reduzir a evasão escolar.' Qual elemento da proposta está ausente?",
+          "options": [
+            "Agente.",
+            "Ação.",
+            "Meio.",
+            "Detalhamento."
+          ],
+          "answer": 3,
+          "explanation": "A proposta identifica agente ('Ministério da Educação'), ação ('ampliar a oferta de ensino integral'), meio ('parcerias com os estados') e finalidade ('reduzir a evasão escolar'). Falta o detalhamento, ou seja, uma informação que especifique melhor um desses elementos, como o público atendido, a forma de financiamento ou o prazo."
+        },
+        {
+          "id": "red-3em-01-ex2",
+          "prompt": "Qual proposta de intervenção apresenta os cinco elementos exigidos pela Competência 5?",
+          "options": [
+            "O governo deve resolver o problema da desigualdade no país.",
+            "As escolas devem incentivar o hábito de leitura por meio de projetos e parcerias com bibliotecas comunitárias, a fim de melhorar a aprendizagem dos alunos, ampliando o acervo disponível nas periferias.",
+            "É preciso conscientizar as pessoas sobre a importância de reciclar.",
+            "Os jovens que não leem devem ser punidos com notas menores."
+          ],
+          "answer": 1,
+          "explanation": "A alternativa B apresenta agente (as escolas), ação (incentivar o hábito de leitura), meio (projetos e parcerias com bibliotecas comunitárias), finalidade (melhorar a aprendizagem) e detalhamento (ampliar o acervo nas periferias). A alternativa A é vaga; C não especifica agente nem meio; D é punitiva e não indica meios eficazes de solução."
+        }
+      ]
+    },
+    {
+      "id": "red-3em-02",
+      "title": "Redação nota 1000: competências, erros que zeram e revisão final",
+      "summary": "A redação do ENEM vale 1000 pontos e é avaliada em cinco competências, cada uma valendo até 200 pontos: Competência 1 (domínio da norma culta), Competência 2 (compreensão do tema e uso de repertório sociocultural), Competência 3 (projeto de texto e argumentação), Competência 4 (coesão) e Competência 5 (proposta de intervenção). Entender o que cada uma avalia ajuda a direcionar o esforço no estudo.\n\nAlguns erros podem anular a redação: fugir ao tema proposto, não respeitar o tipo dissertativo-argumentativo, escrever até 7 linhas, copiar os textos motivadores, apresentar partes desconectadas e desrespeitar os direitos humanos, entre outros previstos no edital. Erros menores, mas frequentes, reduzem a nota: marcas de oralidade, vírgula entre sujeito e verbo, falta de conectivos, argumentos repetidos e propostas vagas.\n\nO planejamento é parte do tempo de prova. Em cerca de dez minutos, leia a proposta, sublinhe palavras-chave e anote a tese, dois argumentos com repertório e os cinco elementos da proposta de intervenção. Só então comece a escrever. Reserve os minutos finais para revisar: concordância, pontuação, repetições, letra legível, margens e ausência de rasuras.\n\nUm texto nota 1000 não é o mais bonito, mas o mais completo: claro, coerente, bem ligado, com tese nítida, argumentos bem desenvolvidos e proposta detalhada.",
+      "formulas": [
+        "5 competências × 200 pontos = 1000 pontos.",
+        "C1 norma culta | C2 tema e repertório | C3 projeto de texto e argumentação | C4 coesão | C5 proposta de intervenção.",
+        "Podem zerar: fuga ao tema, tipo textual inadequado, até 7 linhas, cópia dos motivadores e desrespeito aos direitos humanos.",
+        "Plano: tese + 2 argumentos com repertório + proposta com os 5 elementos."
+      ],
+      "examples": [
+        "Competência 1 em baixa: 'Nós tem que enfrentar esse problema, porque aí as pessoas vai ficar melhor.' Marcas de oralidade e erro de concordância derrubam o domínio da norma culta.",
+        "Competência 5 em alta: 'O Ministério da Saúde deve ampliar campanhas de vacinação, por meio de parcerias com postos de saúde e escolas, a fim de elevar a cobertura vacinal, priorizando bairros com baixa adesão.' Todos os elementos estão presentes."
+      ],
+      "keyPoints": [
+        "A redação do ENEM vale 1000 pontos, distribuídos em cinco competências de 200 pontos cada.",
+        "Fuga ao tema, tipo inadequado, cópia dos motivadores e desrespeito aos direitos humanos podem zerar a prova.",
+        "Planeje antes de escrever: tese, argumentos e proposta de intervenção.",
+        "Reserve tempo para revisar gramática, coesão, repetições e legibilidade."
+      ],
+      "exercises": [
+        {
+          "id": "red-3em-02-ex1",
+          "prompt": "Qual situação pode levar uma redação do ENEM a receber nota zero?",
+          "options": [
+            "Usar repertório de outras áreas do conhecimento, como História e Sociologia.",
+            "Apresentar proposta com os cinco elementos de intervenção.",
+            "Escrever 25 linhas com tese clara e argumentos bem desenvolvidos.",
+            "Fugir ao tema proposto ou apresentar um texto que não seja dissertativo-argumentativo."
+          ],
+          "answer": 3,
+          "explanation": "Fugir ao tema e não respeitar o tipo textual exigido (dissertação-argumentativa) estão entre os critérios que anulam a redação, segundo as regras do ENEM. Usar repertório de várias áreas, apresentar proposta completa com os cinco elementos e escrever 25 linhas bem estruturadas são, ao contrário, pontos positivos."
+        },
+        {
+          "id": "red-3em-02-ex2",
+          "prompt": "A Competência 3 da redação do ENEM avalia:",
+          "options": [
+            "a escolha de uma proposta de intervenção completa, com cinco elementos.",
+            "o domínio da norma culta e da pontuação.",
+            "a seleção, relação, organização e interpretação de informações em defesa de um ponto de vista.",
+            "o uso de conectivos e de pronomes para ligar as frases."
+          ],
+          "answer": 2,
+          "explanation": "A Competência 3 avalia o projeto de texto: como o autor seleciona, relaciona, organiza e interpreta informações para defender um ponto de vista. A proposta de intervenção pertence à Competência 5; a norma culta, à Competência 1; os conectivos e retomadas, à Competência 4."
+        }
+      ]
+    }
+  ]
+}

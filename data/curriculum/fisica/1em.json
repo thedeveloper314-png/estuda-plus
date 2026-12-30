@@ -1,0 +1,92 @@
+{
+  "subjectId": "fisica",
+  "year": "1em",
+  "modules": [
+    {
+      "id": "fis-1em-01",
+      "title": "Cinemática: movimento uniforme e uniformemente variado",
+      "summary": "A cinemática descreve o movimento sem se preocupar com suas causas. A posição de um móvel é medida em relação a um referencial, e a variação de posição em um intervalo de tempo dá a velocidade média: v = Δs/Δt. No movimento retilíneo uniforme (MRU), a velocidade é constante, a aceleração é nula e a posição varia segundo s = s₀ + v · t; no gráfico s × t, a reta inclinada indica a velocidade (quanto mais inclinada, mais rápido).\n\nQuando a velocidade varia de maneira uniforme, temos o movimento retilíneo uniformemente variado (MRUV), com aceleração constante a = Δv/Δt. As funções do movimento são v = v₀ + a · t e s = s₀ + v₀ · t + a · t²/2, e a equação de Torricelli, v² = v₀² + 2aΔs, é útil quando o tempo não é dado. No gráfico v × t, a reta representa a aceleração (inclinação) e a área sob ela é o deslocamento. No SI, usamos metro (m), segundo (s), metro por segundo (m/s) e metro por segundo ao quadrado (m/s²); para converter km/h em m/s, dividimos por 3,6. A queda livre é um MRUV com aceleração g ≈ 9,8 m/s², desprezando a resistência do ar.",
+      "formulas": [
+        "MRU: s = s₀ + v · t (velocidade constante)",
+        "MRUV: v = v₀ + a · t e s = s₀ + v₀ · t + (a · t²)/2",
+        "Equação de Torricelli: v² = v₀² + 2 · a · Δs",
+        "Aceleração: a = Δv/Δt; queda livre: g ≈ 9,8 m/s²"
+      ],
+      "examples": [
+        "Um carro parte do repouso com aceleração constante de 2 m/s². Em 5 s: v = 0 + 2 · 5 = 10 m/s e Δs = 0 + 0 · 5 + 2 · 5²/2 = 25 m. Conferindo com Torricelli: v² = 0 + 2 · 2 · 25 = 100 → v = 10 m/s.",
+        "Um ciclista anda a 5 m/s durante 12 s em MRU: Δs = 5 · 12 = 60 m. Se ele acelerasse de 5 m/s até 15 m/s em 5 s, a aceleração seria a = (15 − 5)/5 = 2 m/s²."
+      ],
+      "keyPoints": [
+        "No MRU a velocidade é constante (a = 0) e o gráfico s × t é uma reta.",
+        "No MRUV a aceleração é constante e o gráfico v × t é uma reta; a área sob ele dá o deslocamento.",
+        "v = v₀ + at; s = s₀ + v₀t + at²/2; Torricelli: v² = v₀² + 2aΔs.",
+        "A aceleração mede a variação da velocidade por unidade de tempo (m/s²).",
+        "Para converter km/h em m/s, divida por 3,6."
+      ],
+      "exercises": [
+        {
+          "id": "fis-1em-01-ex1",
+          "prompt": "Um carro parte do repouso e, em 10 s, atinge 20 m/s com aceleração constante. Qual é a sua aceleração e o espaço percorrido nesse tempo?",
+          "options": [
+            "0,5 m/s² e 100 m",
+            "2 m/s² e 200 m",
+            "2 m/s² e 100 m",
+            "10 m/s² e 200 m"
+          ],
+          "answer": 2,
+          "explanation": "a = Δv/Δt = (20 − 0)/10 = 2 m/s². O espaço é Δs = v₀t + at²/2 = 0 + 2 · 100/2 = 100 m. Quem usa Δs = v · t com a velocidade final (20 · 10 = 200 m) erra, pois a velocidade não foi 20 m/s o tempo todo."
+        },
+        {
+          "id": "fis-1em-01-ex2",
+          "prompt": "Um veículo a 30 m/s freia uniformemente até parar em 6 s. Qual é a aceleração de frenagem e a distância percorrida até parar?",
+          "options": [
+            "−5 m/s² e 90 m",
+            "−5 m/s² e 180 m",
+            "−6 m/s² e 90 m",
+            "−0,2 m/s² e 90 m"
+          ],
+          "answer": 0,
+          "explanation": "a = (v − v₀)/Δt = (0 − 30)/6 = −5 m/s² (negativa porque freia). Δs = v₀t + at²/2 = 30 · 6 + (−5) · 36/2 = 180 − 90 = 90 m. Pelos 180 m usa-se a distância como se a velocidade fosse constante em 30 m/s."
+        }
+      ]
+    },
+    {
+      "id": "fis-1em-02",
+      "title": "Leis de Newton: inércia, força e ação-reação",
+      "summary": "Na Natureza, uma força é sempre resultado da interação entre dois corpos. A dinâmica estuda como as forças alteram o movimento, e Isaac Newton resumiu essas relações em três leis. A primeira, a lei da inércia, afirma que um corpo em repouso continua em repouso e um corpo em movimento retilíneo uniforme continua assim, a menos que uma força resultante não nula atue sobre ele. Por isso, num ônibus que freia de repente, os passageiros são lançados para frente: seu corpo tende a manter a velocidade.\n\nA segunda lei diz que a aceleração é diretamente proporcional à força resultante e inversamente proporcional à massa: F = m · a. Forças importantes são o peso, P = m · g, a força normal (força de apoio) e o atrito, que se opõe ao movimento. A terceira lei, da ação e reação, afirma que toda força aplicada gera outra de mesma intensidade e direção, sentido oposto, atuando em corpos diferentes: por isso as duas não se cancelam. As unidades são o newton (N) para força, o quilograma (kg) para massa e o metro por segundo ao quadrado (m/s²) para aceleração.",
+      "formulas": [
+        "1ª Lei (inércia): se a força resultante é nula, o corpo fica em repouso ou em MRU.",
+        "2ª Lei: F_resultante = m · a",
+        "Peso: P = m · g; atrito: F_at = μ · N",
+        "3ª Lei: ação e reação têm mesmo módulo, mesma direção, sentidos opostos e agem em corpos diferentes."
+      ],
+      "examples": [
+        "Uma caixa de 10 kg é empurrada com força de 30 N e o atrito vale 10 N. A força resultante é 30 − 10 = 20 N, então a = F/m = 20/10 = 2 m/s². Sem atrito, a aceleração seria 30/10 = 3 m/s².",
+        "Um livro de 2 kg (peso 20 N, com g = 10 m/s²) está em repouso sobre uma mesa horizontal. A mesa exerce força normal de 20 N para cima: as forças se anulam e o livro permanece em repouso. Peso e normal não são um par ação-reação, pois agem no mesmo corpo. O par do peso é a força com que o livro atrai a Terra."
+      ],
+      "keyPoints": [
+        "Inércia: um corpo mantém seu estado de movimento se a resultante das forças for nula.",
+        "F = m · a: a aceleração é proporcional à força resultante e inversamente proporcional à massa.",
+        "Peso é força (N) e depende da gravidade; massa (kg) mede a resistência à mudança de movimento.",
+        "Ação e reação atuam em corpos diferentes e nunca se cancelam.",
+        "O atrito tem sentido oposto ao movimento (ou à tendência de movimento)."
+      ],
+      "exercises": [
+        {
+          "id": "fis-1em-02-ex1",
+          "prompt": "Uma força resultante de 20 N atua sobre um corpo de 4 kg. Qual é a aceleração adquirida?",
+          "options": ["0,2 m/s²", "4 m/s²", "5 m/s²", "80 m/s²"],
+          "answer": 2,
+          "explanation": "Pela 2ª lei de Newton, a = F/m = 20/4 = 5 m/s². Multiplicar 20 · 4 = 80 confunde a fórmula; dividir massa por força dá 0,2."
+        },
+        {
+          "id": "fis-1em-02-ex2",
+          "prompt": "Um bloco de 5 kg está em repouso sobre uma mesa horizontal, com g = 10 m/s². Quais são o peso do bloco e a força normal exercida pela mesa?",
+          "options": ["5 N e 5 N", "50 N e 50 N", "50 N e 5 N", "500 N e 500 N"],
+          "answer": 1,
+          "explanation": "Peso: P = m · g = 5 · 10 = 50 N, para baixo. Como o bloco está em repouso, a resultante é nula; a normal da mesa precisa equilibrar o peso, valendo 50 N para cima."
+        }
+      ]
+    }
+  ]
+}

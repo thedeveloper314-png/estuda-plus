@@ -1,0 +1,100 @@
+{
+  "subjectId": "filosofia-sociologia",
+  "year": "8ef",
+  "modules": [
+    {
+      "id": "fil-8ef-01",
+      "title": "Pensamento crítico, lógica e argumentação",
+      "summary": "Um argumento é um conjunto de razões, chamadas premissas, que sustenta uma conclusão. A lógica estuda quando a conclusão realmente decorre das premissas. Em um argumento válido, se as premissas fossem verdadeiras, a conclusão teria de ser verdadeira. Validade é diferente de verdade: um raciocínio pode ser válido e partir de premissas falsas.\n\nNa dedução, a conclusão sai necessariamente das premissas, como em: todo mamífero é animal; o cachorro é mamífero; logo, o cachorro é animal. Na indução, partimos de casos observados e chegamos a uma generalização provável, como 'os cães que vi são leais, então cães tendem a ser leais'. A indução amplia o conhecimento, mas nunca é totalmente garantida.\n\nMuitos erros de raciocínio parecem convincentes e recebem o nome de falácias. O ataque à pessoa (ad hominem) desqualifica quem fala em vez de examinar o argumento. O falso dilema apresenta apenas duas opções quando existem outras. A generalização apressada conclui a partir de poucos casos, e confundir correlação com causa é outro erro comum.\n\nPensar criticamente é verificar fontes, datas e evidências, separar fato de opinião e desconfiar de conclusões rápidas. Esse hábito é a melhor defesa contra boatos e notícias falsas.",
+      "formulas": [
+        "Argumento = premissas (razões) + conclusão",
+        "Validade: se as premissas fossem verdadeiras, a conclusão seria inevitavelmente verdadeira?",
+        "Dedução vai do geral ao particular; indução vai de casos ao geral (conclusão provável)",
+        "Falácia = erro de raciocínio que parece convincente"
+      ],
+      "examples": [
+        "Dedução válida: 'Todos os mamíferos são animais; o cachorro é mamífero; logo, o cachorro é animal'.",
+        "Ataque à pessoa: 'Você não pode opinar sobre transporte porque não é motorista'. O problema é que se ataca quem fala, e não os argumentos apresentados."
+      ],
+      "keyPoints": [
+        "Argumento tem premissas e conclusão.",
+        "Validade não se confunde com verdade das premissas.",
+        "Dedução é necessária; indução é provável.",
+        "Falácias como ad hominem e falso dilema atrapalham o debate."
+      ],
+      "exercises": [
+        {
+          "id": "fil-8ef-01-ex1",
+          "prompt": "Em um debate sobre o horário de aula, um estudante diz: 'Você nem estuda direito, não tem moral para falar de escola'. O erro de raciocínio presente nessa fala é:",
+          "options": [
+            "Apelo à autoridade, pois cita um especialista.",
+            "Generalização apressada, pois conclui a partir de muitos casos.",
+            "Falso dilema, pois apresenta apenas duas opções.",
+            "Ataque à pessoa (ad hominem), pois critica quem fala em vez de examinar o argumento."
+          ],
+          "answer": 3,
+          "explanation": "A fala desqualifica o estudante em vez de avaliar a proposta sobre o horário. Isso é ataque à pessoa. Não há citação de especialista, nem levantamento de casos, nem apresentação de duas alternativas."
+        },
+        {
+          "id": "fil-8ef-01-ex2",
+          "prompt": "Considere o raciocínio: 'Se todos os seres humanos são mortais e Sócrates é humano, então Sócrates é mortal'. Esse raciocínio é um exemplo de:",
+          "options": [
+            "indução, pois generaliza a partir de casos observados",
+            "dedução válida, pois a conclusão decorre necessariamente das premissas",
+            "falácia do espantalho, pois distorce a opinião do outro",
+            "apelo à emoção, pois tenta comover o ouvinte"
+          ],
+          "answer": 1,
+          "explanation": "A conclusão é obrigatória se as premissas forem verdadeiras: isso caracteriza a dedução válida. A indução parte de casos particulares para uma generalização provável, e não é o que ocorre aqui."
+        }
+      ]
+    },
+    {
+      "id": "fil-8ef-02",
+      "title": "Sociologia: sociedade, instituições e divisão do trabalho",
+      "summary": "A Sociologia é a ciência que estuda a vida em sociedade, as relações entre as pessoas e as instituições. Ela se consolidou no século XIX, na Europa, em um contexto de Revolução Industrial e de transformações políticas, quando ficou claro que a sociedade moderna precisava ser estudada de forma sistemática. Durkheim, Weber e Marx, entre outros, criaram as bases dessa ciência.\n\nNinguém nasce sabendo viver em sociedade. Pela socialização, aprendemos normas, valores e papéis: primeiro na família, depois na escola, com os amigos, na religião e nos meios de comunicação. As instituições sociais, como a família, a escola, a igreja e o Estado, organizam e reproduzem esses padrões.\n\nO trabalho é uma ação humana que transforma a natureza. Com a industrialização, ele mudou profundamente: fábricas concentraram trabalhadores, a divisão do trabalho especializou tarefas e a linha de montagem aumentou a produção. Hoje, a tecnologia e as plataformas digitais criam novas formas de trabalho, como a entrega por aplicativo, ao mesmo tempo que mantêm desigualdades de renda, de gênero e de raça. A Sociologia ajuda a enxergar que essas desigualdades são sociais, e não apenas escolhas individuais.",
+      "formulas": [
+        "Sociologia = ciência que estuda a sociedade, as relações sociais e as instituições (século XIX)",
+        "Socialização = processo pelo qual aprendemos normas, valores e papéis sociais",
+        "Trabalho = ação transformadora da natureza, organizada socialmente",
+        "Divisão do trabalho: especialização das tarefas aumenta a produção e cria interdependência"
+      ],
+      "examples": [
+        "A linha de montagem difundida por Ford no início do século XX: cada trabalhador executava uma etapa, e o carro ficava pronto ao final do processo.",
+        "Um entregador de aplicativo: o trabalho é mediado por uma plataforma digital, o que mostra como as formas de trabalhar mudam com a tecnologia."
+      ],
+      "keyPoints": [
+        "A Sociologia nasceu no século XIX, com a sociedade industrial.",
+        "Durkheim, Weber e Marx são autores clássicos da Sociologia.",
+        "A socialização acontece na família, na escola, no trabalho e na mídia.",
+        "A divisão do trabalho muda com a tecnologia e se relaciona com desigualdades sociais."
+      ],
+      "exercises": [
+        {
+          "id": "fil-8ef-02-ex1",
+          "prompt": "Qual situação ilustra melhor o processo de socialização?",
+          "options": [
+            "Uma criança nasce sabendo qual idioma vai falar.",
+            "Uma pessoa aprende sozinha a fabricar ferramentas, sem contato com outras pessoas.",
+            "Um estudante aprende com a família e a escola regras de convivência, como cumprimentar e respeitar a fila.",
+            "Um adolescente descobre a própria altura ao ser medido."
+          ],
+          "answer": 2,
+          "explanation": "Socialização é a aprendizagem das normas e valores do grupo, transmitida por família, escola, amigos e outras instituições. Nascer sabendo um idioma é impossível, e fabricar ferramentas sozinho ou medir a altura não envolve aprendizagem de regras sociais."
+        },
+        {
+          "id": "fil-8ef-02-ex2",
+          "prompt": "A divisão do trabalho, característica da sociedade industrial, consiste em:",
+          "options": [
+            "especializar pessoas e etapas na produção, de modo que cada uma faça parte do processo, aumentando a produtividade e criando dependência entre elas",
+            "distribuir as mesmas tarefas igualmente entre todos os trabalhadores, sem especialização",
+            "eliminar a hierarquia e a propriedade dentro das fábricas",
+            "proibir o uso de máquinas para preservar o trabalho artesanal"
+          ],
+          "answer": 0,
+          "explanation": "Na divisão do trabalho, cada trabalhador se especializa em uma etapa do processo, o que aumenta a produção e torna as pessoas interdependentes. Não se trata de todos fazerem tudo igualmente, nem de abolir hierarquias, muito menos de proibir máquinas."
+        }
+      ]
+    }
+  ]
+}

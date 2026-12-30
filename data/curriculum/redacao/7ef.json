@@ -1,0 +1,100 @@
+{
+  "subjectId": "redacao",
+  "year": "7ef",
+  "modules": [
+    {
+      "id": "red-7ef-01",
+      "title": "Descrição objetiva e subjetiva: detalhes e os cinco sentidos",
+      "summary": "Descrever é representar detalhadamente um ser, objeto, lugar, cena ou sensação. Diferentemente da narração, a descrição não conta o que acontece em sequência: mostra como algo é. Por isso, costuma usar adjetivos, comparações, enumerações e detalhes concretos que ajudam o leitor a imaginar a cena.\n\nA descrição pode ser objetiva ou subjetiva. A objetiva é impessoal, precisa e sem juízo de valor, como em laudos, verbetes de dicionário e catálogos: 'O caderno tem 200 folhas, capa azul-escura e 21 cm de altura'. Já a subjetiva revela impressões, emoções e opiniões de quem descreve: 'A velha praça parecia guardar segredos de outros tempos'.\n\nUma boa descrição aproveita os cinco sentidos: o que se vê (formas, cores), ouve (sons), cheira (aromas), sente (texturas, temperatura) e até saboreia. Também importa a ordem: partir do geral para o detalhe, de cima para baixo, de fora para dentro ou de perto para longe evita que o texto fique confuso.\n\nEvite repetir 'é' e 'era' em todas as frases. Varie com verbos como parecer, ficar, brilhar, cheirar e lembrar. Assim, a descrição ganha movimento e vida.",
+      "formulas": [
+        "Descrição objetiva = precisa, impessoal, sem juízo de valor.",
+        "Descrição subjetiva = impressões, emoções e opiniões de quem descreve.",
+        "Roteiro: visão geral → detalhes → sensações dos cinco sentidos.",
+        "Organize o olhar: de cima para baixo, de fora para dentro, de perto para longe."
+      ],
+      "examples": [
+        "Objetiva: 'O objeto tem formato cilíndrico, 20 cm de altura e cor metálica.' Perceba que não há opinião nem emoção: só dados precisos.",
+        "Subjetiva: 'A cidade acordava preguiçosa, embrulhada em névoa, como se ninguém quisesse enfrentar o dia.' A personificação e a comparação revelam a impressão de quem descreve."
+      ],
+      "keyPoints": [
+        "Descrição mostra como algo é; narração conta o que acontece.",
+        "Objetiva: impessoal e precisa. Subjetiva: marcada por emoções e opiniões.",
+        "Os cinco sentidos e a ordem do olhar tornam a descrição mais clara e viva.",
+        "Varie os verbos: parecer, ficar, brilhar, cheirar e lembrar evitam repetir 'é/era'."
+      ],
+      "exercises": [
+        {
+          "id": "red-7ef-01-ex1",
+          "prompt": "Qual dos trechos a seguir é uma descrição predominantemente objetiva?",
+          "options": [
+            "A velha praça parecia guardar segredos de outros tempos.",
+            "O caderno tem 200 folhas, capa azul-escura e 21 cm de altura.",
+            "O céu estava triste naquela tarde fria.",
+            "A cidade acordava preguiçosa, embrulhada em névoa."
+          ],
+          "answer": 1,
+          "explanation": "A alternativa B apresenta dados precisos e verificáveis (número de folhas, cor, altura), sem emoção ou opinião: é descrição objetiva. A, C e D usam personificação e impressões pessoais ('parecia guardar segredos', 'céu triste', 'cidade preguiçosa'), características da descrição subjetiva."
+        },
+        {
+          "id": "red-7ef-01-ex2",
+          "prompt": "Leia: 'O mercado transbordava de gente, cheiro de especiarias e gritos de vendedores.' Sobre esse trecho, é correto afirmar que:",
+          "options": [
+            "usa apenas verbos no futuro e linguagem científica.",
+            "apresenta uma sequência de ações com conflito e desfecho, típica da narração.",
+            "predomina a argumentação, com opiniões para convencer o leitor.",
+            "recorre a recursos sensoriais (visão, olfato e audição), ampliando a imagem da cena descrita."
+          ],
+          "answer": 3,
+          "explanation": "O trecho descreve uma cena valendo-se de sentidos: 'gente' (visão), 'cheiro de especiarias' (olfato) e 'gritos de vendedores' (audição). Por isso, a alternativa D está correta. Não há futuro nem linguagem científica (A), não há sequência de acontecimentos com conflito (B) nem defesa de opinião (C)."
+        }
+      ]
+    },
+    {
+      "id": "red-7ef-02",
+      "title": "Parágrafo e coesão: tópico frasal, encadeamento e conectivos",
+      "summary": "Um texto claro se organiza em parágrafos. Cada parágrafo é uma unidade de sentido que desenvolve uma ideia central. Muitas vezes, essa ideia aparece primeiro no tópico frasal: uma frase que anuncia o assunto e orienta o restante do parágrafo. Depois vêm as ideias secundárias, que explicam, exemplificam ou detalham a ideia principal.\n\nA coesão é a ligação entre as partes do texto. Ela acontece por meio de conectivos (mas, porque, além disso, portanto), de pronomes que retomam termos já citados ('ele', 'esse lugar') e de substituições que evitam repetições desnecessárias. Já a coerência é o sentido lógico do conjunto: um texto pode ter frases ligadas e, ainda assim, dizer coisas contraditórias.\n\nOs conectivos indicam relações de sentido: adição (e, também, além disso), tempo (depois, então, enquanto), causa (porque, pois, já que), oposição (mas, porém, contudo), conclusão (portanto, assim, logo) e exemplificação (por exemplo, como).\n\nAo revisar, verifique se cada parágrafo tem uma ideia principal, se as frases se encadeiam e se os conectivos foram usados com o sentido correto. Um parágrafo não deve misturar assuntos diferentes.",
+      "formulas": [
+        "Parágrafo = tópico frasal (ideia central) + desenvolvimento (explicação, exemplo, consequência).",
+        "Adição: e, também, além disso. Oposição: mas, porém, contudo. Causa: porque, pois. Conclusão: portanto, assim.",
+        "Coesão = ligação entre palavras e frases; coerência = sentido lógico do texto inteiro.",
+        "Retomada por pronomes: 'João chegou. Ele trazia...'"
+      ],
+      "examples": [
+        "Parágrafo bem estruturado: 'A leitura é fundamental para o desenvolvimento, e as bibliotecas ajudam a promovê-la. Esses espaços oferecem acesso gratuito à informação, e os clubes de leitura formam novos leitores. Por isso, merecem investimento público.' O primeiro período é o tópico frasal; os demais explicam e concluem.",
+        "Sem coesão: 'Estudei muito. A prova foi difícil. Eu fui bem.' Com conectivos: 'Estudei muito, mas a prova foi difícil; mesmo assim, fui bem.' As relações de oposição e concessão ficam claras."
+      ],
+      "keyPoints": [
+        "Cada parágrafo desenvolve uma única ideia central, geralmente anunciada no tópico frasal.",
+        "A coesão liga as partes do texto por conectivos, pronomes e substituições.",
+        "A coerência garante que o texto faça sentido como um todo.",
+        "Use conectivos conforme a relação de sentido: adição, oposição, causa, conclusão."
+      ],
+      "exercises": [
+        {
+          "id": "red-7ef-02-ex1",
+          "prompt": "Leia o parágrafo incompleto: '____________________. As bibliotecas oferecem acesso gratuito à informação, e os clubes de leitura ajudam a formar novos leitores. Por isso, esses espaços merecem investimento público.' Qual frase funciona melhor como tópico frasal, anunciando a ideia central desse parágrafo?",
+          "options": [
+            "Eu gosto muito de ler durante as férias.",
+            "A leitura é fundamental para o desenvolvimento, e as bibliotecas ajudam a promovê-la.",
+            "As bibliotecas foram construídas com tijolos e cimento.",
+            "No passado, as pessoas escreviam de modo diferente."
+          ],
+          "answer": 1,
+          "explanation": "O tópico frasal deve anunciar a ideia que os demais períodos desenvolvem. As frases seguintes falam dos benefícios das bibliotecas e da necessidade de investir nelas; portanto, a alternativa B é a única que introduz essa ideia geral. A é pessoal e não se conecta ao parágrafo; C é um detalhe irrelevante; D foge do assunto."
+        },
+        {
+          "id": "red-7ef-02-ex2",
+          "prompt": "No trecho 'O parágrafo deve ter uma ideia central. Além disso, precisa de coesão e clareza.', o conectivo 'Além disso' estabelece uma relação de:",
+          "options": [
+            "Oposição.",
+            "Conclusão.",
+            "Adição.",
+            "Tempo."
+          ],
+          "answer": 2,
+          "explanation": "'Além disso' acrescenta uma nova informação à anterior, por isso expressa adição. Para oposição, usaríamos 'mas', 'porém' ou 'contudo'; para conclusão, 'portanto' ou 'assim'; para tempo, 'depois' ou 'em seguida'."
+        }
+      ]
+    }
+  ]
+}

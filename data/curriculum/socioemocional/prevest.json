@@ -1,0 +1,100 @@
+{
+  "subjectId": "socioemocional",
+  "year": "prevest",
+  "modules": [
+    {
+      "id": "soc-prevest-01",
+      "title": "Autoconhecimento e gestão emocional na reta final",
+      "summary": "A reta final para o ENEM e os vestibulares costuma concentrar tarefas e emoções. Autoconhecimento, nesse período, é saber como você aprende melhor, o que costuma tirar sua concentração, quais situações aumentam sua ansiedade e quais sinais o seu corpo dá quando precisa de pausa. Identificar isso ajuda a montar uma rotina que funcione para você, e não contra você.\n\nGestão emocional não é reprimir o que se sente; é reconhecer a emoção e escolher o que fazer com ela. Quando o nervosismo chegar, experimente nomear o que sente, respirar devagar (inspirar contando até 4, segurar até 4 e soltar até 6) e reenquadrar pensamentos catastróficos: em vez de 'vou fracassar', diga 'estou nervoso, já estudei parte do conteúdo e farei uma questão por vez'. Limitar o tempo nas redes sociais e evitar comparações com colegas também reduz a pressão.\n\nUma boa preparação inclui simular as condições da prova, dormir em horário regular e chegar com antecedência. Se o sofrimento ficar intenso ou durar semanas, atrapalhando sono, apetite e estudos, procure um adulto de confiança e um profissional de saúde. O CVV atende gratuitamente pelo 188, 24 horas por dia, e o SUS oferece apoio pelo CAPS e pelas UBS. Pedir ajuda também é uma habilidade de estudo.",
+      "formulas": [
+        "Autoconhecimento na reta final: sei como aprendo melhor, o que me distrai e quando preciso pausar",
+        "Respiração 4-4-6: inspirar em 4, segurar em 4, soltar em 6",
+        "Reenquadrar: trocar 'vou fracassar' por 'estou ansioso; farei uma questão de cada vez'",
+        "Sinal para buscar ajuda: sofrimento intenso ou prolongado que atrapalha a rotina"
+      ],
+      "examples": [
+        "Fazer um simulado no mesmo horário e com a mesma duração da prova real ajuda a treinar o ritmo e a reconhecer como você reage ao tempo controlado.",
+        "Em vez de checar os stories de colegas durante o intervalo, um estudante combina 10 minutos de caminhada e volta renovado ao conteúdo seguinte."
+      ],
+      "keyPoints": [
+        "Autoconhecimento ajuda a montar uma rotina adequada ao próprio ritmo.",
+        "Nomear emoções, respirar e reenquadrar pensamentos reduzem a ansiedade.",
+        "Simulados e sono regular melhoram o desempenho.",
+        "Sofrimento prolongado pede apoio de adultos e profissionais; CVV 188."
+      ],
+      "exercises": [
+        {
+          "id": "soc-prevest-01-ex1",
+          "prompt": "Um estudante percebe que fica muito ansioso quando compara seu desempenho com o de colegas nas redes sociais. Qual estratégia é mais adequada?",
+          "options": [
+            "Passar mais tempo nas redes para se acostumar com as comparações.",
+            "Reduzir o tempo nas redes na reta final e comparar o progresso com o seu próprio histórico.",
+            "Abandonar os estudos por alguns meses.",
+            "Confrontar os colegas nas redes sociais."
+          ],
+          "answer": 1,
+          "explanation": "Diminuir a exposição às comparações e acompanhar a própria evolução são medidas práticas e realistas. Aumentar o tempo nas redes, afastar-se dos estudos ou confrontar colegas tendem a aumentar a ansiedade e não melhoram a preparação."
+        },
+        {
+          "id": "soc-prevest-01-ex2",
+          "prompt": "Na véspera de uma prova importante, qual atitude tende a favorecer um bom desempenho?",
+          "options": [
+            "Virar a noite estudando conteúdos novos.",
+            "Tomar vários energéticos para aguentar a madrugada.",
+            "Ficar horas nas redes sociais procurando o gabarito dos outros.",
+            "Revisar rapidamente o material, preparar o necessário, dormir em horário regular e chegar com antecedência."
+          ],
+          "answer": 3,
+          "explanation": "Dormir bem e organizar o material preservam a memória e a concentração. Virar a noite, exagerar em estimulantes ou perder horas nas redes sociais prejudicam o rendimento no dia seguinte."
+        }
+      ]
+    },
+    {
+      "id": "soc-prevest-02",
+      "title": "Organização, rotina de estudos e prevenção do esgotamento",
+      "summary": "Na preparação para o ENEM, estudar sem plano costuma dar a sensação de que nunca é suficiente. Organizar-se começa por um diagnóstico: quanto tempo você tem por semana, quais matérias são mais difíceis e quais têm mais peso na prova que você vai fazer. Com isso, é possível montar um plano semanal realista, com prioridades claras e tempo também para descanso.\n\nUm ciclo de estudo eficiente costuma passar pela teoria, por questões daquele conteúdo, pela correção dos erros e pela revisão espaçada do que foi errado. Blocos de foco de 25 a 50 minutos, com pausas curtas, funcionam melhor do que horas seguidas sem pausa. Redações semanais corrigidas com atenção aos próprios erros e simulados periódicos aumentam a resistência ao ritmo da prova.\n\nCuidado com o esgotamento: cansaço que não passa com uma noite de sono, desânimo persistente, irritabilidade e queda de rendimento não são preguiça, e sim sinais de que a rotina precisa mudar. Sono regular, movimento, lazer sem culpa e um dia mais leve na semana previnem o desgaste.\n\nRevise o plano uma vez por semana e ajuste o que não estiver funcionando, sem se culpar. 'Feito' costuma valer mais que 'perfeito', e professores e coordenação podem ajudar a reorganizar o estudo.",
+      "formulas": [
+        "Plano semanal = horas disponíveis × prioridades (pontos fracos + peso na prova)",
+        "Ciclo eficiente: teoria → questões → correção dos erros → revisão espaçada",
+        "Sinais de esgotamento: cansaço persistente, desânimo e queda de rendimento",
+        "Prevenção: sono regular, pausas, movimento, lazer e revisão semanal do plano"
+      ],
+      "examples": [
+        "No domingo, um estudante distribui 20 blocos de estudo na semana, reservando as manhãs de sábado para redação e simulado.",
+        "Depois de errar muitas questões de física, ele anota o motivo de cada erro e agenda uma revisão para a semana seguinte, em vez de refazer tudo do zero."
+      ],
+      "keyPoints": [
+        "Diagnóstico e prioridades tornam o plano semanal realista.",
+        "Teoria, questões, correção e revisão formam um ciclo eficiente.",
+        "Esgotamento dá sinais: não é preguiça, é hora de ajustar.",
+        "Sono, movimento e lazer sem culpa protegem o rendimento."
+      ],
+      "exercises": [
+        {
+          "id": "soc-prevest-02-ex1",
+          "prompt": "Qual é a melhor forma de montar um plano de estudos para o ENEM?",
+          "options": [
+            "Copiar o plano de um influenciador e segui-lo sem adaptações.",
+            "Estudar apenas a matéria de que mais gosta.",
+            "Partir do tempo disponível e dos pontos fracos, priorizar áreas de maior peso e revisar o plano semanalmente.",
+            "Estudar todas as matérias na mesma proporção, sem considerar dificuldades."
+          ],
+          "answer": 2,
+          "explanation": "Um bom plano parte da realidade: tempo disponível, dificuldades e peso das áreas na prova, com revisão periódica. Copiar o plano alheio, estudar só o que gosta ou dividir tudo igualmente ignora suas necessidades específicas."
+        },
+        {
+          "id": "soc-prevest-02-ex2",
+          "prompt": "Um estudante está sempre cansado, desanimado e com queda de rendimento, mesmo dormindo bem em algumas noites. Qual interpretação e atitude são mais adequadas?",
+          "options": [
+            "Pode ser sinal de esgotamento: vale diminuir o ritmo, revisar o plano, incluir pausas e lazer e procurar apoio de professores ou de um adulto de confiança.",
+            "É preguiça: ele deve estudar ainda mais horas por dia.",
+            "É motivo para abandonar o ENEM definitivamente.",
+            "Basta ignorar e continuar no mesmo ritmo até a prova."
+          ],
+          "answer": 0,
+          "explanation": "Cansaço e desânimo persistentes são sinais de esgotamento que pedem ajuste na rotina, pausas, lazer e apoio de pessoas de confiança, como professores e familiares. Aumentar a carga, desistir ou ignorar tenderiam a agravar o problema."
+        }
+      ]
+    }
+  ]
+}

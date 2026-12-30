@@ -1,0 +1,100 @@
+{
+  "subjectId": "redacao",
+  "year": "2em",
+  "modules": [
+    {
+      "id": "red-2em-01",
+      "title": "Repertório sociocultural: legitimidade e uso produtivo na argumentação",
+      "summary": "Repertório sociocultural é o conjunto de conhecimentos de diversas áreas — História, Filosofia, Sociologia, Literatura, Ciências, cinema, atualidades — que o autor usa para fundamentar sua argumentação. Na redação do ENEM, ele é avaliado principalmente na Competência 2, que exige compreender o tema e aplicar conceitos de várias áreas para desenvolvê-lo.\n\nPara que o repertório conte pontos, ele precisa ser legitimado e produtivo. Legitimado significa que vem de uma fonte reconhecida: a Constituição Federal, um artigo de lei, dados oficiais do IBGE ou da OMS, um filósofo, uma obra literária, um filme, um fato histórico documentado. Produtivo significa que o repertório não fica solto: ele é explicado e relacionado ao argumento e ao tema proposto.\n\nCompare: citar 'segundo a Constituição, a educação é um direito' e não dizer mais nada é um repertório decorativo. Já explicar que o artigo 205 da Constituição garante a educação como direito de todos e, por isso, a evasão escolar representa uma violação desse direito, é usar o repertório de modo produtivo.\n\nPratique montando uma 'prateleira de repertórios' por tema (educação, saúde, meio ambiente, tecnologia, cidadania). Para cada um, anote a fonte, a ideia central e uma possível relação com o tema. Evite dados inventados, fórmulas prontas como 'desde os tempos antigos' e citações desconectadas.",
+      "formulas": [
+        "Repertório produtivo = citar + explicar + relacionar com o tema e o argumento.",
+        "Repertório legitimado: Constituição, leis, IBGE, OMS, estudiosos, obras literárias, filmes, fatos históricos.",
+        "Estrutura do parágrafo: argumento → repertório → análise → fechamento.",
+        "Repertório decorativo (citar sem explicar) não fortalece a argumentação."
+      ],
+      "examples": [
+        "Uso produtivo: 'A desigualdade de moradia no Brasil remonta ao século XIX. Em O Cortiço, Aluísio Azevedo retratou a precariedade dessas habitações; hoje, a persistência dos cortiços nas metrópoles mostra que a exclusão habitacional não foi superada.' A obra é explicada e ligada ao tema.",
+        "Uso decorativo: 'A desigualdade existe desde os tempos antigos. Segundo grandes filósofos, é preciso pensar.' A frase cita vagamente, sem fonte, sem explicação e sem relação com o problema."
+      ],
+      "keyPoints": [
+        "Repertório sociocultural é o conhecimento de várias áreas usado para sustentar a tese.",
+        "Precisa ser legitimado (fontes reconhecidas) e produtivo (explicado e relacionado ao tema).",
+        "Dados inventados, clichês e citações soltas prejudicam o texto.",
+        "Uma boa estratégia é organizar repertórios por tema antes da prova."
+      ],
+      "exercises": [
+        {
+          "id": "red-2em-01-ex1",
+          "prompt": "Leia o trecho: 'A desigualdade de moradia no Brasil remonta ao século XIX, quando os cortiços se multiplicaram nas cidades. Em O Cortiço, Aluísio Azevedo retratou a precariedade dessas habitações, e o problema persiste hoje nas metrópoles.' Qual característica faz desse repertório um uso produtivo?",
+          "options": [
+            "A obra literária é citada apenas como enfeite, sem relação com o tema discutido.",
+            "O autor relaciona a obra ao tema e explica como ela ilustra a persistência da precariedade habitacional.",
+            "Trata-se de um dado estatístico inventado para impressionar o leitor.",
+            "O trecho foge ao tema proposto, pois fala apenas de literatura."
+          ],
+          "answer": 1,
+          "explanation": "O repertório é produtivo porque não se limita a citar a obra: explica o que ela retrata e conecta esse retrato ao problema da desigualdade de moradia que persiste hoje. Citá-la sem relação (A) seria decorativo; dados inventados (C) não são legitimados; e o trecho não foge ao tema (D), pois usa a literatura para fundamentar a discussão."
+        },
+        {
+          "id": "red-2em-01-ex2",
+          "prompt": "De acordo com a Competência 2 do ENEM, qual uso de repertório é mais adequado na redação?",
+          "options": [
+            "Repetir frases prontas como 'desde os tempos antigos' para introduzir qualquer tema.",
+            "Inventar estatísticas para dar força ao argumento.",
+            "Citar um filme famoso, mas sem nenhuma ligação com o tema, apenas para parecer culto.",
+            "Citar um dado do IBGE ou um artigo da Constituição e explicar sua relação com o tema defendido."
+          ],
+          "answer": 3,
+          "explanation": "A Competência 2 valoriza repertório legitimado e produtivo: fontes reconhecidas (IBGE, Constituição) usadas com explicação e ligação clara ao tema. Fórmulas prontas e generalizações são senso comum; dados inventados não são legitimados; citações desconectadas não ajudam a argumentação."
+        }
+      ]
+    },
+    {
+      "id": "red-2em-02",
+      "title": "Desenvolvimento argumentativo: exemplificação, autoridade, dados e causa-consequência",
+      "summary": "O desenvolvimento de uma dissertação é formado por parágrafos que sustentam a tese. Um parágrafo bem construído costuma seguir esta estrutura: uma frase que anuncia a ideia principal (tópico frasal), um argumento que a explica, um repertório que comprova, a análise desse repertório e uma frase de fechamento que retoma a ideia. Conhecer os tipos de argumento ajuda a variar as estratégias e a evitar parágrafos apenas repetitivos.\n\nArgumento de exemplificação: apresenta um caso concreto que ilustra a ideia. Argumento de autoridade: recorre a especialistas, instituições ou leis reconhecidas, como a OMS ou a Constituição. Argumento de dados: usa estatísticas e pesquisas para dar precisão ao que se afirma. Argumento de causa e consequência: mostra as causas de um problema e os efeitos que dele decorrem, deixando clara a relação entre eles. Há ainda o argumento por comparação, que confronta épocas, lugares ou situações.\n\nEvite o senso comum como único sustentáculo ('todo mundo sabe que...') e as generalizações sem prova ('sempre', 'nunca', 'todos'). Prefira afirmações delimitadas ('muitos estudantes', 'em diversas cidades') acompanhadas de justificativa.\n\nAo planejar, escolha dois ou três tipos de argumento que se complementem e distribua-os pelos parágrafos, sempre lembrando de voltar à tese.",
+      "formulas": [
+        "Parágrafo = tópico frasal + argumento + repertório + análise + fechamento.",
+        "Tipos: exemplificação (caso concreto), autoridade (especialista/lei), dados (estatísticas), causa-consequência.",
+        "Causa: uma vez que, pois, já que. Consequência: de modo que, por conseguinte, por isso.",
+        "Evite generalizações: prefira 'muitos', 'em diversas cidades', com justificativa."
+      ],
+      "examples": [
+        "Causa-consequência: 'A falta de áreas verdes eleva a temperatura das cidades, pois o asfalto absorve mais calor. Por conseguinte, a população sofre mais com ondas de calor e com problemas respiratórios.' O encadeamento entre causa e efeito é explícito.",
+        "Autoridade e dados: 'Segundo a OMS, a falta de saneamento básico está relacionada a diversas doenças. No Brasil, milhões de pessoas vivem sem coleta de esgoto, o que aumenta as internações.' Instituição reconhecida e dado sustentam a afirmação."
+      ],
+      "keyPoints": [
+        "Cada parágrafo de desenvolvimento sustenta uma única ideia com argumento e repertório.",
+        "Existem diferentes tipos de argumento: exemplificação, autoridade, dados e causa-consequência.",
+        "O argumento precisa ser analisado e ligado à tese, não apenas apresentado.",
+        "Evite generalizações e senso comum sem comprovação."
+      ],
+      "exercises": [
+        {
+          "id": "red-2em-02-ex1",
+          "prompt": "Leia o trecho: 'Segundo a OMS, a falta de saneamento básico está relacionada a diversas doenças. No Brasil, milhões de pessoas vivem sem coleta de esgoto, o que aumenta as internações.' O dado atribuído à OMS é usado como qual tipo de argumento?",
+          "options": [
+            "Argumento de autoridade, pois recorre a uma instituição especializada e reconhecida para sustentar a afirmação.",
+            "Argumento de exemplificação, pois apresenta um caso particular do cotidiano.",
+            "Argumento por comparação entre países.",
+            "Argumento puramente emocional, sem relação com dados."
+          ],
+          "answer": 0,
+          "explanation": "Recorrer à OMS, instituição reconhecida na área da saúde, para afirmar que a falta de saneamento se relaciona a doenças é um argumento de autoridade. A segunda frase complementa com um dado sobre o Brasil. Não se trata de exemplificação isolada (B), de comparação entre países (C) nem de apelo emocional (D)."
+        },
+        {
+          "id": "red-2em-02-ex2",
+          "prompt": "No trecho 'A falta de áreas verdes eleva a temperatura das cidades; por conseguinte, a população sofre mais com ondas de calor', a expressão 'por conseguinte' introduz uma:",
+          "options": [
+            "Exemplificação.",
+            "Consequência.",
+            "Autoridade.",
+            "Concessão."
+          ],
+          "answer": 1,
+          "explanation": "'Por conseguinte' equivale a 'como resultado', 'por isso': liga o aumento da temperatura ao sofrimento da população, indicando consequência. Para exemplificação, usaríamos 'por exemplo'; para autoridade, 'segundo a OMS'; para concessão, 'embora'."
+        }
+      ]
+    }
+  ]
+}

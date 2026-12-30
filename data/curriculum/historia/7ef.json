@@ -1,0 +1,102 @@
+{
+  "subjectId": "historia",
+  "year": "7ef",
+  "modules": [
+    {
+      "id": "his-7ef-01",
+      "title": "O nascimento do Islã e a expansão do mundo islâmico",
+      "summary": "No início do século VII, na cidade de Meca, na Península Arábica, o comerciante **Maomé** passou a afirmar que recebia revelações de Alá. A nova religião, o **islã**, ensinava a existência de um único Deus e se espalhou rapidamente. Em 622, Maomé e seus seguidores migraram para Medina, episódio chamado **Hégira**, que marca o início do calendário islâmico.\n\nApós a morte de Maomé, em 632, os muçulmanos expandiram seu domínio pela Arábia, pelo Oriente Médio, pelo Norte da África e pela Península Ibérica, chegando, em 711, às terras que hoje formam Portugal e Espanha. A expansão foi impulsionada pela fé, pelo comércio e pelo enfraquecimento dos impérios bizantino e persa. Surgiram então grandes califados, como os omíadas e os abássidas, com centros culturais em Damasco e Bagdá.\n\nO mundo islâmico ficou marcado por avanços em matemática, medicina, astronomia e filosofia, com destaque para a Casa da Sabedoria, em Bagdá. Também desenvolveu intenso comércio pelo Saara e pelo Oceano Índico. Divergências sobre a sucessão de Maomé deram origem aos grupos sunitas e xiitas, que permanecem até hoje.",
+      "formulas": [
+        "Hégira (622) = início do calendário islâmico",
+        "Expansão islâmica: fé + comércio + enfraquecimento de Bizâncio e da Pérsia",
+        "Califados: omíadas (Damasco) → abássidas (Bagdá)",
+        "Sunitas × xiitas: divergência sobre a sucessão após a morte de Maomé"
+      ],
+      "examples": [
+        "A Casa da Sabedoria, em Bagdá, reuniu estudiosos que traduziram e ampliaram obras gregas, persas e indianas, incluindo tratados de matemática e medicina.",
+        "Córdoba, na Península Ibérica muçulmana, abrigou bibliotecas e centros de estudo nos séculos IX e X, mostrando a força cultural do mundo islâmico."
+      ],
+      "keyPoints": [
+        "O islã surgiu na Arábia no século VII, com as pregações de Maomé.",
+        "A Hégira (622) marca o início do calendário islâmico.",
+        "Os muçulmanos conquistaram o Norte da África e a Península Ibérica (711).",
+        "Os califados omíada e abássida foram centros de ciência, comércio e cultura.",
+        "Sunitas e xiitas surgiram de disputas sobre a sucessão de Maomé."
+      ],
+      "exercises": [
+        {
+          "id": "his-7ef-01-ex1",
+          "prompt": "A Hégira, ocorrida em 622 d.C., foi:",
+          "options": [
+            "A conquista de Bagdá pelos mongóis",
+            "A migração de Maomé e seus seguidores de Meca para Medina, marco inicial do calendário islâmico",
+            "A criação do califado abássida",
+            "A tomada da Península Ibérica pelos muçulmanos"
+          ],
+          "answer": 1,
+          "explanation": "Hégira significa migração: em 622, Maomé e seus seguidores deixaram Meca e foram para Medina. Esse acontecimento marca o ano 1 do calendário islâmico. A Península Ibérica foi conquistada em 711, e o califado abássida surgiu depois, em 750."
+        },
+        {
+          "id": "his-7ef-01-ex2",
+          "prompt": "Sobre a expansão do islã entre os séculos VII e VIII, é correto afirmar que:",
+          "options": [
+            "Ocorreu apenas por conversões pacíficas na Europa Ocidental",
+            "Foi liderada pelos turcos otomanos, que tomaram Constantinopla em 1453",
+            "Avançou pela Arábia, Oriente Médio, Norte da África e Península Ibérica, favorecida pelo comércio e pelo enfraquecimento dos impérios vizinhos",
+            "Limitou-se à Península Arábica"
+          ],
+          "answer": 2,
+          "explanation": "Em pouco mais de um século, o domínio muçulmano se estendeu de Meca até a Península Ibérica. O comércio, a fé e o desgaste dos impérios bizantino e persa ajudam a explicar o avanço. Os otomanos só conquistaram Constantinopla em 1453, muito depois desse período."
+        }
+      ]
+    },
+    {
+      "id": "his-7ef-02",
+      "title": "Renascimento e Reformas religiosas na Europa moderna",
+      "summary": "Entre os séculos XIV e XVI, cidades italianas como Florença, Veneza e Gênova enriqueceram com o comércio e financiaram artistas e intelectuais, no movimento conhecido como **Renascimento**. O **humanismo** valorizava a razão, os textos gregos e romanos e a capacidade humana de criar. Leonardo da Vinci, Michelangelo, Rafael e Botticelli são seus nomes mais conhecidos, além do escritor Maquiavel, que analisou o poder em 'O Príncipe'. A imprensa de tipos móveis, aperfeiçoada por **Gutenberg** por volta de 1450, multiplicou a circulação de livros.\n\nNo campo religioso, em 1517 o monge **Martinho Lutero** tornou públicas 95 teses criticando a venda de indulgências. Suas ideias deram origem ao **luteranismo**, que defendia a salvação pela fé e a leitura da Bíblia em língua comum. Em Genebra, João Calvino criou o calvinismo, e o rei Henrique VIII rompeu com o papa e fundou a Igreja Anglicana em 1534.\n\nA Igreja Católica respondeu com a **Contrarreforma**: o Concílio de Trento (1545–1563) reafirmou dogmas, publicou o Índice de Livros Proibidos e reorganizou o clero, enquanto a Companhia de Jesus, fundada por Inácio de Loyola em 1540, espalhou missões, inclusive no Brasil.",
+      "formulas": [
+        "Renascimento = humanismo + retomada da Antiguidade clássica + mecenas",
+        "Imprensa (Gutenberg, séc. XV) → circulação de ideias e livros",
+        "Reforma (Lutero, 1517) → Contrarreforma (Concílio de Trento, 1545–1563)",
+        "Luteranismo (fé), calvinismo (predestinação) e anglicanismo (política, 1534)"
+      ],
+      "examples": [
+        "Um livro impresso em 1500 podia ser lido por muito mais pessoas do que um manuscrito copiado à mão: a imprensa ajudou a espalhar rapidamente as críticas de Lutero.",
+        "Ao aprovar o Ato de Supremacia em 1534, Henrique VIII colocou o rei como chefe da Igreja da Inglaterra, unindo motivo religioso e interesse político."
+      ],
+      "keyPoints": [
+        "Renascimento: valorização das artes, das ciências e da herança greco-romana, financiado por mecenas.",
+        "Gutenberg aperfeiçoou a imprensa de tipos móveis no século XV.",
+        "Lutero iniciou a Reforma Protestante em 1517, com as 95 teses.",
+        "Calvino e Henrique VIII deram origem ao calvinismo e ao anglicanismo.",
+        "A Contrarreforma se organizou no Concílio de Trento (1545–1563), com a Companhia de Jesus."
+      ],
+      "exercises": [
+        {
+          "id": "his-7ef-02-ex1",
+          "prompt": "Qual inovação tecnológica do século XV foi decisiva para a difusão da Reforma Protestante?",
+          "options": [
+            "O telégrafo",
+            "A imprensa de tipos móveis",
+            "A máquina a vapor",
+            "A bússola"
+          ],
+          "answer": 1,
+          "explanation": "A imprensa de tipos móveis, aperfeiçoada por Gutenberg, permitiu imprimir milhares de folhetos e livros em pouco tempo, espalhando as ideias de Lutero pela Europa. O telégrafo e a máquina a vapor são invenções posteriores, dos séculos XVIII e XIX."
+        },
+        {
+          "id": "his-7ef-02-ex2",
+          "prompt": "O Concílio de Trento (1545–1563) foi convocado pela Igreja Católica para:",
+          "options": [
+            "Criar a Igreja Anglicana",
+            "Apoiar as ideias de Lutero",
+            "Responder à Reforma Protestante, reafirmando dogmas e reorganizando a Igreja",
+            "Fundar o calvinismo em Genebra"
+          ],
+          "answer": 2,
+          "explanation": "Trento foi o centro da Contrarreforma: a Igreja Católica reafirmou seus dogmas, combateu a venda de indulgências, publicou o Índice de Livros Proibidos e reorganizou a formação do clero. A Igreja Anglicana nasceu da decisão política de Henrique VIII, em 1534."
+        }
+      ]
+    }
+  ]
+}

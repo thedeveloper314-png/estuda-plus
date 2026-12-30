@@ -1,0 +1,100 @@
+{
+  "subjectId": "biologia",
+  "year": "3em",
+  "modules": [
+    {
+      "id": "bio-3em-01",
+      "title": "Ecologia: populações, comunidades e ciclos biogeoquímicos",
+      "summary": "População é o conjunto de indivíduos da mesma espécie em determinado espaço. Seu tamanho varia por nascimentos, mortes, imigração e emigração. Com recursos ilimitados, o crescimento é exponencial, em curva J. Na natureza, os recursos são limitados e o crescimento tende à curva logística, em S, estabilizando-se na capacidade de suporte K do ambiente. Nessa fase, competição, predação, parasitismo e doenças aumentam a resistência ambiental.\n\nAs comunidades mudam ao longo do tempo em um processo chamado sucessão ecológica. Na sucessão primária, a vida começa em uma área sem solo, como rocha nua, e liquens e musgos são pioneiros. Na sucessão secundária, o solo já existe, como após um incêndio. A sucessão avança até uma comunidade mais estável, chamada clímax, sem que necessariamente haja um único estado final.\n\nA matéria circula nos ciclos biogeoquímicos. No ciclo do carbono, a fotossíntese retira CO₂ da atmosfera e a respiração, a decomposição e a queima de combustíveis fósseis o devolvem. No ciclo do nitrogênio, bactérias fixadoras transformam N₂ em amônia, e outros micro-organismos realizam nitrificação e desnitrificação. O fósforo não tem fase gasosa importante e costuma ser limitante em água doce; seu excesso causa eutrofização.",
+      "formulas": [
+        "ΔN = (nascimentos + imigrações) − (mortes + emigrações)",
+        "Crescimento logístico: cresce rápido e estabiliza em K (capacidade de suporte)",
+        "Ciclo do carbono: fotossíntese fixa CO₂; respiração, decomposição e combustão liberam CO₂",
+        "Ciclo do nitrogênio: fixação → nitrificação → assimilação → amonificação/desnitrificação"
+      ],
+      "examples": [
+        "Uma população tem 1.000 indivíduos em um ano. Nesse período, ocorreram 150 nascimentos, 60 mortes, 20 imigrações e 10 emigrações. A variação é ΔN = (150 + 20) − (60 + 10) = +100. A população passa a ter 1.100 indivíduos, supondo que não houve outros fatores.",
+        "O excesso de fertilizantes com nitrogênio e fósforo que chega a um lago provoca eutrofização. O fitoplâncton cresce muito, formando uma floração de algas. Quando essas algas morrem, as bactérias decompositoras consomem grande parte do oxigênio dissolvido, e peixes e outros organismos podem morrer por falta de O₂."
+      ],
+      "keyPoints": [
+        "O tamanho populacional varia por nascimentos, mortes, imigração e emigração.",
+        "O crescimento logístico estabiliza na capacidade de suporte K do ambiente.",
+        "Sucessão primária começa em local sem solo; secundária ocorre onde o solo já existe.",
+        "Nos ciclos biogeoquímicos, a matéria circula entre ambiente e seres vivos; a energia não é reciclada."
+      ],
+      "exercises": [
+        {
+          "id": "bio-3em-01-ex1",
+          "prompt": "Qual processo devolve gás carbônico (CO₂) à atmosfera?",
+          "options": [
+            "Fotossíntese",
+            "Respiração celular",
+            "Fixação de nitrogênio",
+            "Nitrificação"
+          ],
+          "answer": 1,
+          "explanation": "Na respiração celular, a matéria orgânica é oxidada e o CO₂ é liberado. A fotossíntese retira CO₂ da atmosfera. Fixação de nitrogênio e nitrificação fazem parte do ciclo do nitrogênio, não do ciclo do carbono."
+        },
+        {
+          "id": "bio-3em-01-ex2",
+          "prompt": "No ciclo do nitrogênio, como se chama o processo em que bactérias transformam amônia em nitrito e depois em nitrato?",
+          "options": [
+            "Fixação",
+            "Desnitrificação",
+            "Amonificação",
+            "Nitrificação"
+          ],
+          "answer": 3,
+          "explanation": "A nitrificação é a oxidação da amônia a nitrito e depois a nitrato, feita por bactérias nitrificantes. A fixação transforma N₂ em amônia; a amonificação libera amônia a partir de matéria orgânica; a desnitrificação converte nitrato em N₂ gasoso."
+        }
+      ]
+    },
+    {
+      "id": "bio-3em-02",
+      "title": "Botânica: plantas, reprodução e adaptações",
+      "summary": "As plantas são eucariontes, pluricelulares e autotróficas, com alternância de gerações: o gametófito (n) produz gametas por mitose, e o esporófito (2n) produz esporos por meiose. Nas briófitas, como musgos, o gametófito é dominante e a fecundação depende de água. Nas pteridófitas, como samambaias, o esporófito é dominante, mas os gametas flagelados ainda precisam de água. Gimnospermas, como pinheiros, produzem sementes em estróbilos e dependem do vento para a polinização. Angiospermas têm flores e frutos.\n\nOs tecidos vegetais incluem meristemas, que promovem crescimento; xilema, que conduz água e minerais das raízes para a parte aérea; e floema, que distribui a seiva elaborada com açúcares. A subida da água pelo xilema é explicada pela transpiração nas folhas, pela coesão e adesão das moléculas de água e pela tensão gerada. Os estômatos, nas folhas, controlam as trocas gasosas e a perda de água.\n\nNa flor das angiospermas, o androceu é formado por estames (antera e filete) e o gineceu pelo carpelo (estigma, estilo e ovário). Após a polinização, o grão de pólen forma o tubo polínico. Ocorre dupla fecundação: um núcleo espermático fecunda a oosfera, formando o zigoto (2n), e outro se une aos núcleos polares, formando o endosperma (3n). O óvulo vira semente e o ovário, fruto.",
+      "formulas": [
+        "Xilema: seiva bruta (água e minerais); floema: seiva elaborada (açúcares)",
+        "Angiospermas: dupla fecundação → zigoto (2n) + endosperma (3n)",
+        "Estômatos: abrem com entrada de K⁺ e água; fecham com déficit hídrico (ácido abscísico)",
+        "Alternância de gerações: gametófito (n) → gametas; esporófito (2n) → esporos por meiose"
+      ],
+      "examples": [
+        "O ciclo reprodutivo de uma angiosperma segue esta sequência: flor → polinização → formação do tubo polínico → dupla fecundação → semente → germinação → planta adulta (esporófito). O óvulo fecundado origina a semente, e o ovário se desenvolve em fruto, que protege e ajuda a dispersar as sementes.",
+        "Em um dia seco, as plantas aumentam o ácido abscísico, que promove o fechamento dos estômatos. Com isso, perdem menos água, mas também entra menos CO₂ e a fotossíntese diminui. Se a perda de água continuar, as células perdem turgor e a planta murcha."
+      ],
+      "keyPoints": [
+        "Xilema conduz água e sais minerais; floema conduz matéria orgânica.",
+        "Estômatos controlam trocas gasosas e transpiração.",
+        "Nas angiospermas ocorre dupla fecundação: origina zigoto (2n) e endosperma (3n).",
+        "Briófitas dependem de água para fecundação; gimnospermas e angiospermas produzem sementes."
+      ],
+      "exercises": [
+        {
+          "id": "bio-3em-02-ex1",
+          "prompt": "Qual tecido vegetal conduz água e sais minerais das raízes para as folhas?",
+          "options": [
+            "Xilema",
+            "Floema",
+            "Parênquima",
+            "Epiderme"
+          ],
+          "answer": 0,
+          "explanation": "O xilema é formado por vasos e traqueídes que transportam a seiva bruta (água e minerais) das raízes para a parte aérea, impulsionada principalmente pela transpiração. O floema conduz a seiva elaborada com açúcares; parênquima e epiderme têm funções de preenchimento e revestimento."
+        },
+        {
+          "id": "bio-3em-02-ex2",
+          "prompt": "Nas angiospermas, o endosperma, tecido que nutre o embrião, forma-se a partir da união de qual estrutura e qual é sua ploidia?",
+          "options": [
+            "Zigoto, 2n",
+            "Oosfera sem fecundação, n",
+            "Núcleos polares com um núcleo espermático, 3n",
+            "Dois núcleos espermáticos entre si, 2n"
+          ],
+          "answer": 2,
+          "explanation": "Na dupla fecundação, um núcleo espermático fecunda a oosfera e forma o zigoto (2n); o outro se une aos dois núcleos polares do saco embrionário, formando o endosperma (3n). O endosperma nutre o embrião durante o desenvolvimento da semente."
+        }
+      ]
+    }
+  ]
+}

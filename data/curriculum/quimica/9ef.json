@@ -1,0 +1,100 @@
+{
+  "subjectId": "quimica",
+  "year": "9ef",
+  "modules": [
+    {
+      "id": "qui-9ef-01",
+      "title": "Reações químicas e balanceamento",
+      "summary": "Uma equação química representa uma reação: à esquerda ficam os reagentes, à direita os produtos, separados por uma seta. As fórmulas mostram quais substâncias participam, e os coeficientes indicam as proporções em que elas reagem. Balancear é ajustar esses coeficientes para que o número de átomos de cada elemento seja igual nos dois lados, respeitando a conservação da matéria.\n\nNão se pode mudar os subscritos das fórmulas para balancear, pois isso alteraria a substância. Por exemplo, em H₂ + O₂ → H₂O, não existe H₂O₂ como produto desejado. O correto é colocar coeficientes: 2 H₂ + O₂ → 2 H₂O. Agora há 4 átomos de hidrogênio e 2 de oxigênio em cada lado.\n\nAs reações podem ser classificadas em síntese, análise ou decomposição, deslocamento ou simple troca, dupla troca e combustão. A combustão completa de hidrocarbonetos produz gás carbônico e água. Em equações iônicas, também se pode representar a formação de precipitados, gases ou água.",
+      "formulas": [
+        "Reagentes → Produtos",
+        "Balancear somente coeficientes; nunca alterar subscritos",
+        "2 H₂ + O₂ → 2 H₂O",
+        "CH₄ + 2 O₂ → CO₂ + 2 H₂O"
+      ],
+      "examples": [
+        "Balancear a combustão do propano: C₃H₈ + O₂ → CO₂ + H₂O. Começamos pelo carbono: 3 CO₂. Depois pelo hidrogênio: 4 H₂O. À direita há 3 × 2 + 4 × 1 = 10 átomos de oxigênio, então precisamos de 5 O₂. Equação final: C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O.",
+        "Balancear a formação da ferrugem simplificada: Fe + O₂ → Fe₂O₃. Para ter 2 Fe à direita, colocamos 2 Fe à esquerda. Para ter 3 O, usamos 3 O₂, que dão 6 O, e então 2 Fe₂O₃, que também dão 6 O. Equação final: 4 Fe + 3 O₂ → 2 Fe₂O₃."
+      ],
+      "keyPoints": [
+        "Em uma equação balanceada, o número de átomos de cada elemento é igual nos dois lados.",
+        "Os coeficientes podem ser alterados; os subscritos, não.",
+        "A combustão completa de hidrocarbonetos produz CO₂ e H₂O.",
+        "Reações podem ser de síntese, decomposição, deslocamento, dupla troca ou combustão."
+      ],
+      "exercises": [
+        {
+          "id": "qui-9ef-01-ex1",
+          "prompt": "Na equação C₃H₈ + x O₂ → 3 CO₂ + 4 H₂O, qual é o valor de x para que a equação fique balanceada?",
+          "options": [
+            "5",
+            "4",
+            "3",
+            "6"
+          ],
+          "answer": 0,
+          "explanation": "À direita há 3 × 2 = 6 átomos de oxigênio no CO₂ e 4 × 1 = 4 no H₂O, total de 10 átomos de O. Cada O₂ fornece 2 átomos, então x = 10/2 = 5. As demais opções não fornecem 10 átomos de oxigênio."
+        },
+        {
+          "id": "qui-9ef-01-ex2",
+          "prompt": "Após o balanceamento correto de Fe + O₂ → Fe₂O₃, qual é o coeficiente do Fe₂O₃?",
+          "options": [
+            "1",
+            "3",
+            "2",
+            "4"
+          ],
+          "answer": 2,
+          "explanation": "A equação balanceada é 4 Fe + 3 O₂ → 2 Fe₂O₃. Há 4 Fe e 6 O de cada lado. O coeficiente do Fe₂O₃ é, portanto, 2. O coeficiente 3 pertence ao O₂."
+        }
+      ]
+    },
+    {
+      "id": "qui-9ef-02",
+      "title": "Leis ponderais e proporção em massa",
+      "summary": "As leis ponderais descrevem as relações de massa nas reações químicas. A Lei de Lavoisier, ou conservação da massa, afirma que em um sistema fechado a massa total dos reagentes é igual à massa total dos produtos. Se o sistema for aberto, a massa aparente pode mudar quando um gás entra ou escapa, como no enferrujamento de um metal ou na queima de papel.\n\nA Lei de Proust, ou das proporções definidas, diz que uma substância pura tem sempre a mesma proporção em massa entre seus elementos, independentemente de como foi obtida. Na água, H₂O, 2 g de hidrogênio se combinam com 16 g de oxigênio, na proporção 1:8. Assim, 4 g de hidrogênio exigem 32 g de oxigênio e produzem 36 g de água.\n\nPara resolver cálculos por massa, escrevemos a equação balanceada, montamos a proporção entre as substâncias e usamos regra de três. Quando as quantidades não estão na proporção, o reagente que é consumido primeiro é o limitante; o outro fica em excesso.",
+      "formulas": [
+        "Lavoisier: Σm(reagentes) = Σm(produtos) em sistema fechado",
+        "Proust: m₁/m₂ = constante para uma substância pura",
+        "2 H₂ + O₂ → 2 H₂O: 4 g + 32 g → 36 g",
+        "Proporção em massa na água (H₂ : O₂ : H₂O) = 1 : 8 : 9"
+      ],
+      "examples": [
+        "Se 20 g de A reagem completamente com 15 g de B em sistema fechado, formam-se 35 g de produtos. Mantida a proporção de Proust, 16 g de A exigem (16/20) × 15 = 12 g de B e produzem 28 g de produto.",
+        "Quantos gramas de oxigênio reagem com 8 g de hidrogênio para formar água? A proporção em massa é 1 : 8. Se 1 g de H₂ consome 8 g de O₂, então 8 g de H₂ consomem 8 × 8 = 64 g de O₂, formando 8 + 64 = 72 g de água."
+      ],
+      "keyPoints": [
+        "Lavoisier: em sistema fechado, a massa se conserva nas reações.",
+        "Proust: a proporção em massa dos elementos de uma substância pura é fixa.",
+        "Na água, a proporção em massa é 1 de hidrogênio para 8 de oxigênio.",
+        "Usamos a equação balanceada para montar proporções e regras de três."
+      ],
+      "exercises": [
+        {
+          "id": "qui-9ef-02-ex1",
+          "prompt": "Em um recipiente fechado, 12 g de carbono reagem completamente com 32 g de gás oxigênio, formando apenas gás carbônico. Qual é a massa de gás carbônico produzida?",
+          "options": [
+            "12 g",
+            "32 g",
+            "20 g",
+            "44 g"
+          ],
+          "answer": 3,
+          "explanation": "Pela conservação da massa, a massa dos produtos é a soma das massas dos reagentes: 12 + 32 = 44 g de CO₂. A equação é C + O₂ → CO₂, e 12 + 32 = 44 confirma a proporção."
+        },
+        {
+          "id": "qui-9ef-02-ex2",
+          "prompt": "Uma palha de aço enferruja ao ar livre e sua massa aumenta. Qual explicação está correta?",
+          "options": [
+            "A massa aumenta porque o ferro se transforma em uma substância mais densa, sem incorporar nada.",
+            "A massa aumenta porque o ferro se combina com o oxigênio do ar, incorporando átomos ao produto.",
+            "A massa diminui, pois parte do ferro se perde como gás.",
+            "A massa permanece igual, pois a massa sempre se conserva, mesmo em sistema aberto."
+          ],
+          "answer": 1,
+          "explanation": "A ferrugem é um óxido de ferro hidratado. O ferro incorpora oxigênio (e água) do ambiente, então a massa do sólido aumenta em recipiente aberto. A conservação da massa continua válida para o sistema completo, incluindo o gás oxigênio consumido."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "subjectId": "ingles",
+  "year": "3em",
+  "modules": [
+    {
+      "id": "ing-3em-01",
+      "title": "Reported Speech: contando o que alguém disse",
+      "summary": "O **Reported Speech** (discurso indireto) é usado para contar o que outra pessoa disse, sem repetir as palavras exatas. Em *direct speech* dizemos: Ana said, *'I am tired.'* Em *reported speech*: *Ana said (that) she was tired.* Observe três mudanças: o pronome (*I → she*), o tempo verbal (*am → was*) e o uso de *that*, que é opcional. O verbo geralmente **recua no tempo** (*backshift*): Present Simple → Past Simple; Present Continuous → Past Continuous; Past Simple → Past Perfect (*had + particípio*); *will → would; can → could; may → might; must → had to*.\n\nExpressões de tempo e lugar também se deslocam: *today → that day; tomorrow → the next day; yesterday → the day before; now → then; here → there; this → that*. Atenção: **say** não precisa de pessoa (*He said that he was busy*), enquanto **tell** sempre pede o ouvinte (*He told me that he was busy*).\n\nPara reportar **perguntas**, usamos *asked* + *if/whether* ou a palavra interrogativa, sempre com ordem de afirmação: *Are you a student? → He asked me if I was a student*; *Where do you live? → He asked me where I lived*. Para **ordens e pedidos**, usamos *told/asked + pessoa + to + verbo*: *'Wait here!' → She told me to wait there*.",
+      "formulas": [
+        "say (that) / tell + pessoa + (that): He said (that) he was tired. / He told me (that) he was tired.",
+        "Atraso dos tempos: present → past; past → past perfect; will → would; can → could",
+        "Perguntas: asked + if/whether ou palavra interrogativa, com ordem de afirmação (He asked where I lived.)",
+        "Ordens e pedidos: told/asked + pessoa + to + verbo (She told me to be quiet.)"
+      ],
+      "examples": [
+        "Direct: 'I am tired,' said Ana. → Reported: Ana said (that) she was tired. — Direto: 'Estou cansada', disse Ana. → Indireto: Ana disse que estava cansada.",
+        "Direct: 'Where do you live?' he asked. → Reported: He asked me where I lived. — Direto: 'Onde você mora?', ele perguntou. → Indireto: Ele me perguntou onde eu morava."
+      ],
+      "keyPoints": [
+        "No discurso indireto, pronomes e tempos verbais recuam para trás.",
+        "say não leva objeto de pessoa; tell sempre leva (told me, told us).",
+        "Perguntas indiretas usam ordem de afirmação e não usam do/does/did.",
+        "Ordens viram told/asked + pessoa + to + verbo."
+      ],
+      "exercises": [
+        {
+          "id": "ing-3em-01-ex1",
+          "prompt": "Reporte a frase: 'I will call you tomorrow,' she said. → She said (that) she ___ me ___.",
+          "options": ["will call / tomorrow", "would call / the next day", "calls / that day", "would call / yesterday"],
+          "answer": 1,
+          "explanation": "No discurso indireto, 'will' vira 'would' e 'tomorrow' vira 'the next day' (o dia seguinte). As outras opções mantêm o tempo verbal ou trocam a expressão de tempo de forma errada."
+        },
+        {
+          "id": "ing-3em-01-ex2",
+          "prompt": "Reporte a pergunta: 'Are you a student?' (um rapaz perguntou a você). Qual frase está correta?",
+          "options": [
+            "He said me if I am a student.",
+            "He asked me if I was a student.",
+            "He asked me am I a student?",
+            "He told me was I a student."
+          ],
+          "answer": 1,
+          "explanation": "Perguntas de sim/não são reportadas com 'asked' + 'if/whether' + ordem de afirmação e verbo no passado: 'He asked me if I was a student.' 'Said' não pede pessoa, 'told' não introduz pergunta indireta e manter a ordem de pergunta é incorreto."
+        }
+      ]
+    },
+    {
+      "id": "ing-3em-02",
+      "title": "Modal verbs: habilidade, conselho, obrigação e possibilidade",
+      "summary": "Os **verbos modais** (*can, could, should, must, may, might, would*) expressam habilidade, permissão, conselho, obrigação, proibição e possibilidade. Eles têm regras próprias: não recebem *-s* na terceira pessoa do singular, são seguidos do verbo na **forma base sem to** e não usam *do/does/did* em perguntas ou negativas. Exemplos: *She can swim* (Ela sabe nadar); *Can you help me?* (Você pode me ajudar?); *He must study* (Ele deve estudar) — nunca *She cans swim* ou *Does she can swim?*.\n\n**Can** indica habilidade e permissão informal (*I can play the guitar*); **could** indica habilidade no passado, possibilidade ou pedido educado (*Could you open the window, please?*); **should** dá conselhos (*You should drink more water*); **must** expressa obrigação forte ou dedução (*You must wear a seat belt*; *He must be tired*); **mustn't** indica proibição (*You mustn't park here*); **don't have to** indica falta de necessidade (*You don't have to come*). **May** e **might** expressam possibilidade (*It may rain later*; *She might come to the party*) e *may* também é usado para permissão formal.\n\nLembre que *mustn't* (proibido) e *don't have to* (não é necessário) não significam a mesma coisa: *You mustn't tell anyone* = é proibido contar; *You don't have to tell anyone* = não é obrigatório contar.",
+      "formulas": [
+        "Modal + verbo base, sem to e sem -s: She can swim. / He should study.",
+        "Perguntas e negativas sem do/does: Can you help me? / You shouldn't smoke.",
+        "should (conselho), must (obrigação forte), mustn't (proibição), don't have to (não é necessário)",
+        "may / might (possibilidade): It might rain later. / May I come in?"
+      ],
+      "examples": [
+        "'You should drink more water.' — Você deveria beber mais água.",
+        "'You mustn't park here.' — Você não pode (é proibido) estacionar aqui."
+      ],
+      "keyPoints": [
+        "Modais não recebem -s: She must go (nunca She musts go).",
+        "Depois do modal, o verbo fica na forma base, sem to.",
+        "mustn't = proibição; don't have to = não é necessário.",
+        "may e might indicam possibilidade; could é pedido educado."
+      ],
+      "exercises": [
+        {
+          "id": "ing-3em-02-ex1",
+          "prompt": "Qual frase está correta?",
+          "options": [
+            "She cans swim very well.",
+            "She can swim very well.",
+            "She can to swim very well.",
+            "She cans to swim very well."
+          ],
+          "answer": 1,
+          "explanation": "O modal 'can' não recebe -s e é seguido do verbo base sem 'to': 'She can swim very well.' As outras opções acrescentam -s ao modal ou o 'to' antes do verbo principal."
+        },
+        {
+          "id": "ing-3em-02-ex2",
+          "prompt": "Complete: 'You ___ smoke here. It's against the law.'",
+          "options": ["don't have to", "shouldn't", "mustn't", "might not"],
+          "answer": 2,
+          "explanation": "Como se trata de algo proibido por lei, usamos 'mustn't' (é proibido). 'Don't have to' significa que não é obrigatório, mas é permitido; 'shouldn't' é apenas um conselho e 'might not' indica possibilidade de não acontecer."
+        }
+      ]
+    }
+  ]
+}

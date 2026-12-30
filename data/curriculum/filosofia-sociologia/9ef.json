@@ -1,0 +1,100 @@
+{
+  "subjectId": "filosofia-sociologia",
+  "year": "9ef",
+  "modules": [
+    {
+      "id": "fil-9ef-01",
+      "title": "Cidadania, direitos humanos e a Constituição de 1988",
+      "summary": "A palavra cidadania nasceu na Grécia antiga, onde o cidadão participava das decisões da cidade. Hoje o conceito é bem mais amplo: envolve direitos civis (liberdade, igualdade perante a lei), direitos políticos (votar e ser votado) e direitos sociais (educação, saúde, moradia e trabalho).\n\nOs direitos humanos foram reforçados após a Segunda Guerra Mundial. Em 1948, a Organização das Nações Unidas aprovou a Declaração Universal dos Direitos Humanos, que afirma que todos nascem livres e iguais em dignidade e direitos, sem distinção de raça, sexo, religião ou origem.\n\nNo Brasil, a Constituição de 1988, conhecida como Constituição Cidadã, organizou esses direitos depois de duas décadas de ditadura militar. Ela define a saúde como direito de todos e dever do Estado, prevendo o Sistema Único de Saúde (SUS), garante educação e assistência social e afirma que todos são iguais perante a lei.\n\nCidadania não é só ter direitos: é também cumprir deveres e participar. Votar é uma forma de participar, mas não é a única. Integrar conselhos escolares, associações de bairro, grêmios estudantis e projetos coletivos é exercer cidadania ativa, cobrando e construindo soluções.",
+      "formulas": [
+        "Direitos humanos: Declaração Universal, ONU, 1948 — universais e indivisíveis",
+        "Constituição de 1988: a Constituição Cidadã, com direitos civis, políticos e sociais",
+        "Fundamentos da República (art. 1º): soberania, cidadania, dignidade da pessoa humana, pluralismo político",
+        "Cidadania = direitos + deveres + participação"
+      ],
+      "examples": [
+        "O SUS, previsto na Constituição de 1988 e regulamentado em 1990, atende qualquer pessoa, independentemente de renda ou vínculo de trabalho.",
+        "Um grêmio estudantil que apresenta propostas ao conselho de escola exerce cidadania ativa dentro da comunidade escolar."
+      ],
+      "keyPoints": [
+        "Cidadania reúne direitos civis, políticos e sociais.",
+        "A Declaração Universal dos Direitos Humanos é de 1948.",
+        "A Constituição de 1988 ampliou direitos sociais e políticos após a ditadura.",
+        "Participar de espaços coletivos é cidadania ativa."
+      ],
+      "exercises": [
+        {
+          "id": "fil-9ef-01-ex1",
+          "prompt": "Sobre a Declaração Universal dos Direitos Humanos, é correto afirmar que:",
+          "options": [
+            "foi aprovada pela ONU em 1948, após a Segunda Guerra Mundial, e afirma que todos nascem livres e iguais em dignidade e direitos",
+            "foi escrita em 1789 e vale apenas para cidadãos franceses",
+            "só reconhece direitos de quem tem carteira de trabalho assinada",
+            "substituiu a Constituição brasileira de 1988"
+          ],
+          "answer": 0,
+          "explanation": "A Declaração foi aprovada pela Assembleia Geral da ONU em 10 de dezembro de 1948, no contexto do pós-guerra, e tem caráter universal. Ela não se limita a franceses nem a trabalhadores formais, e é um documento internacional que inspirou constituições, como a brasileira de 1988, sem substituí-la."
+        },
+        {
+          "id": "fil-9ef-01-ex2",
+          "prompt": "A Constituição de 1988 é chamada de Constituição Cidadã principalmente porque:",
+          "options": [
+            "extinguiu o voto direto no Brasil",
+            "garantiu direitos apenas aos maiores de 18 anos",
+            "ampliou direitos civis, políticos e sociais, como saúde, educação e assistência, prevendo o SUS e reforçando a participação democrática",
+            "determinou que todos os direitos dependem apenas do esforço individual"
+          ],
+          "answer": 2,
+          "explanation": "Promulgada após a ditadura militar, a Constituição de 1988 ampliou direitos sociais e políticos, reconheceu a saúde como direito de todos (prevendo o SUS) e fortaleceu instrumentos de participação. O voto direto não foi extinto, os direitos não se limitam a adultos e a Constituição não reduz tudo ao esforço individual."
+        }
+      ]
+    },
+    {
+      "id": "fil-9ef-02",
+      "title": "Desigualdade social e mobilidade no Brasil",
+      "summary": "Desigualdade social é a distribuição desigual de renda, riqueza e oportunidades entre as pessoas. Ela aparece no acesso à escola, à saúde, à moradia, ao transporte e ao trabalho. No Brasil, a desigualdade tem raízes históricas: a colonização baseada na grande propriedade de terras, a escravidão, abolida somente em 1888 sem políticas de inclusão, e a urbanização acelerada e desordenada.\n\nPara medir a desigualdade, os estudiosos usam indicadores como o índice de Gini, que varia de 0 (igualdade total) a 1 (desigualdade máxima). O Brasil está entre os países mais desiguais do mundo, segundo dados de instituições como o IBGE. A concentração de renda no topo convive com milhões de pessoas em situação de pobreza.\n\nAs desigualdades se cruzam: classe social, raça, gênero e território se somam. Moradores de periferias e pessoas negras, por exemplo, enfrentam barreiras maiores de acesso a serviços e empregos bem pagos. Mobilidade social é a passagem de uma pessoa de uma camada social a outra, para cima ou para baixo. A educação é um dos principais caminhos de mobilidade, mas não basta sozinha.\n\nPolíticas públicas como a transferência de renda (Bolsa Família, criado em 2003), a valorização do salário mínimo e a Lei de Cotas de 2012 buscam reduzir desigualdades. O debate sobre o melhor caminho é legítimo na democracia.",
+      "formulas": [
+        "Desigualdade social = acesso desigual a renda, riqueza e oportunidades",
+        "Índice de Gini: 0 = igualdade total; 1 = desigualdade máxima",
+        "Mobilidade social = mudança de posição de um indivíduo entre camadas sociais",
+        "Lei de Cotas (Lei nº 12.711/2012): 50% das vagas em universidades e institutos federais para alunos de escolas públicas, com subcotas para pretos, pardos, indígenas e pessoas com deficiência"
+      ],
+      "examples": [
+        "Duas pessoas que se esforçam igualmente podem ter resultados muito diferentes se uma estudou em escola particular e a outra frequentou uma escola sem laboratório e biblioteca.",
+        "O índice de Gini do Brasil, historicamente alto, caiu na década de 2000, mas voltou a piorar em alguns períodos de crise, mostrando que a desigualdade não é fixa."
+      ],
+      "keyPoints": [
+        "A desigualdade brasileira tem raízes na colonização e na escravidão.",
+        "O índice de Gini mede concentração de renda de 0 a 1.",
+        "Classe, raça, gênero e território se combinam nas desigualdades.",
+        "Educação e políticas públicas influenciam a mobilidade social."
+      ],
+      "exercises": [
+        {
+          "id": "fil-9ef-02-ex1",
+          "prompt": "O índice de Gini, usado para analisar a sociedade brasileira, mede:",
+          "options": [
+            "o total de riquezas de um país em dólares",
+            "a desigualdade de distribuição de renda, variando de 0 (igualdade total) a 1 (desigualdade máxima)",
+            "a taxa de desemprego entre os jovens",
+            "o crescimento do PIB de um ano para o outro"
+          ],
+          "answer": 1,
+          "explanation": "O Gini é um coeficiente que expressa a concentração de renda: quanto mais perto de 1, mais desigual; quanto mais perto de 0, mais igualitária. Não mede a riqueza total, o desemprego juvenil nem o crescimento econômico."
+        },
+        {
+          "id": "fil-9ef-02-ex2",
+          "prompt": "Qual fator histórico ajuda a explicar a forte desigualdade brasileira?",
+          "options": [
+            "A ausência de qualquer lei trabalhista no país em toda a sua história",
+            "A distribuição igualitária de terras desde a colonização",
+            "A proibição da imigração durante todo o século XX",
+            "O longo passado escravista, abolido só em 1888 sem políticas de inclusão, e a concentração de terras desde a colonização"
+          ],
+          "answer": 3,
+          "explanation": "A colonização com grandes propriedades e a escravidão, abolida em 1888 sem reparação, deixaram milhões de pessoas sem terra, renda ou escola, origem de desigualdades que se prolongam. O Brasil teve leis trabalhistas a partir de 1930 e recebeu imigrantes; e a terra nunca foi distribuída de forma igualitária."
+        }
+      ]
+    }
+  ]
+}

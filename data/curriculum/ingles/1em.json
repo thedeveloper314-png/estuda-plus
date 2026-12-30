@@ -1,0 +1,90 @@
+{
+  "subjectId": "ingles",
+  "year": "1em",
+  "modules": [
+    {
+      "id": "ing-1em-01",
+      "title": "Past Continuous e Past Simple: narrando histórias",
+      "summary": "Para contar histórias em inglês, combinamos dois tempos do passado. O **Past Continuous** descreve uma ação que estava **em andamento** em determinado momento do passado. Sua estrutura é *was* ou *were* + verbo com *-ing*: *I was studying at 8 p.m.* (Eu estava estudando às 20h); *They were playing soccer* (Eles estavam jogando futebol). Usamos *was* com *I, he, she, it* e *were* com *you, we, they*. Na negativa: *wasn't / weren't + -ing*; na pergunta: *Was/Were + sujeito + -ing?*\n\nO Past Continuous costuma ser o **cenário** da história, enquanto o **Past Simple** traz a ação curta que interrompe ou acontece no meio. A ligação é feita com **when**: *I was taking a shower when the phone rang* (Eu estava tomando banho quando o telefone tocou). Também podemos usar **while** com o Past Continuous para indicar duas ações simultâneas: *While my mother was cooking, my father was setting the table* (Enquanto minha mãe cozinhava, meu pai punha a mesa). Compare: *when the phone rang* (fato pontual) e *while I was watching TV* (ação em andamento).\n\nAtenção à ortografia do *-ing*: verbos terminados em *-e* perdem o *e* (*make → making, write → writing*); alguns dobram a consoante final (*run → running, stop → stopping*).",
+      "formulas": [
+        "Past Continuous: was/were + verbo-ing (I was studying / They were playing)",
+        "when + Past Simple (ação curta que interrompe): I was sleeping when you called.",
+        "while + Past Continuous (ação em andamento): While she was reading, he was cooking.",
+        "Pergunta: What were you doing...? / Negativa: wasn't / weren't + -ing"
+      ],
+      "examples": [
+        "'I was watching TV when the lights went out.' — Eu estava assistindo à TV quando as luzes apagaram.",
+        "'While they were playing soccer, it started to rain.' — Enquanto eles jogavam futebol, começou a chover."
+      ],
+      "keyPoints": [
+        "Past Continuous = ação em andamento no passado (was/were + -ing).",
+        "when + Past Simple marca a ação curta que interrompe.",
+        "while + Past Continuous apresenta o cenário ou uma ação simultânea.",
+        "was com I/he/she/it; were com you/we/they."
+      ],
+      "exercises": [
+        {
+          "id": "ing-1em-01-ex1",
+          "prompt": "Complete a frase: 'I ___ a shower when the phone ___.'",
+          "options": ["took / was ringing", "was taking / rang", "was taking / was ringing", "take / rang"],
+          "answer": 1,
+          "explanation": "O banho estava em andamento (Past Continuous: 'was taking') quando o telefone tocou, uma ação curta no Past Simple ('rang'). As outras opções invertem os papéis dos tempos verbais ou usam o presente."
+        },
+        {
+          "id": "ing-1em-01-ex2",
+          "prompt": "Qual frase descreve duas ações que estavam acontecendo ao mesmo tempo no passado?",
+          "options": [
+            "While she was cooking, I was studying.",
+            "She cooked while I studied.",
+            "When she cooked, I studied.",
+            "She was cooking when the phone rang."
+          ],
+          "answer": 0,
+          "explanation": "Na primeira frase, as duas ações usam Past Continuous ('was cooking' / 'was studying'), indicando simultaneidade. As duas seguintes usam só Past Simple, e a última combina uma ação em andamento com uma ação curta que a interrompe."
+        }
+      ]
+    },
+    {
+      "id": "ing-1em-02",
+      "title": "First Conditional: planos, possibilidades e promessas",
+      "summary": "O **First Conditional** (condicional com *if*) fala de situações **reais ou possíveis** no futuro e de suas consequências. A estrutura é: *If* + Present Simple, *will* + verbo base. Exemplo: *If it rains tomorrow, we will stay at home* (Se chover amanhã, vamos ficar em casa). A oração com *if* pode vir primeiro (com vírgula) ou depois (sem vírgula): *We will stay at home if it rains tomorrow*. Na negativa: *If you don't study, you won't pass* (Se você não estudar, não vai passar).\n\nUm erro muito comum é usar *will* depois de *if*. Como a condição é vista como um fato futuro possível, a oração do *if* usa **presente**: *If you study, you will pass*, e nunca *If you will study*. Na oração principal, além de *will*, podemos usar *can, may, might* ou o imperativo: *If you finish your homework, you can play outside* (Se você terminar a lição, pode brincar lá fora); *If you need help, call me* (Se precisar de ajuda, me ligue). Também podemos retirar o *if* usando **unless** (= *if not*, \"a menos que/se não\"): *Unless you hurry, you will be late* (Se você não se apressar, vai se atrasar).\n\nUse o *First Conditional* para planos, promessas, avisos e conselhos cotidianos.",
+      "formulas": [
+        "If + Present Simple, will + verbo base (If you study, you will pass.)",
+        "Ordem invertida: We will stay home if it rains. (vírgula quando a oração com if vem primeiro)",
+        "Unless = if not: Unless you hurry, you will be late.",
+        "Na oração principal aceita-se can/may/might ou imperativo: If you need help, call me."
+      ],
+      "examples": [
+        "'If it rains tomorrow, we will stay at home.' — Se chover amanhã, vamos ficar em casa.",
+        "'If you finish your homework, you can play outside.' — Se você terminar a lição de casa, pode brincar lá fora."
+      ],
+      "keyPoints": [
+        "First Conditional trata de situações reais ou possíveis no futuro.",
+        "Na oração com if usa-se Present Simple, nunca will.",
+        "Só há vírgula quando a oração com if aparece primeiro.",
+        "unless tem sentido de \"se não\" e dispensa outra negação."
+      ],
+      "exercises": [
+        {
+          "id": "ing-1em-02-ex1",
+          "prompt": "Complete a frase: 'If it ___ tomorrow, we ___ at home.'",
+          "options": ["will rain / stay", "rains / will stay", "rains / stays", "rain / will stay"],
+          "answer": 1,
+          "explanation": "No First Conditional, a oração com 'if' fica no Present Simple ('rains' — com 'it', o verbo recebe -s) e a principal usa 'will' + verbo base ('will stay'). Não se usa 'will' depois de 'if' nem '-s' depois de 'will'."
+        },
+        {
+          "id": "ing-1em-02-ex2",
+          "prompt": "Qual frase está correta?",
+          "options": [
+            "If you will study hard, you will pass the exam.",
+            "If you study hard, you will pass the exam.",
+            "If you study hard, you pass will the exam.",
+            "If you studied hard, you will pass the exam."
+          ],
+          "answer": 1,
+          "explanation": "A estrutura é 'If + Present Simple, will + verbo base': 'If you study hard, you will pass the exam.' A primeira usa 'will' depois de 'if'; a terceira coloca 'will' depois do verbo; a última mistura passado na condição com 'will' no resultado."
+        }
+      ]
+    }
+  ]
+}

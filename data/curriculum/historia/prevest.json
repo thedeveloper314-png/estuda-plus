@@ -1,0 +1,102 @@
+{
+  "subjectId": "historia",
+  "year": "prevest",
+  "modules": [
+    {
+      "id": "his-prevest-01",
+      "title": "Povos indígenas e afro-brasileiros: história, resistência e direitos",
+      "summary": "Tema recorrente no ENEM e nos vestibulares, a história dos povos indígenas e dos afro-brasileiros é central para entender a formação do Brasil. Antes de 1500, milhões de indígenas viviam no território, divididos em centenas de povos com línguas e culturas próprias; a colonização trouxe guerras, doenças, escravização e forte queda populacional. Ainda assim, os povos originários resistiram e permanecem presentes: o Censo 2022 do IBGE contou mais de 1,6 milhão de indígenas no país.\n\nEntre os séculos XVI e XIX, milhões de africanos foram trazidos à força pelo tráfico transatlântico e escravizados na agricultura, na mineração e nas cidades. Eles resistiram por meio de fugas, quilombos, revoltas como a dos Malês (1835), irmandades religiosas e preservação de línguas, músicas e religiosidades como o candomblé e a capoeira. Após a abolição (1888), a população negra seguiu enfrentando racismo e desigualdade.\n\nA Constituição de 1988 reconhece direitos originários dos indígenas sobre suas terras (art. 231). As leis 10.639/2003 e 11.645/2008 tornaram obrigatório o ensino de história e cultura afro-brasileira e indígena, e o Estatuto da Igualdade Racial (2010) e a Lei de Cotas (2012) são marcos recentes nessa luta.",
+      "formulas": [
+        "Resistência indígena e negra: fugas, quilombos, revoltas, cultura e religiosidade",
+        "Lei 10.639/2003 (história e cultura afro-brasileira) + Lei 11.645/2008 (indígena)",
+        "Constituição de 1988, art. 231: direitos originários indígenas sobre a terra",
+        "Estatuto da Igualdade Racial (Lei 12.288/2010) e Lei de Cotas (Lei 12.711/2012)"
+      ],
+      "examples": [
+        "O Quilombo dos Palmares, na Serra da Barriga (Alagoas), reuniu milhares de pessoas fugidas da escravidão e resistiu por décadas no século XVII; Zumbi é seu líder mais conhecido.",
+        "A Revolta dos Malês (1835), em Salvador, foi organizada por africanos escravizados e libertos, em sua maioria muçulmanos, que se rebelaram contra a escravidão e a discriminação."
+      ],
+      "keyPoints": [
+        "Antes de 1500, milhões de indígenas viviam no Brasil; o Censo 2022 registrou mais de 1,6 milhão.",
+        "A escravidão de africanos durou mais de três séculos e enfrentou resistências diversas.",
+        "Quilombos, revoltas como a dos Malês (1835) e manifestações culturais preservaram identidades.",
+        "A Constituição de 1988 garante direitos originários indígenas sobre suas terras.",
+        "As leis 10.639/2003 e 11.645/2008 tornaram obrigatório o ensino de história afro-brasileira e indígena."
+      ],
+      "exercises": [
+        {
+          "id": "his-prevest-01-ex1",
+          "prompt": "A Lei 10.639/2003 tornou obrigatório no currículo escolar o ensino de:",
+          "options": [
+            "História e cultura afro-brasileira",
+            "Língua inglesa",
+            "Educação financeira",
+            "Filosofia grega"
+          ],
+          "answer": 0,
+          "explanation": "A Lei 10.639/2003 alterou a Lei de Diretrizes e Bases da Educação para incluir a história e a cultura afro-brasileira nos currículos. Em 2008, a Lei 11.645 ampliou a exigência à história e cultura dos povos indígenas."
+        },
+        {
+          "id": "his-prevest-01-ex2",
+          "prompt": "A Revolta dos Malês (1835), ocorrida em Salvador, foi:",
+          "options": [
+            "Uma revolta de indígenas contra a escravidão",
+            "Um movimento de africanos escravizados e libertos, em maioria muçulmanos, contra a escravidão e a discriminação",
+            "Um protesto de marinheiros contra os castigos físicos",
+            "Uma campanha abolicionista liderada pela princesa Isabel"
+          ],
+          "answer": 1,
+          "explanation": "A Revolta dos Malês foi organizada por africanos de origem iorubá, muitos muçulmanos, que se rebelaram em Salvador contra a escravidão e a perseguição religiosa. O protesto contra os castigos na Marinha foi a Revolta da Chibata, de 1910."
+        }
+      ]
+    },
+    {
+      "id": "his-prevest-02",
+      "title": "Movimentos sociais e cidadania no Brasil republicano",
+      "summary": "A história republicana brasileira é marcada por lutas por direitos. Na República Velha (1889–1930), o voto era restrito e fraudulento. Em **Canudos** (1896–1897), no sertão da Bahia, milhares de sertanejos seguiram Antônio Conselheiro e foram massacrados pelo Exército. Em 1904, a **Revolta da Vacina** levou o Rio de Janeiro às ruas contra a vacinação obrigatória e as reformas urbanas que desalojaram moradores; em 1910, a **Revolta da Chibata**, liderada por João Cândido, protestou contra os castigos físicos na Marinha.\n\nSurgiram sindicatos e greves operárias, como a greve geral de 1917. Na Era Vargas (1930–1945), os direitos trabalhistas foram ampliados com a CLT (1943), mas sob controle do Estado.\n\nApós 1945, ganharam força o movimento negro, o feminismo, o movimento estudantil e as Ligas Camponesas. Contra a ditadura militar (1964–1985), estudantes, operários e artistas se uniram em campanhas como as **Diretas Já** (1984). A **Constituição de 1988** ampliou a cidadania: voto aos 16 anos, direitos sociais, saúde e educação públicas. Os movimentos sociais seguem pautando racismo, gênero e direitos indígenas.",
+      "formulas": [
+        "República Velha: voto restrito e fraudes → revoltas (Canudos, 1896–97; Vacina, 1904; Chibata, 1910)",
+        "Era Vargas: CLT (1943) amplia direitos, mas com sindicatos tutelados pelo Estado",
+        "Pós-1945: movimento negro, feminista, estudantil e Ligas Camponesas",
+        "Diretas Já (1984) → Constituição de 1988 (voto aos 16 e direitos sociais)"
+      ],
+      "examples": [
+        "A Revolta da Chibata, em 1910, levou marinheiros a tomar navios de guerra no Rio de Janeiro para exigir o fim dos castigos físicos; o líder, João Cândido, ficou conhecido como 'Almirante Negro'.",
+        "A Constituição de 1988, chamada de 'Constituição Cidadã', transformou saúde e educação em direitos de todos e serviu de base para a criação do SUS em 1990."
+      ],
+      "keyPoints": [
+        "Canudos (1896–1897), Revolta da Vacina (1904) e Revolta da Chibata (1910) mostram conflitos sociais na República Velha.",
+        "A CLT (1943) ampliou direitos trabalhistas, mas com controle do Estado sobre os sindicatos.",
+        "Após 1945, cresceram os movimentos negro, feminista, estudantil e camponês.",
+        "As Diretas Já (1984) pressionaram pelo fim da ditadura e por eleições diretas.",
+        "A Constituição de 1988 ampliou direitos civis, políticos e sociais."
+      ],
+      "exercises": [
+        {
+          "id": "his-prevest-02-ex1",
+          "prompt": "A Revolta da Chibata (1910) foi um protesto de marinheiros contra:",
+          "options": [
+            "A vacinação obrigatória",
+            "Os castigos físicos (chibatadas) na Marinha",
+            "A criação da CLT",
+            "O voto feminino"
+          ],
+          "answer": 1,
+          "explanation": "Marinheiros tomaram navios de guerra no Rio de Janeiro para exigir o fim das chibatadas, punição física aplicada pela Marinha. A Revolta da Vacina ocorreu em 1904, no Rio de Janeiro, e tratava da vacinação obrigatória e das reformas urbanas."
+        },
+        {
+          "id": "his-prevest-02-ex2",
+          "prompt": "Qual conquista está associada à Constituição de 1988?",
+          "options": [
+            "O voto censitário, restrito a proprietários",
+            "A criação da CLT",
+            "O voto facultativo a partir dos 16 anos e a ampliação de direitos sociais",
+            "A abolição da escravidão"
+          ],
+          "answer": 2,
+          "explanation": "A Constituição de 1988 reduziu a idade mínima para votar de 18 para 16 anos (voto facultativo) e reconheceu saúde, educação, moradia e assistência social como direitos. A CLT é de 1943 e a abolição ocorreu em 1888."
+        }
+      ]
+    }
+  ]
+}

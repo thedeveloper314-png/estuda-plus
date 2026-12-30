@@ -1,0 +1,102 @@
+{
+  "subjectId": "geografia",
+  "year": "8ef",
+  "modules": [
+    {
+      "id": "geo-8ef-01",
+      "title": "Dinâmica populacional: crescimento, estrutura e diversidade",
+      "summary": "A **demografia** estuda o crescimento, a distribuição e a estrutura da população. O crescimento natural (ou vegetativo) é a diferença entre nascimentos e mortes, enquanto o crescimento absoluto considera também a migração. A **transição demográfica** explica a passagem de altas taxas de natalidade e mortalidade para taxas baixas: primeiro cai a mortalidade, graças à medicina e ao saneamento; depois, a natalidade, com a urbanização, a escolarização e o planejamento familiar. O Brasil vive hoje um envelhecimento populacional e uma queda na fecundidade.\n\nA **pirâmide etária** representa a população por idade e sexo: base larga indica população jovem; base estreita e topo largo indicam população envelhecida. Países desenvolvidos, como Japão e Alemanha, enfrentam o envelhecimento e a falta de trabalhadores, enquanto muitos países africanos têm população jovem e alta natalidade.\n\nA população mundial é distribuída de forma desigual: áreas litorâneas, planícies férteis e regiões industrializadas concentram habitantes, enquanto desertos e florestas densas são pouco povoados. As **migrações** por trabalho, estudo, conflitos, perseguições e desastres são hoje um dos temas mais importantes, com destaque para refugiados e deslocados internos.",
+      "formulas": [
+        "Crescimento natural = nascimentos − mortes; crescimento absoluto = natural + saldo migratório",
+        "Transição demográfica: queda da mortalidade → depois queda da natalidade",
+        "Pirâmide etária: base larga = população jovem; topo largo = envelhecimento",
+        "Migração: fatores de atração (emprego, estudo) e de repulsão (conflitos, desastres)"
+      ],
+      "examples": [
+        "Um país com natalidade de 30 por mil e mortalidade de 10 por mil tem crescimento natural de 20 por mil habitantes ao ano.",
+        "No Brasil, a queda da fecundidade e o aumento da expectativa de vida têm reduzido a proporção de jovens e ampliado a população idosa."
+      ],
+      "keyPoints": [
+        "A demografia estuda o crescimento, a distribuição e a estrutura da população.",
+        "Na transição demográfica, primeiro cai a mortalidade e depois a natalidade.",
+        "A pirâmide etária mostra a estrutura da população por idade e sexo.",
+        "A população mundial está distribuída de forma desigual.",
+        "Migrações e refugiados são temas centrais da geografia humana."
+      ],
+      "exercises": [
+        {
+          "id": "geo-8ef-01-ex1",
+          "prompt": "Na transição demográfica, a queda da mortalidade costuma ocorrer antes da queda da natalidade porque:",
+          "options": [
+            "A natalidade depende apenas de decisões políticas",
+            "A mortalidade cai com medicina e saneamento, enquanto a natalidade depende de mudanças culturais e econômicas mais lentas",
+            "A natalidade aumenta com a urbanização",
+            "A mortalidade só diminui quando a natalidade também diminui"
+          ],
+          "answer": 1,
+          "explanation": "Vacinas, antibióticos, água tratada e saneamento reduzem rapidamente a mortalidade. Já a natalidade cai de forma mais gradual, quando as famílias passam a viver nas cidades, estudar mais e planejar o número de filhos."
+        },
+        {
+          "id": "geo-8ef-01-ex2",
+          "prompt": "Uma pirâmide etária com base estreita e topo largo indica uma população:",
+          "options": [
+            "Predominantemente jovem, com alta natalidade",
+            "Em crescimento acelerado",
+            "Em processo de envelhecimento",
+            "Com alta fecundidade"
+          ],
+          "answer": 2,
+          "explanation": "Base estreita significa poucos jovens e nascimentos; topo largo significa muitos idosos. Esse formato é típico de países com transição demográfica avançada, como Japão, Alemanha e, cada vez mais, o Brasil."
+        }
+      ]
+    },
+    {
+      "id": "geo-8ef-02",
+      "title": "Urbanização e problemas urbanos no mundo e no Brasil",
+      "summary": "A **urbanização** é o processo pelo qual a população das cidades aumenta mais rápido que a população rural. Ela se intensificou com a Revolução Industrial na Europa e, no Brasil, a partir de 1930, especialmente nos anos 1950–1970, com o êxodo rural provocado pela mecanização do campo e pela atração das indústrias. Hoje mais de 80% dos brasileiros vivem em áreas urbanas.\n\nNos países desenvolvidos, a urbanização foi mais lenta e planejada; nos países em desenvolvimento, foi rápida e concentrada, gerando **periferização** e ocupação de áreas de risco. Em São Paulo e no Rio de Janeiro, as **metrópoles** formam regiões metropolitanas com conurbação, isto é, municípios vizinhos que crescem juntos.\n\nOs problemas urbanos incluem favelas e moradias precárias, falta de saneamento, enchentes, poluição, ilhas de calor, engarrafamentos e violência. As soluções passam por planejamento urbano, transporte público, saneamento, habitação social e áreas verdes. A Constituição de 1988 e o **Estatuto da Cidade (Lei 10.257/2001)** estabeleceram o plano diretor e a função social da cidade.",
+      "formulas": [
+        "Urbanização = aumento da população urbana em relação à rural",
+        "Brasil: urbanização acelerada a partir de 1930 (êxodo rural + industrialização)",
+        "Metrópole = cidade principal + municípios vizinhos; conurbação = mancha urbana contínua",
+        "Estatuto da Cidade (Lei 10.257/2001): plano diretor e função social da cidade"
+      ],
+      "examples": [
+        "A Grande São Paulo é uma conurbação: o centro e os municípios vizinhos formam uma mancha urbana contínua, e as pessoas circulam diariamente entre eles.",
+        "Em muitas cidades brasileiras, a expansão urbana ocorreu sobre várzeas e encostas, o que aumenta o risco de enchentes e deslizamentos."
+      ],
+      "keyPoints": [
+        "Urbanização é o crescimento da população urbana em relação à rural.",
+        "No Brasil, o processo se acelerou a partir de 1930, com a industrialização e o êxodo rural.",
+        "A urbanização rápida em países em desenvolvimento gerou periferização e problemas sociais.",
+        "Metrópoles e regiões metropolitanas crescem por conurbação.",
+        "O Estatuto da Cidade (2001) trata do plano diretor e da função social da cidade."
+      ],
+      "exercises": [
+        {
+          "id": "geo-8ef-02-ex1",
+          "prompt": "No Brasil, a urbanização acelerou-se a partir de 1930 principalmente por causa:",
+          "options": [
+            "Do êxodo rural provocado pela mecanização do campo e pela atração das indústrias",
+            "Da proibição de moradia nas cidades do interior",
+            "Do fim da industrialização brasileira",
+            "Da reforma agrária realizada em 1964"
+          ],
+          "answer": 0,
+          "explanation": "A mecanização da agricultura reduziu a necessidade de mão de obra no campo, e as cidades passaram a oferecer empregos na indústria e nos serviços. Esse movimento migratório do campo para a cidade é o êxodo rural."
+        },
+        {
+          "id": "geo-8ef-02-ex2",
+          "prompt": "Conurbação é:",
+          "options": [
+            "O crescimento populacional do campo",
+            "A separação entre área rural e área urbana",
+            "A contagem conjunta de duas cidades pelo IBGE",
+            "O encontro e a integração do tecido urbano de municípios vizinhos, formando uma mancha contínua"
+          ],
+          "answer": 3,
+          "explanation": "Conurbação ocorre quando cidades vizinhas crescem até se unir fisicamente, como na Grande São Paulo. Embora formem uma mancha urbana contínua, cada município continua com seu próprio governo."
+        }
+      ]
+    }
+  ]
+}

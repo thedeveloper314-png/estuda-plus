@@ -1,0 +1,100 @@
+{
+  "subjectId": "quimica",
+  "year": "1em",
+  "modules": [
+    {
+      "id": "qui-1em-01",
+      "title": "Estrutura atômica e distribuição eletrônica",
+      "summary": "O átomo é formado por um núcleo com prótons e nêutrons e por uma eletrosfera com elétrons. O número atômico Z indica os prótons e identifica o elemento; o número de massa A é a soma de prótons e nêutrons. No átomo neutro, o número de elétrons é igual a Z. No modelo atômico atual, não é possível determinar exatamente a trajetória do elétron: os orbitais são regiões de probabilidade, descritas pelos números quânticos principal n, secundário l, magnético m e de spin ms.\n\nOs elétrons se distribuem em níveis de energia e subníveis. O subnível s comporta até 2 elétrons, o p até 6, o d até 10 e o f até 14. Cada orbital comporta no máximo 2 elétrons, com spins opostos, o que corresponde ao princípio de exclusão de Pauli. Pela regra de Hund, os orbitais de um mesmo subnível recebem primeiro um elétron em cada um, com spins paralelos, antes de serem emparelhados.\n\nA ordem crescente de energia dos subníveis é dada pelo diagrama de Pauling: 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p, 5s, 4d, 5p, 6s, 4f, 5d, 6p, 7s... O elétron de maior energia e os elétrons da camada mais externa são os mais importantes para as ligações químicas.",
+      "formulas": [
+        "Z = número de prótons = número de elétrons (átomo neutro)",
+        "A = Z + n",
+        "Capacidade dos subníveis: s² p⁶ d¹⁰ f¹⁴",
+        "Ordem de energia (Pauling): 1s 2s 2p 3s 3p 4s 3d 4p 5s 4d 5p 6s 4f 5d 6p 7s"
+      ],
+      "examples": [
+        "Para o magnésio, Z = 12: distribuição 1s² 2s² 2p⁶ 3s², ou [Ne] 3s². Há 2 elétrons na camada de valência, então o magnésio tende a perdê-los e formar Mg²⁺, com configuração 1s² 2s² 2p⁶, igual à do neônio.",
+        "Para o ferro, Z = 26: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶, ou [Ar] 4s² 3d⁶. A soma dos elétrons é 2 + 2 + 6 + 2 + 6 + 2 + 6 = 26. Na camada de valência há 2 elétrons em 4s e 6 em 3d, total de 8 elétrons."
+      ],
+      "keyPoints": [
+        "Z identifica o elemento; A = Z + n; no átomo neutro, elétrons = Z.",
+        "Orbitais são regiões de probabilidade, e cada orbital comporta até 2 elétrons.",
+        "No diagrama de Pauling, 4s tem energia menor que 3d.",
+        "A distribuição eletrônica permite prever a camada de valência e a tendência a formar íons."
+      ],
+      "exercises": [
+        {
+          "id": "qui-1em-01-ex1",
+          "prompt": "Qual é a distribuição eletrônica do íon Mg²⁺, sabendo que o magnésio neutro tem Z = 12?",
+          "options": [
+            "1s² 2s² 2p⁶ 3s²",
+            "1s² 2s² 2p⁵",
+            "1s² 2s² 2p⁶",
+            "1s² 2s² 2p⁶ 3s¹"
+          ],
+          "answer": 2,
+          "explanation": "O Mg neutro é 1s² 2s² 2p⁶ 3s². Ao perder 2 elétrons da camada de valência, forma Mg²⁺, que fica com 10 elétrons: 1s² 2s² 2p⁶, configuração igual à do neônio. A primeira alternativa é o átomo neutro."
+        },
+        {
+          "id": "qui-1em-01-ex2",
+          "prompt": "Na distribuição eletrônica do átomo de ferro (Z = 26), quantos elétrons ocupam o subnível 3d?",
+          "options": [
+            "6",
+            "8",
+            "2",
+            "10"
+          ],
+          "answer": 0,
+          "explanation": "A distribuição é 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶. O subnível 3d recebe os 6 elétrons restantes após preencher 4s². O total 8 corresponde à soma dos elétrons de valência (4s² 3d⁶), não apenas ao 3d."
+        }
+      ]
+    },
+    {
+      "id": "qui-1em-02",
+      "title": "Classificação periódica e propriedades periódicas",
+      "summary": "A tabela periódica organiza os elementos em ordem crescente de número atômico. As colunas são os grupos ou famílias, e as linhas são os períodos. Elementos do mesmo grupo têm propriedades semelhantes porque apresentam o mesmo número de elétrons na camada de valência. O período indica o número de camadas eletrônicas ocupadas. Entre as famílias principais estão os metais alcalinos (grupo 1), os metais alcalinoterrosos (grupo 2), os halogênios (grupo 17) e os gases nobres (grupo 18). O hidrogênio não é metal alcalino, apesar de estar no grupo 1.\n\nAlgumas propriedades variam de forma regular. O raio atômico diminui ao longo de um período, pois o número de prótons aumenta e atrai mais os elétrons da mesma camada; e aumenta ao descer em um grupo, porque entram novas camadas. A energia de ionização, energia necessária para retirar um elétron, e a eletronegatividade, tendência de atrair elétrons em uma ligação, aumentam ao longo do período e diminuem descendo no grupo. O flúor é o elemento mais eletronegativo.\n\nO caráter metálico aumenta para baixo e para a esquerda, enquanto o caráter não metálico cresce para cima e para a direita. Metais tendem a perder elétrons e formar cátions; não metais tendem a ganhar ou compartilhar elétrons. Os gases nobres têm camada de valência completa e são pouco reativos.",
+      "formulas": [
+        "Grupo ou família = coluna; período = linha",
+        "Raio atômico: aumenta ao descer no grupo e diminui ao longo do período",
+        "Energia de ionização e eletronegatividade: aumentam ao longo do período e diminuem ao descer no grupo",
+        "Eletronegatividade máxima: flúor (F)"
+      ],
+      "examples": [
+        "Compare Na (Z = 11, grupo 1, 3º período) e Cl (Z = 17, grupo 17, 3º período). Como estão no mesmo período, o maior número de prótons do cloro resulta em menor raio atômico, maior energia de ionização e maior eletronegatividade. O sódio tende a perder 1 elétron (Na⁺) e o cloro tende a ganhar 1 elétron (Cl⁻).",
+        "Compare Li (Z = 3, grupo 1, 2º período) e Na (Z = 11, grupo 1, 3º período). O sódio tem uma camada eletrônica a mais, por isso apresenta raio atômico maior, menor energia de ionização e caráter metálico mais acentuado que o lítio."
+      ],
+      "keyPoints": [
+        "A posição na tabela depende do número atômico e da distribuição eletrônica.",
+        "Elementos do mesmo grupo têm o mesmo número de elétrons de valência.",
+        "Raio atômico cresce para baixo e para a esquerda.",
+        "Eletronegatividade e energia de ionização crescem para cima e para a direita."
+      ],
+      "exercises": [
+        {
+          "id": "qui-1em-02-ex1",
+          "prompt": "Entre os elementos abaixo, qual apresenta o maior raio atômico?",
+          "options": [
+            "Flúor (F)",
+            "Sódio (Na)",
+            "Cloro (Cl)",
+            "Lítio (Li)"
+          ],
+          "answer": 1,
+          "explanation": "O sódio está no 3º período e no grupo 1, à esquerda da tabela. Seu raio é maior que o do lítio, que está no mesmo grupo, mas no 2º período, e também é maior que o do cloro, que está no mesmo período, porém mais à direita. O flúor é o menor entre eles."
+        },
+        {
+          "id": "qui-1em-02-ex2",
+          "prompt": "Qual é o elemento mais eletronegativo da tabela periódica?",
+          "options": [
+            "Oxigênio (O)",
+            "Cloro (Cl)",
+            "Nitrogênio (N)",
+            "Flúor (F)"
+          ],
+          "answer": 3,
+          "explanation": "A eletronegatividade aumenta ao longo do período e diminui ao descer no grupo. O flúor está no 2º período e no grupo 17, à direita e acima dos demais elementos citados, sendo o mais eletronegativo (4,0 na escala de Pauling)."
+        }
+      ]
+    }
+  ]
+}

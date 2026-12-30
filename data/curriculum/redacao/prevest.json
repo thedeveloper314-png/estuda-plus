@@ -1,0 +1,100 @@
+{
+  "subjectId": "redacao",
+  "year": "prevest",
+  "modules": [
+    {
+      "id": "red-prevest-01",
+      "title": "Planejamento e gestão do tempo na redação do ENEM: do rascunho à versão final",
+      "summary": "A redação do ENEM é avaliada em cinco competências de 200 pontos cada, totalizando 1000 pontos. Saber o que cada uma cobra é importante, mas garantir tempo para planejar, escrever e revisar faz tanta diferença quanto dominar a teoria. Muitas notas baixas vêm de redações apressadas, sem tese clara ou com erros evitáveis de revisão.\n\nUm roteiro prático começa pela leitura da proposta. Em cinco a dez minutos, leia o tema e os textos motivadores, sublinhe as palavras-chave e delimite o recorte. Anote a tese, dois argumentos com repertório e os cinco elementos da proposta de intervenção (agente, ação, meio, finalidade e detalhamento). Esse esboço funciona como planta do texto e evita que você se perca no meio da prova.\n\nNa escrita, siga a estrutura: introdução com contextualização e tese; dois parágrafos de desenvolvimento, cada um com uma ideia e um argumento; conclusão com retomada e proposta de intervenção. O texto deve ter entre 25 e 30 linhas, pois redações com até 7 linhas recebem nota zero e textos curtos deixam pouca margem para desenvolver bem as ideias.\n\nPor fim, reserve de dez a quinze minutos para passar a limpo com letra legível e revisar. A recomendação geral é destinar entre 60 e 80 minutos à redação, sem deixá-la para os minutos finais, quando o cansaço aumenta e os erros se multiplicam.",
+      "formulas": [
+        "Tema = assunto + recorte (ex.: 'Desafios para ... no Brasil').",
+        "Roteiro: 10 min planejar → 35 min escrever → 15 min passar a limpo → 5 min revisar.",
+        "Estrutura: introdução (contexto + tese) + 2 desenvolvimentos + conclusão com proposta.",
+        "Texto ideal: 25 a 30 linhas; até 7 linhas a redação é zerada."
+      ],
+      "examples": [
+        "Tema: 'Desafios para o enfrentamento da invisibilidade social no Brasil'. Recorte em esquema: tese (grupos marginalizados são ignorados nas políticas públicas), argumento 1 (falta de dados e representação), argumento 2 (naturalização da desigualdade), proposta (políticas de visibilidade e acolhimento).",
+        "Rascunho organizado em itens: 'I – Constituição de 1988 + tese; D1 – invisibilidade nas estatísticas + dado; D2 – naturalização + repertório literário; C – retomada + proposta com 5 elementos.'"
+      ],
+      "keyPoints": [
+        "Planejar antes de escrever economiza tempo e melhora a organização das ideias.",
+        "A redação deve ter introdução, dois desenvolvimentos e conclusão com proposta de intervenção.",
+        "O ideal é escrever entre 25 e 30 linhas; até 7 linhas a redação é zerada.",
+        "Reserve de 60 a 80 minutos para a redação e revise letra, gramática e coesão."
+      ],
+      "exercises": [
+        {
+          "id": "red-prevest-01-ex1",
+          "prompt": "Um estudante recebe o tema 'Desafios para o enfrentamento da invisibilidade social no Brasil' e faz um esquema de redação. Qual alternativa apresenta uma delimitação adequada desse tema?",
+          "options": [
+            "A história do Brasil, do período colonial à independência.",
+            "Os desafios para tornar visíveis grupos socialmente marginalizados, como moradores de rua e povos tradicionais, nas políticas públicas brasileiras.",
+            "A vida nas grandes cidades europeias no século XX.",
+            "A punição rigorosa dos grupos que vivem à margem da sociedade."
+          ],
+          "answer": 1,
+          "explanation": "A alternativa B mantém o recorte do tema (invisibilidade social) e o foco no Brasil, indicando quais grupos e qual problema serão discutidos. A alternativa A foge do tema; C trata de outro lugar e época; D desrespeita os direitos humanos e propõe punição em vez de enfrentar a invisibilidade."
+        },
+        {
+          "id": "red-prevest-01-ex2",
+          "prompt": "Sobre a gestão do tempo na redação do ENEM, qual estratégia é mais recomendada?",
+          "options": [
+            "Escrever diretamente na folha definitiva, sem planejar, para ganhar tempo.",
+            "Deixar a redação para os últimos 20 minutos da prova.",
+            "Copiar os textos motivadores para preencher as linhas.",
+            "Reservar de 60 a 80 minutos para a redação, planejando antes de escrever, passando a limpo e revisando."
+          ],
+          "answer": 3,
+          "explanation": "Planejar, escrever, passar a limpo e revisar exige tempo, por isso a recomendação é reservar de 60 a 80 minutos para a redação e não deixá-la para o final. Escrever sem planejar (A) e deixar para os últimos minutos (B) aumentam os erros; copiar os textos motivadores (C) pode zerar a redação."
+        }
+      ]
+    },
+    {
+      "id": "red-prevest-02",
+      "title": "Temas contemporâneos: como construir tese e proposta coerentes com o recorte",
+      "summary": "Os temas do ENEM costumam tratar de problemas sociais brasileiros: educação, saúde, tecnologia, meio ambiente, cidadania, cultura, juventude, trabalho, mobilidade e direitos de grupos minoritários. Em geral, o tema é apresentado como um recorte: 'Desafios para...', 'Caminhos para...', 'O impacto de...'. Identificar esse recorte é o primeiro passo para não fugir do que é pedido.\n\nA tese deve responder diretamente ao recorte, e não ao assunto geral. Em vez de afirmar 'a tecnologia é importante', uma tese adequada aponta um problema e suas causas ou consequências: 'A inclusão digital de idosos é prejudicada pela falta de letramento digital e pelo medo de golpes, o que limita seu acesso a serviços básicos'. Assim, a tese já indica os dois argumentos que serão desenvolvidos.\n\nPara sustentar a tese, vale organizar um repertório de referências amplas e adaptáveis: a Constituição de 1988 e os direitos sociais, a Declaração Universal dos Direitos Humanos (1948), os Objetivos de Desenvolvimento Sustentável da ONU, obras como 'Vidas Secas' e 'Quarto de Despejo', além de dados do IBGE e da OMS. O repertório deve ser explicado e conectado ao tema, nunca apenas citado.\n\nA proposta de intervenção precisa dialogar com o que foi defendido: se a tese aponta a falta de letramento digital, a proposta deve propor formação nesse sentido, com agente, ação, meio, finalidade e detalhamento.",
+      "formulas": [
+        "Tese = problema + causa/consequência, ligada ao recorte do tema.",
+        "Repertórios amplos: Constituição de 1988, Declaração Universal dos Direitos Humanos, ODS, IBGE, obras literárias.",
+        "Tese e proposta devem dialogar: proponha solução para o problema defendido.",
+        "Temas sociais geralmente envolvem direitos, cidadania e o papel do Estado e da sociedade."
+      ],
+      "examples": [
+        "Tema: 'Desafios para a inclusão digital de idosos no Brasil'. Tese: 'A inclusão digital de idosos é prejudicada pela falta de letramento digital e pelo receio de golpes virtuais, o que dificulta o acesso a serviços públicos e à comunicação com a família.'",
+        "Proposta coerente com essa tese: 'O Ministério da Educação e as prefeituras devem oferecer cursos gratuitos de letramento digital para idosos em centros comunitários, a fim de facilitar o acesso a serviços públicos digitais, com turmas adaptadas ao ritmo desse público.'"
+      ],
+      "keyPoints": [
+        "Identifique o recorte do tema ('Desafios para...') antes de formular a tese.",
+        "Uma boa tese aponta um problema e suas causas ou consequências, ligando-se ao recorte.",
+        "Repertórios amplos e adaptáveis funcionam em vários temas, desde que explicados.",
+        "A proposta de intervenção deve responder ao problema defendido na tese."
+      ],
+      "exercises": [
+        {
+          "id": "red-prevest-02-ex1",
+          "prompt": "Tema: 'Desafios para a inclusão digital de idosos no Brasil'. Qual tese é mais adequada?",
+          "options": [
+            "Os idosos não gostam de tecnologia porque são de outra época.",
+            "A inclusão digital de idosos no Brasil é prejudicada pela falta de letramento digital e pelo medo de golpes, o que limita seu acesso a serviços básicos.",
+            "A tecnologia é importante para todas as pessoas.",
+            "O Brasil deveria voltar a usar apenas documentos em papel."
+          ],
+          "answer": 1,
+          "explanation": "A alternativa B responde ao recorte do tema (inclusão digital de idosos no Brasil) e indica causas e consequências do problema, que podem virar argumentos. A alternativa A é uma generalização preconceituosa e sem base; C é vaga e não trata do recorte; D propõe o contrário do tema."
+        },
+        {
+          "id": "red-prevest-02-ex2",
+          "prompt": "Ainda sobre o tema 'Desafios para a inclusão digital de idosos no Brasil', qual proposta de intervenção está mais coerente com o tema e apresenta os cinco elementos?",
+          "options": [
+            "O governo deve investir em tecnologia.",
+            "As escolas devem ensinar programação a crianças e adolescentes.",
+            "O Ministério da Educação e as prefeituras devem oferecer cursos gratuitos de letramento digital para idosos em centros comunitários, a fim de facilitar o acesso a serviços públicos digitais, com turmas adaptadas ao ritmo desse público.",
+            "Os idosos devem simplesmente pedir ajuda aos filhos e netos."
+          ],
+          "answer": 2,
+          "explanation": "A alternativa C apresenta agente (Ministério da Educação e prefeituras), ação (oferecer cursos), meio (em centros comunitários), finalidade (facilitar o acesso a serviços públicos digitais) e detalhamento (turmas adaptadas ao ritmo dos idosos), tudo ligado ao tema. A é vaga; B atende outro público; D não constitui política pública nem apresenta meio e detalhamento."
+        }
+      ]
+    }
+  ]
+}

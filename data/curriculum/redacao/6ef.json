@@ -1,0 +1,100 @@
+{
+  "subjectId": "redacao",
+  "year": "6ef",
+  "modules": [
+    {
+      "id": "red-6ef-01",
+      "title": "Tipos textuais: narrar, descrever, expor e argumentar",
+      "summary": "Nem todo texto conta uma história ou defende uma opinião. Os tipos textuais são formas de organizar a linguagem para atender a objetivos diferentes: narrar (contar fatos em sequência), descrever (apresentar características de um ser, objeto, lugar ou cena), expor (transmitir informações de modo organizado) e argumentar (defender um ponto de vista com razões). Reconhecer o tipo predominante ajuda tanto a interpretar quanto a escrever melhor.\n\nNa narração, há acontecimentos encadeados no tempo, com personagens, espaço e narrador. O tempo avança: 'primeiro..., depois..., por fim...'. Na descrição, o tempo parece parar: o texto detalha o que se vê, ouve ou sente, usando adjetivos, comparações e os cinco sentidos. Já a exposição explica um assunto de forma objetiva, com definições, exemplos e dados, sem a obrigação de convencer o leitor.\n\nMuitos textos misturam tipos: uma notícia expõe fatos e pode descrever um lugar; um conto narra e descreve personagens. O que define o tipo predominante é o objetivo principal do texto, não a presença isolada de um trecho.\n\nDica prática: antes de escrever, pergunte 'o que eu quero fazer com este texto?'. Contar o que aconteceu pede narração; mostrar como é pede descrição; explicar pede exposição; convencer alguém pede argumentação.",
+      "formulas": [
+        "Narração = ações em sequência no tempo (o quê aconteceu?).",
+        "Descrição = características e detalhes (como é?).",
+        "Exposição = informações organizadas e objetivas (o que é / como funciona?).",
+        "Argumentação = opinião sustentada por razões (por que devemos pensar assim?)."
+      ],
+      "examples": [
+        "Exposição: 'A água é formada por dois átomos de hidrogênio e um de oxigênio. Ela pode se apresentar nos estados sólido, líquido e gasoso.' O texto informa e explica, sem contar história nem opinar.",
+        "Descrição: 'A praia era estreita, de areia branca e fina; ao longe, o mar azul-turquesa brilhava sob o sol.' Predominam adjetivos e detalhes sensoriais, e não ações."
+      ],
+      "keyPoints": [
+        "O tipo textual depende do objetivo principal do texto.",
+        "Narração encadeia ações no tempo; descrição detalha características.",
+        "Exposição explica um assunto de modo objetivo; argumentação defende uma opinião com razões.",
+        "Um mesmo texto pode combinar tipos, mas geralmente há um predominante."
+      ],
+      "exercises": [
+        {
+          "id": "red-6ef-01-ex1",
+          "prompt": "Leia: 'A água é uma substância formada por dois átomos de hidrogênio e um de oxigênio. Na natureza, ela pode se apresentar em três estados: sólido, líquido e gasoso, conforme a temperatura e a pressão.' Qual é o tipo textual predominante nesse trecho?",
+          "options": [
+            "Narração, pois o texto conta uma história com personagens e conflito.",
+            "Descrição, pois o texto apenas lista características de um lugar.",
+            "Argumentação, pois o texto tenta convencer o leitor de uma opinião.",
+            "Exposição, pois o texto explica um assunto de forma objetiva, com definições e informações."
+          ],
+          "answer": 3,
+          "explanation": "O trecho explica o que é a água e como ela se apresenta, sem contar acontecimentos em sequência (narração), sem detalhar uma cena específica (descrição) e sem defender uma opinião (argumentação). Por isso, é um texto expositivo."
+        },
+        {
+          "id": "red-6ef-01-ex2",
+          "prompt": "Em qual alternativa a descrição predomina?",
+          "options": [
+            "Depois de muitos anos, o navegador voltou à ilha onde nasceu e procurou a casa de sua infância.",
+            "A praia era estreita, de areia branca e fina; ao longe, o mar azul-turquesa brilhava sob o sol forte.",
+            "Por isso, a prefeitura deve investir mais em saneamento básico nas áreas periféricas.",
+            "Primeiro, bata os ovos; em seguida, acrescente o açúcar e a farinha e mexa bem."
+          ],
+          "answer": 1,
+          "explanation": "Na alternativa B, o texto apresenta características de um lugar (praia estreita, areia branca e fina, mar azul-turquesa), com adjetivos e detalhes sensoriais: é descrição. A alternativa A narra uma ação ('voltou', 'procurou'); C defende uma opinião, típica da argumentação; D apresenta um modo de fazer, com verbos de instrução."
+        }
+      ]
+    },
+    {
+      "id": "red-6ef-02",
+      "title": "Narração: elementos da história, enredo e tipo de narrador",
+      "summary": "Toda narração bem construída responde a perguntas básicas: quem? (personagens), o quê? (acontecimento), quando? (tempo), onde? (espaço), como? (modo) e por quê? (causa). Esses são os elementos da narrativa, e conhecê-los ajuda o escritor a criar histórias completas e o leitor a compreendê-las melhor.\n\nO enredo é a sequência de acontecimentos e costuma seguir uma estrutura: situação inicial (apresentação dos personagens e do ambiente), conflito (surgimento de um problema ou desejo), clímax (momento de maior tensão) e desfecho (solução). Na fábula, o desfecho muitas vezes traz uma moral.\n\nO narrador é quem conta a história. Quando participa das ações, é narrador-personagem (1ª pessoa: 'Eu saí de casa cedo'). Quando apenas observa, é narrador-observador (3ª pessoa: 'Ele saiu de casa cedo'). O tempo pode ser cronológico (segue a ordem dos relógios) ou psicológico (mistura lembranças e sentimentos).\n\nPara escrever uma boa narração, use verbos de ação, conectivos de tempo (depois, então, enquanto, finalmente) e detalhes que mostrem as emoções pelos gestos e falas dos personagens, em vez de apenas afirmar 'ele estava nervoso'.",
+      "formulas": [
+        "Elementos da narrativa: quem + o quê + quando + onde + como + por quê.",
+        "Enredo: situação inicial → conflito → clímax → desfecho.",
+        "1ª pessoa: narrador-personagem ('Eu...'). 3ª pessoa: narrador-observador ('Ele...').",
+        "Conectivos de tempo: primeiro, depois, em seguida, enquanto, finalmente."
+      ],
+      "examples": [
+        "'Marina acordou tarde. Olhou o relógio, correu para o banheiro e, ao abrir a porta, percebeu que não havia luz. O elevador estava parado. Ela respirou fundo e desceu dez andares pela escada.' Situação inicial: acordar tarde; conflito: falta de luz e elevador parado; clímax: a descoberta do problema; desfecho: descer a escada.",
+        "'Eu nunca esquecerei aquele verão: tinha doze anos e passei as férias na casa da minha avó.' O pronome 'eu' e a participação nas lembranças indicam narrador-personagem em 1ª pessoa."
+      ],
+      "keyPoints": [
+        "Personagens, tempo, espaço, conflito e desfecho são elementos essenciais da narrativa.",
+        "O enredo segue a ordem: situação inicial, conflito, clímax e desfecho.",
+        "O narrador-personagem participa da história (1ª pessoa); o observador apenas conta (3ª pessoa).",
+        "Detalhes e verbos de ação tornam a cena mais viva do que adjetivos genéricos."
+      ],
+      "exercises": [
+        {
+          "id": "red-6ef-02-ex1",
+          "prompt": "Leia: 'Marina acordou tarde naquele sábado. Olhou o relógio, correu para o banheiro e, quando abriu a porta, percebeu que não havia luz. O elevador estava parado. Ela respirou fundo e desceu os dez andares pela escada, chegando ao trabalho com o coração disparado.' Qual trecho corresponde ao momento de maior tensão da história, ou seja, ao clímax?",
+          "options": [
+            "Marina acordou tarde naquele sábado.",
+            "Ela olhou o relógio e correu para o banheiro.",
+            "A falta de luz e o elevador parado obrigaram Marina a descer dez andares, enfrentando o problema que se agravou.",
+            "Marina chegou ao trabalho com o coração disparado."
+          ],
+          "answer": 2,
+          "explanation": "O clímax é o ponto de maior tensão: o problema aparece e exige uma ação difícil (descer dez andares pela escada por causa da falta de luz e do elevador parado). A alternativa A é a situação inicial; B são ações que levam ao conflito; D é o desfecho, com a chegada ao trabalho."
+        },
+        {
+          "id": "red-6ef-02-ex2",
+          "prompt": "Observe o trecho: 'Eu nunca esquecerei aquele verão: tinha doze anos e passei as férias na casa da minha avó.' Sobre o narrador desse texto, é correto afirmar que:",
+          "options": [
+            "é um narrador-observador em 3ª pessoa, pois não participa da história.",
+            "é um narrador-personagem em 1ª pessoa, pois diz 'eu' e participa dos acontecimentos narrados.",
+            "é um narrador-personagem em 3ª pessoa, pois fala de si mesmo como se fosse outro.",
+            "é um narrador-observador em 1ª pessoa, pois apenas assiste aos fatos."
+          ],
+          "answer": 1,
+          "explanation": "O uso de 'eu' e a referência direta às próprias lembranças ('meu verão', 'minha avó') mostram que quem narra participou do que conta: é o narrador-personagem em 1ª pessoa. Narrador-observador fica em 3ª pessoa e não participa das ações."
+        }
+      ]
+    }
+  ]
+}

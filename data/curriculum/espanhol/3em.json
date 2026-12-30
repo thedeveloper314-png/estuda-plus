@@ -1,0 +1,90 @@
+{
+  "subjectId": "espanhol",
+  "year": "3em",
+  "modules": [
+    {
+      "id": "esp-3em-01",
+      "title": "Heterossemánticos: os falsos amigos entre espanhol e português",
+      "summary": "Os **heterossemánticos** (ou falsos amigos) são palavras parecidas com palavras do português, mas com significado diferente. Confiar na aparência é uma das armadilhas mais comuns para quem estuda espanhol. Veja alguns exemplos essenciais: *embarazada* = grávida (e não 'embaraçada'); *vaso* = copo (*florero* é vaso de flores); *rato* = momento, instante (*ratón* é o animal); *largo* = comprido (*ancho* é largo); *taller* = oficina (*cubierto* é talher).\n\nOutros casos muito frequentes: *cena* = jantar (*escena* = cena de teatro); *borracha* = bêbada (*goma* = borracha escolar); *carpeta* = pasta de arquivos; *pastel* = bolo; *rojo* = vermelho (*morado* = roxo); *apellido* = sobrenome (*apodo* = apelido); *pimienta* = pimenta-do-reino; *pimiento* = pimentão; *extrañar* = sentir saudade ou estranhar (*Extraño a mi familia* = Sinto saudade da minha família).\n\nAlguns verbos também enganam: *contestar* = responder (não 'contestar' no sentido de discordar); *largarse* = ir embora; *quitar* = tirar; *guardar* = guardar e também 'economizar'. Para não cair em pegadinhas, leia sempre a frase inteira e pergunte se o sentido faz sentido no contexto. Na dúvida, lembre-se das duplas: *embarazada / embarazoso*, *cena / escena*, *largo / ancho*, *rojo / morado*.",
+      "formulas": [
+        "embarazada = grávida; rato = momento (ratón = rato animal); vaso = copo",
+        "largo = comprido; ancho = largo; taller = oficina; cubierto = talher",
+        "cena = jantar; escena = cena de teatro; borracha = bêbada (goma = borracha escolar)",
+        "rojo = vermelho; morado = roxo; apellido = sobrenome; pastel = bolo; extrañar = sentir saudade"
+      ],
+      "examples": [
+        "'Mi hermana está embarazada.' — Minha irmã está grávida (e não 'embaraçada').",
+        "'La falda es demasiado larga para mí.' — A saia é comprida demais para mim (e não 'larga')."
+      ],
+      "keyPoints": [
+        "Heterossemânticos são palavras parecidas com o português, mas com sentido diferente.",
+        "embarazada = grávida; largo = comprido; vaso = copo; rato = momento.",
+        "cena = jantar; escena = cena; taller = oficina; cubierto = talher.",
+        "Leia sempre a frase completa e use o contexto para confirmar o sentido."
+      ],
+      "exercises": [
+        {
+          "id": "esp-3em-01-ex1",
+          "prompt": "No restaurante, você pede 'un vaso de agua'. O que você vai receber?",
+          "options": [
+            "Um copo de água.",
+            "Uma tigela de água.",
+            "Um vaso de flores com água.",
+            "Uma jarra de água."
+          ],
+          "answer": 0,
+          "explanation": "Em espanhol, 'vaso' significa 'copo'. O vaso de flores é 'florero' e jarra é 'jarra'. Por isso 'un vaso de agua' é um copo de água."
+        },
+        {
+          "id": "esp-3em-01-ex2",
+          "prompt": "Qual frase está traduzida corretamente para o português?",
+          "options": [
+            "'Estoy embarazada' = Estou embaraçada.",
+            "'La camisa es larga' = A camisa é larga.",
+            "'El taller está cerrado' = A oficina está fechada.",
+            "'Me gusta la cena' = Gosto da cena."
+          ],
+          "answer": 2,
+          "explanation": "'Taller' significa 'oficina', então 'El taller está cerrado' = 'A oficina está fechada'. Nas outras: 'embarazada' é grávida; 'larga' é comprida; e 'cena' é jantar (cena de teatro é 'escena')."
+        }
+      ]
+    },
+    {
+      "id": "esp-3em-02",
+      "title": "Leitura e interpretação de textos em espanhol",
+      "summary": "Interpretar textos em espanhol é mais fácil do que parece, porque o português e o espanhol são línguas irmãs. Ainda assim, é preciso usar **estratégias de leitura** para não cair em armadilhas. O roteiro é: 1) observar o **gênero** (notícia, crônica, tirinha, charge, anúncio, receita, e-mail, infográfico), o título, as imagens e a fonte; 2) fazer **skimming**, lendo rápido para captar o tema; 3) ler o comando da questão; 4) procurar no texto o trecho que responde ao que se pede (**scanning**); 5) comparar as alternativas e eliminar as que extrapolam ou distorcem o texto.\n\nOs **marcadores do discurso** ajudam a entender a organização das ideias: *pero* (mas), *sin embargo* (no entanto), *aunque* (embora), *sino* (mas sim), *por eso* (por isso), *por lo tanto* (portanto), *además* (além disso), *es decir* (ou seja), *por ejemplo* (por exemplo) e *mientras* (enquanto). Exemplos: *No quiero café, sino té* (Não quero café, mas sim chá); *Estudió mucho; por eso aprobó* (Estudou muito; por isso passou).\n\nFique atento aos **heterossemânticos** (*embarazada, largo, vaso, rato*) e às palavras negativas (*nunca, nadie, nada, tampoco*). Também vale observar os sufixos: *-ción* (educación), *-dad* (ciudad), *-mente* (rápidamente), *-ísimo* (buenísimo). Ao responder, prefira a alternativa que **parafraseia** o texto com fidelidade, sem opiniões pessoais nem generalizações.",
+      "formulas": [
+        "Roteiro: gênero e imagens → skimming → comando → scanning do trecho → eliminar distratores",
+        "Contraste: pero, sin embargo, aunque; sino = mas sim; adição: además; explicação: es decir, o sea",
+        "Consequência: por eso, por lo tanto, así que; causa: porque, ya que; exemplo: por ejemplo",
+        "Sufixos: -ción, -dad, -mente, -ísimo ajudam a inferir palavras"
+      ],
+      "examples": [
+        "'No quiero café, sino té.' — Não quero café, mas sim chá.",
+        "'¿Por qué estudias español? — Porque me gusta.' — Por que você estuda espanhol? — Porque eu gosto."
+      ],
+      "keyPoints": [
+        "Observe gênero, título, fonte e imagens antes de ler o corpo do texto.",
+        "Skimming dá a ideia geral; scanning localiza a informação pedida.",
+        "'sino' = mas sim, depois de uma negação; 'pero' = mas.",
+        "A resposta correta fica ancorada no texto e não traz opinião pessoal."
+      ],
+      "exercises": [
+        {
+          "id": "esp-3em-02-ex1",
+          "prompt": "Complete com o conectivo adequado: 'No es un problema difícil, ___ un desafío interesante.'",
+          "options": ["pero", "sino", "aunque", "porque"],
+          "answer": 1,
+          "explanation": "Depois de uma negação seguida de ideia contrária, usamos 'sino' (= mas sim): 'No es un problema difícil, sino un desafío interesante.' 'Pero' (mas) poderia até aparecer, mas 'sino' é a forma exata para a estrutura 'no es X, sino Y'."
+        },
+        {
+          "id": "esp-3em-02-ex2",
+          "prompt": "No trecho 'Estudia mucho, por eso aprobó', a expressão 'por eso' indica:",
+          "options": ["oposição", "concessão", "consequência", "exemplo"],
+          "answer": 2,
+          "explanation": "'Por eso' significa 'por isso' e liga uma causa (estudar muito) a uma consequência (aprovar). Oposição seria 'pero/sin embargo'; concessão, 'aunque'; exemplo, 'por ejemplo'."
+        }
+      ]
+    }
+  ]
+}

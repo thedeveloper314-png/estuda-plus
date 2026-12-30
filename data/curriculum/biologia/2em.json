@@ -1,0 +1,100 @@
+{
+  "subjectId": "biologia",
+  "year": "2em",
+  "modules": [
+    {
+      "id": "bio-2em-01",
+      "title": "Genética mendeliana, probabilidade e heredogramas",
+      "summary": "As leis de Mendel explicam a herança de características controladas por genes. A Primeira Lei, ou lei da segregação, afirma que cada caráter é determinado por um par de alelos que se separam na formação dos gametas. Assim, um indivíduo Aa forma 50% dos gametas com A e 50% com a; no cruzamento Aa × Aa, a proporção fenotípica é 3 dominantes : 1 recessivo. A Segunda Lei vale para genes em cromossomos diferentes, que se combinam de forma independente. Em AaBb × AaBb, a proporção fenotípica é 9:3:3:1.\n\nPara calcular probabilidades, eventos independentes se multiplicam. A probabilidade de um filho ser A_ e bb é (3/4) × (1/4) = 3/16. Quando genes estão no mesmo cromossomo, há linkage, e a distribuição independente pode não ocorrer.\n\nAlgumas heranças fogem desse padrão. Na dominância incompleta, o heterozigoto tem fenótipo intermediário, como flores vermelhas e brancas que geram rosas. Na codominância, os dois alelos se expressam, como no grupo sanguíneo AB. O sistema ABO tem três alelos: IA, IB e i, com IA = IB > i. Na herança ligada ao X, como daltonismo e hemofilia, os homens têm um só alelo X e por isso são mais afetados por características recessivas. Em heredogramas, quadrados representam homens, círculos, mulheres, e símbolos preenchidos indicam afetados; as proporções familiares revelam o padrão de herança.",
+      "formulas": [
+        "Lei da segregação: Aa → 50% dos gametas com A e 50% com a",
+        "Probabilidade: eventos independentes se multiplicam; eventos mutuamente exclusivos se somam",
+        "AaBb × AaBb (genes independentes): proporção fenotípica 9:3:3:1",
+        "Sistema ABO: IA = IB > i; fenótipos A (IAIA, IAi), B (IBIB, IBi), AB (IAIB), O (ii)"
+      ],
+      "examples": [
+        "No cruzamento AaBb × AaBb, com genes independentes, a probabilidade de um descendente ser A_ (dominante para o primeiro gene) é 3/4 e bb (recessivo para o segundo) é 1/4. Como os eventos são independentes, multiplicamos: 3/4 × 1/4 = 3/16.",
+        "Um homem do grupo A heterozigoto (IAi) e uma mulher do grupo B heterozigota (IBi) podem ter filhos dos quatro grupos. Os gametas são IA ou i e IB ou i. As combinações são IAIB (AB), IAi (A), IBi (B) e ii (O), cada uma com probabilidade 1/4, ou 25%."
+      ],
+      "keyPoints": [
+        "A Primeira Lei de Mendel trata da segregação dos alelos na formação dos gametas.",
+        "A Segunda Lei vale para genes independentes e gera a proporção 9:3:3:1 no diíbrido.",
+        "No sistema ABO, IA e IB são codominantes e dominam o alelo i.",
+        "Homens têm um único cromossomo X, por isso são mais afetados por heranças recessivas ligadas ao X."
+      ],
+      "exercises": [
+        {
+          "id": "bio-2em-01-ex1",
+          "prompt": "Um homem do grupo sanguíneo A heterozigoto (IAi) e uma mulher do grupo B heterozigota (IBi) têm um filho. Qual é a probabilidade de a criança ser do grupo O?",
+          "options": [
+            "0%",
+            "50%",
+            "25%",
+            "75%"
+          ],
+          "answer": 2,
+          "explanation": "Os gametas possíveis são IA ou i no pai e IB ou i na mãe. O filho do grupo O precisa receber i de ambos, genótipo ii. A probabilidade é 1/2 × 1/2 = 1/4 = 25%. Os outros 75% correspondem aos grupos A, B ou AB."
+        },
+        {
+          "id": "bio-2em-01-ex2",
+          "prompt": "Em um cruzamento AaBb × AaBb, com genes localizados em cromossomos diferentes, qual é a probabilidade de nascer um descendente com genótipo A_B_?",
+          "options": [
+            "1/16",
+            "9/16",
+            "3/16",
+            "1/4"
+          ],
+          "answer": 1,
+          "explanation": "Para cada gene, a probabilidade de fenótipo dominante em Aa × Aa é 3/4. Como os genes são independentes, multiplicamos: 3/4 × 3/4 = 9/16. Esse é o termo 9 da proporção 9:3:3:1."
+        }
+      ]
+    },
+    {
+      "id": "bio-2em-02",
+      "title": "Fisiologia humana: circulação, respiração e excreção",
+      "summary": "O sistema cardiovascular leva sangue, nutrientes, gases, hormônios e resíduos pelo corpo. O coração tem quatro câmaras: dois átrios recebem sangue e dois ventrículos bombeiam. Na sístole, os ventrículos se contraem e ejetam sangue; na diástole, relaxam e se enchem. O débito cardíaco é o volume bombeado por minuto: frequência cardíaca × volume sistólico, cerca de 5 L/min em repouso. A circulação é dupla: a pequena circulação leva sangue aos pulmões para trocas gasosas, e a grande circulação distribui sangue aos tecidos.\n\nA respiração pulmonar renova o ar nos alvéolos, onde o O₂ passa para o sangue e o CO₂ sai do sangue para o ar. A hemoglobina transporta quase todo o oxigênio. O monóxido de carbono (CO) é perigoso porque se liga à hemoglobina com maior afinidade que o O₂, reduzindo o transporte de oxigênio. Já a respiração celular, nas mitocôndrias, usa O₂ para oxidar nutrientes e produzir ATP, liberando CO₂.\n\nO sistema urinário filtra o sangue. Nos rins, o néfron realiza filtração glomerular, reabsorção tubular e secreção tubular. A maior parte da água e dos nutrientes é reabsorvida no túbulo proximal. O ADH aumenta a reabsorção de água nos ductos coletores, produzindo urina mais concentrada. Assim, rins, pulmões e fígado atuam juntos na homeostase.",
+      "formulas": [
+        "Débito cardíaco = frequência cardíaca × volume sistólico",
+        "Difusão pulmonar: O₂ do alvéolo → sangue; CO₂ do sangue → alvéolo",
+        "Néfron: filtração glomerular → reabsorção tubular → secreção tubular → urina",
+        "ADH aumenta a reabsorção de água nos ductos coletores (urina mais concentrada)"
+      ],
+      "examples": [
+        "Em repouso, se o coração bate 75 vezes por minuto e ejeta 70 mL por batimento, o débito cardíaco é 75 × 70 = 5.250 mL/min, ou aproximadamente 5,25 L/min. Durante exercício intenso, 150 batimentos por minuto com 100 mL por batimento resultam em 15.000 mL/min, ou 15 L/min.",
+        "Em uma pessoa desidratada, o organismo libera mais ADH. Os ductos coletores reabsorvem mais água, o volume de urina diminui e a urina fica mais concentrada. Se a pessoa bebe muita água, o ADH diminui, a reabsorção de água cai e ela elimina maior volume de urina mais diluída."
+      ],
+      "keyPoints": [
+        "Débito cardíaco = frequência cardíaca × volume sistólico.",
+        "As trocas gasosas ocorrem nos alvéolos por difusão; a hemoglobina transporta O₂.",
+        "O néfron filtra o sangue e reabsorve água e nutrientes; o túbulo proximal reabsorve a maior parte.",
+        "ADH aumenta a reabsorção de água e concentra a urina."
+      ],
+      "exercises": [
+        {
+          "id": "bio-2em-02-ex1",
+          "prompt": "Em qual parte do néfron ocorre a reabsorção da maior parte da água e dos nutrientes filtrados?",
+          "options": [
+            "Glomérulo",
+            "Cápsula renal",
+            "Tubo coletor",
+            "Túbulo proximal"
+          ],
+          "answer": 3,
+          "explanation": "A maior parte da reabsorção ocorre no túbulo proximal, que recupera cerca de dois terços da água e quase todos os nutrientes, como glicose e aminoácidos. O glomérulo e a cápsula renal realizam a filtração; o tubo coletor ajusta a reabsorção de água sob ação do ADH."
+        },
+        {
+          "id": "bio-2em-02-ex2",
+          "prompt": "Por que a inalação de monóxido de carbono (CO) pode ser fatal?",
+          "options": [
+            "O CO compete com o O₂ e se liga à hemoglobina com maior afinidade, reduzindo o transporte de oxigênio aos tecidos.",
+            "O CO aumenta a produção de hemácias, elevando a oxigenação do sangue.",
+            "O CO bloqueia o diafragma, impedindo os movimentos respiratórios.",
+            "O CO destrói o gás carbônico do plasma, alcalinizando o sangue."
+          ],
+          "answer": 0,
+          "explanation": "O monóxido de carbono se liga ao mesmo sítio da hemoglobina que o oxigênio, mas com afinidade muito maior, formando carboxiemoglobina. Assim, sobra menos hemoglobina disponível para transportar O₂ aos tecidos, o que pode causar asfixia celular e morte."
+        }
+      ]
+    }
+  ]
+}

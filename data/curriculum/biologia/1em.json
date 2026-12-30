@@ -1,0 +1,100 @@
+{
+  "subjectId": "biologia",
+  "year": "1em",
+  "modules": [
+    {
+      "id": "bio-1em-01",
+      "title": "Citologia: membranas, organelas e transporte",
+      "summary": "A membrana plasmática é formada por uma bicamada de fosfolipídios, com proteínas mergulhadas, colesterol e carboidratos. Esse modelo é chamado de mosaico fluido. A membrana é seletivamente permeável: pequenas moléculas apolares, como O₂ e CO₂, atravessam por difusão simples, enquanto íons e moléculas polares maiores precisam de proteínas transportadoras.\n\nO transporte pode ser passivo ou ativo. No transporte passivo, a substância se move a favor do gradiente de concentração, sem gasto de ATP; inclui difusão simples, difusão facilitada e osmose, que é a passagem de água facilitada por aquaporinas. No transporte ativo, a substância se move contra o gradiente, com gasto de ATP, como na bomba de sódio e potássio. O transporte em massa ocorre por endocitose, entrada de partículas em vesículas (fagocitose e pinocitose), e exocitose, saída de substâncias.\n\nAs organelas dividem o trabalho celular. A mitocôndria realiza a maior parte da respiração celular e produz ATP; o cloroplasto realiza a fotossíntese. O retículo endoplasmático rugoso, com ribossomos, participa da síntese de proteínas, e o liso atua na síntese de lipídios e na desintoxicação. O complexo de Golgi processa e empacota substâncias, os lisossomos fazem digestão intracelular e os peroxissomos degradam peróxido de hidrogênio. Mitocôndrias e cloroplastos têm DNA próprio, o que apoia a teoria da endossimbiose.",
+      "formulas": [
+        "Difusão: a favor do gradiente de concentração, sem gasto de ATP",
+        "Transporte ativo: contra o gradiente de concentração, com gasto de ATP",
+        "Osmose: passagem de água do meio hipotônico para o hipertônico",
+        "Mitocôndria: respiração celular; cloroplasto: fotossíntese"
+      ],
+      "examples": [
+        "Uma hemácia colocada em água destilada, que é hipotônica em relação ao seu interior, recebe água por osmose e pode inchar até se romper. Colocada em solução salina concentrada, hipertônica, perde água e murcha. Em soro fisiológico, que é aproximadamente isotônico, mantém o volume normal.",
+        "Suponha uma proteína que esteja a 200 mmol/L dentro da célula e a 50 mmol/L fora. Se ela sair pelo transporte passivo, estará a favor do gradiente e não gastará ATP. Se entrar contra o gradiente, de 50 para 200 mmol/L, o processo exigirá transporte ativo e consumo de ATP."
+      ],
+      "keyPoints": [
+        "A membrana plasmática segue o modelo do mosaico fluido e é seletivamente permeável.",
+        "Transporte passivo ocorre a favor do gradiente e sem ATP; transporte ativo ocorre contra o gradiente e com ATP.",
+        "Osmose é a passagem de água do meio menos concentrado para o mais concentrado.",
+        "Mitocôndria produz ATP na respiração celular; retículo rugoso e ribossomos atuam na síntese de proteínas."
+      ],
+      "exercises": [
+        {
+          "id": "bio-1em-01-ex1",
+          "prompt": "Em relação à osmose em uma célula animal, qual afirmação está correta?",
+          "options": [
+            "A água se move do meio hipertônico para o hipotônico, com gasto de ATP.",
+            "A água se move do meio hipotônico para o hipertônico, sem gasto de ATP.",
+            "A água se move do meio hipotônico para o hipertônico, com gasto de ATP.",
+            "A água se move do meio hipertônico para o hipotônico, sem gasto de ATP."
+          ],
+          "answer": 1,
+          "explanation": "A osmose é um tipo de transporte passivo: a água atravessa a membrana a favor do gradiente, do meio hipotônico (menor concentração de solutos) para o hipertônico (maior concentração de solutos), sem consumo de ATP."
+        },
+        {
+          "id": "bio-1em-01-ex2",
+          "prompt": "Qual organela possui DNA próprio, ribossomos e é considerada evidência da teoria da endossimbiose?",
+          "options": [
+            "Complexo de Golgi",
+            "Lisossomo",
+            "Mitocôndria",
+            "Ribossomo livre"
+          ],
+          "answer": 2,
+          "explanation": "Mitocôndrias e cloroplastos têm DNA circular próprio, ribossomos semelhantes aos de bactérias e membrana dupla, o que sustenta a ideia de que originaram de bactérias incorporadas por células ancestrais. Complexo de Golgi, lisossomos e ribossomos não têm DNA próprio."
+        }
+      ]
+    },
+    {
+      "id": "bio-1em-02",
+      "title": "Bioquímica da vida: água, proteínas e enzimas",
+      "summary": "A água é a substância mais abundante dos seres vivos, correspondendo a cerca de 60% a 70% da massa do corpo humano. É uma molécula polar, com ligações de hidrogênio que lhe dão grande coesão, alto calor específico e capacidade de dissolver muitas substâncias polares. Por isso, a água é o solvente das reações celulares, ajuda a transportar substâncias e participa da regulação da temperatura.\n\nCarboidratos ou glicídios são compostos por carbono, hidrogênio e oxigênio. Monossacarídeos, como glicose, frutose e galactose, são as unidades básicas; dissacarídeos, como sacarose, lactose e maltose, resultam da união de dois monossacarídeos; polissacarídeos, como amido, glicogênio e celulose, são cadeias longas. Eles funcionam como fonte de energia e como estrutura. Lipídios são apolares e incluem triglicerídeos, fosfolipídios e esteroides; armazenam energia, formam membranas e atuam como hormônios.\n\nProteínas são polímeros de aminoácidos unidos por ligações peptídicas e desempenham funções estrutural, de transporte, defesa, hormonal e enzimática. As enzimas são proteínas catalisadoras que diminuem a energia de ativação, são específicas e atuam em condições ótimas de temperatura e pH. Calor excessivo ou pH inadequado desnatura a enzima, alterando sua forma e diminuindo sua atividade.",
+      "formulas": [
+        "Ligação peptídica: une aminoácidos, com liberação de água (síntese por desidratação)",
+        "Enzimas: diminuem a energia de ativação, sem alterar o ΔG da reação",
+        "Carboidratos: cerca de 4 kcal/g; lipídios: cerca de 9 kcal/g",
+        "Enzima + substrato → complexo enzima–substrato → enzima + produto"
+      ],
+      "examples": [
+        "Uma proteína formada por 5 aminoácidos tem 4 ligações peptídicas. Em uma síntese por desidratação, cada ligação formada libera 1 molécula de água, então são liberadas 4 moléculas de água. O número de ligações peptídicas é igual ao número de aminoácidos menos um.",
+        "A pepsina atua no estômago, em pH em torno de 2, e a tripsina atua no intestino delgado, em pH em torno de 8. Cada enzima tem seu pH ótimo. Quando a pepsina chega ao intestino, o pH muito acima do ótimo reduz sua atividade, e ela acaba sendo digerida."
+      ],
+      "keyPoints": [
+        "A água é polar, dissolve substâncias polares e participa de reações por hidrólise e desidratação.",
+        "Carboidratos, lipídios, proteínas e ácidos nucleicos são biomoléculas orgânicas.",
+        "Aminoácidos se ligam por ligações peptídicas, formando proteínas.",
+        "Enzimas são catalisadores proteicos específicos e sensíveis à temperatura e ao pH."
+      ],
+      "exercises": [
+        {
+          "id": "bio-1em-02-ex1",
+          "prompt": "Qual classe de biomoléculas tem como função principal catalisar reações químicas nas células?",
+          "options": [
+            "Proteínas (enzimas)",
+            "Carboidratos",
+            "Lipídios",
+            "Ácidos nucleicos"
+          ],
+          "answer": 0,
+          "explanation": "As enzimas são, em sua grande maioria, proteínas que aceleram reações diminuindo a energia de ativação. Carboidratos e lipídios têm funções energéticas e estruturais, e os ácidos nucleicos armazenam e transmitem informação genética."
+        },
+        {
+          "id": "bio-1em-02-ex2",
+          "prompt": "A lactose, açúcar do leite, é um dissacarídeo formado pela união de quais monossacarídeos?",
+          "options": [
+            "Glicose + frutose",
+            "Glicose + glicose",
+            "Ribose + desoxirribose",
+            "Glicose + galactose"
+          ],
+          "answer": 3,
+          "explanation": "A lactose é formada por uma molécula de glicose e uma de galactose. Glicose + frutose forma sacarose; glicose + glicose forma maltose; ribose e desoxirribose são pentoses dos ácidos nucleicos."
+        }
+      ]
+    }
+  ]
+}

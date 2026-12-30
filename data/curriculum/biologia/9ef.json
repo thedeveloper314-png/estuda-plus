@@ -1,0 +1,100 @@
+{
+  "subjectId": "biologia",
+  "year": "9ef",
+  "modules": [
+    {
+      "id": "bio-9ef-01",
+      "title": "Genética: DNA, genes e herança",
+      "summary": "O DNA é uma molécula em forma de dupla hélice, formada por nucleotídeos. Cada nucleotídeo tem um açúcar (desoxirribose), um fosfato e uma base nitrogenada: adenina (A), timina (T), citosina (C) ou guanina (G). As bases se emparelham de modo complementar: A com T e C com G. Um gene é um trecho de DNA que traz informações para produzir uma proteína ou molécula funcional. Nos humanos, as células somáticas têm 46 cromossomos, organizados em 23 pares; os gametas têm 23 cromossomos.\n\nMendel estudou ervilhas e descobriu que certas características são determinadas por fatores que hoje chamamos genes. Para cada gene, um indivíduo tem dois alelos, um herdado do pai e outro da mãe. Se um alelo domina a expressão do outro, ele é dominante, e o outro é recessivo. O genótipo é a combinação de alelos; o fenótipo é a característica observável, que resulta do genótipo e do ambiente.\n\nNo cruzamento entre dois indivíduos heterozigotos Aa × Aa, os gametas se combinam em AA, Aa, Aa e aa. Os fenótipos dominantes aparecem em 3/4 dos casos, e o recessivo em 1/4. O quadro de Punnett ajuda a prever essas proporções. Mutações no DNA são fonte de variabilidade genética.",
+      "formulas": [
+        "Bases complementares: A–T e C–G",
+        "Aa × Aa → 1/4 AA : 2/4 Aa : 1/4 aa; fenótipos 3:1",
+        "Genótipo = conjunto de alelos; fenótipo = característica observável (genótipo + ambiente)",
+        "Célula somática humana: 46 cromossomos (2n); gameta: 23 cromossomos (n)"
+      ],
+      "examples": [
+        "No cruzamento Aa × Aa, cada genitor forma 50% de gametas A e 50% de gametas a. Montando o quadro de Punnett: AA, Aa, Aa e aa. Assim, 3/4 (75%) dos descendentes têm o fenótipo dominante e 1/4 (25%) tem o fenótipo recessivo.",
+        "Para descobrir se um indivíduo de fenótipo dominante é AA ou Aa, cruza-se com um indivíduo recessivo aa. Se toda a descendência tiver fenótipo dominante, provavelmente o genitor é AA; se aparecerem descendentes recessivos em proporção próxima de 1:1, o genitor é Aa."
+      ],
+      "keyPoints": [
+        "O DNA tem dupla hélice e bases complementares: A com T e C com G.",
+        "Gene é um trecho de DNA; alelos são versões de um gene.",
+        "Genótipo é a constituição genética; fenótipo é a característica observável.",
+        "No cruzamento Aa × Aa, a proporção fenotípica é 3 dominantes : 1 recessivo."
+      ],
+      "exercises": [
+        {
+          "id": "bio-9ef-01-ex1",
+          "prompt": "Duas plantas heterozigotas para a cor da semente, Vv (amarela) × Vv, são cruzadas. Qual proporção fenotípica é esperada na descendência?",
+          "options": [
+            "Todas amarelas",
+            "1 amarela : 1 verde",
+            "3 amarelas : 1 verde",
+            "1 amarela : 3 verde"
+          ],
+          "answer": 2,
+          "explanation": "No cruzamento Vv × Vv, os genótipos possíveis são VV, Vv, Vv e vv. Como V é dominante, VV e Vv são amarelos (3/4) e vv é verde (1/4). A proporção fenotípica é 3:1."
+        },
+        {
+          "id": "bio-9ef-01-ex2",
+          "prompt": "Quantos cromossomos existem em um gameta humano normal?",
+          "options": [
+            "46",
+            "23",
+            "92",
+            "22"
+          ],
+          "answer": 1,
+          "explanation": "As células somáticas humanas são diploides, com 46 cromossomos (23 pares). Na formação dos gametas, ocorre meiose e o número é reduzido à metade: cada espermatozoide ou ovócito normal tem 23 cromossomos (n)."
+        }
+      ]
+    },
+    {
+      "id": "bio-9ef-02",
+      "title": "Evolução biológica e seleção natural",
+      "summary": "A evolução biológica é a mudança nas características hereditárias de uma população ao longo das gerações. Ela não significa que os indivíduos se transformem durante a vida, mas que a frequência de certos alelos muda na população. Jean-Baptiste Lamarck propôs que o uso e o desuso de órgãos modificariam o corpo e que essas modificações seriam herdadas, ideia que não se sustenta como mecanismo geral. Charles Darwin e Alfred Wallace explicaram a evolução pela seleção natural.\n\nNa seleção natural, os indivíduos de uma população apresentam variações hereditárias. Diante de pressões ambientais, como predadores, clima ou alimentos, alguns têm maior chance de sobreviver e se reproduzir, deixando mais descendentes. Com o tempo, as características vantajosas tornam-se mais frequentes. O ambiente seleciona variações que já existem; ele não cria mutações sob demanda. O caso das mariposas Biston betularia e a resistência de bactérias a antibióticos são exemplos observados.\n\nAs principais evidências da evolução são fósseis, órgãos homólogos (mesma origem, funções diferentes), órgãos análogos (origens diferentes, mesma função), estruturas vestigiais, embriologia comparada e semelhanças no DNA e nas proteínas entre espécies.",
+      "formulas": [
+        "Evolução: mudança na frequência dos alelos ao longo das gerações",
+        "Seleção natural: variação + hereditariedade + reprodução diferencial",
+        "Órgãos homólogos: mesma origem, funções diferentes; análogos: origens diferentes, mesma função",
+        "Evidências: fósseis, anatomia comparada, embriologia, bioquímica e DNA"
+      ],
+      "examples": [
+        "Em uma população de bactérias, algumas já possuem genes de resistência a um antibiótico. Quando o antibiótico é usado, as bactérias sensíveis morrem e as resistentes sobrevivem e se reproduzem. A população passa a ter mais bactérias resistentes. O antibiótico não criou a resistência nas bactérias: ele selecionou uma variação que já existia.",
+        "Antes da industrialização, mariposas claras da espécie Biston betularia eram comuns em troncos cobertos por liquens claros. A fuligem das fábricas escureceu os troncos e matou os liquens; as mariposas escuras ficaram mais camufladas e sobreviveram mais, aumentando sua frequência. Com a redução da poluição, as claras voltaram a ser favorecidas."
+      ],
+      "keyPoints": [
+        "Evolução é mudança na população ao longo das gerações, não transformação do indivíduo durante a vida.",
+        "Na seleção natural, o ambiente favorece variações hereditárias já existentes.",
+        "Órgãos homólogos indicam ancestralidade comum; órgãos análogos indicam adaptação a funções semelhantes.",
+        "Fósseis, anatomia, embriologia e DNA são evidências da evolução."
+      ],
+      "exercises": [
+        {
+          "id": "bio-9ef-02-ex1",
+          "prompt": "Qual explicação para o longo pescoço das girafas está de acordo com a seleção natural de Darwin e Wallace?",
+          "options": [
+            "Ancestrais com pescoço mais longo conseguiam se alimentar melhor, sobreviviam mais e transmitiam essa característica aos descendentes.",
+            "As girafas esticavam o pescoço para alcançar as folhas e passavam o pescoço alongado aos filhotes.",
+            "O ambiente criou diretamente mutações no pescoço das girafas para que elas alcançassem as árvores.",
+            "Todas as girafas desenvolveram pescoços longos ao mesmo tempo, por decisão própria."
+          ],
+          "answer": 0,
+          "explanation": "Para Darwin e Wallace, já existiam variações no comprimento do pescoço. As girafas com pescoço mais longo tinham vantagem para se alimentar e deixavam mais descendentes, que herdavam a característica. As alternativas B e D correspondem à ideia lamarckista de uso e transmissão de caracteres adquiridos, e a C atribui ao ambiente a criação direta de mutações."
+        },
+        {
+          "id": "bio-9ef-02-ex2",
+          "prompt": "As asas de morcegos e as asas de aves desempenham a mesma função (voo), mas têm origens embrionárias diferentes. Essas estruturas são exemplo de:",
+          "options": [
+            "Órgãos homólogos, que indicam ancestralidade comum recente.",
+            "Estruturas vestigiais, que perderam a função ao longo da evolução.",
+            "Órgãos análogos, resultantes de evolução convergente.",
+            "Fósseis de transição, que mostram a origem do voo."
+          ],
+          "answer": 2,
+          "explanation": "Asas de morcegos e de aves surgiram independentemente em linhagens diferentes e têm a mesma função, por isso são órgãos análogos, resultado de convergência evolutiva. Órgãos homólogos têm a mesma origem, como o braço humano e a asa de morcego, mas não necessariamente a mesma função."
+        }
+      ]
+    }
+  ]
+}

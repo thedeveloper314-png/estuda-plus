@@ -1,0 +1,102 @@
+{
+  "subjectId": "historia",
+  "year": "9ef",
+  "modules": [
+    {
+      "id": "his-9ef-01",
+      "title": "República Velha e Era Vargas",
+      "summary": "A **Proclamação da República**, em 15 de novembro de 1889, resultou de uma articulação entre militares e setores da elite, sem participação popular direta. Entre 1889 e 1930, a chamada **República Velha** foi dominada pelas oligarquias agrárias, sobretudo de São Paulo e Minas Gerais, na política do **café com leite**. O poder local se organizava pelo **coronelismo**, com troca de favores e controle do voto, e as eleições eram marcadas pela fraude.\n\nA industrialização e o crescimento das cidades fortaleceram operários, classe média urbana e tenentes, que se rebelaram nos anos 1920, como no movimento tenentista e na Coluna Prestes. A crise de 1929 e a ruptura da aliança entre as oligarquias abriram caminho para a **Revolução de 1930**, que levou **Getúlio Vargas** ao poder.\n\nEntre 1930 e 1945, Vargas centralizou o Estado, criou o Ministério do Trabalho (1930), a Justiça do Trabalho e a CLT (1943), e incentivou a indústria. Em 1937, instaurou o **Estado Novo**, ditadura com censura e o Departamento de Imprensa e Propaganda (DIP). Vargas foi deposto em outubro de 1945.",
+      "formulas": [
+        "1889–1930: República Velha = oligarquias + café com leite + coronelismo",
+        "1930: Revolução → Vargas ao poder",
+        "1930–1945: Era Vargas → industrialização + leis trabalhistas (CLT, 1943)",
+        "1937–1945: Estado Novo → ditadura, censura e DIP"
+      ],
+      "examples": [
+        "A CLT (1943) consolidou direitos como jornada de trabalho, férias e carteira assinada, mas excluiu muitos trabalhadores rurais e domésticos, incluídos apenas décadas depois.",
+        "Em 1932, São Paulo pegou em armas na Revolução Constitucionalista, exigindo o fim do governo provisório e uma nova Constituição, aprovada em 1934."
+      ],
+      "keyPoints": [
+        "A República foi proclamada em 15 de novembro de 1889.",
+        "Na República Velha, oligarquias de São Paulo e Minas Gerais dominavam a política (café com leite).",
+        "O coronelismo e a fraude eleitoral marcavam a política local e nacional.",
+        "A Revolução de 1930 levou Vargas ao poder e abriu a Era Vargas (1930–1945).",
+        "O Estado Novo (1937–1945) foi uma ditadura, com censura e DIP; a CLT é de 1943."
+      ],
+      "exercises": [
+        {
+          "id": "his-9ef-01-ex1",
+          "prompt": "A política do café com leite, característica da República Velha, consistia em:",
+          "options": [
+            "Alternância de influência entre as oligarquias de São Paulo e Minas Gerais na escolha do presidente",
+            "Uma lei que obrigava os cafeicultores a plantar leite e café na mesma fazenda",
+            "A divisão do país em duas repúblicas separadas",
+            "Um acordo entre operários e patrões para criar a CLT"
+          ],
+          "answer": 0,
+          "explanation": "O apelido associava os dois estados mais ricos: São Paulo (café) e Minas Gerais (leite e política). As duas oligarquias se alternavam no poder federal até a ruptura que ajudou a levar à Revolução de 1930."
+        },
+        {
+          "id": "his-9ef-01-ex2",
+          "prompt": "O Estado Novo (1937–1945) foi caracterizado por:",
+          "options": [
+            "Ampla liberdade de imprensa e eleições diretas regulares",
+            "Ditadura com censura, propaganda estatal (DIP) e centralização do poder em Vargas",
+            "Fim das leis trabalhistas e privatização da Petrobras",
+            "Adoção de uma monarquia parlamentar"
+          ],
+          "answer": 1,
+          "explanation": "O Estado Novo fechou o Congresso, censurou a imprensa e usou o DIP para divulgar propaganda oficial. As leis trabalhistas foram ampliadas no período, e a Petrobras só foi criada em 1953, já na República democrática."
+        }
+      ]
+    },
+    {
+      "id": "his-9ef-02",
+      "title": "Ditadura militar e redemocratização no Brasil",
+      "summary": "Entre 1945 e 1964, o Brasil viveu um período democrático marcado pela industrialização, pela criação da Petrobras (1953) e da Sudene (1959), mas também por crises políticas e econômicas. Em 31 de março de 1964, um **golpe militar** depôs o presidente João Goulart, iniciando uma ditadura que durou até 1985.\n\nOs governos militares cassaram mandatos, extinguiram partidos e restringiram direitos por meio dos **Atos Institucionais**. O AI-5, de 1968, fechou o Congresso, suspendeu o habeas corpus para crimes políticos e institucionalizou a censura e a tortura. Apesar do chamado 'milagre econômico' (crescimento acelerado entre 1968 e 1973), a concentração de renda e a dívida externa aumentaram.\n\nA resistência veio de estudantes, operários, artistas, igrejas e familiares de presos e desaparecidos. A partir de 1974, com a abertura política gradual, o regime se desgastou. Em 1984, a campanha das **Diretas Já** mobilizou multidões, mas a emenda das eleições diretas foi derrotada no Congresso. Em 1985, Tancredo Neves foi eleito indiretamente pelo Colégio Eleitoral, mas morreu antes de tomar posse, e José Sarney assumiu a Presidência. A Constituição de 1988 consolidou a democracia.",
+      "formulas": [
+        "1964 (31/3): golpe militar → ditadura até 1985",
+        "Atos Institucionais (AI-5, 1968) = cassações, censura e fim de garantias",
+        "Resistência: estudantes, operários, artistas, igrejas e familiares de presos e desaparecidos",
+        "Abertura: 1974 → Diretas Já (1984) → Tancredo/Sarney (1985) → Constituição (1988)"
+      ],
+      "examples": [
+        "Com o AI-5, a censura prévia a músicas e peças de teatro se tornou comum: artistas como Chico Buarque criaram obras com linguagem indireta para driblar os censores.",
+        "A Constituição de 1988 ficou conhecida como 'Constituição Cidadã' por ampliar direitos sociais, garantias individuais e participação popular."
+      ],
+      "keyPoints": [
+        "O golpe de 31 de março de 1964 depôs João Goulart e iniciou a ditadura militar.",
+        "O AI-5 (1968) suspendeu garantias, fechou o Congresso e intensificou a censura e a repressão.",
+        "O 'milagre econômico' (1968–1973) cresceu com concentração de renda e aumento da dívida.",
+        "A campanha das Diretas Já (1984) pressionou pela eleição direta para presidente.",
+        "A Constituição de 1988 foi aprovada após a transição com Tancredo Neves e José Sarney."
+      ],
+      "exercises": [
+        {
+          "id": "his-9ef-02-ex1",
+          "prompt": "O Ato Institucional nº 5, de 1968, foi marcado por:",
+          "options": [
+            "Ampliar o direito de habeas corpus",
+            "Restaurar eleições diretas para presidente",
+            "Fechar o Congresso Nacional e suspender garantias constitucionais, fortalecendo a repressão",
+            "Criar a Petrobras"
+          ],
+          "answer": 2,
+          "explanation": "O AI-5 foi o instrumento mais duro da ditadura: fechou o Congresso, cassou mandatos e direitos, suspendeu o habeas corpus para crimes políticos e estimulou a censura e a tortura. A Petrobras é de 1953, e as eleições diretas para presidente só voltaram em 1989."
+        },
+        {
+          "id": "his-9ef-02-ex2",
+          "prompt": "A campanha das Diretas Já, em 1984, defendia:",
+          "options": [
+            "A manutenção do governo militar até 1990",
+            "Eleições diretas para a Presidência da República",
+            "A volta do AI-5",
+            "A privatização das empresas estatais"
+          ],
+          "answer": 1,
+          "explanation": "As Diretas Já reuniram multidões em todo o país para exigir eleições diretas para presidente. A emenda Dante de Oliveira foi derrotada no Congresso, e a transição acabou ocorrendo por eleição indireta no Colégio Eleitoral, em 1985."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "subjectId": "filosofia-sociologia",
+  "year": "1em",
+  "modules": [
+    {
+      "id": "fil-1em-01",
+      "title": "Filosofia antiga: dos pré-socráticos a Aristóteles",
+      "summary": "A filosofia ocidental nasce na Grécia antiga, por volta do século VI a.C. Os primeiros pensadores, chamados pré-socráticos, procuraram o arché, o princípio de todas as coisas, na própria natureza (physis): Tales falou da água, Anaximandro do apeiron (o indefinido) e Heráclito do fogo e da mudança constante. Parmênides, ao contrário, afirmou que o ser é eterno e imutável, inaugurando o debate entre mudança e permanência.\n\nSócrates (470-399 a.C.) deslocou a pergunta filosófica para o ser humano. Ele não deixou livros; suas ideias chegam pelos diálogos de Platão. Seu método, a maiêutica, consistia em perguntar e refutar até que o interlocutor reconhecesse a própria ignorância e pudesse buscar definições verdadeiras, como 'o que é a justiça?'. Condenado à morte em Atenas, tornou-se símbolo do pensador que preferiu a verdade às conveniências.\n\nPlatão desenvolveu a Teoria das Ideias: o mundo sensível, que percebemos pelos sentidos, seria uma cópia imperfeita do mundo inteligível, das Ideias eternas. A Alegoria da Caverna ilustra essa diferença entre aparência e verdade. Aristóteles, seu discípulo, foi mais observador da natureza, sistematizou a lógica e criou uma ética das virtudes, em que agir bem é desenvolver o caráter e buscar o justo meio.",
+      "formulas": [
+        "Pré-socráticos: buscar o arché (princípio de tudo) na physis (natureza)",
+        "Sócrates: maiêutica — perguntar e refutar para chegar a definições; conhecer a si mesmo",
+        "Platão: mundo sensível (aparências) x mundo inteligível (Ideias); Alegoria da Caverna",
+        "Aristóteles: lógica (silogismo), ética da virtude e ser humano como animal político"
+      ],
+      "examples": [
+        "Na Alegoria da Caverna, prisioneiros acorrentados veem apenas sombras e as tomam por realidade; um deles se liberta e descobre o mundo iluminado pelo Sol, símbolo da verdade.",
+        "Sócrates perguntava a um general que dizia saber o que é a coragem; após as perguntas, o interlocutor percebia que suas respostas eram inconsistentes."
+      ],
+      "keyPoints": [
+        "Os pré-socráticos buscavam o princípio originário na natureza.",
+        "Sócrates usava perguntas e refutação e não escreveu obras.",
+        "Platão opôs mundo sensível e mundo inteligível.",
+        "Aristóteles sistematizou a lógica e a ética das virtudes."
+      ],
+      "exercises": [
+        {
+          "id": "fil-1em-01-ex1",
+          "prompt": "Na Alegoria da Caverna, de Platão, os prisioneiros que veem apenas sombras representam:",
+          "options": [
+            "pessoas que conhecem a verdade completa desde o nascimento",
+            "filósofos que desprezam o mundo sensível e abandonam a política",
+            "cientistas que recusam o uso da razão",
+            "seres humanos que confundem as aparências do mundo sensível com a realidade"
+          ],
+          "answer": 3,
+          "explanation": "As sombras são a imagem das aparências percebidas pelos sentidos, tomadas por realidade. A alegoria trata da passagem da ignorância ao conhecimento, para a qual a educação filosófica orienta. Filósofos não abandonam a política nesse texto: o prisioneiro liberto deve voltar à caverna."
+        },
+        {
+          "id": "fil-1em-01-ex2",
+          "prompt": "A ética aristotélica é conhecida como ética da virtude porque:",
+          "options": [
+            "define a boa ação como exercício de virtudes, como a coragem e a justiça, buscando o justo meio e a felicidade (eudaimonia)",
+            "obedece a regras universais do dever sem considerar o caráter",
+            "calcula o prazer e a dor de cada ação antes de decidir",
+            "nega a importância da educação moral e dos hábitos"
+          ],
+          "answer": 0,
+          "explanation": "Para Aristóteles, as virtudes são disposições do caráter adquiridas com hábito e educação, e a vida boa consiste em exercê-las, evitando excessos e faltas. Regras do dever são típicas de Kant, e o cálculo de prazer e dor lembra o utilitarismo."
+        }
+      ]
+    },
+    {
+      "id": "fil-1em-02",
+      "title": "Sociologia clássica: Durkheim e o fato social",
+      "summary": "Émile Durkheim (1858-1917), sociólogo francês, foi um dos fundadores da Sociologia como ciência autônoma. Em obras como As Regras do Método Sociológico (1895), defendeu que a sociedade não é apenas a soma dos indivíduos: ela tem realidade própria e deve ser estudada com métodos próprios.\n\nO objeto dessa ciência é o fato social, que possui três características: é exterior ao indivíduo (já existe antes de ele nascer), é geral (está presente na maioria do grupo) e exerce coerção (quem resiste sofre sanção ou estranhamento). São exemplos o idioma, as leis, os costumes e as normas da escola.\n\nDurkheim estudou também a solidariedade social. Nas sociedades tradicionais, a coesão vem da semelhança e dos costumes, o que ele chama de solidariedade mecânica. Nas sociedades modernas, vem da divisão do trabalho, que torna as pessoas dependentes umas das outras: é a solidariedade orgânica. Quando as normas se enfraquecem, surge a anomia, uma desorganização social.\n\nNa obra O Suicídio (1897), Durkheim mostrou que até um ato aparentemente individual depende de fatores sociais, como o grau de integração do indivíduo em seu grupo.",
+      "formulas": [
+        "Fato social = exterior ao indivíduo + geral + coercitivo",
+        "Solidariedade mecânica (tradicional, pela semelhança) x solidariedade orgânica (moderna, pela divisão do trabalho)",
+        "Anomia = enfraquecimento das normas e da coesão social",
+        "Durkheim: a sociedade é uma realidade própria, irredutível aos indivíduos"
+      ],
+      "examples": [
+        "Uma pessoa que chega a um país estrangeiro encontra o idioma e os costumes já estabelecidos: o idioma é um fato social que existia antes dela e a constrange a aprender novas palavras.",
+        "A moda muda de estação em estação: ninguém é obrigado por lei a segui-la, mas quem foge muito do padrão atrai olhares e comentários, o que mostra a coerção social."
+      ],
+      "keyPoints": [
+        "Durkheim é um dos fundadores da Sociologia como ciência.",
+        "Fato social é exterior, geral e coercitivo.",
+        "Solidariedade mecânica e orgânica distinguem sociedades tradicionais e modernas.",
+        "Anomia é a fragilidade das normas sociais."
+      ],
+      "exercises": [
+        {
+          "id": "fil-1em-02-ex1",
+          "prompt": "Segundo Durkheim, um fato social é:",
+          "options": [
+            "toda ação individual, escolhida livremente, sem influência do grupo",
+            "uma maneira de agir, pensar e sentir que é exterior ao indivíduo, geral em determinada sociedade e exerce sobre ele coerção",
+            "apenas aquilo que está escrito em leis oficiais",
+            "uma opinião pessoal que cada um decide seguir ou não"
+          ],
+          "answer": 1,
+          "explanation": "O fato social é justamente o contrário de uma escolha puramente individual: ele é exterior, geral e coercitivo. Nem tudo que é fato social está escrito em lei, pois costumes e modos de pensar também o são."
+        },
+        {
+          "id": "fil-1em-02-ex2",
+          "prompt": "Ao comparar sociedades tradicionais e modernas, Durkheim distingue:",
+          "options": [
+            "a solidariedade mecânica, típica das modernas, fundada no contrato, e a orgânica, típica das tradicionais",
+            "a luta de classes como motor único da solidariedade social",
+            "a solidariedade mecânica (tradicional, baseada na semelhança) e a orgânica (moderna, baseada na divisão do trabalho e na interdependência)",
+            "a racionalização burocrática como único laço social possível"
+          ],
+          "answer": 2,
+          "explanation": "Nas sociedades tradicionais, as pessoas se parecem e compartilham costumes (solidariedade mecânica). Nas modernas, a divisão do trabalho faz cada um depender dos outros (solidariedade orgânica). Luta de classes é tema de Marx, e burocracia e racionalização são temas de Weber."
+        }
+      ]
+    }
+  ]
+}

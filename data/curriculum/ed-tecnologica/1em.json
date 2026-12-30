@@ -1,0 +1,102 @@
+{
+  "subjectId": "ed-tecnologica",
+  "year": "1em",
+  "modules": [
+    {
+      "id": "tec-1em-01",
+      "title": "Lógica de programação em JavaScript: decisões, repetições e funções",
+      "summary": "JavaScript é uma linguagem muito usada na web e uma boa porta de entrada para a programação. Em JavaScript, declaramos valores com let (quando podem mudar) ou const (quando permanecem iguais). Os tipos principais são number, string (texto entre aspas), boolean (true ou false), além de arrays e objetos. Para comparar usamos ===, que verifica valor e tipo, evitando conversões inesperadas do operador ==.\n\nAs **estruturas de decisão** permitem que o programa escolha caminhos. O if executa um bloco quando a condição é verdadeira; o else trata o caso contrário; e o else if encadeia várias alternativas. Os operadores lógicos && (E), || (OU) e ! (NÃO) combinam condições. Por exemplo: if (nota >= 6 && frequencia >= 75) { aprovado = true; }. Já o switch é útil quando se compara uma mesma variável com vários valores discretos.\n\nPara repetir instruções, usamos laços: for percorre uma sequência ou conta repetições com contador; while repete enquanto uma condição for verdadeira. Um cuidado essencial é atualizar as variáveis dentro do laço para evitar repetições infinitas. Também é comum acumular resultados em uma variável, como somar os números de 1 a 10. Funções agrupam um trecho de código com nome e podem receber parâmetros e devolver um valor com return.",
+      "formulas": [
+        "let para valores que mudam; const para valores que não devem ser reatribuídos.",
+        "if (condição) { ... } else if (outraCondição) { ... } else { ... }",
+        "for (let i = 0; i < n; i++) { ... } percorre n vezes; while (condição) { ... } repete enquanto for verdadeira.",
+        "Comparação rigorosa: === e !==; lógicos: && (E), || (OU), ! (NÃO)."
+      ],
+      "examples": [
+        "Para calcular a média de duas notas: const media = (nota1 + nota2) / 2; if (media >= 6) { console.log(\"Aprovado\"); } else { console.log(\"Recuperação\"); }",
+        "Para somar os números de 1 a 4: let soma = 0; for (let i = 1; i <= 4; i++) { soma += i; } Ao final, soma vale 10."
+      ],
+      "keyPoints": [
+        "let e const criam variáveis; prefira const quando o valor não muda.",
+        "=== compara valor e tipo e é mais seguro que ==.",
+        "if/else escolhe caminhos; for e while repetem blocos.",
+        "Um laço precisa de uma condição de parada que se torne falsa.",
+        "Funções organizam o código, recebem parâmetros e podem retornar valores."
+      ],
+      "exercises": [
+        {
+          "id": "tec-1em-01-ex1",
+          "prompt": "Observe o trecho de código JavaScript:\n\nlet soma = 0;\nfor (let i = 1; i <= 4; i++) {\n  soma += i;\n}\nconsole.log(soma);\n\nQual valor será exibido no console?",
+          "options": [
+            "4",
+            "6",
+            "10",
+            "24"
+          ],
+          "answer": 2,
+          "explanation": "O laço percorre i = 1, 2, 3 e 4, somando cada valor a soma: 0 + 1 + 2 + 3 + 4 = 10. O valor 24 seria o produto dos números, e 4 seria apenas a última iteração."
+        },
+        {
+          "id": "tec-1em-01-ex2",
+          "prompt": "Em JavaScript, qual afirmação sobre a expressão \"5\" === 5 é correta?",
+          "options": [
+            "\"5\" === 5 é true, pois os dois representam cinco.",
+            "\"5\" === 5 é false, pois os tipos são diferentes (string e number).",
+            "\"5\" === 5 gera um erro que impede o programa de rodar.",
+            "\"5\" === 5 é true apenas se antes usarmos Number()."
+          ],
+          "answer": 1,
+          "explanation": "O operador === compara valor e tipo sem converter automaticamente. Como \"5\" é string e 5 é number, o resultado é false. O operador == faria a conversão e retornaria true, mas === evita esse tipo de surpresa."
+        }
+      ]
+    },
+    {
+      "id": "tec-1em-02",
+      "title": "Dados e informação: coleta, tratamento, visualização e estatística básica",
+      "summary": "**Dado** é um registro bruto, como um número solto ou uma resposta de formulário; **informação** é o dado organizado e interpretado, que ganha significado em um contexto. Uma lista de idades, por exemplo, vira informação quando calculamos a média ou percebemos que a maioria dos participantes tem entre 14 e 16 anos. O tratamento de dados envolve coletar, limpar, organizar, analisar e comunicar resultados.\n\nNa coleta, é preciso definir o que medir e como, além de evitar perguntas tendenciosas. Na limpeza, verificam-se valores ausentes, duplicados e fora do padrão. As variáveis podem ser quantitativas (números, como idade ou renda) ou qualitativas (categorias, como série ou meio de transporte). Para resumir dados, usamos medidas de tendência central — média, mediana e moda — e medidas de dispersão, como amplitude e desvio padrão.\n\nA visualização adequada facilita a compreensão: gráficos de colunas comparam categorias, gráficos de linhas mostram evolução no tempo, gráficos de dispersão indicam relação entre duas variáveis e setores representam partes de um todo. Gráficos enganosos, com eixos cortados ou escalas desproporcionais, distorcem a leitura. Ao analisar dados pessoais, respeite a privacidade e a legislação, usando apenas o necessário e evite tirar conclusões precipitadas de amostras pequenas.",
+      "formulas": [
+        "Fluxo: coleta → limpeza → organização → análise → visualização → decisão.",
+        "Média = soma dos valores ÷ quantidade; mediana = valor central após ordenar; moda = valor mais frequente.",
+        "Colunas comparam categorias; linhas mostram evolução; dispersão mostra relação entre duas variáveis.",
+        "Gráfico honesto informa escala, unidade, título e fonte, sem cortes que exagerem diferenças."
+      ],
+      "examples": [
+        "A escola coleta as notas de uma turma, calcula a média e a mediana e percebe que poucos alunos muito baixos puxam a média para baixo, enquanto a mediana representa melhor o grupo.",
+        "Uma pesquisa sobre tempo de tela usa um gráfico de linhas para mostrar como o uso mudou ao longo dos meses e um gráfico de colunas para comparar as respostas por série."
+      ],
+      "keyPoints": [
+        "Dado bruto ganha significado quando tratado e contextualizado vira informação.",
+        "Limpar dados é lidar com ausentes, duplicados e erros antes de analisar.",
+        "Média, mediana e moda resumem o centro; amplitude e desvio padrão mostram dispersão.",
+        "O tipo de gráfico deve combinar com o objetivo da análise.",
+        "Privacidade e amostra adequada são essenciais na análise de dados."
+      ],
+      "exercises": [
+        {
+          "id": "tec-1em-02-ex1",
+          "prompt": "Uma escola quer mostrar como a quantidade de livros lidos pelos alunos variou ao longo de seis meses. Qual tipo de gráfico é mais adequado para evidenciar essa evolução no tempo?",
+          "options": [
+            "Gráfico de setores (pizza)",
+            "Gráfico de linhas",
+            "Gráfico de barras horizontais sem ordem temporal",
+            "Diagrama de Venn"
+          ],
+          "answer": 1,
+          "explanation": "O gráfico de linhas coloca o tempo em uma sequência no eixo horizontal e mostra a variação da quantidade ao longo dos meses. Setores servem para partes de um todo, e o diagrama de Venn representa conjuntos e interseções."
+        },
+        {
+          "id": "tec-1em-02-ex2",
+          "prompt": "As idades de cinco participantes de um clube de robótica são 12, 14, 14, 15 e 20 anos. Qual é a média aritmética dessas idades?",
+          "options": [
+            "12 anos",
+            "14 anos",
+            "15 anos",
+            "75 anos"
+          ],
+          "answer": 2,
+          "explanation": "A soma das idades é 12 + 14 + 14 + 15 + 20 = 75. Dividindo pela quantidade de participantes, 75 ÷ 5 = 15 anos. A moda é 14 e a mediana também é 14, mas a média é 15."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "subjectId": "matematica",
+  "year": "2em",
+  "modules": [
+    {
+      "id": "mat-2em-01",
+      "title": "Função exponencial e logaritmos: definição e propriedades",
+      "summary": "A função exponencial tem a forma f(x) = aˣ, com base a > 0 e a ≠ 1. Seu domínio é o conjunto dos reais e sua imagem é o conjunto dos reais positivos, pois uma potência de base positiva nunca é negativa nem zero. O gráfico passa pelo ponto (0, 1), já que a⁰ = 1, e nunca toca o eixo x. Quando a > 1, a função é crescente e cresce cada vez mais rápido; quando 0 < a < 1, é decrescente. As propriedades das potências (aˣ · aʸ = aˣ⁺ʸ, aˣ ÷ aʸ = aˣ⁻ʸ e (aˣ)ʸ = aˣ·ʸ) permitem resolver equações exponenciais igualando as bases.\n\nO logaritmo é o inverso da exponenciação: log_a b = x significa aˣ = b, com a > 0, a ≠ 1 e b > 0. Assim, log₂ 8 = 3 porque 2³ = 8. As propriedades dos logaritmos transformam produtos em somas, quocientes em subtrações e potências em multiplicações: log_a (u · v) = log_a u + log_a v, log_a (u/v) = log_a u − log_a v e log_a (uⁿ) = n · log_a u. Além disso, log_a 1 = 0 e log_a a = 1. Funções exponenciais e logaritmos modelam juros compostos, crescimento de populações, decaimento radioativo e escalas como a de terremotos e a de pH.",
+      "formulas": [
+        "f(x) = aˣ, com a > 0 e a ≠ 1; o gráfico passa por (0, 1)",
+        "log_a b = x ⇔ aˣ = b (a > 0, a ≠ 1, b > 0)",
+        "log_a (u · v) = log_a u + log_a v; log_a (u/v) = log_a u − log_a v; log_a (uⁿ) = n · log_a u",
+        "log_a 1 = 0 e log_a a = 1"
+      ],
+      "examples": [
+        "Resolva 2ˣ = 32. Como 32 = 2⁵, temos 2ˣ = 2⁵ e, igualando os expoentes, x = 5. Em linguagem de logaritmo: log₂ 32 = 5, pois 2⁵ = 32.",
+        "Sabendo que log 2 ≈ 0,301, calcule log 8. Como 8 = 2³, log 8 = log(2³) = 3 · log 2 ≈ 3 · 0,301 = 0,903. Conferindo: 10^0,903 ≈ 8."
+      ],
+      "keyPoints": [
+        "Em f(x) = aˣ, a > 1 é crescente e 0 < a < 1 é decrescente; o gráfico corta o eixo y em (0, 1).",
+        "Logaritmo é o expoente: log_a b é o número ao qual se deve elevar a para obter b.",
+        "Só existe logaritmo de número positivo, com base positiva e diferente de 1.",
+        "Produto vira soma, quociente vira subtração e potência vira multiplicação nos logaritmos.",
+        "log_a 1 = 0 e log_a a = 1."
+      ],
+      "exercises": [
+        {
+          "id": "mat-2em-01-ex1",
+          "prompt": "Qual é o valor da expressão log₂ 16 + log₃ 27?",
+          "options": ["4", "7", "9", "12"],
+          "answer": 1,
+          "explanation": "log₂ 16 = 4, pois 2⁴ = 16. log₃ 27 = 3, pois 3³ = 27. Somando: 4 + 3 = 7. As alternativas 4 e 3 são parcelas isoladas, não o resultado da soma."
+        },
+        {
+          "id": "mat-2em-01-ex2",
+          "prompt": "Se log 3 ≈ 0,477, qual é o valor aproximado de log 9?",
+          "options": ["0,954", "1,431", "0,238", "0,908"],
+          "answer": 0,
+          "explanation": "Como 9 = 3², log 9 = log(3²) = 2 · log 3 ≈ 2 · 0,477 = 0,954. O valor 1,431 viria de 3 · 0,477, que seria log 27."
+        }
+      ]
+    },
+    {
+      "id": "mat-2em-02",
+      "title": "Geometria espacial: prismas, cilindros e volumes",
+      "summary": "Os sólidos geométricos ocupam espaço e são medidos pelo volume. O prisma é um sólido com duas bases iguais e paralelas (triangulares, quadrangulares, pentagonais etc.) e faces laterais retangulares; o cubo e o paralelepípedo são prismas especiais. Para qualquer prisma, o volume é a área da base multiplicada pela altura: V = A_base · h. Assim, no paralelepípedo retângulo V = a · b · c, e no cubo de aresta a, V = a³.\n\nO cilindro é o sólido gerado pelo giro de um retângulo em torno de um lado: tem duas bases circulares paralelas. Seu volume também é área da base vezes altura, V = π · r² · h, e sua área lateral é 2πrh, pois ao abrir a superfície lateral obtemos um retângulo de base 2πr e altura h. A área total do cilindro é a soma das duas bases com a lateral: A = 2πr² + 2πrh = 2πr(r + h). Antes de calcular, deixe todas as medidas na mesma unidade. Lembre que 1 dm³ = 1 litro, logo 1 m³ = 1 000 litros, e 1 cm³ = 1 mililitro.",
+      "formulas": [
+        "Prisma: V = A_base · h",
+        "Paralelepípedo: V = a · b · c; cubo de aresta a: V = a³",
+        "Cilindro: V = π · r² · h; área lateral = 2πrh; área total = 2πr(r + h)",
+        "1 dm³ = 1 L; 1 m³ = 1 000 L; 1 cm³ = 1 mL"
+      ],
+      "examples": [
+        "Uma caixa-d'água cilíndrica tem raio de 1 m e altura de 2 m. V = π · 1² · 2 = 2π ≈ 6,28 m³, ou seja, cerca de 6 280 litros de água (usando π ≈ 3,14).",
+        "Um bloco retangular mede 4 dm × 3 dm × 5 dm. Volume: 4 · 3 · 5 = 60 dm³ = 60 litros. Área total: 2 · (4·3 + 4·5 + 3·5) = 2 · (12 + 20 + 15) = 94 dm²."
+      ],
+      "keyPoints": [
+        "Volume de prisma = área da base × altura; vale para cubo e paralelepípedo.",
+        "Volume do cilindro: V = πr²h; área lateral: 2πrh.",
+        "1 dm³ = 1 L, portanto 1 m³ = 1 000 L.",
+        "A unidade de volume é cúbica: converta todas as medidas antes de calcular."
+      ],
+      "exercises": [
+        {
+          "id": "mat-2em-02-ex1",
+          "prompt": "Uma piscina retangular tem 8 m de comprimento, 4 m de largura e 1,5 m de profundidade. Quantos litros de água cabem nela?",
+          "options": ["4 800 L", "480 L", "48 000 L", "480 000 L"],
+          "answer": 2,
+          "explanation": "V = 8 · 4 · 1,5 = 48 m³. Como 1 m³ = 1 000 L, o volume é 48 · 1 000 = 48 000 litros. As outras alternativas erram a conversão entre m³ e litros."
+        },
+        {
+          "id": "mat-2em-02-ex2",
+          "prompt": "Um cilindro tem raio de 3 cm e altura de 10 cm. Qual é o seu volume? (use π ≈ 3,14)",
+          "options": ["94,2 cm³", "282,6 cm³", "942 cm³", "28,26 cm³"],
+          "answer": 1,
+          "explanation": "V = π · r² · h = 3,14 · 3² · 10 = 3,14 · 9 · 10 = 282,6 cm³. O valor 94,2 cm³ aparece se dividirmos o volume por 3, como se fosse um cone de mesma base e altura; 28,26 cm³ esquece de multiplicar pela altura, e 942 cm³ erra a potência de 3."
+        }
+      ]
+    }
+  ]
+}

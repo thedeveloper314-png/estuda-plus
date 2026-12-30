@@ -1,0 +1,100 @@
+{
+  "subjectId": "socioemocional",
+  "year": "1em",
+  "modules": [
+    {
+      "id": "soc-1em-01",
+      "title": "Projeto de vida: valores, propósito e escolhas",
+      "summary": "Projeto de vida é o planejamento dos caminhos que você quer seguir a partir do que valoriza, do que já sabe, do que quer aprender e do que sonha. Ele não é uma sentença definitiva nem um destino fixo: funciona como uma bússola que orienta decisões do dia a dia e pode ser ajustado conforme você descobre coisas novas sobre si e sobre o mundo.\n\nO primeiro alicerce são os valores: aquilo que é mais importante para você, como família, justiça, conhecimento, autonomia, criatividade ou cuidar dos outros. Outro alicerce é o autoconhecimento: perceber o que você gosta de fazer, em que atividades perde a noção do tempo e quais habilidades já desenvolve. O propósito surge quando suas ações se conectam a algo que você considera valioso, sem precisar ser grandioso.\n\nPara escolher com mais segurança, vale experimentar: participar de clubes, projetos, esportes e ações voluntárias, e conversar com pessoas que admiram. Um bom projeto de vida combina sonho grande com passos pequenos e concretos para hoje, e sempre prevê alternativas.\n\nNinguém constrói um projeto de vida sozinho: família, professores e amigos podem ajudar a enxergar possibilidades que ainda parecem distantes.",
+      "formulas": [
+        "Projeto de vida = valores + interesses + habilidades + objetivos + ação",
+        "Valores respondem à pergunta: o que é mais importante para mim?",
+        "Propósito = sentido que conecta o que eu faço ao que eu valorizo",
+        "Projetos são hipóteses de caminho: revise e ajuste ao longo do tempo"
+      ],
+      "examples": [
+        "Um estudante que valoriza cuidar das pessoas experimenta um projeto de voluntariado na escola e conversa com profissionais da saúde para entender o dia a dia da profissão.",
+        "Outra estudante percebe que gosta de organizar eventos da turma: isso pode se conectar a áreas como administração, comunicação ou produção cultural, e ela decide testar em um clube."
+      ],
+      "keyPoints": [
+        "Projeto de vida é um caminho em construção, não uma sentença.",
+        "Valores e autoconhecimento são as bases do projeto.",
+        "Experimentar atividades e conversar com pessoas ajuda a escolher.",
+        "Sonhos grandes combinam com passos pequenos e alternativas."
+      ],
+      "exercises": [
+        {
+          "id": "soc-1em-01-ex1",
+          "prompt": "Um projeto de vida bem construído:",
+          "options": [
+            "parte dos próprios valores e interesses, prevê passos concretos e pode ser revisto ao longo do tempo",
+            "é uma decisão definitiva que nunca deve mudar",
+            "depende apenas do que os outros esperam de você",
+            "exige escolher a profissão mais bem paga, independentemente do que se gosta de fazer"
+          ],
+          "answer": 0,
+          "explanation": "Projeto de vida é um processo flexível: nasce dos seus valores e interesses, se traduz em ações concretas e pode ser reavaliado. Fixidez total, dependência da expectativa alheia ou escolha baseada só no salário tendem a gerar frustração."
+        },
+        {
+          "id": "soc-1em-01-ex2",
+          "prompt": "Qual atitude ajuda um estudante a descobrir seus interesses e aptidões?",
+          "options": [
+            "Evitar qualquer atividade nova.",
+            "Escolher a profissão com base apenas em um vídeo viral.",
+            "Não conversar com ninguém sobre o assunto.",
+            "Participar de projetos, clubes e atividades diferentes, observar o que gosta de fazer e conversar com pessoas de áreas que admira."
+          ],
+          "answer": 3,
+          "explanation": "Interesses aparecem na experiência: experimentar atividades variadas, observar como você se sente e conversar com quem já atua em áreas de interesse amplia o autoconhecimento. Evitar novidades, decidir por um vídeo viral ou se fechar ao diálogo limitam demais essa descoberta."
+        }
+      ]
+    },
+    {
+      "id": "soc-1em-02",
+      "title": "Gestão do tempo e métodos de estudo no Ensino Médio",
+      "summary": "No Ensino Médio, a quantidade de conteúdo e de avaliações aumenta, e com ela a cobrança para se organizar. Gerir o tempo não é preencher cada minuto do dia, e sim decidir o que importa mais e quando fazer. Uma boa semana equilibra estudo, sono, atividade física, convivência e descanso.\n\nEstudar muito tempo de forma passiva rende pouco. Métodos ativos dão mais resultado: fechar o material e tentar explicar o conteúdo em voz alta, fazer perguntas, resolver exercícios, testar-se com flashcards e revisar em intervalos. A revisão espaçada, ou seja, relembrar a matéria depois de um dia, de uma semana e de um mês, combate o esquecimento melhor do que a leitura repetida na véspera.\n\nO planejamento semanal funciona melhor com blocos de tempo e metas específicas. Em vez de 'estudar mais', vale 'resolver dez exercícios de funções até sexta e revisar os erros'. Agenda, calendário, alarme e modo avião durante os blocos de foco são aliados. A multitarefa, como estudar com notificações a cada minuto, reduz a concentração.\n\nCompare seu progresso com o de você mesmo no mês passado, não com o dos colegas: cada pessoa parte de um ponto diferente e aprende em um ritmo próprio.",
+      "formulas": [
+        "Gestão do tempo = escolher prioridades, não apenas preencher horários",
+        "Revisão espaçada: relembrar a matéria depois de 1 dia, 1 semana e 1 mês",
+        "Estudo ativo: explicar em voz alta, perguntar, resolver questões e se testar",
+        "Meta bem formulada: específica, possível de medir, alcançável e com prazo"
+      ],
+      "examples": [
+        "Em vez de reler o capítulo cinco vezes, um estudante fecha o livro, explica a matéria para um colega e anota as partes em que travou para revisar depois.",
+        "Durante um bloco de 25 minutos de estudo, o celular fica no modo avião na mochila; depois, cinco minutos de pausa longe das telas."
+      ],
+      "keyPoints": [
+        "Gerir o tempo é priorizar, não preencher tudo.",
+        "Estudo ativo rende mais que leitura passiva.",
+        "Revisão espaçada e metas específicas organizam o aprendizado.",
+        "Sono, pausas e lazer fazem parte do bom desempenho."
+      ],
+      "exercises": [
+        {
+          "id": "soc-1em-02-ex1",
+          "prompt": "Qual é um exemplo de estudo ativo?",
+          "options": [
+            "Reler o livro várias vezes sem parar.",
+            "Fechar o material e tentar explicar o conteúdo em voz alta, depois conferir o que faltou.",
+            "Copiar o resumo do colega sem entender.",
+            "Passar horas destacando o texto com marca-texto."
+          ],
+          "answer": 1,
+          "explanation": "Estudo ativo exige recuperar a informação da memória e testar o próprio entendimento, como explicar em voz alta e conferir lacunas. Reler, copiar sem entender e destacar mecanicamente são atividades mais passivas."
+        },
+        {
+          "id": "soc-1em-02-ex2",
+          "prompt": "Qual é uma meta de estudo bem formulada?",
+          "options": [
+            "Estudar mais.",
+            "Ir bem em tudo.",
+            "Resolver dez exercícios de matemática sobre funções até sexta-feira, revisando os erros.",
+            "Ficar menos no celular."
+          ],
+          "answer": 2,
+          "explanation": "Uma meta útil é específica, mensurável, possível e tem prazo: ela diz o que fazer, quanto e até quando. As outras opções são intenções vagas, difíceis de acompanhar e de avaliar."
+        }
+      ]
+    }
+  ]
+}

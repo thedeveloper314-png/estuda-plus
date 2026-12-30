@@ -1,0 +1,92 @@
+{
+  "subjectId": "fisica",
+  "year": "8ef",
+  "modules": [
+    {
+      "id": "fis-8ef-01",
+      "title": "Eletricidade: corrente elétrica, circuitos e segurança",
+      "summary": "Os corpos são formados por átomos que contêm partículas com carga elétrica: prótons (positivos) e elétrons (negativos). Em geral, um corpo está neutro porque tem o mesmo número de prótons e elétrons. Ao atritar materiais, elétrons podem passar de um para o outro, deixando um corpo eletrizado negativamente (ganhou elétrons) e o outro positivamente (perdeu elétrons). Metais permitem a passagem fácil de cargas e são chamados condutores; borracha, vidro e plástico são isolantes.\n\nA corrente elétrica é o movimento ordenado de cargas dentro de um condutor. Para mantê-la, é preciso uma fonte, como pilha, bateria ou tomada, que fornece tensão elétrica (em volts, V). A intensidade da corrente, medida em ampères (A), informa quanta carga passa por segundo em um ponto do circuito. A resistência elétrica (em ohms) dificulta essa passagem. Em aparelhos como chuveiro e ferro de passar, a energia elétrica se transforma em calor (efeito Joule). Nas residências, as tomadas são ligadas em paralelo; o excesso de aparelhos em uma só tomada provoca sobrecarga e risco de incêndio, e disjuntores e fusíveis desligam o circuito quando a corrente fica alta demais.",
+      "formulas": [
+        "I = Q/Δt (intensidade de corrente; 1 A = 1 C/s)",
+        "Em série: a corrente é a mesma em todos os elementos e a tensão total é a soma das tensões.",
+        "Em paralelo: a tensão é a mesma em todos os ramos e a corrente total é a soma das correntes.",
+        "Efeito Joule: energia elétrica transformada em calor (chuveiro, ferro de passar, lâmpada incandescente)."
+      ],
+      "examples": [
+        "Por uma lâmpada passa uma carga de 1,2 C em 4 s. A corrente é I = Q/Δt = 1,2/4 = 0,3 A.",
+        "Numa casa, as lâmpadas são ligadas em paralelo: cada uma recebe a tensão da rede (127 V, por exemplo) e pode ser acesa ou apagada sem afetar as outras. Se uma lâmpada queimar, as demais continuam funcionando, o que não ocorreria em série."
+      ],
+      "keyPoints": [
+        "Corrente elétrica é o fluxo ordenado de cargas em um condutor, medida em ampères (A).",
+        "A tensão (V) é fornecida por pilhas, baterias e tomadas e impulsiona as cargas.",
+        "Em série, a corrente é a mesma e as tensões se somam; em paralelo, a tensão é a mesma e as correntes se somam.",
+        "As tomadas de uma casa são ligadas em paralelo.",
+        "Excesso de aparelhos na mesma tomada causa sobrecarga; disjuntores e fusíveis protegem a instalação."
+      ],
+      "exercises": [
+        {
+          "id": "fis-8ef-01-ex1",
+          "prompt": "Em um circuito, a corrente é de 2 A. Qual é a carga que passa por um ponto do condutor em 10 s?",
+          "options": ["0,2 C", "5 C", "20 C", "120 C"],
+          "answer": 2,
+          "explanation": "De I = Q/Δt, vem Q = I · Δt = 2 A · 10 s = 20 C. As alternativas 0,2 C e 5 C vêm de dividir ou inverter os números em vez de multiplicar."
+        },
+        {
+          "id": "fis-8ef-01-ex2",
+          "prompt": "Qual é a principal característica das lâmpadas de uma casa, que são ligadas em paralelo?",
+          "options": [
+            "Todas ficam apagadas se uma queimar",
+            "Cada lâmpada recebe a mesma tensão e funciona independentemente das outras",
+            "A corrente é a mesma em todas as lâmpadas",
+            "A tensão se divide igualmente entre as lâmpadas"
+          ],
+          "answer": 1,
+          "explanation": "Em paralelo, todas as lâmpadas são ligadas ao mesmo par de fios, portanto recebem a mesma tensão da rede. Cada uma tem seu próprio caminho para a corrente: apagar ou queimar uma não interrompe as demais. Em série, a corrente é a mesma e a tensão se divide."
+        }
+      ]
+    },
+    {
+      "id": "fis-8ef-02",
+      "title": "Ondas no cotidiano: som e luz",
+      "summary": "Uma onda é uma perturbação que se propaga transportando energia, sem levar matéria de um lugar para outro. As ondas podem ser mecânicas, quando precisam de um meio material para se propagar (como o som, que precisa de ar, água ou sólidos), ou eletromagnéticas, que se propagam também no vácuo (luz, ondas de rádio, raios X). Por isso o som não atravessa o espaço vazio, mas a luz do Sol chega até nós.\n\nO som é produzido pela vibração de um corpo e viaja pelo ar a cerca de 340 m/s. Suas principais características são a altura, ligada à frequência (sons graves têm frequência baixa; agudos, alta), a intensidade, ligada à amplitude (som forte ou fraco), e o timbre, que permite distinguir um violão de um piano na mesma nota. Na reflexão do som surge o eco: o som bate em um obstáculo e volta. A luz se propaga em linha reta, é refletida por espelhos e refratada ao passar de um meio para outro, como quando um lápis parece quebrado dentro do copo de água.",
+      "formulas": [
+        "v = λ · f (velocidade da onda = comprimento de onda × frequência)",
+        "Som no ar: v ≈ 340 m/s; luz no vácuo: c ≈ 300 000 km/s",
+        "Eco: d = v · Δt/2 (o tempo considera a ida e a volta do som)",
+        "Frequência em hertz (Hz): maior frequência = som mais agudo."
+      ],
+      "examples": [
+        "Um sonar emite um som que retorna após 0,4 s. Se o som anda a 1 500 m/s na água, a distância até o fundo é d = v · Δt/2 = 1 500 · 0,4/2 = 600/2 = 300 m.",
+        "Uma corda vibra 440 vezes por segundo: f = 440 Hz. Se vibrasse 880 Hz, o som seria mais agudo, pois a frequência dobrou. Aumentar a amplitude, por sua vez, deixa o som mais forte, sem mudar a altura."
+      ],
+      "keyPoints": [
+        "Onda transporta energia sem transportar matéria.",
+        "Som é onda mecânica e precisa de meio; luz é onda eletromagnética e viaja no vácuo.",
+        "Altura = frequência (grave/agudo); intensidade = volume (amplitude); timbre = identidade da fonte.",
+        "A reflexão do som produz o eco; a distância é d = v · Δt/2.",
+        "v = λ · f relaciona velocidade, comprimento de onda e frequência."
+      ],
+      "exercises": [
+        {
+          "id": "fis-8ef-02-ex1",
+          "prompt": "Um grito é ouvido com eco 2 s depois de ter sido emitido, num local onde o som anda a 340 m/s. A que distância está a superfície que refletiu o som?",
+          "options": ["170 m", "340 m", "680 m", "1 360 m"],
+          "answer": 1,
+          "explanation": "Em 2 s o som vai até a superfície e volta, percorrendo o dobro da distância. Assim, d = v · Δt/2 = 340 · 2/2 = 340 m. O valor 680 m seria a distância se o som só fizesse a ida."
+        },
+        {
+          "id": "fis-8ef-02-ex2",
+          "prompt": "Por que o som não se propaga no vácuo do espaço, mas a luz do Sol chega até a Terra?",
+          "options": [
+            "Porque o som é muito lento e não chega ao espaço",
+            "Porque o vácuo é um bom condutor de luz",
+            "Porque o som é uma onda eletromagnética",
+            "Porque o som é onda mecânica e precisa de meio material, enquanto a luz é onda eletromagnética e se propaga no vácuo"
+          ],
+          "answer": 3,
+          "explanation": "O som é uma onda mecânica: depende de um meio material (ar, água ou sólido) para vibrar e se propagar. A luz é uma onda eletromagnética e não precisa de meio, por isso atravessa o vácuo do espaço."
+        }
+      ]
+    }
+  ]
+}

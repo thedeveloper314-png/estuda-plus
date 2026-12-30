@@ -1,0 +1,100 @@
+{
+  "subjectId": "filosofia-sociologia",
+  "year": "prevest",
+  "modules": [
+    {
+      "id": "fil-prevest-01",
+      "title": "Filosofia no ENEM: ética, política e teoria do conhecimento",
+      "summary": "A prova de Filosofia do ENEM raramente pede definições decoradas: costuma partir de um texto curto de um filósofo ou de uma situação atual e pedir que o candidato identifique a tese, o argumento ou a corrente correspondente. Por isso, conhecer os grandes problemas vale mais do que memorizar biografias.\n\nEm ética e política, os temas mais recorrentes são a justiça e o contrato social. Hobbes (Leviatã, 1651) parte do estado de natureza como guerra de todos contra todos e justifica o Estado forte. Locke defende direitos naturais, como vida, liberdade e propriedade. Rousseau (Do Contrato Social, 1762) afirma que a soberania pertence ao povo e se expressa na vontade geral. Maquiavel (O Príncipe, 1513) separa a política da moral religiosa, e Montesquieu (1748) sistematiza a separação dos poderes.\n\nNa teoria do conhecimento, a linha central vai de Descartes a Hume e Kant. Cabe distinguir racionalismo, empirismo e criticismo, além de temas como método indutivo em Bacon e a ciência como construção: Popper propôs o critério da falseabilidade, e Kuhn mostrou que a ciência avança por paradigmas e revoluções.\n\nNa prova, grife o verbo do enunciado (afirma, critica, nega) e elimine alternativas absolutas, como 'nunca' e 'sempre', quando o autor defende posição mais matizada.",
+      "formulas": [
+        "Contratualistas: Hobbes (Leviatã, 1651), Locke (direitos naturais), Rousseau (vontade geral, 1762)",
+        "Kant: conhecimento = experiência + formas a priori; moral = imperativo categórico",
+        "Popper: ciência = hipóteses falseáveis; Kuhn: paradigmas e revoluções científicas",
+        "Montesquieu (1748): separação dos poderes; Maquiavel (1513): realismo político"
+      ],
+      "examples": [
+        "Um texto de Rousseau sobre a vontade geral costuma aparecer em questões que pedem a diferença entre democracia direta e representativa ou o papel da lei como expressão da coletividade.",
+        "Um enunciado sobre uma pesquisa que pode ser testada e refutada remete a Popper; uma questão sobre mudanças de modelo científico, como da física newtoniana à relatividade, remete a Kuhn."
+      ],
+      "keyPoints": [
+        "ENEM cobra interpretação e aplicação de conceitos, não decoreba.",
+        "Contratualistas explicam a origem do Estado por um pacto.",
+        "Kant articula racionalismo e empirismo.",
+        "Popper e Kuhn oferecem visões diferentes do progresso científico."
+      ],
+      "exercises": [
+        {
+          "id": "fil-prevest-01-ex1",
+          "prompt": "Para Rousseau, no Do Contrato Social, a soberania pertence:",
+          "options": [
+            "ao rei, por direito divino",
+            "ao povo, que a exerce por meio da vontade geral",
+            "aos proprietários de terra",
+            "aos juízes e tribunais"
+          ],
+          "answer": 1,
+          "explanation": "Rousseau rompe com a ideia de soberania do rei: o contrato social gera um corpo coletivo cuja vontade geral expressa a soberania popular. A propriedade e o Judiciário não são, para ele, titulares da soberania."
+        },
+        {
+          "id": "fil-prevest-01-ex2",
+          "prompt": "Para Thomas Kuhn, um paradigma científico é:",
+          "options": [
+            "uma opinião sem fundamento que deve ser descartada",
+            "o mesmo que o método indutivo de Bacon",
+            "um conjunto de modelos e pressupostos compartilhados por uma comunidade científica, que orienta a pesquisa e pode ser substituído em uma revolução científica",
+            "uma lei imutável, confirmada para sempre pela observação"
+          ],
+          "answer": 2,
+          "explanation": "Kuhn mostra que a ciência não evolui apenas por acúmulo linear: comunidades científicas trabalham dentro de paradigmas e, quando surgem anomalias insustentáveis, ocorrem revoluções que substituem o paradigma antigo. Isso é diferente da falseabilidade de Popper e do método indutivo de Bacon."
+        }
+      ]
+    },
+    {
+      "id": "fil-prevest-02",
+      "title": "Sociologia no ENEM: trabalho, cultura, desigualdade e cidadania",
+      "summary": "A Sociologia no ENEM costuma articular conceitos dos autores clássicos a situações atuais, dados estatísticos, gráficos e textos jornalísticos. Os temas centrais se repetem: trabalho, cultura, desigualdade, cidadania e movimentos sociais.\n\nNo trabalho, vale relacionar Marx (mais-valia e alienação), Durkheim (divisão do trabalho e solidariedade) e Weber (racionalização e burocracia) às transformações produtivas: do fordismo, com produção em massa e linha de montagem, ao toyotismo, com produção flexível, just-in-time e trabalho em equipe, chegando às plataformas digitais, que ampliam a autonomia aparente e precarizam vínculos.\n\nEm cultura, a prova cobra a diferença entre etnocentrismo e relativismo cultural, a indústria cultural de Adorno e Horkheimer e a noção de identidade cultural como construção social, além do patrimônio material e imaterial, protegido pelo artigo 216 da Constituição. Em cidadania e desigualdade, são frequentes as três dimensões de direitos de T. H. Marshall (civis, políticos e sociais), indicadores como o índice de Gini e políticas públicas de redução de desigualdades.\n\nA melhor estratégia é explicar o caso concreto com o conceito: identificar a situação, reconhecer o fenômeno social e responder qual interpretação teórica a sustenta.",
+      "formulas": [
+        "Marx: alienação e mais-valia; Durkheim: divisão do trabalho e solidariedade; Weber: racionalização e burocracia",
+        "Fordismo (produção em massa) → toyotismo (produção flexível, just-in-time) → trabalho por plataformas digitais",
+        "Cidadania em T. H. Marshall: direitos civis, políticos e sociais",
+        "Cultura: etnocentrismo x relativismo; patrimônio material e imaterial (art. 216 da Constituição)"
+      ],
+      "examples": [
+        "Entregadores e motoristas de aplicativo: a autonomia de horários convive com pagamento por tarefa e ausência de proteção trabalhista, um exemplo atual de precarização analisada pela sociologia do trabalho.",
+        "O frevo e a capoeira são reconhecidos como patrimônio cultural imaterial do Brasil, enquanto um conjunto arquitetônico histórico, como o centro de Ouro Preto, é patrimônio material."
+      ],
+      "keyPoints": [
+        "Clássicos são cobrados aplicados a fatos atuais.",
+        "Fordismo e toyotismo representam modelos produtivos distintos.",
+        "Etnocentrismo julga o outro pela própria cultura; relativismo busca compreender o contexto.",
+        "Marshall define cidadania por direitos civis, políticos e sociais."
+      ],
+      "exercises": [
+        {
+          "id": "fil-prevest-02-ex1",
+          "prompt": "No contexto do trabalho por aplicativos, a expressão 'uberização' relaciona-se a:",
+          "options": [
+            "trabalho controlado por plataformas digitais, com autonomia aparente e vínculo frágil de proteção social",
+            "retorno ao trabalho escravo colonial",
+            "estatização dos serviços de transporte",
+            "modelo fordista de linha de montagem"
+          ],
+          "answer": 0,
+          "explanation": "Uberização descreve a organização do trabalho mediada por plataformas digitais, que prometem autonomia mas pagam por tarefa e reduzem direitos e proteções. Não é uma volta à escravidão nem estatização, e se distancia do emprego fordista estável."
+        },
+        {
+          "id": "fil-prevest-02-ex2",
+          "prompt": "Segundo T. H. Marshall, a cidadania se compõe de três dimensões de direitos. São elas:",
+          "options": [
+            "econômicos, culturais e ambientais",
+            "religiosos, étnicos e regionais",
+            "trabalhistas, previdenciários e sindicais",
+            "civis, políticos e sociais"
+          ],
+          "answer": 3,
+          "explanation": "Para Marshall, os direitos civis (liberdade e igualdade perante a lei) surgiram primeiro, depois os políticos (votar e ser votado) e, por último, os sociais (educação, saúde, trabalho). Por isso a alternativa correta é civis, políticos e sociais."
+        }
+      ]
+    }
+  ]
+}

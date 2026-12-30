@@ -1,0 +1,80 @@
+{
+  "subjectId": "ingles",
+  "year": "9ef",
+  "modules": [
+    {
+      "id": "ing-9ef-01",
+      "title": "Futuro em inglês: will, be going to e present continuous",
+      "summary": "Em inglês há mais de uma forma de falar do **futuro**, e a escolha depende da intenção. Usamos **will** + verbo base para decisões tomadas na hora, promessas e previsões baseadas em opinião: *OK, I will answer the phone!* (Tudo bem, eu atendo o telefone!); *I think it will rain tomorrow* (Eu acho que vai chover amanhã). A negativa é *won't* (*will not*): *I won't be late* (Não vou me atrasar). Na pergunta: *Will you help me?* — *Yes, I will. / No, I won't.*\n\nUsamos **be going to** + verbo base para **planos e intenções** já decididos e para previsões com **evidência** no presente: *I'm going to study medicine* (Eu vou estudar medicina); *Look at those clouds! It's going to rain* (Olhe aquelas nuvens! Vai chover). Lembre que o verbo *to be* muda com a pessoa: *I am, he/she/it is, you/we/they are going to*. Já o **present continuous** indica um compromisso marcado, com data ou hora: *I'm meeting my friends tomorrow at 5 p.m.* (Vou encontrar meus amigos amanhã às 17h).\n\nMarcadores de tempo: *tomorrow* (amanhã), *tonight* (hoje à noite), *next week* (na próxima semana), *soon* (logo) e *in 2030* (em 2030). Depois de *will* e de *going to*, o verbo principal fica sempre na forma base: *She will travel*, *She is going to travel* (nunca *will travels*).",
+      "formulas": [
+        "will + verbo base: I will help you. / It won't rain. / Will you come?",
+        "be (am/is/are) going to + verbo base: She is going to buy a car.",
+        "Present Continuous para compromisso marcado: I'm traveling next Monday.",
+        "Marcadores: tomorrow, tonight, next week, soon, in 2030"
+      ],
+      "examples": [
+        "'Look at those clouds! It's going to rain.' — Olhe aquelas nuvens! Vai chover.",
+        "'I think Brazil will win the next World Cup.' — Eu acho que o Brasil vai ganhar a próxima Copa do Mundo."
+      ],
+      "keyPoints": [
+        "will: decisão de última hora, promessa e previsão por opinião.",
+        "be going to: plano ou intenção e previsão com evidência visível.",
+        "Present continuous: compromisso já marcado (hora, data, lugar).",
+        "Depois de will e de going to o verbo fica na forma base."
+      ],
+      "exercises": [
+        {
+          "id": "ing-9ef-01-ex1",
+          "prompt": "Complete a frase: 'Look at those dark clouds! It ___ rain.'",
+          "options": ["will", "is going to", "goes to", "is"],
+          "answer": 1,
+          "explanation": "Há uma evidência visível no presente (as nuvens escuras), então usamos 'be going to': 'It is going to rain.' 'Will' serve para previsões baseadas só em opinião; as outras opções não formam o futuro corretamente."
+        },
+        {
+          "id": "ing-9ef-01-ex2",
+          "prompt": "O telefone toca e você decide atender na hora. Qual frase é mais natural?",
+          "options": ["I am going to answer it.", "I will answer it.", "I won't answer it.", "I answer it tomorrow."],
+          "answer": 1,
+          "explanation": "Para decisões tomadas no momento da fala, usa-se 'will': 'I will answer it.' ('I'll answer it.') 'Be going to' indicaria um plano já anterior à ligação; 'won't' significa o contrário e a última opção não expressa a decisão imediata."
+        }
+      ]
+    },
+    {
+      "id": "ing-9ef-02",
+      "title": "Present Perfect: experiências de vida e ações recentes",
+      "summary": "O **Present Perfect** é formado por *have/has* + **particípio passado** do verbo: *I have visited, she has gone*. Verbos regulares usam *-ed* (*work → worked*); os irregulares têm forma própria: *be → been, go → gone, see → seen, eat → eaten, do → done, write → written*. Usamos esse tempo para **experiências de vida** sem dizer quando aconteceram (*Have you ever been to Salvador?* — Você já foi a Salvador?) e para ações recentes: *She has just finished her homework* (Ela acabou de terminar a lição).\n\nAs palavras-chave ajudam muito. *Ever* (alguma vez) aparece em perguntas. *Never* (nunca) indica experiência nenhuma: *I have never been to Europe.* *Already* (já) marca algo que aconteceu antes do esperado: *He has already arrived.* *Yet* (ainda) aparece no fim de negativas e perguntas: *I haven't finished yet* (Ainda não terminei). *Just* indica algo que acabou de ocorrer: *They have just left* (Eles acabaram de sair).\n\nCom *for* + período e *since* + ponto de partida, o Present Perfect expressa ações que começaram no passado e continuam: *I have studied English for three years* (Estudo inglês há três anos); *She has lived here since 2022* (Ela mora aqui desde 2022). Use o **Past Simple** com tempo definido (*yesterday, last week*): *I visited my grandmother last weekend.*",
+      "formulas": [
+        "have/has + particípio passado (I have visited / She has gone)",
+        "Experiência: Have you ever...? Yes, I have. / No, I haven't.",
+        "already / just / never: entre have/has e o particípio; yet: no final de negativas e perguntas",
+        "for + duração (for three years) / since + ponto de partida (since 2022)"
+      ],
+      "examples": [
+        "'I have studied English for three years.' — Estudo inglês há três anos.",
+        "'She has just finished her homework.' — Ela acabou de terminar a lição de casa."
+      ],
+      "keyPoints": [
+        "Present Perfect liga passado e presente e não informa quando exatamente.",
+        "Com tempo definido (yesterday, last week, in 2015), use Past Simple.",
+        "already, just e never ficam entre have/has e o particípio; yet fica no final.",
+        "for indica duração; since indica o momento em que começou."
+      ],
+      "exercises": [
+        {
+          "id": "ing-9ef-02-ex1",
+          "prompt": "Escolha a opção correta: 'I ___ my grandmother last weekend.'",
+          "options": ["have visited", "has visited", "visited", "visit"],
+          "answer": 2,
+          "explanation": "'Last weekend' é um tempo definido no passado, então o Past Simple é obrigatório: 'I visited my grandmother last weekend.' O Present Perfect não combina com marcadores de tempo específicos como 'last weekend'."
+        },
+        {
+          "id": "ing-9ef-02-ex2",
+          "prompt": "Complete a frase: 'I haven't finished my homework ___.'",
+          "options": ["yet", "already", "just", "ever"],
+          "answer": 0,
+          "explanation": "'Yet' (ainda) é usado no final de frases negativas e interrogativas no Present Perfect: 'I haven't finished my homework yet.' 'Already' e 'just' ficam entre have/has e o particípio, em frases afirmativas; 'ever' é usado em perguntas."
+        }
+      ]
+    }
+  ]
+}

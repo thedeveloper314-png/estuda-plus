@@ -1,0 +1,90 @@
+{
+  "subjectId": "ingles",
+  "year": "2em",
+  "modules": [
+    {
+      "id": "ing-2em-01",
+      "title": "Second Conditional: hipóteses e situações imaginárias",
+      "summary": "O **Second Conditional** é usado para hipóteses imaginárias ou pouco prováveis no presente ou no futuro, e também para dar conselhos. A estrutura é: *If* + **Past Simple**, *would* + verbo base. Exemplo: *If I had a million reais, I would travel around the world* (Se eu tivesse um milhão de reais, viajaria pelo mundo). A forma verbal no passado (*had*) não indica passado de verdade: ela marca que a situação é imaginária, diferente da realidade agora.\n\nNa oração principal podemos usar *would* (*wouldn't* na negativa), ou *could* e *might*, que mudam o sentido: *If I had a car, I could drive you home* (Se eu tivesse um carro, poderia te levar em casa); *If we left now, we might catch the bus* (Se saíssemos agora, talvez pegássemos o ônibus). Também é comum ouvir *If I was...*, mas a forma considerada mais correta é *If I were...*, sobretudo para dar conselhos: *If I were you, I would apologize* (Se eu fosse você, pediria desculpas).\n\nNas perguntas, a ordem é *What would you do if...?* — por exemplo, *What would you do if you saw a ghost?* (O que você faria se visse um fantasma?). Nunca use *would* dentro da oração com *if*: diga *If I knew her phone number...*, e não *If I would know...*.",
+      "formulas": [
+        "If + Past Simple, would + verbo base (If I had more time, I would learn guitar.)",
+        "Conselho: If I were you, I would + verbo base",
+        "would / wouldn't; could e might podem substituir would na oração principal",
+        "Pergunta: What would you do if...?"
+      ],
+      "examples": [
+        "'If I were you, I would apologize.' — Se eu fosse você, eu pediria desculpas.",
+        "'If she lived closer, we would see her more often.' — Se ela morasse mais perto, nós a veríamos com mais frequência."
+      ],
+      "keyPoints": [
+        "Second Conditional expressa hipótese imaginária ou pouco provável no presente/futuro.",
+        "A oração com if usa Past Simple; a principal usa would + verbo base.",
+        "'If I were you, I would...' é a estrutura mais comum para dar conselhos.",
+        "Não se usa would depois de if."
+      ],
+      "exercises": [
+        {
+          "id": "ing-2em-01-ex1",
+          "prompt": "Complete a frase: 'If I ___ more money, I ___ a new bike.'",
+          "options": ["have / would buy", "had / will buy", "had / would buy", "would have / bought"],
+          "answer": 2,
+          "explanation": "O Second Conditional pede Past Simple na oração com 'if' ('had') e 'would' + verbo base na principal ('would buy'). 'Have' e 'will buy' pertencem ao First Conditional, e 'would have' não pode aparecer depois de 'if'."
+        },
+        {
+          "id": "ing-2em-01-ex2",
+          "prompt": "Qual frase expressa um conselho hipotético?",
+          "options": [
+            "If I were you, I would take the bus.",
+            "If you take the bus, you will arrive early.",
+            "I took the bus yesterday.",
+            "Take the bus, please."
+          ],
+          "answer": 0,
+          "explanation": "'If I were you, I would take the bus.' (Se eu fosse você, pegaria o ônibus) é um conselho dado por meio de uma hipótese imaginária. A segunda frase é uma condição real (First Conditional), a terceira é uma ação passada concluída e a última é um pedido comum."
+        }
+      ]
+    },
+    {
+      "id": "ing-2em-02",
+      "title": "Voz passiva: Passive Voice em inglês",
+      "summary": "Na **voz passiva** (passive voice), o foco está na ação ou na pessoa/objeto que recebe a ação, e não em quem a pratica. A estrutura é *be* + **particípio passado** (+ *by* + agente, quando necessário). No **Present Simple Passive**: *am/is/are* + particípio: *English is spoken in many countries* (O inglês é falado em muitos países); *Cars are made in Japan* (Carros são fabricados no Japão). No **Past Simple Passive**: *was/were* + particípio: *The bridge was built in 1970* (A ponte foi construída em 1970).\n\nVerbos regulares formam o particípio com *-ed* (*study → studied*); os irregulares têm forma própria. Irregulares importantes: *write → written, make → made, see → seen, do → done, steal → stolen, grow → grown, speak → spoken, eat → eaten*. Para transformar uma frase ativa em passiva, o objeto vira sujeito: *They build houses → Houses are built* (*by them*). *Machado de Assis wrote Dom Casmurro → Dom Casmurro was written by Machado de Assis.*\n\nA voz passiva é muito comum em notícias, textos científicos e instruções, porque muitas vezes não sabemos ou não interessa quem praticou a ação: *The suspect was arrested* (O suspeito foi preso). Negativas: *The letter wasn't sent* (A carta não foi enviada). Perguntas: *Is coffee grown in Brazil?* — *Yes, it is.*.",
+      "formulas": [
+        "Present Simple Passive: am/is/are + particípio (Cars are made in Japan.)",
+        "Past Simple Passive: was/were + particípio (The book was written in 1881.)",
+        "Agente: by + quem pratica a ação (Dom Casmurro was written by Machado de Assis.)",
+        "Negativa e pergunta: The letter wasn't sent. / Was the letter sent?"
+      ],
+      "examples": [
+        "'English is spoken in more than 70 countries.' — O inglês é falado em mais de 70 países.",
+        "'The bridge was built in 1970.' — A ponte foi construída em 1970."
+      ],
+      "keyPoints": [
+        "Passiva = be + particípio passado; o foco é a ação ou o objeto.",
+        "Presente: am/is/are + particípio; passado: was/were + particípio.",
+        "O agente, quando aparece, vem com by.",
+        "Usa-se a passiva quando quem pratica a ação é desconhecido, óbvio ou sem importância."
+      ],
+      "exercises": [
+        {
+          "id": "ing-2em-02-ex1",
+          "prompt": "Escolha a forma passiva correta: 'Portuguese ___ in Brazil.'",
+          "options": ["speaks", "is spoken", "was spoken", "are spoken"],
+          "answer": 1,
+          "explanation": "'Portuguese' é singular e a frase fala de um fato atual, então usamos 'is spoken' (is + particípio de speak). 'Was spoken' seria passado, 'are spoken' não concorda com o sujeito singular e 'speaks' é voz ativa."
+        },
+        {
+          "id": "ing-2em-02-ex2",
+          "prompt": "Transforme em voz passiva: 'They built the school in 2015.'",
+          "options": [
+            "The school built in 2015.",
+            "The school is built in 2015.",
+            "The school was build in 2015.",
+            "The school was built in 2015."
+          ],
+          "answer": 3,
+          "explanation": "No passado, usamos 'was' (school é singular) + o particípio 'built': 'The school was built in 2015.' A primeira não tem o verbo to be, a segunda está no presente ('is built') e a terceira usa 'build' em vez do particípio."
+        }
+      ]
+    }
+  ]
+}

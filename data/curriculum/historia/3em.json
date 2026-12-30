@@ -1,0 +1,103 @@
+{
+  "subjectId": "historia",
+  "year": "3em",
+  "modules": [
+    {
+      "id": "his-3em-01",
+      "title": "Guerras Mundiais, entreguerras e Holocausto",
+      "summary": "A **Primeira Guerra Mundial** (1914–1918) opôs a Tríplice Aliança (Alemanha, Áustria-Hungria e Itália, que depois mudou de lado) à Tríplice Entente (França, Reino Unido e Rússia), envolvendo também o Japão e, em 1917, os Estados Unidos. O conflito foi marcado pela guerra de trincheiras, pelo uso de armas químicas e por milhões de mortos. O **Tratado de Versalhes** (1919) impôs à Alemanha perdas territoriais, indenizações e desarmamento, gerando ressentimento.\n\nNa década de 1920, os EUA viveram um boom econômico, enquanto a Europa se reconstruía com dificuldade. A **Crise de 1929** levou à Grande Depressão, com desemprego em massa. Na Alemanha, a crise favoreceu a ascensão de **Hitler** e do nazismo (1933), que instalou um regime totalitário, perseguiu opositores e promoveu o **Holocausto**, genocídio de cerca de seis milhões de judeus, além da perseguição a ciganos, pessoas com deficiência, homossexuais e outros grupos.\n\nA **Segunda Guerra Mundial** (1939–1945) envolveu as potências do Eixo (Alemanha, Itália e Japão) e os Aliados. Terminou com a rendição alemã em maio de 1945 e as bombas atômicas em Hiroshima e Nagasaki, em agosto. O conflito deixou dezenas de milhões de mortos e levou à criação da ONU em 1945.",
+      "formulas": [
+        "1914–1918: 1ª Guerra Mundial (trincheiras) → Tratado de Versalhes (1919)",
+        "1929: Quebra da Bolsa → Grande Depressão → crise que favorece o nazismo",
+        "1933: Hitler no poder; 1939–1945: 2ª Guerra Mundial",
+        "Holocausto: genocídio de milhões de judeus e de outros grupos pelo regime nazista",
+        "1945: rendição alemã, bombas atômicas e criação da ONU"
+      ],
+      "examples": [
+        "O Tratado de Versalhes foi usado pela propaganda nazista para afirmar que a Alemanha havia sido humilhada, ajudando a conquistar apoio popular.",
+        "A invasão da Polônia pela Alemanha, em setembro de 1939, deu início à Segunda Guerra Mundial na Europa; a entrada dos EUA ocorreu após o ataque japonês a Pearl Harbor, em dezembro de 1941."
+      ],
+      "keyPoints": [
+        "A Primeira Guerra Mundial (1914–1918) terminou com o Tratado de Versalhes (1919).",
+        "A Crise de 1929 gerou a Grande Depressão e abriu caminho para o nazismo na Alemanha.",
+        "Hitler chegou ao poder em 1933 e instalou um regime totalitário.",
+        "O Holocausto matou cerca de seis milhões de judeus, além de outros grupos perseguidos.",
+        "A Segunda Guerra Mundial terminou em 1945, com a rendição alemã e as bombas atômicas no Japão."
+      ],
+      "exercises": [
+        {
+          "id": "his-3em-01-ex1",
+          "prompt": "O Tratado de Versalhes (1919):",
+          "options": [
+            "Encerrou a Segunda Guerra Mundial",
+            "Impôs à Alemanha perdas territoriais, indenizações e desarmamento, alimentando ressentimentos usados pelo nazismo",
+            "Criou a Organização das Nações Unidas",
+            "Dividiu a Alemanha em dois Estados"
+          ],
+          "answer": 1,
+          "explanation": "Versalhes encerrou a Primeira Guerra Mundial com cláusulas duras contra a Alemanha, que depois foram exploradas pela propaganda de Hitler. A ONU foi criada em 1945, e a divisão da Alemanha em dois Estados ocorreu no contexto da Guerra Fria."
+        },
+        {
+          "id": "his-3em-01-ex2",
+          "prompt": "As bombas atômicas lançadas em agosto de 1945:",
+          "options": [
+            "Atingiram Hiroshima e Nagasaki e ajudaram a encerrar a guerra no Pacífico",
+            "Foram lançadas em Berlim e Tóquio",
+            "Marcaram o início da Primeira Guerra Mundial",
+            "Foram usadas pela Alemanha contra os Aliados"
+          ],
+          "answer": 0,
+          "explanation": "Os EUA lançaram bombas atômicas sobre Hiroshima (6 de agosto) e Nagasaki (9 de agosto de 1945), levando o Japão à rendição e encerrando a Segunda Guerra Mundial. A Alemanha já havia se rendido em maio daquele ano."
+        }
+      ]
+    },
+    {
+      "id": "his-3em-02",
+      "title": "Guerra Fria, descolonização e mundo globalizado",
+      "summary": "Após 1945, Estados Unidos e União Soviética disputaram influência mundial na **Guerra Fria**, período de tensão sem confronto militar direto entre as duas potências. O mundo foi dividido em áreas de influência: o bloco capitalista, liderado pelos EUA, e o bloco socialista, liderado pela URSS. A corrida armamentista e espacial marcou o período, com crises como o bloqueio de Berlim (1948–1949), a Guerra da Coreia (1950–1953), a Crise dos Mísseis (1962) e a Guerra do Vietnã (1955–1975). Em 1961, o Muro de Berlim simbolizou a divisão da Europa; sua queda, em 1989, e a dissolução da URSS, em 1991, encerraram a Guerra Fria.\n\nAo mesmo tempo, processos de **descolonização** na Ásia e na África criaram novos países, entre eles a Índia (1947) e vários Estados africanos nos anos 1950 e 1960. A luta contra o apartheid na África do Sul terminou com a eleição de Nelson Mandela em 1994.\n\nDepois de 1991, a **globalização** acelerou-se com a revolução técnico-científica-informacional, o comércio internacional e as empresas transnacionais, ao lado de desigualdades, crises e novos conflitos.",
+      "formulas": [
+        "Guerra Fria (1947–1991): EUA × URSS, sem confronto militar direto",
+        "Crises: Berlim (1948–49), Coreia (1950–53), Mísseis (1962), Vietnã (1955–75)",
+        "Muro de Berlim: 1961–1989; fim da URSS: 1991",
+        "Descolonização: Índia (1947) e África (1950–1960); apartheid termina em 1994"
+      ],
+      "examples": [
+        "Durante a Crise dos Mísseis de 1962, os EUA descobriram bases soviéticas com mísseis em Cuba e impuseram um bloqueio naval: foi o momento em que a Guerra Fria esteve mais perto de uma guerra nuclear.",
+        "A eleição de Nelson Mandela, em 1994, encerrou décadas de apartheid na África do Sul, sistema que segregava racialmente a população negra."
+      ],
+      "keyPoints": [
+        "A Guerra Fria (1947–1991) dividiu o mundo entre blocos capitalista e socialista.",
+        "Corrida armamentista e espacial e crises como a dos Mísseis (1962) marcaram o período.",
+        "A queda do Muro de Berlim (1989) e o fim da URSS (1991) encerraram a Guerra Fria.",
+        "A descolonização da Ásia e da África criou novos países a partir de 1947.",
+        "O apartheid acabou em 1994, com Nelson Mandela eleito na África do Sul."
+      ],
+      "exercises": [
+        {
+          "id": "his-3em-02-ex1",
+          "prompt": "A Crise dos Mísseis de 1962 envolveu:",
+          "options": [
+            "A instalação de mísseis soviéticos em Cuba e o bloqueio naval dos EUA",
+            "A construção do Muro de Berlim",
+            "A Guerra da Coreia",
+            "O fim da União Soviética"
+          ],
+          "answer": 0,
+          "explanation": "A URSS instalou mísseis em Cuba, e os EUA responderam com um bloqueio naval à ilha. Após negociações, os soviéticos retiraram os mísseis e os EUA se comprometeram a não invadir Cuba. A crise é lembrada como o momento mais tenso da Guerra Fria."
+        },
+        {
+          "id": "his-3em-02-ex2",
+          "prompt": "A política de apartheid, encerrada na África do Sul em 1994, caracterizava-se por:",
+          "options": [
+            "Um regime democrático com igualdade racial",
+            "A segregação racial institucionalizada, com leis que separavam brancos e negros",
+            "Uma união econômica com a União Europeia",
+            "O domínio soviético sobre o país"
+          ],
+          "answer": 1,
+          "explanation": "O apartheid foi um sistema de leis que separava racialmente a população e reservava os melhores empregos, terras e serviços aos brancos. Com o fim do regime, Nelson Mandela, líder do CNA, tornou-se o primeiro presidente negro do país em 1994."
+        }
+      ]
+    }
+  ]
+}
