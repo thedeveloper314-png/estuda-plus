@@ -95,6 +95,103 @@
           "explanation": "Em 'O jantar será servido às oito horas', jantar está determinado pelo artigo o e nomeia uma refeição, por isso é substantivo. Em A, antigo é adjetivo; em C, estudou é verbo; em D, lentamente é advérbio, pois modifica o verbo caminhou."
         }
       ]
+    },
+    {
+      "id": "por-6ef-03",
+      "title": "Pronomes: pessoais, de tratamento, possessivos, demonstrativos e indefinidos",
+      "summary": "Os pronomes são palavras que substituem ou acompanham os substantivos e indicam as pessoas do discurso: quem fala (1ª pessoa), com quem se fala (2ª pessoa) e de quem se fala (3ª pessoa). Eles evitam repetições desnecessárias e ajudam a manter o texto ligado: em 'Maria chegou cedo e ela trouxe os livros', o pronome 'ela' retoma 'Maria'.\n\nOs pronomes pessoais do caso reto funcionam como sujeito (eu, tu, ele/ela, nós, vós, eles/elas). Os do caso oblíquo funcionam como complemento (me, te, se, lhe, o, a, nos, vos): 'Ele me chamou'. Há ainda os pronomes de tratamento, que concordam com a 3ª pessoa mesmo quando se dirigem ao interlocutor: 'Você trouxe o livro?', 'O senhor precisa de ajuda?'. Os possessivos indicam posse (meu, teu, seu, nosso, vosso); os demonstrativos situam seres no espaço e no tempo (este, esse, aquele, isto, isso, aquilo); os indefinidos referem-se de forma vaga (alguém, nada, alguns, todos); e os interrogativos introduzem perguntas (quem, qual, quanto, que). Dominar os pronomes é essencial para a concordância e para a clareza do texto.",
+      "formulas": [
+        "1ª pessoa: quem fala (eu, nós); 2ª: com quem se fala (tu, vós); 3ª: de quem se fala (ele, ela, eles).",
+        "Reto → sujeito (eu, tu, ele, nós, vós, eles); oblíquo → complemento (me, te, se, lhe, o, a, nos, vos).",
+        "Pronome de tratamento concorda com a 3ª pessoa: 'Você trouxe?', 'O senhor trouxe?'.",
+        "Possessivo = posse (meu, seu, nosso); demonstrativo = lugar/tempo (este, esse, aquele); indefinido = referência vaga (alguém, nada, todos)."
+      ],
+      "examples": [
+        "'Ana encontrou o irmão na escola, mas ele já tinha saído.' O pronome 'ele' retoma o substantivo 'irmão' e evita repetir a palavra; por isso é um pronome pessoal do caso reto que funciona como sujeito.",
+        "'Preciso de ajuda com esta lição.' O demonstrativo 'esta' indica algo próximo de quem fala; em 'Aquele prédio é antigo', 'aquele' aponta um lugar distante tanto de quem fala quanto de quem ouve."
+      ],
+      "keyPoints": [
+        "Pronomes substituem ou acompanham substantivos e indicam as pessoas do discurso.",
+        "Pessoais retos ocupam a função de sujeito; oblíquos, a de complemento.",
+        "Pronomes de tratamento concordam com a 3ª pessoa.",
+        "Possessivos indicam posse; demonstrativos, posição; indefinidos, referência vaga.",
+        "O pronome ajuda a evitar repetições e a retomar ideias no texto."
+      ],
+      "exercises": [
+        {
+          "id": "por-6ef-03-ex1",
+          "prompt": "Na frase 'Meu vizinho comprou um carro novo e ele mesmo faz a manutenção', as palavras 'Meu' e 'ele' são, respectivamente:",
+          "options": [
+            "pronome possessivo e pronome pessoal do caso reto.",
+            "pronome demonstrativo e pronome de tratamento.",
+            "pronome indefinido e pronome possessivo.",
+            "artigo definido e pronome oblíquo."
+          ],
+          "answer": 0,
+          "explanation": "'Meu' indica posse, pois acompanha o substantivo 'vizinho' e mostra a quem ele pertence: é pronome possessivo. 'Ele' retoma 'meu vizinho' e funciona como sujeito do verbo 'faz': é pronome pessoal do caso reto. Não são demonstrativos, indefinidos, artigo nem oblíquo."
+        },
+        {
+          "id": "por-6ef-03-ex2",
+          "prompt": "Leia: 'Você precisa trazer o comprovante.' Sobre a palavra 'Você', é correto afirmar que:",
+          "options": [
+            "é pronome pessoal do caso reto e concorda com o verbo na 2ª pessoa do singular.",
+            "é pronome de tratamento que, apesar de dirigido ao interlocutor, concorda com o verbo na 3ª pessoa.",
+            "é pronome demonstrativo, pois situa algo no espaço.",
+            "é pronome oblíquo, pois funciona como complemento do verbo."
+          ],
+          "answer": 1,
+          "explanation": "'Você' é um pronome de tratamento (derivado de 'vossa mercê') que, mesmo dirigido a quem se fala, leva o verbo para a 3ª pessoa: 'Você precisa', e não 'Você precisas'. Por isso, não é pronome pessoal reto de 2ª pessoa, nem demonstrativo, nem oblíquo."
+        }
+      ]
+    },
+    {
+      "id": "por-6ef-04",
+      "title": "Acentuação gráfica: oxítonas, paroxítonas, proparoxítonas e hiatos",
+      "summary": "Para acentuar corretamente, primeiro é preciso descobrir a sílaba tônica da palavra, isto é, a que se pronuncia com mais força. Conforme a posição dessa sílaba, a palavra é oxítona (última sílaba: ca-FÉ), paroxítona (penúltima: CA-sa) ou proparoxítona (antepenúltima: MÉ-di-co).\n\nAs regras partem dessas três classificações. Acentuam-se as oxítonas terminadas em a, e, o, em (ou ens), com ou sem s: café, sofá, também, parabéns. Acentuam-se as paroxítonas terminadas em i, is, us, um, uns, l, n, r, x, ã, ão, ps, ditongo e algumas outras: lápis, fácil, órgão, água. Todas as proparoxítonas são acentuadas: música, lâmpada, público. Entre os monossílabos tônicos, acentuam-se os terminados em a, e, o: pá, pé, pó. Também recebem acento os hiatos em que i ou u ficam sozinhos na sílaba (saída, baú) e as oxítonas com ditongos abertos éi, éu, ói (herói, céu, papéis). O acento ainda diferencia palavras parecidas: 'pôr' (verbo) e 'por' (preposição), 'pôde' (passado) e 'pode' (presente). Na dúvida, separe a palavra em sílabas e verifique a posição da tônica antes de decidir.",
+      "formulas": [
+        "Oxítona: última sílaba (café); paroxítona: penúltima (casa); proparoxítona: antepenúltima (médico).",
+        "Oxítonas: acento em a, e, o, em/ens (café, sofá, também, parabéns).",
+        "Paroxítonas: acento em i, is, us, l, n, r, x, ã, ão, ps, ditongo (lápis, fácil, órgão, água); proparoxítonas: todas (música).",
+        "Hiato com i ou u sozinhos na sílaba recebe acento (saída, baú).",
+        "Acento diferencial: pôr (verbo) x por (preposição); pôde (passado) x pode (presente)."
+      ],
+      "examples": [
+        "'Música', 'lâmpada' e 'público' são proparoxítonas e, por isso, todas recebem acento. Já 'lápis' e 'órgão' são paroxítonas acentuadas porque terminam em 'is' e em ditongo nasal 'ão', respectivamente.",
+        "'Saída' tem hiato (sa-í-da): o i fica sozinho na sílaba e por isso é acentuado. Em 'herói', o ditongo aberto 'ói' é acentuado porque a palavra é oxítona terminada em ditongo aberto."
+      ],
+      "keyPoints": [
+        "Classifique a palavra pela posição da sílaba tônica: oxítona, paroxítona ou proparoxítona.",
+        "Oxítonas: a, e, o, em/ens; paroxítonas: i, us, l, n, r, x, ã, ão, ps, ditongo; proparoxítonas: todas.",
+        "Monossílabos tônicos em a, e, o são acentuados (pá, pé, pó).",
+        "Hiatos com i ou u sozinhos na sílaba recebem acento (baú, saída).",
+        "O acento diferencial distingue pôr/por e pôde/pode."
+      ],
+      "exercises": [
+        {
+          "id": "por-6ef-04-ex1",
+          "prompt": "Em qual alternativa todas as palavras são proparoxítonas e, portanto, acentuadas?",
+          "options": [
+            "café, sofá, parabéns",
+            "lâmpada, música, médico",
+            "lápis, órgão, fácil",
+            "saída, baú, herói"
+          ],
+          "answer": 1,
+          "explanation": "As palavras 'lâmpada', 'música' e 'médico' têm a sílaba tônica na antepenúltima posição (LÂM-pa-da, MÚ-si-ca, MÉ-di-co) e são proparoxítonas, todas acentuadas. Em A, são oxítonas; em C, paroxítonas; em D, há hiatos e um ditongo aberto, não proparoxítonas."
+        },
+        {
+          "id": "por-6ef-04-ex2",
+          "prompt": "Em qual alternativa o acento diferencial está empregado corretamente?",
+          "options": [
+            "O menino quer por o livro na estante.",
+            "Ontem ela não pode ir à aula, mas hoje pôde.",
+            "Ontem ela não pôde ir à aula, mas hoje pode.",
+            "Ela precisa pôde estudar mais para a prova."
+          ],
+          "answer": 2,
+          "explanation": "Na frase C (a correta), 'pôde' (com acento) indica passado e 'pode' (sem acento) indica presente, como pede a sequência 'ontem... hoje'. Em A, o verbo 'pôr' deveria ser acentuado; em B, os tempos verbais estão trocados; em D, 'pôde' não faz sentido depois de 'precisa'."
+        }
+      ]
     }
   ]
 }

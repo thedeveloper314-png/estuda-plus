@@ -96,6 +96,104 @@
           "explanation": "Pausa e respiração acalmam o corpo e permitem escolher melhor o que fazer em seguida. Ignorar a emoção não a resolve, descontar em terceiros machuca quem não tem culpa e desistir de tudo impede de aprender com a frustração."
         }
       ]
+    },
+    {
+      "id": "soc-7ef-03",
+      "title": "Grupos, panelinhas e pertencimento: escolher amizades que fazem bem",
+      "summary": "Na adolescência, os grupos de amigos ganham muito peso. Fazer parte de um grupo dá sensação de segurança, ajuda a descobrir gostos e oferece apoio em momentos difíceis. Mas nem todo grupo é saudável. Existem grupos abertos, que acolhem e deixam cada um ter suas opiniões, e grupos que funcionam como panelinhas fechadas: exigem que todos pensem igual, combinam quem pode falar com quem e transformam quem está fora em motivo de piada.\n\nPertencer é bom; pertencer tendo de abandonar quem você é não é. Um sinal de alerta é quando o grupo passa a pedir segredos, brincadeiras que humilham ou afastamento de outros amigos. Nesses casos, você pode se afastar aos poucos, com calma, procurar pessoas que gostem de você do jeito que você é e contar com a ajuda de um adulto de confiança. Também vale olhar para si: será que seus grupos estão sendo espaços de acolhimento para quem chega? Amizades também podem se transformar com o tempo, e isso faz parte de crescer.",
+      "formulas": [
+        "Pertencer é bom; pertencer tendo de deixar de ser você não é",
+        "Grupo saudável = respeito + liberdade de discordar + espaço para outros amigos",
+        "Sinais de alerta: pressão, ameaças, piadas que humilham e exclusão de propósito",
+        "Para se afastar de um grupo ruim: converse com um adulto de confiança e combine apoios",
+        "Incluir: notar quem está de fora e abrir espaço sem obrigar ninguém"
+      ],
+      "examples": [
+        "Um grupo começa a exigir que você pare de falar com um antigo amigo e ameaça fazer piadas se você discordar. Esse pedido de exclusividade é um sinal de controle, não de amizade.",
+        "Em vez de seguir uma brincadeira que humilha um colega, um estudante diz que não acha graça e chama a pessoa excluída para participar de outra atividade. Com o tempo, outros colegas também param de rir."
+      ],
+      "keyPoints": [
+        "Fazer parte de grupos é importante na adolescência.",
+        "Grupos saudáveis aceitam opiniões diferentes e não exigem exclusividade.",
+        "Panelinhas que humilham e excluem não são amizade de verdade.",
+        "É possível se afastar de um grupo ruim com apoio de adultos.",
+        "Incluir quem está de fora também é papel de quem está dentro."
+      ],
+      "exercises": [
+        {
+          "id": "soc-7ef-03-ex1",
+          "prompt": "Um grupo de amigos exige que todos pensem igual e começa a hostilizar quem discorda. Qual leitura dessa situação é mais adequada?",
+          "options": [
+            "É sinal de amizade forte, porque o grupo é muito unido.",
+            "É normal: para pertencer a um grupo, é preciso concordar em tudo.",
+            "É um sinal de alerta: amizade saudável aceita discordâncias e não obriga ninguém a abrir mão da própria opinião.",
+            "É um problema apenas de quem discorda, que deveria mudar de opinião."
+          ],
+          "answer": 2,
+          "explanation": "Um grupo que pune quem discorda limita a liberdade e pode virar pressão e exclusão. União não é o mesmo que obediência, e a pessoa que discorda não tem culpa pela hostilidade dos outros."
+        },
+        {
+          "id": "soc-7ef-03-ex2",
+          "prompt": "Ana se aproximou de um grupo que vive fazendo piadas com outros colegas. Ela se sente mal, mas tem medo de ficar sozinha se sair. O que mais ajuda?",
+          "options": [
+            "Continuar participando das piadas para garantir que será aceita.",
+            "Afastar-se com calma, conversar com um adulto de confiança e buscar pessoas que a tratem com respeito.",
+            "Enfrentar o grupo na frente de toda a escola.",
+            "Espalhar segredos do grupo nas redes sociais."
+          ],
+          "answer": 1,
+          "explanation": "Se afastar com calma e com apoio de um adulto protege Ana e evita que ela se mantenha em um grupo que a deixa desconfortável. Participar das piadas mantém o problema ativo, e responder com briga ou exposição pode aumentar o conflito."
+        }
+      ]
+    },
+    {
+      "id": "soc-7ef-04",
+      "title": "Telas, atenção e tempo livre: equilíbrio digital",
+      "summary": "Celular, computador e videogame fazem parte da vida: servem para estudar, conversar, criar e se divertir. O ponto delicado é que muitos aplicativos são desenhados para prender a atenção: notificações, vídeos curtos e rolagem sem fim fazem o tempo passar sem que a gente perceba. A atenção é um recurso limitado e disputado. Quando as telas ocupam quase todo o tempo livre, podem sobrar menos horas de sono, menos estudo, menos encontro com amigos e mais irritação.\n\nEquilíbrio digital não é contar minutos nem culpar a tecnologia. É observar como você se sente e o que deixa de fazer por causa do uso. Alguns combinados práticos ajudam: deixar o celular carregando fora do quarto à noite, desligar notificações em blocos de estudo, fazer refeições sem tela e reservar momentos para atividades offline. Se o uso passa a atrapalhar o sono, a escola e a convivência quase todos os dias, ou se ficar sem celular causa muito sofrimento, vale conversar com um adulto de confiança.",
+      "formulas": [
+        "Tela é ferramenta: o uso conta mais do que o tempo total",
+        "Atenção é recurso finito: notificações e rolagem infinita disputam sua concentração",
+        "Combinados úteis: celular fora do quarto à noite, refeições sem tela, blocos sem notificações",
+        "Pergunta-guia: como eu me sinto e o que deixei de fazer depois de usar?",
+        "Se o uso atrapalha sono, estudo e convivência por semanas, converse com um adulto"
+      ],
+      "examples": [
+        "Um estudante deixa o celular carregando ao lado da cama e fica rolando vídeos até tarde. Uma semana depois, está irritado e sem conseguir prestar atenção na aula. Combinar de carregar o aparelho na sala melhora o sono.",
+        "Durante os estudos, cada notificação interrompe a leitura. Silenciar o celular e deixá-lo em outro cômodo por 25 minutos ajuda a terminar a tarefa e sobra mais tempo para o lazer offline."
+      ],
+      "keyPoints": [
+        "As telas são ferramentas úteis, mas podem prender a atenção.",
+        "Usar demais pode roubar tempo de sono, estudo e convivência.",
+        "Combinados simples ajudam a proteger a atenção e o descanso.",
+        "Vale observar o que você sente e o que deixa de fazer por causa do uso.",
+        "Quando o uso causa sofrimento, converse com um adulto de confiança."
+      ],
+      "exercises": [
+        {
+          "id": "soc-7ef-04-ex1",
+          "prompt": "Qual combinado tende a melhorar a qualidade do sono de quem passa muito tempo no celular?",
+          "options": [
+            "Deixar o celular carregando na cama para acordar com ele.",
+            "Rolar vídeos até o sono chegar.",
+            "Assistir a um episódio atrás do outro antes de dormir.",
+            "Deixar o celular longe da cama e desligar as notificações um pouco antes de deitar."
+          ],
+          "answer": 3,
+          "explanation": "Deixar o aparelho longe da cama e reduzir estímulos antes de dormir ajuda o corpo a desacelerar. As outras opções mantêm a atenção presa à tela justamente no horário de descanso."
+        },
+        {
+          "id": "soc-7ef-04-ex2",
+          "prompt": "Qual situação é um bom motivo para rever os combinados de uso do celular?",
+          "options": [
+            "Usar o celular para estudar e falar com amigos em alguns momentos do dia.",
+            "Quase todos os dias dormir tarde, atrasar tarefas e ficar irritado quando precisa ficar sem o aparelho.",
+            "Receber mensagens da família durante a tarde.",
+            "Assistir a um vídeo curto depois do almoço."
+          ],
+          "answer": 1,
+          "explanation": "Sono atrasado, tarefas acumuladas e irritação sem o aparelho são sinais de que o uso está pesando na rotina. Usar o celular para estudar, conversar ou ver um vídeo curto em alguns momentos não é problema por si só."
+        }
+      ]
     }
   ]
 }

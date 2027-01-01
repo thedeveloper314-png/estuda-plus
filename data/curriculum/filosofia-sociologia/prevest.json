@@ -95,6 +95,101 @@
           "explanation": "Para Marshall, os direitos civis (liberdade e igualdade perante a lei) surgiram primeiro, depois os políticos (votar e ser votado) e, por último, os sociais (educação, saúde, trabalho). Por isso a alternativa correta é civis, políticos e sociais."
         }
       ]
+    },
+    {
+      "id": "fil-prevest-03",
+      "title": "Repertório filosófico e sociológico para a redação do ENEM",
+      "summary": "Na redação do ENEM, Filosofia e Sociologia são fontes de repertório, mas o uso precisa ser produtivo: não basta citar um autor, é preciso mostrar como a ideia dele explica o problema do tema. Um repertório bem usado aparece como argumento, não como enfeite. Por exemplo, ao discutir desigualdade de acesso à cidade, o conceito de cidadão mutilado, de Milton Santos, pode abrir um parágrafo: o morador tem direitos no papel, mas não consegue exercê-los onde vive.\n\nAlguns repertórios são especialmente versáteis. Rousseau e Hobbes ajudam a pensar o contrato social e a origem das regras; Kant, o dever e a dignidade; Foucault, o poder disciplinar e as instituições; Hannah Arendt, a banalidade do mal e a responsabilidade de pensar; Simone de Beauvoir e Djamila Ribeiro, as desigualdades de gênero e raça; Paulo Freire, a educação como prática de liberdade; Bauman, a modernidade líquida e as relações de consumo. O segredo é escolher poucos conceitos, explicá-los com clareza e ligá-los à tese e à proposta de intervenção, sem inventar frases ou dados. Na prova, também vale cuidar da norma culta, da coesão e da coerência, que valem pontos nas competências.",
+      "formulas": [
+        "Repertório produtivo = autor/conceito + explicação + ligação com a tese do tema",
+        "Repertórios versáteis: contrato social (Hobbes, Rousseau), poder (Foucault), gênero e raça (Beauvoir, Djamila Ribeiro), educação (Freire)",
+        "Estrutura da redação: introdução com tese, desenvolvimento com argumentos e repertório, conclusão com proposta de intervenção",
+        "Nunca inventar citações, dados ou pesquisas: use somente o que você domina"
+      ],
+      "examples": [
+        "Tema sobre evasão escolar: em vez de escrever apenas que Paulo Freire disse que a educação liberta, o texto pode explicar que a educação bancária desmotiva o aluno e usar a ideia para defender metodologias participativas.",
+        "Tema sobre privacidade digital: relacionar a vigilância nas redes ao conceito de poder disciplinar de Foucault ajuda a mostrar como somos observados e classificados por empresas e instituições, sem precisar decorar frases de efeito."
+      ],
+      "keyPoints": [
+        "Filosofia e Sociologia entram na redação como argumento, não como citação solta.",
+        "Explique o conceito e relacione-o ao tema e à tese.",
+        "Poucos repertórios bem dominados valem mais que muitos decorados.",
+        "Nunca invente citações, autores ou estatísticas."
+      ],
+      "exercises": [
+        {
+          "id": "fil-prevest-03-ex1",
+          "prompt": "Em uma redação sobre o uso excessivo de celulares na escola, qual trecho faz uso mais adequado de repertório filosófico-sociológico?",
+          "options": [
+            "Segundo Foucault, 'o celular é o novo cigarro', como todos sabem.",
+            "O celular é muito usado hoje em dia por vários jovens no Brasil.",
+            "A crítica à indústria cultural, de Adorno e Horkheimer, ajuda a entender como o consumo de conteúdos padronizados pode substituir a reflexão crítica por entretenimento rápido, o que se agrava na escola.",
+            "Platão era grego e vivia em Atenas, cidade onde se falava grego antigo."
+          ],
+          "answer": 2,
+          "explanation": "O terceiro trecho apresenta um conceito, explica seu sentido e o conecta ao tema da redação. O primeiro inventa uma citação, o segundo apenas constata um fato sem reflexão e o quarto traz informação sem relação com o argumento."
+        },
+        {
+          "id": "fil-prevest-03-ex2",
+          "prompt": "Qual das alternativas descreve o uso mais adequado do conceito de cidadão mutilado, de Milton Santos, em uma redação sobre mobilidade urbana?",
+          "options": [
+            "Milton Santos disse literalmente que os cidadãos são mutilados fisicamente nas cidades grandes.",
+            "O conceito ajuda a mostrar que muitos moradores têm direitos garantidos por lei, mas não conseguem acessá-los porque o transporte e os serviços públicos não chegam às periferias, o que reforça a desigualdade urbana.",
+            "Os mutilados são pessoas que não pagam impostos e por isso não têm direitos.",
+            "Cidadão mutilado é quem não usa redes sociais."
+          ],
+          "answer": 1,
+          "explanation": "O conceito de Milton Santos é usado de forma produtiva quando é explicado e relacionado ao problema da mobilidade e do acesso desigual à cidade. As outras alternativas distorcem a expressão ou inventam um sentido que ela não tem."
+        }
+      ]
+    },
+    {
+      "id": "fil-prevest-04",
+      "title": "Tecnologia, algoritmos e inteligência artificial: dilemas atuais no ENEM",
+      "summary": "As questões de Filosofia e Sociologia no ENEM acompanham os debates do presente. Um dos mais frequentes é o impacto das tecnologias digitais. Algoritmos decidem quais publicações aparecem nas redes sociais e, ao fazer isso, podem criar bolhas de opinião e espalhar desinformação. A socióloga Shoshana Zuboff chama de capitalismo de vigilância o modelo de negócios que coleta dados pessoais para prever e influenciar comportamentos; o filósofo Byung-Chul Han, em A Sociedade do Cansaço, analisa como a cobrança por desempenho e produtividade adoece as pessoas.\n\nA inteligência artificial amplia esses dilemas: sistemas automatizados já são usados em diagnóstico médico, seleção de currículos e moderação de conteúdo, mas podem reproduzir preconceitos presentes nos dados com que foram treinados. No Brasil, o Marco Civil da Internet (Lei nº 12.965/2014) define direitos e deveres no uso da rede, e a Lei Geral de Proteção de Dados (Lei nº 13.709/2018) estabelece regras para o tratamento de dados pessoais. Para a prova, mais do que opinar a favor ou contra a tecnologia, é preciso identificar o conceito e o argumento do texto e reconhecer quem ganha e quem perde com cada inovação.",
+      "formulas": [
+        "Algoritmos: filtram informações, podem formar bolhas e espalhar desinformação",
+        "Capitalismo de vigilância (Shoshana Zuboff): coleta de dados para prever e influenciar comportamentos",
+        "Byung-Chul Han: sociedade do cansaço e cultura do desempenho",
+        "Marco Civil da Internet (Lei nº 12.965/2014) e LGPD (Lei nº 13.709/2018): direitos e proteção de dados no Brasil",
+        "Inteligência artificial: automatiza decisões, mas pode reproduzir vieses dos dados"
+      ],
+      "examples": [
+        "Uma plataforma de vídeos percebe que você assiste a conteúdos de um só tema e passa a mostrar apenas algo parecido. Com o tempo, você vê menos opiniões contrárias: isso ilustra o efeito das bolhas de opinião.",
+        "Um sistema usado por uma empresa para triar currículos pode descartar candidatas mulheres se foi treinado com dados de uma história em que quase só homens foram contratados. O problema não está na máquina sozinha, mas nos dados e nas escolhas humanas por trás dela."
+      ],
+      "keyPoints": [
+        "Algoritmos influenciam o que lemos e podem reforçar bolhas e desinformação.",
+        "Zuboff analisa o capitalismo de vigilância; Han, a sociedade do cansaço.",
+        "A IA pode reproduzir preconceitos dos dados com que é treinada.",
+        "Marco Civil da Internet (2014) e LGPD (2018) são leis brasileiras sobre a rede e dados pessoais."
+      ],
+      "exercises": [
+        {
+          "id": "fil-prevest-04-ex1",
+          "prompt": "Uma rede social percebe que um usuário curte conteúdos de determinado grupo político e passa a mostrar apenas publicações alinhadas a essa visão, deixando de fora opiniões diferentes. Esse fenômeno é conhecido como:",
+          "options": [
+            "bolha de opinião, reforçada por algoritmos que filtram informações conforme o perfil do usuário",
+            "democracia direta, pois o usuário escolhe tudo o que vê",
+            "imperialismo cultural, pois um país domina outro",
+            "mobilidade social, pois o usuário sobe de classe"
+          ],
+          "answer": 0,
+          "explanation": "A bolha de opinião ocorre quando o contato com pontos de vista diferentes diminui, muitas vezes porque algoritmos priorizam conteúdos parecidos com aqueles que o usuário já consome. Não se trata de escolha consciente de tudo o que se vê, nem de dominação entre países ou mudança de classe."
+        },
+        {
+          "id": "fil-prevest-04-ex2",
+          "prompt": "Sobre a Lei Geral de Proteção de Dados (LGPD), é correto afirmar que:",
+          "options": [
+            "foi criada para proibir o uso da internet no Brasil",
+            "vale apenas para empresas estrangeiras, e não para as brasileiras",
+            "é um tratado internacional da ONU que substitui o Marco Civil da Internet",
+            "estabelece regras para o tratamento de dados pessoais no Brasil, protegendo a privacidade dos titulares"
+          ],
+          "answer": 3,
+          "explanation": "A LGPD (Lei nº 13.709/2018) disciplina como dados pessoais podem ser coletados, usados e compartilhados no Brasil, garantindo direitos aos titulares. Ela não proíbe a internet nem substitui o Marco Civil: as duas leis tratam de temas diferentes e complementares."
+        }
+      ]
     }
   ]
 }

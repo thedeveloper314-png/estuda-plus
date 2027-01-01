@@ -97,6 +97,102 @@
           "explanation": "Trento foi o centro da Contrarreforma: a Igreja Católica reafirmou seus dogmas, combateu a venda de indulgências, publicou o Índice de Livros Proibidos e reorganizou a formação do clero. A Igreja Anglicana nasceu da decisão política de Henrique VIII, em 1534."
         }
       ]
+    },
+    {
+      "id": "his-7ef-03",
+      "title": "Reinos e impérios africanos: Mali, Songhai e o comércio transaariano",
+      "summary": "Entre os séculos VIII e XVI, a região do Sahel, ao sul do deserto do Saara, abrigou cidades e impérios ricos que viviam do comércio de longa distância. Caravanas de camelos atravessavam o deserto levando **sal** do norte, **ouro** e nozes de cola do sul, além de tecidos, cavalos, livros e pessoas escravizadas. O Reino de Gana controlou essas rotas entre os séculos VIII e XI. Depois, o **Império do Mali** (séculos XIII a XV) dominou cidades como Timbuktu, Djenné e Gao; seu governante **Mansu Musa**, que fez uma peregrinação a Meca em 1324, ficou famoso pela riqueza e pelo incentivo aos estudos.\n\nNo século XV, os **songais** ampliaram o domínio sobre a região, com governantes como Sonni Ali e Askia Muhammad. Timbuktu tornou-se um grande centro intelectual, com a universidade de Sankoré e milhares de manuscritos. O Império Songhai foi derrotado em 1591 por tropas marroquinas com armas de fogo. Na África Oriental, cidades como Quilwa e Mombaça e o Grande Zimbábue participavam do comércio pelo Oceano Índico. Esses reinos mostram sociedades africanas dinâmicas e conectadas ao mundo, desmentindo a ideia de uma África isolada.",
+      "formulas": [
+        "Comércio transaariano: sal (norte) + ouro (sul) + tecidos, cavalos e livros",
+        "Gana (séc. VIII–XI) → Mali (séc. XIII–XV, Mansu Musa) → Songhai (séc. XV–XVI)",
+        "Timbuktu: centro comercial e intelectual; universidade de Sankoré",
+        "África Oriental e Índico: Quilwa, Mombaça e o Grande Zimbábue"
+      ],
+      "examples": [
+        "Em 1324, Mansu Musa atravessou o Egito a caminho de Meca distribuindo tanto ouro que, segundo relatos da época, o metal perdeu valor no mercado local por algum tempo.",
+        "Os manuscritos de Timbuktu tratam de direito, astronomia, medicina e poesia: são fontes que comprovam a intensa vida intelectual africana entre os séculos XIII e XVI."
+      ],
+      "keyPoints": [
+        "O comércio transaariano ligou o norte da África à região do Sahel por meio de caravanas.",
+        "Gana, Mali e Songhai foram sucessivos impérios que controlaram essas rotas.",
+        "Mansu Musa, do Mali, tornou-se conhecido pela riqueza e pela peregrinação a Meca em 1324.",
+        "Timbuktu foi um grande centro comercial e intelectual, com a universidade de Sankoré.",
+        "Cidades da África Oriental participavam do comércio pelo Oceano Índico."
+      ],
+      "exercises": [
+        {
+          "id": "his-7ef-03-ex1",
+          "prompt": "O comércio transaariano, que enriqueceu reinos como Gana, Mali e Songhai, baseava-se principalmente na troca de:",
+          "options": [
+            "Ouro e sal, além de tecidos, cavalos, livros e pessoas escravizadas",
+            "Café e açúcar produzidos em plantations europeias",
+            "Petróleo e carvão extraídos da África do Sul",
+            "Prata trazida da América pelos espanhóis"
+          ],
+          "answer": 0,
+          "explanation": "As caravanas levavam sal do deserto e trocavam por ouro das regiões ao sul do Saara, além de outros produtos e pessoas escravizadas. Café em plantations, petróleo e prata americana pertencem a outros períodos e regiões."
+        },
+        {
+          "id": "his-7ef-03-ex2",
+          "prompt": "A cidade de Timbuktu, nos séculos XV e XVI, destacou-se por:",
+          "options": [
+            "Ser um porto europeu no Mediterrâneo",
+            "Abrigar a sede do Império Romano na África",
+            "Ser a capital do Reino de Gana no século VIII",
+            "Reunir comércio, bibliotecas e a universidade de Sankoré, sendo um centro intelectual"
+          ],
+          "answer": 3,
+          "explanation": "Timbuktu era um entroncamento do comércio transaariano e, ao mesmo tempo, um centro de estudos islâmicos, com a universidade de Sankoré e milhares de manuscritos. Gana existiu antes, nos séculos VIII a XI, e Roma nunca teve sede na região."
+        }
+      ]
+    },
+    {
+      "id": "his-7ef-04",
+      "title": "Formação dos Estados modernos e absolutismo na Europa",
+      "summary": "Entre os séculos XV e XVIII, os reinos europeus passaram por um processo de centralização política que deu origem aos chamados **Estados modernos**. Os reis ampliaram o território, organizaram exércitos permanentes, criaram impostos regulares, formaram funcionários e tribunais e buscaram unificar moedas, pesos e leis. Esse modelo é conhecido como **absolutismo**, quando o monarca concentrava grande parte do poder. Na França, **Luís XIV** (1643–1715), o 'Rei Sol', governou de Versalhes e é lembrado pela frase atribuída a ele: 'O Estado sou eu'. Na Espanha, os Habsburgos; na Inglaterra, os Tudor; na Áustria e na Prússia, outras dinastias também fortaleceram seus Estados.\n\nOs defensores do absolutismo justificavam o poder real de diferentes maneiras: pelo **direito divino** dos reis, como ensinava o bispo Bossuet, ou pela necessidade de ordem e segurança, como em Hobbes. Maquiavel, antes deles, havia analisado o poder em 'O Príncipe'. Apesar da imagem de poder total, os reis enfrentavam limites: leis e costumes, assembleias representativas, autoridades religiosas, cidades com privilégios e revoltas. O absolutismo não foi igual em toda a Europa e não deve ser confundido com os totalitarismos do século XX.",
+      "formulas": [
+        "Estado moderno: território + exército permanente + impostos + burocracia + leis",
+        "Absolutismo: concentração do poder nas mãos do monarca",
+        "Luís XIV (França, 1643–1715): Versalhes e o 'Rei Sol'",
+        "Justificativas: direito divino (Bossuet), ordem e segurança (Hobbes), razão de Estado (Maquiavel)"
+      ],
+      "examples": [
+        "Em Versalhes, Luís XIV transformou a nobreza em uma corte dependente de favores reais, afastando-a do comando das províncias e reduzindo sua autonomia política.",
+        "Os defensores do direito divino afirmavam que a autoridade do rei vinha de Deus, e não do povo; por isso, desobedecer ao monarca era visto como ofensa à própria ordem religiosa."
+      ],
+      "keyPoints": [
+        "Os Estados modernos se formaram entre os séculos XV e XVIII, com a centralização do poder real.",
+        "Exércitos permanentes, impostos e burocracia fortaleceram os monarcas.",
+        "O absolutismo atingiu seu símbolo maior na França de Luís XIV, o 'Rei Sol'.",
+        "O direito divino e a busca de ordem foram usados para justificar o poder absoluto.",
+        "O poder dos reis tinha limites e não se confunde com os totalitarismos do século XX."
+      ],
+      "exercises": [
+        {
+          "id": "his-7ef-04-ex1",
+          "prompt": "O chamado direito divino dos reis, defendido por pensadores como Bossuet, consistia na ideia de que:",
+          "options": [
+            "Os reis eram eleitos pelo voto de todos os súditos",
+            "A autoridade do monarca derivava de Deus, e não do povo",
+            "O poder real deveria ser dividido com o Parlamento",
+            "Os reis não podiam cobrar impostos nem manter exércitos"
+          ],
+          "answer": 1,
+          "explanation": "Pelo direito divino, o rei governava como representante de Deus na Terra, o que tornava sua autoridade sagrada e superior à vontade dos súditos. A ideia de eleição popular é posterior, e a divisão com o Parlamento caracterizou o caminho inglês, não o modelo absolutista francês."
+        },
+        {
+          "id": "his-7ef-04-ex2",
+          "prompt": "Entre as medidas que fortaleceram os Estados modernos na Europa, pode-se citar:",
+          "options": [
+            "A abolição dos exércitos permanentes e dos impostos reais",
+            "A entrega de todo o poder político aos camponeses",
+            "A criação de exércitos permanentes, impostos regulares e uma administração de funcionários do rei",
+            "O fim das leis nacionais e das fronteiras territoriais"
+          ],
+          "answer": 2,
+          "explanation": "Exércitos pagos pelo Estado, impostos regulares e uma burocracia de funcionários e tribunais foram instrumentos da centralização monárquica. A abolição dos exércitos e impostos ou a entrega do poder aos camponeses contrariam justamente o projeto absolutista."
+        }
+      ]
     }
   ]
 }

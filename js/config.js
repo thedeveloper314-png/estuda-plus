@@ -12,5 +12,5 @@ window.CATIVO_CONFIG = {
   // "demo" usa respostas guiadas locais quando não há endpoint configurado.
   tutorDemoFallback: true,
   siteName: "Estuda+",
-  edition: "VOL. 03"
+  edition: "VOL. 04"
 };

@@ -95,6 +95,102 @@
           "explanation": "A dengue é uma virose transmitida pelo Aedes aegypti. Tuberculose é causada por bactéria, giardíase por protozoário e tétano por bactéria encontrada no solo e em objetos contaminados."
         }
       ]
+    },
+    {
+      "id": "bio-7ef-03",
+      "title": "Impactos ambientais e sustentabilidade",
+      "summary": "As atividades humanas modificam os ecossistemas e podem gerar impactos ambientais. A queima de combustíveis fósseis e o desmatamento aumentam a concentração de gases do efeito estufa, como CO₂ e metano, intensificando o aquecimento global. O efeito estufa é um processo natural que mantém a Terra aquecida; o problema é seu reforço pelas emissões humanas. O aquecimento provoca secas, ondas de calor, chuvas intensas e elevação do nível do mar. Outros problemas são a chuva ácida, formada por óxidos de enxofre e de nitrogênio, a poluição do ar e da água, a contaminação do solo, o desmatamento e a perda de biodiversidade.\n\nA sustentabilidade propõe atender às necessidades atuais sem comprometer as gerações futuras. Ela envolve usar energias renováveis, como a solar e a eólica, reduzir o consumo, reciclar, tratar esgoto, proteger nascentes e criar unidades de conservação. No Brasil, a conservação dos biomas Amazônia, Cerrado, Mata Atlântica, Caatinga, Pampa e Pantanal é essencial para a biodiversidade e para os serviços ecossistêmicos, como a produção de água, a polinização e a regulação do clima. Cada pessoa e cada empresa pode contribuir, mas decisões coletivas e políticas públicas também são necessárias.",
+      "formulas": [
+        "Efeito estufa natural: gases como CO₂, CH₄, N₂O e vapor d'água retêm parte do calor irradiado pela Terra",
+        "Aquecimento global: reforço do efeito estufa pela emissão humana de gases",
+        "Chuva ácida: SO₂ e NOₓ + água → ácidos que danificam plantas, solos e construções",
+        "Sustentabilidade: atender ao presente sem comprometer as gerações futuras"
+      ],
+      "examples": [
+        "Uma cidade despeja esgoto sem tratamento em um rio. As bactérias decompõem a matéria orgânica e consomem o oxigênio dissolvido na água. Com menos oxigênio, peixes morrem e o rio perde biodiversidade. Construir estações de tratamento e recuperar a vegetação das margens ajuda a reverter o problema.",
+        "Se os moradores de uma cidade passam a separar recicláveis, usar menos o carro e evitar desperdício de água, a pressão sobre aterros, combustíveis e mananciais diminui. Mas a mudança só se torna duradoura com coleta seletiva, transporte público de qualidade e fiscalização ambiental."
+      ],
+      "keyPoints": [
+        "O efeito estufa é natural; o aquecimento global atual é intensificado pelas emissões humanas.",
+        "Desmatamento e queimadas reduzem a biodiversidade e aumentam as emissões de CO₂.",
+        "A chuva ácida resulta de óxidos de enxofre e de nitrogênio liberados por fábricas e veículos.",
+        "Sustentabilidade equilibra necessidades econômicas, sociais e ambientais.",
+        "Conservar biomas protege a biodiversidade e os serviços ecossistêmicos."
+      ],
+      "exercises": [
+        {
+          "id": "bio-7ef-03-ex1",
+          "prompt": "Por que o desmatamento de uma floresta tropical contribui para o aquecimento global?",
+          "options": [
+            "Porque as árvores retiram oxigênio da atmosfera e liberam nitrogênio.",
+            "Porque a retirada da vegetação reduz a absorção de CO₂ e a queima da madeira libera gás carbônico.",
+            "Porque o solo exposto passa a refletir toda a luz solar de volta ao espaço.",
+            "Porque as árvores cortadas continuam fazendo fotossíntese por muitos anos."
+          ],
+          "answer": 1,
+          "explanation": "As árvores absorvem CO₂ pela fotossíntese e armazenam carbono na madeira. Ao derrubar e queimar a floresta, esse carbono volta para a atmosfera e reforça o efeito estufa. A fotossíntese libera oxigênio, e não o retira do ar."
+        },
+        {
+          "id": "bio-7ef-03-ex2",
+          "prompt": "Qual conjunto de medidas representa melhor o conceito de desenvolvimento sustentável?",
+          "options": [
+            "Usar energias renováveis, tratar esgoto, reciclar resíduos e criar áreas protegidas",
+            "Ampliar o desmatamento para aumentar a área de pastagens e lavouras",
+            "Priorizar o consumo imediato, mesmo que os recursos se esgotem para as próximas gerações",
+            "Substituir o transporte coletivo por carros individuais movidos a gasolina"
+          ],
+          "answer": 0,
+          "explanation": "Desenvolvimento sustentável atende às necessidades do presente sem comprometer as gerações futuras, combinando conservação ambiental, justiça social e atividade econômica. As demais alternativas priorizam o consumo imediato e aumentam a degradação ambiental."
+        }
+      ]
+    },
+    {
+      "id": "bio-7ef-04",
+      "title": "Saúde pública: saneamento, vacinas e indicadores",
+      "summary": "Saúde pública é o conjunto de ações do Estado e da sociedade para prevenir doenças e promover o bem-estar de toda a população. O saneamento básico é uma das medidas mais importantes e inclui água tratada, coleta e tratamento de esgoto, destino adequado do lixo e hábitos de higiene. Muitas doenças, como diarreias infecciosas, cólera, hepatite A e verminoses, se espalham quando água ou alimentos são contaminados por fezes. Lavar as mãos, tratar o esgoto e clorar a água interrompem essa via de transmissão.\n\nA vacinação protege o indivíduo e, quando a cobertura é alta, diminui a circulação do agente causador e protege quem não pode ser vacinado: é a imunidade coletiva. Para avaliar a saúde de uma população, usam-se indicadores como mortalidade infantil, esperança de vida ao nascer, taxa de fecundidade e cobertura vacinal. No Brasil, o Sistema Único de Saúde (SUS) garante atendimento gratuito e universal, e o Programa Nacional de Imunizações (PNI) é referência mundial. A prevenção também inclui combater mosquitos vetores, usar preservativos, fazer exames regularmente e evitar a automedicação. Informação de qualidade ajuda cada pessoa a cuidar da própria saúde e da comunidade.",
+      "formulas": [
+        "Saneamento = água tratada + esgoto tratado + lixo bem destinado + higiene",
+        "Doenças ligadas à falta de saneamento: cólera, hepatite A, diarreia infecciosa e verminoses",
+        "Mortalidade infantil = óbitos de menores de 1 ano ÷ nascidos vivos × 1.000",
+        "Imunidade coletiva: alta cobertura vacinal reduz a circulação do patógeno"
+      ],
+      "examples": [
+        "Em uma cidade de 10.000 habitantes, ocorreram 80 mortes de crianças com menos de 1 ano em um ano, com 1.000 nascidos vivos. A mortalidade infantil é 80 ÷ 1.000 × 1.000 = 80 óbitos por 1.000 nascidos vivos. Investir em pré-natal, água tratada e vacinação tende a reduzir esse indicador.",
+        "Em um bairro sem coleta de esgoto, moradores convivem com água parada e solo contaminado. Além do risco de dengue e leptospirose, aumentam os casos de diarreia. Levar saneamento, orientar o descarte do lixo e ampliar o atendimento nos postos de saúde são ações de saúde pública que reduzem várias doenças ao mesmo tempo."
+      ],
+      "keyPoints": [
+        "Saúde pública atua na prevenção e no bem-estar coletivo, não só no tratamento de doentes.",
+        "Saneamento básico previne doenças transmitidas por água e alimentos contaminados.",
+        "Alta cobertura vacinal reduz a circulação de patógenos e protege indiretamente os vulneráveis.",
+        "Mortalidade infantil e esperança de vida são indicadores da saúde de uma população.",
+        "O SUS oferece atendimento universal e o PNI coordena a vacinação no Brasil."
+      ],
+      "exercises": [
+        {
+          "id": "bio-7ef-04-ex1",
+          "prompt": "A construção de redes de esgoto e de estações de tratamento de água em uma comunidade deve reduzir principalmente a incidência de quais doenças?",
+          "options": [
+            "Daltonismo e hemofilia",
+            "Asma e rinite alérgica",
+            "Cólera, hepatite A e diarreias infecciosas",
+            "Câncer de pulmão e enfisema"
+          ],
+          "answer": 2,
+          "explanation": "Cólera, hepatite A e diarreias infecciosas são transmitidas por água e alimentos contaminados por fezes, pela via fecal-oral. Saneamento e água tratada interrompem essa transmissão. Daltonismo e hemofilia são genéticos, asma e rinite se relacionam com alergias e qualidade do ar, e câncer de pulmão e enfisema se ligam ao tabaco."
+        },
+        {
+          "id": "bio-7ef-04-ex2",
+          "prompt": "Uma campanha vacina quase toda a população de uma cidade contra uma doença contagiosa. Mesmo assim, um bebê de poucos meses, que ainda não pode receber a vacina, fica mais protegido. Esse efeito é explicado por qual conceito?",
+          "options": [
+            "Imunidade inata do bebê, que reconhece todos os antígenos.",
+            "Imunidade coletiva: com a queda da transmissão, o bebê encontra menos pessoas infectadas.",
+            "Imunidade passiva artificial, conferida por um soro.",
+            "Aumento da virulência do patógeno, que se torna menos contagioso."
+          ],
+          "answer": 1,
+          "explanation": "Quando grande parte da população está vacinada, o patógeno encontra poucos hospedeiros suscetíveis e a transmissão cai. Assim, pessoas que não podem se vacinar, como bebês e imunossuprimidos, ficam indiretamente protegidas. Isso é imunidade coletiva, diferente da imunidade inata ou da passiva por soro."
+        }
+      ]
     }
   ]
 }

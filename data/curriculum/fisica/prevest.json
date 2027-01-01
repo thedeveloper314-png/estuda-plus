@@ -75,16 +75,124 @@
         {
           "id": "fis-prevest-02-ex1",
           "prompt": "Um elevador ergue uma carga de 200 kg a 15 m de altura em 30 s (g = 10 m/s²). Qual é a potência útil média do motor?",
-          "options": ["100 W", "1 000 W", "10 000 W", "30 000 W"],
+          "options": [
+            "100 W",
+            "1 000 W",
+            "10 000 W",
+            "30 000 W"
+          ],
           "answer": 1,
           "explanation": "O trabalho para erguer a carga é W = m · g · h = 200 · 10 · 15 = 30 000 J. A potência é P = W/Δt = 30 000/30 = 1 000 W. O valor 30 000 W corresponde ao trabalho em joules, não à potência."
         },
         {
           "id": "fis-prevest-02-ex2",
           "prompt": "Uma bola de 0,5 kg é solta de uma altura de 5 m (g = 10 m/s²), desprezando a resistência do ar. Qual é a sua velocidade ao atingir o chão?",
-          "options": ["5 m/s", "7 m/s", "10 m/s", "50 m/s"],
+          "options": [
+            "5 m/s",
+            "7 m/s",
+            "10 m/s",
+            "50 m/s"
+          ],
           "answer": 2,
           "explanation": "Pela conservação da energia mecânica: m · g · h = m · v²/2 → v² = 2 · g · h = 2 · 10 · 5 = 100 → v = 10 m/s. A massa se cancela, por isso a velocidade não depende dela."
+        }
+      ]
+    },
+    {
+      "id": "fis-prevest-03",
+      "title": "Calorimetria: calor sensível, calor latente e trocas de calor",
+      "summary": "Calorimetria é a parte da termologia que mede trocas de calor. Quando um corpo recebe calor sem mudar de estado, sua temperatura sobe; se perde calor, desce. A quantidade de calor sensível é Q = m · c · ΔT, em que m é a massa, c é o calor específico e ΔT é a variação de temperatura. O calor específico indica quanta energia eleva em 1 °C a temperatura de 1 g. A água tem c = 1,0 cal/(g·°C) = 4 200 J/(kg·°C), valor alto: por isso demora mais para esquentar e esfriar que o metal ou a areia.\n\nDurante uma mudança de estado, a temperatura permanece constante e o calor recebido é chamado calor latente: Q = m · L, em que L é o calor latente específico (de fusão ou de vaporização). Para a água, L_fusão ≈ 80 cal/g e L_vaporização ≈ 540 cal/g, por isso derreter gelo ou ferver água exige bastante energia. Em um sistema isolado, a soma dos calores trocados é nula: o calor perdido por um corpo é igual ao ganho pelos outros. Isso permite calcular temperaturas finais em misturas, desde que não haja perdas para o ambiente nem mudança de estado.",
+      "formulas": [
+        "Calor sensível: Q = m · c · ΔT (sem mudança de estado)",
+        "Calor latente: Q = m · L (durante a mudança de estado, temperatura constante)",
+        "Água: c = 1,0 cal/(g·°C) = 4 200 J/(kg·°C); L_fusão ≈ 80 cal/g; L_vaporização ≈ 540 cal/g",
+        "1 cal ≈ 4,2 J",
+        "Sistema isolado: ΣQ = 0 → Q_cedido + Q_recebido = 0"
+      ],
+      "examples": [
+        "Para aquecer 200 g de água de 20 °C a 70 °C: ΔT = 50 °C e Q = m · c · ΔT = 200 · 1,0 · 50 = 10 000 cal. Em joules: 10 000 · 4,2 = 42 000 J. A mesma massa de alumínio (c ≈ 0,22 cal/(g·°C)), recebendo a mesma energia, esquentaria mais, pois precisa de menos calor por grau.",
+        "Um bloco de gelo de 50 g a 0 °C precisa receber Q = m · L = 50 · 80 = 4 000 cal para derreter completamente e virar água a 0 °C. A mesma energia, aplicada depois de derretido, aqueceria 50 g de água líquida em ΔT = Q/(m · c) = 4 000/(50 · 1,0) = 80 °C. Isso mostra como o calor latente de fusão é grande."
+      ],
+      "keyPoints": [
+        "Q = m · c · ΔT mede o calor sensível, que muda a temperatura.",
+        "Q = m · L mede o calor latente, que muda o estado sem mudar a temperatura.",
+        "A água tem calor específico alto: 1,0 cal/(g·°C) = 4 200 J/(kg·°C).",
+        "Para a água: L_fusão ≈ 80 cal/g e L_vaporização ≈ 540 cal/g; 1 cal ≈ 4,2 J.",
+        "Em sistema isolado, ΣQ = 0: o calor cedido por um corpo é absorvido pelos outros."
+      ],
+      "exercises": [
+        {
+          "id": "fis-prevest-03-ex1",
+          "prompt": "Qual quantidade de calor é necessária para aquecer 500 g de água de 25 °C a 75 °C, sem mudança de estado? (c = 1,0 cal/(g·°C))",
+          "options": [
+            "12 500 cal",
+            "25 000 cal",
+            "37 500 cal",
+            "50 000 cal"
+          ],
+          "answer": 1,
+          "explanation": "ΔT = 75 − 25 = 50 °C e Q = m · c · ΔT = 500 · 1,0 · 50 = 25 000 cal. O valor 12 500 cal viria de usar a temperatura final no lugar da variação (500 · 1,0 · 25), e 37 500 cal de usar 75 °C em vez de ΔT."
+        },
+        {
+          "id": "fis-prevest-03-ex2",
+          "prompt": "Em um copo térmico ideal, 100 g de água a 80 °C são misturados a 100 g de água a 20 °C. Qual é a temperatura final de equilíbrio?",
+          "options": [
+            "20 °C",
+            "40 °C",
+            "50 °C",
+            "80 °C"
+          ],
+          "answer": 2,
+          "explanation": "Como as massas e o calor específico são iguais, a água quente cede exatamente o calor que a fria recebe, então a temperatura final fica na média: (80 + 20)/2 = 50 °C. Para conferir: Q_cedido = 100 · 1,0 · (50 − 80) = −3 000 cal e Q_recebido = 100 · 1,0 · (50 − 20) = +3 000 cal; a soma é zero."
+        }
+      ]
+    },
+    {
+      "id": "fis-prevest-04",
+      "title": "Impulso, quantidade de movimento e colisões no ENEM",
+      "summary": "Quantidade de movimento (momento linear) é o produto da massa pela velocidade: Q = m · v, grandeza vetorial medida em kg·m/s. Uma força resultante que age durante um intervalo de tempo produz impulso: I = F · Δt. Pelo teorema do impulso, o impulso da força resultante é igual à variação da quantidade de movimento: I = ΔQ = m · v_final − m · v_inicial. É por isso que airbags e cintos funcionam: ao aumentar o tempo de contato na colisão, reduzem a força média sobre os ocupantes para a mesma variação de velocidade.\n\nSe não houver força externa resultante, a quantidade de movimento total de um sistema se conserva. Em uma colisão ou explosão, isso permite prever velocidades finais. Nas elásticas, a quantidade de movimento e a energia cinética total se conservam, como em bolas de bilhar ideais. Nas inelásticas, a quantidade de movimento se conserva, mas parte da energia cinética vira calor, som e deformação; quando os corpos seguem juntos, a colisão é perfeitamente inelástica. O coeficiente de restituição mede a razão entre as velocidades relativas de afastamento e de aproximação, valendo 1 no caso elástico e 0 no perfeitamente inelástico.",
+      "formulas": [
+        "Quantidade de movimento: Q = m · v (kg·m/s, vetorial)",
+        "Impulso: I = F · Δt (N·s)",
+        "Teorema do impulso: I = ΔQ = m · v − m · v₀",
+        "Conservação: sem força externa resultante, Q_total inicial = Q_total final",
+        "Colisão perfeitamente inelástica: Q_antes = (m₁ + m₂) · v_depois; elástica: e = 1; perfeitamente inelástica: e = 0"
+      ],
+      "examples": [
+        "Uma bola de 0,5 kg chega à parede a 10 m/s e volta a 8 m/s na direção horizontal. Adotando o sentido de ida como positivo: Q_inicial = 0,5 · 10 = 5 kg·m/s; Q_final = 0,5 · (−8) = −4 kg·m/s. ΔQ = −4 − 5 = −9 kg·m/s, então o impulso da parede tem módulo 9 N·s, apontado para trás.",
+        "Um carrinho de 2 kg a 3 m/s colide com outro de 1 kg inicialmente parado e os dois seguem juntos. Conservando a quantidade de movimento: 2 · 3 + 1 · 0 = (2 + 1) · v → v = 6/3 = 2 m/s. A energia cinética cai de 9 J (antes: 2 · 3²/2) para 6 J (depois: 3 · 2²/2): 3 J se dissiparam."
+      ],
+      "keyPoints": [
+        "Q = m · v é vetorial e mede a dificuldade de parar um corpo.",
+        "Impulso: I = F · Δt, e I = ΔQ (teorema do impulso).",
+        "O airbag aumenta o tempo de colisão e reduz a força média para a mesma variação de Q.",
+        "Sem forças externas, a quantidade de movimento total se conserva em colisões e explosões.",
+        "Elástica: conserva Q e energia cinética; perfeitamente inelástica: corpos seguem juntos e parte da energia cinética se dissipa."
+      ],
+      "exercises": [
+        {
+          "id": "fis-prevest-04-ex1",
+          "prompt": "Um jogador chuta uma bola de 0,4 kg que estava parada, imprimindo-lhe velocidade de 20 m/s. Se o contato com o pé durou 0,05 s, qual foi a força média exercida sobre a bola?",
+          "options": [
+            "0,4 N",
+            "8 N",
+            "80 N",
+            "160 N"
+          ],
+          "answer": 3,
+          "explanation": "ΔQ = m · v − 0 = 0,4 · 20 = 8 kg·m/s, que é igual ao impulso I = F · Δt. Logo, F = 8/0,05 = 160 N. O valor 8 N corresponderia ao próprio impulso, esquecendo de dividir pelo tempo de contato."
+        },
+        {
+          "id": "fis-prevest-04-ex2",
+          "prompt": "Em uma colisão perfeitamente inelástica entre dois corpos em um sistema isolado, o que se conserva?",
+          "options": [
+            "A quantidade de movimento total e a energia cinética total",
+            "A quantidade de movimento total, mas não a energia cinética total",
+            "Apenas a energia cinética total",
+            "Nem a quantidade de movimento nem a energia cinética"
+          ],
+          "answer": 1,
+          "explanation": "Em qualquer colisão de um sistema isolado, a quantidade de movimento total se conserva, pois não há força externa resultante. Na colisão perfeitamente inelástica, os corpos seguem juntos e parte da energia cinética se transforma em calor, som e deformação, por isso a energia cinética total diminui."
         }
       ]
     }

@@ -95,6 +95,101 @@
           "explanation": "Em B, a vírgula isola o adjunto adverbial deslocado 'Ontem à tarde', e não separa o sujeito ('os alunos do 9º ano') do verbo ('apresentaram'). Em A, a vírgula separa o sujeito de parte do seu complemento; em C e D, há vírgulas separando sujeito e verbo e o verbo do seu complemento, o que é incorreto."
         }
       ]
+    },
+    {
+      "id": "red-9ef-03",
+      "title": "Falácias e senso comum: reconhecer argumentos fracos para não usá-los",
+      "summary": "Argumentar não é apenas discordar com energia; é oferecer razões que sustentem uma ideia. Muitas vezes, porém, uma opinião parece convincente só porque é repetida com segurança: é o caso do senso comum ('todo mundo diz que...') e das falácias, que são erros de raciocínio que parecem válidos, mas não provam o que afirmam. Aprender a reconhecê-los ajuda a ler críticas com desconfiança e a melhorar os próprios textos.\n\nAlguns exemplos são comuns. A generalização precipitada conclui a partir de poucos casos: 'um colega foi mal na prova, logo o professor é ruim'. O ataque à pessoa (ad hominem) desqualifica quem fala em vez de discutir o que diz. O apelo à emoção substitui argumentos por pena ou medo. A falsa causa confunde coincidência com relação de causa ('depois disso, logo por causa disso'). Há ainda o apelo à popularidade ('todos fazem, então está certo') e a circularidade, que repete a tese como se fosse prova. Para não cair nessas armadilhas, pergunte-se: quais são as evidências? Elas bastam? Há outra explicação possível?",
+      "formulas": [
+        "Falácia = erro de raciocínio que parece convincente, mas não sustenta a conclusão.",
+        "Cuidado com: generalização, ataque à pessoa, apelo à emoção, falsa causa, popularidade e circularidade.",
+        "Pergunta de controle: que evidência concreta existe para essa afirmação?",
+        "Senso comum é opinião repetida sem verificação; não substitui argumento."
+      ],
+      "examples": [
+        "'Todos os meus amigos acham que as aulas deveriam ser mais curtas, então a escola deveria encurtar as aulas.' O trecho apela à popularidade: a quantidade de pessoas que acreditam em algo não prova que é justo ou verdadeiro.",
+        "'O time perdeu depois que um torcedor usou uma camiseta nova; a camiseta trouxe azar.' Aqui se confunde sucessão no tempo com causa: a coincidência não demonstra relação de causa."
+      ],
+      "keyPoints": [
+        "Falácias parecem argumentos válidos, mas não provam a conclusão.",
+        "Generalizar a partir de poucos casos e atacar a pessoa são falácias frequentes.",
+        "Popularidade e emoção não substituem evidências.",
+        "Antes de aceitar ou escrever uma opinião, pergunte: qual é a prova?"
+      ],
+      "exercises": [
+        {
+          "id": "red-9ef-03-ex1",
+          "prompt": "Um texto afirma: 'O projeto de lei é péssimo, afinal, quem o defendeu é um político desonesto.' O problema desse argumento é que ele:",
+          "options": [
+            "apresenta dados insuficientes sobre o custo do projeto.",
+            "ataca a pessoa em vez de discutir o conteúdo do projeto: é um ataque à pessoa (ad hominem).",
+            "usa palavras difíceis demais para o leitor.",
+            "conta uma história longa antes de apresentar a opinião."
+          ],
+          "answer": 1,
+          "explanation": "O argumento desqualifica quem defende o projeto, e não o projeto em si: é o ataque à pessoa. Ainda que o político fosse desonesto, isso não provaria que a lei é ruim; seria preciso discutir o conteúdo dela."
+        },
+        {
+          "id": "red-9ef-03-ex2",
+          "prompt": "Leia: 'Depois que a escola pintou o corredor de azul, as notas dos alunos melhoraram. Portanto, pintar de azul aumentou o desempenho.' Qual falácia aparece nesse raciocínio?",
+          "options": [
+            "Falsa causa: conclui que a pintura provocou a melhora só porque veio antes, sem descartar outras explicações.",
+            "Ataque à pessoa: desqualifica quem pintou o corredor.",
+            "Apelo à autoridade: cita um especialista famoso sem nomear.",
+            "Falsa analogia: compara dois lugares diferentes."
+          ],
+          "answer": 0,
+          "explanation": "O raciocínio toma uma sucessão no tempo (pintura e depois melhora) como relação de causa, sem considerar outros fatores, como novas metodologias ou mudanças na avaliação: é falsa causa. Não há ataque a pessoas nem citação de autoridade."
+        }
+      ]
+    },
+    {
+      "id": "red-9ef-04",
+      "title": "Crônica: transformar uma cena do cotidiano em reflexão",
+      "summary": "A crônica nasce do encontro entre jornalismo e literatura: é um texto curto, geralmente publicado em jornal ou revista, que parte de um fato banal do dia a dia — uma fila, uma chuva, um ônibus atrasado — e o transforma em algo revelador. O cronista observa o comum com olhar próprio, às vezes humorístico, às vezes poético ou melancólico, e termina quase sempre com uma reflexão ou uma virada inesperada.\n\nNa estrutura, a crônica costuma ser simples: um fato cotidiano abre o texto; o narrador descreve a cena com detalhes e, a partir dela, divaga, lembra histórias, estabelece comparações ou comenta costumes. O tempo costuma ser curto, e o espaço pode ser uma sala de espera, um ponto de ônibus ou a própria casa. A linguagem fica mais próxima da conversa do que a dissertação, com frases leves, diálogos e humor, mas sem abandonar a coesão. Para escrever uma boa crônica, escolha uma cena pequena que você tenha presenciado, conte-a em poucos parágrafos e procure nela algo que sirva ao leitor: uma crítica aos costumes, uma emoção compartilhada ou uma pergunta que fique ecoando.",
+      "formulas": [
+        "Crônica = fato cotidiano + olhar pessoal + reflexão ou virada.",
+        "Estrutura comum: cena inicial → desenvolvimento com divagações e detalhes → fechamento reflexivo.",
+        "Ponto de vista: narrador em 1ª ou 3ª pessoa, às vezes confundido com o próprio cronista.",
+        "Linguagem próxima da conversa, com humor, lirismo e diálogos.",
+        "Tema pequeno, reflexão ampla: o cotidiano vira pretexto para pensar sobre a vida."
+      ],
+      "examples": [
+        "'A fila do banco andava dez minutos por hora. À minha frente, um senhor de chapéu contava as pessoas e resmungava sozinho, como quem fazia um inventário da paciência alheia.' A crônica parte de uma cena banal e já imprime um olhar irônico e observador.",
+        "'O guarda-chuva dobrado no canto da sala me lembrou de que a chuva prometeu visitar minha rua e não veio. Às vezes, as promessas também se molham.' O fechamento transforma um objeto do cotidiano em reflexão, com virada poética."
+      ],
+      "keyPoints": [
+        "A crônica parte de um fato banal e o transforma em texto literário.",
+        "Costuma ser curta, com linguagem leve e olhar pessoal.",
+        "A estrutura vai da cena cotidiana para uma reflexão ou virada final.",
+        "O cronista observa detalhes que passam despercebidos no dia a dia."
+      ],
+      "exercises": [
+        {
+          "id": "red-9ef-04-ex1",
+          "prompt": "Qual característica é típica da crônica?",
+          "options": [
+            "Partir de um fato comum do dia a dia e, a partir dele, construir uma reflexão com olhar pessoal.",
+            "Apresentar dados estatísticos e fontes oficiais, como uma reportagem.",
+            "Defender uma tese controversa com argumentos longos e repertório filosófico.",
+            "Ensinar passo a passo a fazer uma receita ou montar um móvel."
+          ],
+          "answer": 0,
+          "explanation": "A crônica parte do cotidiano e o transforma em reflexão com voz própria, em linguagem leve. Reportagem (B) e texto dissertativo (C) têm outras finalidades, e instruções passo a passo (D) pertencem ao texto instrucional."
+        },
+        {
+          "id": "red-9ef-04-ex2",
+          "prompt": "Leia o trecho: 'Naquela segunda-feira, o despertador tocou tão alto que o cachorro saiu correndo da sala. Foi então que percebi: nunca saberemos se ele fugia do barulho ou nos avisava de que o dia começava de verdade.' Em que momento o trecho se aproxima da reflexão típica da crônica?",
+          "options": [
+            "Na primeira frase, ao mencionar a segunda-feira.",
+            "No meio, ao dizer que o cachorro saiu correndo da sala.",
+            "No fim, quando o narrador transforma o episódio do cachorro em uma pergunta reflexiva sobre o começo do dia.",
+            "Em nenhum momento, pois o texto apenas descreve uma receita."
+          ],
+          "answer": 2,
+          "explanation": "A narrativa da cena (despertador, cachorro correndo) é o ponto de partida; no desfecho, o narrador extrai dela uma reflexão bem-humorada, que é a marca da crônica. A e B ainda são apenas narração de fatos, e D interpreta o gênero de forma errada."
+        }
+      ]
     }
   ]
 }

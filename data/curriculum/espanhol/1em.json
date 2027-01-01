@@ -80,6 +80,104 @@
           "explanation": "O condicional 'podrías' + 'por favor' torna o pedido cortês: '¿Podrías ayudarme, por favor?' (Você poderia me ajudar, por favor?). 'Ayúdame ahora' é uma ordem direta; '¿Puedes ayudarme?' é mais informal; 'Te ayudo mañana' é uma oferta de ajuda, não um pedido."
         }
       ]
+    },
+    {
+      "id": "esp-1em-03",
+      "title": "Por y para: causa, finalidad, destino y plazo",
+      "summary": "As preposições **por** e **para** são parecidas, mas têm usos diferentes e aparecem sempre nas provas. Usamos **para** para indicar **finalidade** (*Estudio para aprender* = Estudo para aprender; *Trabajo para ayudar a mi familia*), **destinatário** (*Este regalo es para ti* = Este presente é para você), **destino** (*Salgo para Madrid mañana* = Saio para Madri amanhã), **prazo** (*Necesito el libro para el lunes* = Preciso do livro até segunda) e **opinião**: *Para mí, es una buena idea*.\n\nUsamos **por** para indicar **causa ou motivo** (*¿Por qué estudias español? — Porque me gusta viajar*; *Gracias por tu ayuda*), **meio** (*Te aviso por correo* = Aviso você por e-mail), **lugar aproximado ou passagem** (*Camino por el parque* = ando pelo parque), **troca** (*Cambié el libro por un cuaderno*), **preço** (*Lo compré por veinte euros*) e **agente** da voz passiva (*La novela fue escrita por García Márquez*). Expressões frequentes: *por la mañana* (de manhã), *por favor*, *por eso*, *por supuesto*, *para siempre* (para sempre). Dica prática: *para* costuma olhar para o futuro (objetivo, destino, prazo); *por* aponta para a origem, o motivo ou o caminho. Compare: *Estudio inglés para viajar* (meta) e *Estudio inglés por trabajo* (motivo).",
+      "formulas": [
+        "para + finalidade: Estudio para aprender.",
+        "para + destinatário / destino / prazo: Es para ti. / Salgo para Lima. / Para el lunes.",
+        "por + causa / motivo: Gracias por la ayuda. / ¿Por qué...? — Porque...",
+        "por + meio / lugar / troca / preço: por correo, por el parque, por veinte euros",
+        "Fijas: por favor, por eso, por supuesto, por la mañana; para siempre"
+      ],
+      "examples": [
+        "'¿Por qué estudias español? — Para viajar por América Latina.' — Por que você estuda espanhol? — Para viajar pela América Latina. 'Por' pergunta a causa; 'para' introduz o objetivo.",
+        "'Compré este libro por diez euros para regalar a mi amiga.' — Comprei este livro por dez euros para dar de presente à minha amiga. 'Por' indica preço e 'para' indica finalidade."
+      ],
+      "keyPoints": [
+        "'para' expressa finalidade, destinatário, destino e prazo.",
+        "'por' expressa causa, meio, passagem, troca e preço.",
+        "Pergunte com '¿Por qué...?' e responda com 'porque...' (junto).",
+        "Expressões fixas: por favor, por eso, por supuesto, por la mañana, para siempre.",
+        "Na dúvida: objetivo/futuro → para; motivo/origem → por."
+      ],
+      "exercises": [
+        {
+          "id": "esp-1em-03-ex1",
+          "prompt": "Complete: 'Estudio mucho ___ aprobar el examen, pero lo hago ___ mis padres.'",
+          "options": [
+            "por / para",
+            "para / por",
+            "para / para",
+            "por / por"
+          ],
+          "answer": 1,
+          "explanation": "'Para aprobar' indica finalidade (objetivo) e 'por mis padres' indica o motivo. Por isso a sequência correta é 'para / por'."
+        },
+        {
+          "id": "esp-1em-03-ex2",
+          "prompt": "Qual frase usa 'por' e 'para' corretamente?",
+          "options": [
+            "Este regalo es por ti y lo compré para veinte euros.",
+            "Gracias para tu ayuda; lo hice por ti.",
+            "Este regalo es para ti y lo compré por veinte euros.",
+            "Salgo por Madrid mañana para la mañana."
+          ],
+          "answer": 2,
+          "explanation": "'Para ti' indica destinatário e 'por veinte euros' indica preço. Na primeira, as preposições estão invertidas; na segunda, o correto seria 'Gracias por tu ayuda'; na última, 'Salgo para Madrid' (destino)."
+        }
+      ]
+    },
+    {
+      "id": "esp-1em-04",
+      "title": "Pronombres de objeto directo e indirecto: lo, la, le, les y se lo",
+      "summary": "Os **pronomes de objeto directo** substituem o que recebe a ação: *lo* (masculino singular), *la* (feminino singular), *los* e *las* (plurais). Respondem à pergunta *¿qué?* ou *¿a quién?*: *¿Compraste el pan? — Sí, lo compré*; *¿Viste a las chicas? — Sí, las vi*. Os **pronomes de objeto indirecto** indicam quem recebe algo: *me, te, le, nos, os, les*: *Escribí una carta a mi abuela → Le escribí una carta*; *¿Me prestas tu libro?* (Você me empresta seu livro?).\n\nNa posição, o pronome vem **antes** do verbo conjugado (*Lo quiero*) ou **ligado** ao infinitivo (*Quiero verlo*), ao gerúndio (*Estoy leyéndolo*) e ao imperativo afirmativo (*Léelo*). No imperativo negativo e nas formas compostas, volta para antes: *No lo leas*; *¿Lo has visto?* Quando *le* ou *les* aparecem antes de *lo, la, los, las*, viram **se**: *Se lo dije a Juan* (Disse isso a Juan); *¿Me lo prestas?*; *No se lo cuentes a nadie*. Para evitar ambiguidade, pode-se acrescentar *a él, a ella, a usted, a ellos*: *Se lo di a ella*. Para pessoas, o objeto indireto costuma ser reforçado por *a*: *Le dije la verdad a Juan* ou *Se la dije a Juan*.",
+      "formulas": [
+        "Objeto direto: lo, la, los, las: ¿Compraste el pan? — Sí, lo compré.",
+        "Objeto indireto: me, te, le, nos, os, les: Le escribí una carta a mi abuela.",
+        "Posição: antes do verbo conjugado (Lo quiero) ou ligado ao infinitivo/gerúndio/imperativo (Quiero verlo, Léelo).",
+        "le/les + lo/la/los/las → se lo, se la, se los, se las: Se lo dije.",
+        "Negativo antes: No lo hagas. / ¿Lo has visto?"
+      ],
+      "examples": [
+        "'¿Compraste las entradas? — Sí, las compré ayer.' — Você comprou os ingressos? — Sim, comprei-os ontem. 'Las' substitui 'las entradas' (feminino plural).",
+        "'¿Le dijiste la verdad a tu madre? — Sí, se la dije.' — Você contou a verdade à sua mãe? — Sim, contei a verdade a ela. 'Le' + 'la' vira 'se la'."
+      ],
+      "keyPoints": [
+        "Substituem o objeto direto: lo, la, los, las (gênero e número do objeto).",
+        "Substituem o objeto indireto: me, te, le, nos, os, les.",
+        "Antes do verbo conjugado (Lo quiero) ou ligado ao infinitivo (Quiero verlo).",
+        "le/les + lo/la/los/las → se lo, se la...: Se lo dije a ella.",
+        "Imperativo afirmativo liga (Dime); negativo separa: No me digas."
+      ],
+      "exercises": [
+        {
+          "id": "esp-1em-04-ex1",
+          "prompt": "Substitua o objeto: '¿Compraste el libro? — Sí, ___ compré ayer, y también ___ regalé a mi hermano.'",
+          "options": [
+            "lo / se lo",
+            "lo / le lo",
+            "la / se lo",
+            "lo / se la"
+          ],
+          "answer": 0,
+          "explanation": "Para 'el libro' (masculino singular) usamos 'lo': 'Sí, lo compré ayer'. Ao dar o livro a alguém, 'le' + 'lo' vira 'se lo': 'se lo regalé a mi hermano'. 'Le lo' não existe; 'la' seria feminino."
+        },
+        {
+          "id": "esp-1em-04-ex2",
+          "prompt": "Qual é a forma correta de dizer 'Não conte isso a ela' em espanhol?",
+          "options": [
+            "No le lo digas a ella.",
+            "No díselo a ella.",
+            "No digas se lo a ella.",
+            "No se lo digas a ella."
+          ],
+          "answer": 3,
+          "explanation": "No imperativo negativo, o pronome vem antes do verbo, e 'le' + 'lo' se transforma em 'se lo': 'No se lo digas a ella'. 'Le lo' não existe, 'díselo' é afirmativo e os pronomes não ficam depois do verbo no negativo."
+        }
+      ]
     }
   ]
 }

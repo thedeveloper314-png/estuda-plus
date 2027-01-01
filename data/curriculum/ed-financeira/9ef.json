@@ -97,6 +97,102 @@
           "explanation": "ICMS e IPI são impostos indiretos: incidem sobre a circulação de mercadorias ou sobre produtos industrializados e são embutidos no preço pago pelo consumidor. Não são contribuições de melhoria nem taxas por uso de serviço específico, e não são classificados como diretos."
         }
       ]
+    },
+    {
+      "id": "fin-9ef-03",
+      "title": "Bancos, Banco Central e o sistema financeiro: como o dinheiro circula",
+      "summary": "O **sistema financeiro** é o conjunto de instituições e regras que permite ao dinheiro circular entre quem tem sobra e quem precisa de recursos. Quando uma pessoa guarda dinheiro em uma conta ou aplicação, o banco pode emprestar parte desse valor a outras pessoas e empresas, cobrando juros. Ao mesmo tempo, quem guardou recebe uma remuneração. Assim, os bancos funcionam como intermediários: captam recursos de um lado e concedem crédito do outro.\n\nNo Brasil, o **Banco Central do Brasil (BCB)** é a autoridade que cuida da estabilidade da moeda e do poder de compra do dinheiro. Entre suas funções estão controlar a quantidade de dinheiro em circulação, regular e fiscalizar instituições financeiras, autorizar o funcionamento de bancos e operar o Pix. Para controlar a inflação, o BCB usa a taxa básica de juros, a **Selic**, que influencia os juros cobrados em empréstimos e os rendimentos de aplicações. Já o Conselho Monetário Nacional (CMN) define as diretrizes do sistema. Cuidar bem do próprio dinheiro envolve entender esse ambiente, desconfiar de instituições não autorizadas e nunca tomar decisões sozinho na adolescência.",
+      "formulas": [
+        "Intermediação financeira: captar recursos de poupadores e conceder crédito a tomadores.",
+        "Juros para quem poupa = remuneração; juros para quem toma crédito = custo.",
+        "Selic = taxa básica de juros da economia, definida nas reuniões do Copom (Banco Central).",
+        "Banco Central: regula, fiscaliza e autoriza instituições financeiras e opera o Pix."
+      ],
+      "examples": [
+        "Uma família deposita R$ 1.000,00 em uma aplicação. O banco usa parte desse dinheiro para conceder um empréstimo a uma empresa, que pagará juros pelo crédito. Parte dos juros pagos pela empresa remunera a aplicação da família.",
+        "Se o Banco Central eleva a taxa Selic, os empréstimos e financiamentos tendem a ficar mais caros, o que ajuda a conter a inflação ao reduzir o consumo. Ao mesmo tempo, aplicações que acompanham a Selic tendem a render mais."
+      ],
+      "keyPoints": [
+        "Bancos intermediários captam dinheiro de quem poupa e emprestam a quem precisa.",
+        "Quem aplica recebe juros; quem toma crédito paga juros.",
+        "O Banco Central regula e fiscaliza o sistema financeiro e opera o Pix.",
+        "A Selic é a taxa básica de juros e influencia o crédito e as aplicações.",
+        "Antes de usar qualquer serviço financeiro, confirme se a instituição é autorizada e fale com os responsáveis."
+      ],
+      "exercises": [
+        {
+          "id": "fin-9ef-03-ex1",
+          "prompt": "Qual é o papel principal dos bancos na intermediação financeira?",
+          "options": [
+            "Criar dinheiro sem nenhuma regra.",
+            "Guardar dinheiro apenas de grandes empresas.",
+            "Captar recursos de quem tem sobra e conceder crédito a quem precisa, cobrando juros.",
+            "Definir a taxa Selic todos os meses."
+          ],
+          "answer": 2,
+          "explanation": "Os bancos captam recursos de poupadores e os emprestam a pessoas e empresas, cobrando juros dos tomadores e remunerando os aplicadores. A definição da Selic é feita pelo Copom, no Banco Central, e não pelos bancos comerciais. Instituições financeiras atuam dentro de regras do sistema financeiro."
+        },
+        {
+          "id": "fin-9ef-03-ex2",
+          "prompt": "O que é a taxa Selic?",
+          "options": [
+            "A taxa básica de juros da economia, que influencia o crédito e os rendimentos.",
+            "O imposto cobrado sobre compras internacionais.",
+            "O valor médio do frete nas compras online.",
+            "A taxa fixa de câmbio do dólar."
+          ],
+          "answer": 0,
+          "explanation": "A Selic é a taxa básica de juros da economia brasileira, definida pelo Copom nas reuniões do Banco Central. Ela serve de referência para empréstimos, financiamentos e rendimentos de aplicações. Não é imposto, frete nem taxa de câmbio."
+        }
+      ]
+    },
+    {
+      "id": "fin-9ef-04",
+      "title": "Dívidas fora de controle: priorizar, negociar e reconstruir o orçamento",
+      "summary": "Quando as dívidas se acumulam e o salário já não cobre os pagamentos, o primeiro passo é parar de esconder o problema e listar tudo: credor, valor total, taxa de juros, parcelas e datas de vencimento. Dívidas caras, como cartão de crédito, cheque especial e carnês atrasados, costumam consumir grande parte da renda. Ordenar as dívidas da maior para a menor taxa de juros ajuda a decidir o que pagar primeiro, sem deixar de lado as despesas essenciais, como moradia, alimentação e saúde.\n\nDepois, é hora de **negociar**. O devedor pode procurar o credor ou os canais oficiais de atendimento, pedir condições por escrito e desconfiar de intermediários que cobram adiantado prometendo limpar o nome. Fazer uma proposta realista, com valor de entrada e parcela que caiba no orçamento, evita novos atrasos. Também é importante não fazer novas dívidas para pagar dívidas antigas e evitar empréstimos emergenciais de juros altos. Para adolescentes, a orientação é que dívidas e negociações sejam sempre conduzidas pelos pais ou responsáveis; o jovem pode ajudar reunindo contas, conferindo prazos e estudando alternativas.",
+      "formulas": [
+        "Total devido = valor original + juros + multa + encargos.",
+        "Prioridade de pagamento: despesas essenciais primeiro; dívidas da maior para a menor taxa de juros.",
+        "Parcela sustentável = valor que cabe no orçamento após as despesas essenciais.",
+        "Acordo seguro: registrar por escrito valor, parcela, prazo e consequências."
+      ],
+      "examples": [
+        "Uma família deve R$ 1.000,00 no cartão a 12% ao mês e R$ 800,00 em um carnê a 3% ao mês. Os juros mensais são R$ 120,00 no cartão e R$ 24,00 no carnê. A dívida do cartão consome mais orçamento em juros e deve ser priorizada.",
+        "Um estudante percebe que um site oferece limpar o nome se ele pagar uma taxa por Pix antes do acordo. Ele não envia dinheiro e avisa aos pais, que procuram o credor pelos canais oficiais para negociar. Acordos não exigem pagamento adiantado a intermediários desconhecidos."
+      ],
+      "keyPoints": [
+        "Listar todas as dívidas, com juros e vencimentos, é o primeiro passo.",
+        "Priorize despesas essenciais e negocie primeiro as dívidas com juros mais altos.",
+        "Negocie direto com o credor por canais oficiais e peça o acordo por escrito.",
+        "Não faça novas dívidas para pagar dívidas antigas.",
+        "Adolescentes devem envolver pai, mãe ou responsável em qualquer decisão sobre dívidas."
+      ],
+      "exercises": [
+        {
+          "id": "fin-9ef-04-ex1",
+          "prompt": "Uma família tem duas dívidas atrasadas: R$ 1.000,00 no cartão de crédito, com juros de 12% ao mês, e R$ 800,00 em um carnê, com juros de 3% ao mês. Supondo que os juros incidam sobre o saldo inteiro, qual dívida gera mais juros em um mês e deve ser priorizada?",
+          "options": [
+            "O carnê, porque o juro mensal é de R$ 24,00.",
+            "O cartão, porque o juro mensal é de R$ 120,00.",
+            "As duas geram exatamente os mesmos juros.",
+            "Nenhuma das duas, pois juros só existem para quem tem dinheiro guardado."
+          ],
+          "answer": 1,
+          "explanation": "12% de R$ 1.000,00 é R$ 120,00, e 3% de R$ 800,00 é R$ 24,00. O cartão gera juros muito maiores por mês, por isso concentrar o pagamento nele reduz mais rápido o valor total devido. Juros também são cobrados de quem está devendo, não só de quem guarda dinheiro."
+        },
+        {
+          "id": "fin-9ef-04-ex2",
+          "prompt": "O que fazer ao receber uma mensagem oferecendo limpar o nome em troca de um pagamento antecipado por Pix a uma empresa desconhecida?",
+          "options": [
+            "Pagar imediatamente, porque a oferta é urgente.",
+            "Enviar fotos de documentos pessoais para comprovar a dívida.",
+            "Compartilhar a senha do banco para a empresa negociar.",
+            "Não pagar, guardar a mensagem e avisar aos pais ou responsáveis para buscar o credor pelos canais oficiais."
+          ],
+          "answer": 3,
+          "explanation": "Negociações sérias são feitas com o próprio credor, por canais oficiais, e não exigem pagamento antecipado a intermediários desconhecidos. Enviar documentos, senhas ou dinheiro a um golpista pode gerar novos prejuízos. O caminho seguro é envolver os responsáveis e registrar tudo."
+        }
+      ]
     }
   ]
 }

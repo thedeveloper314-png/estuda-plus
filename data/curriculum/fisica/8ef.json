@@ -27,7 +27,12 @@
         {
           "id": "fis-8ef-01-ex1",
           "prompt": "Em um circuito, a corrente é de 2 A. Qual é a carga que passa por um ponto do condutor em 10 s?",
-          "options": ["0,2 C", "5 C", "20 C", "120 C"],
+          "options": [
+            "0,2 C",
+            "5 C",
+            "20 C",
+            "120 C"
+          ],
           "answer": 2,
           "explanation": "De I = Q/Δt, vem Q = I · Δt = 2 A · 10 s = 20 C. As alternativas 0,2 C e 5 C vêm de dividir ou inverter os números em vez de multiplicar."
         },
@@ -70,7 +75,12 @@
         {
           "id": "fis-8ef-02-ex1",
           "prompt": "Um grito é ouvido com eco 2 s depois de ter sido emitido, num local onde o som anda a 340 m/s. A que distância está a superfície que refletiu o som?",
-          "options": ["170 m", "340 m", "680 m", "1 360 m"],
+          "options": [
+            "170 m",
+            "340 m",
+            "680 m",
+            "1 360 m"
+          ],
           "answer": 1,
           "explanation": "Em 2 s o som vai até a superfície e volta, percorrendo o dobro da distância. Assim, d = v · Δt/2 = 340 · 2/2 = 340 m. O valor 680 m seria a distância se o som só fizesse a ida."
         },
@@ -85,6 +95,103 @@
           ],
           "answer": 3,
           "explanation": "O som é uma onda mecânica: depende de um meio material (ar, água ou sólido) para vibrar e se propagar. A luz é uma onda eletromagnética e não precisa de meio, por isso atravessa o vácuo do espaço."
+        }
+      ]
+    },
+    {
+      "id": "fis-8ef-03",
+      "title": "Do olho à câmera: como a luz forma imagens",
+      "summary": "A luz se propaga em linha reta em meios homogêneos, e isso permite formar imagens. Em uma câmara escura de orifício, um pequeno furo deixa passar raios de luz que desenham na parede oposta uma imagem invertida do objeto. Quanto mais distante o objeto do furo, menor a imagem; quanto mais distante o furo da parede, maior a imagem. Câmeras e olhos funcionam de modo semelhante: a luz entra por uma abertura e é concentrada sobre uma superfície sensível — o sensor da câmera ou a retina.\n\nNo olho humano, a córnea e o cristalino funcionam como lentes convergentes que focam a luz na retina. A íris regula a quantidade de luz pela pupila: na claridade, a pupila se fecha; no escuro, se dilata. O cristalino ainda muda de forma para focalizar objetos próximos ou distantes, propriedade chamada acomodação visual. Quando o globo ocular é alongado demais ou a lente é forte demais, a imagem de objetos distantes se forma antes da retina: é a miopia, corrigida com lentes divergentes. Na hipermetropia, ocorre o contrário e usam-se lentes convergentes. Na câmera, o conjunto de lentes faz o papel do cristalino, e o sensor, o da retina.",
+      "formulas": [
+        "Câmara escura: a imagem é invertida; objeto mais longe do furo → imagem menor",
+        "Olho: córnea e cristalino = lentes convergentes; retina = onde a imagem nítida se forma",
+        "Acomodação visual: o cristalino muda de forma para focar de perto e de longe",
+        "Miopia: imagem antes da retina → lente divergente; hipermetropia: imagem depois da retina → lente convergente"
+      ],
+      "examples": [
+        "Em um eclipse solar, a luz do Sol que passa por uma pequena fresta entre as folhas de uma árvore projeta no chão várias imagens em forma de crescente. Cada fresta funciona como o furo de uma câmara escura e forma uma imagem invertida do Sol.",
+        "Uma pessoa míope vê bem de perto, mas embaçado de longe, porque em seu olho a imagem de objetos distantes se forma antes da retina. Ao usar óculos com lentes divergentes, os raios de luz se espalham um pouco antes de entrar no olho, e a imagem se forma exatamente sobre a retina."
+      ],
+      "keyPoints": [
+        "A luz viaja em linha reta: em uma câmara escura, a imagem fica invertida.",
+        "Na câmara escura, o tamanho da imagem depende das distâncias entre objeto, furo e parede.",
+        "No olho, córnea e cristalino focalizam a luz na retina; a íris controla a entrada de luz pela pupila.",
+        "Miopia: imagem antes da retina, corrigida com lente divergente.",
+        "Hipermetropia: imagem depois da retina, corrigida com lente convergente."
+      ],
+      "exercises": [
+        {
+          "id": "fis-8ef-03-ex1",
+          "prompt": "Qual é a função das lentes divergentes nos óculos de uma pessoa com miopia?",
+          "options": [
+            "Fazer a imagem se formar antes da retina, como antes",
+            "Espalhar os raios de luz para que a imagem se forme sobre a retina, e não antes dela",
+            "Aumentar a quantidade de luz que entra no olho",
+            "Substituir a retina na formação da imagem"
+          ],
+          "answer": 1,
+          "explanation": "No olho míope, a imagem de objetos distantes se forma antes da retina, porque as lentes do olho são fortes demais ou o globo ocular é alongado. A lente divergente espalha levemente os raios antes de eles entrarem no olho, adiando a formação da imagem até a retina."
+        },
+        {
+          "id": "fis-8ef-03-ex2",
+          "prompt": "Em uma câmara escura, um objeto luminoso de 9 cm de altura está a 60 cm do furo, e a parede está a 20 cm do furo. Qual é a altura aproximada da imagem projetada?",
+          "options": [
+            "1 cm",
+            "9 cm",
+            "27 cm",
+            "3 cm"
+          ],
+          "answer": 3,
+          "explanation": "Pela semelhança de triângulos, a razão entre o tamanho da imagem e do objeto é igual à razão entre as distâncias ao furo: h'/9 = 20/60 = 1/3, logo h' = 3 cm. A imagem é invertida e menor porque o objeto está mais longe do furo do que a parede. O valor 27 cm viria de inverter a proporção (9 × 60/20), como se a parede estivesse mais longe que o objeto."
+        }
+      ]
+    },
+    {
+      "id": "fis-8ef-04",
+      "title": "O espectro eletromagnético e as telecomunicações: do rádio ao 5G",
+      "summary": "Ondas eletromagnéticas são perturbações que se propagam mesmo no vácuo, todas à mesma velocidade: cerca de 300 000 km/s. Elas se diferenciam pela frequência e pelo comprimento de onda, que estão ligados por v = λ · f. O conjunto de todas essas ondas forma o espectro eletromagnético. Em uma ponta estão as ondas de rádio, de frequência baixa e comprimento de onda grande; em seguida vêm as micro-ondas, a radiação infravermelha (que sentimos como calor), a luz visível, a radiação ultravioleta, os raios X e, no extremo de maior frequência, os raios gama.\n\nCada faixa tem usos diferentes. Ondas de rádio e micro-ondas transportam informação: são a base do rádio, da TV, do celular, do Wi-Fi, do Bluetooth e dos satélites. Quanto maior a frequência, maior a energia transportada pela radiação. Por isso a radiação ultravioleta pode causar queimaduras e câncer de pele, e os raios X atravessam tecidos moles, sendo usados em radiografias. Raios X e gama são radiações ionizantes, capazes de arrancar elétrons de átomos, e exigem proteção adequada. Já a luz visível é a única faixa que nossos olhos percebem: cada cor corresponde a uma frequência, do vermelho (menor) ao violeta (maior).",
+      "formulas": [
+        "Todas as ondas eletromagnéticas viajam no vácuo a c ≈ 3,0 × 10⁸ m/s",
+        "v = λ · f: para a mesma velocidade, maior frequência → menor comprimento de onda",
+        "Espectro (frequência crescente): rádio, micro-ondas, infravermelho, visível, ultravioleta, raios X, raios gama",
+        "Energia da radiação: E = h · f — frequência maior, radiação mais energética",
+        "Radiações ionizantes (ultravioleta extremo, raios X e gama) podem danificar células"
+      ],
+      "examples": [
+        "Uma emissora de rádio FM transmite a 100 MHz (1,0 × 10⁸ Hz). No ar, o comprimento de onda é λ = v/f = 3,0 × 10⁸/1,0 × 10⁸ = 3,0 m. Se a frequência fosse quatro vezes maior (400 MHz, de uma emissora de TV), o comprimento de onda seria quatro vezes menor: 0,75 m.",
+        "O controle remoto de uma TV usa radiação infravermelha, invisível aos olhos, que o sensor do aparelho detecta. Já o celular troca dados por ondas de rádio e micro-ondas de frequências muito altas, emitidas e recebidas por antenas. Nenhuma dessas ondas deve ser confundida com a luz visível, embora todas sejam ondas eletromagnéticas."
+      ],
+      "keyPoints": [
+        "Ondas eletromagnéticas não precisam de meio material e viajam no vácuo a 3,0 × 10⁸ m/s.",
+        "O espectro vai do rádio (baixa frequência, grande λ) aos raios gama (alta frequência, pequeno λ).",
+        "Rádio, TV, celular, Wi-Fi e satélites usam ondas de rádio e micro-ondas para transmitir informação.",
+        "Quanto maior a frequência, maior a energia da radiação (E = h · f).",
+        "UV, raios X e raios gama são ionizantes e exigem cuidado; a luz visível vai do vermelho ao violeta."
+      ],
+      "exercises": [
+        {
+          "id": "fis-8ef-04-ex1",
+          "prompt": "Qual é o comprimento de onda aproximado de uma onda de rádio de frequência 1,5 × 10⁸ Hz que se propaga a 3,0 × 10⁸ m/s?",
+          "options": [
+            "0,5 m",
+            "2 m",
+            "4,5 m",
+            "4,5 × 10⁸ m"
+          ],
+          "answer": 1,
+          "explanation": "De v = λ · f, vem λ = v/f = 3,0 × 10⁸ ÷ 1,5 × 10⁸ = 2 m. Quem multiplica v · f obtém 4,5 × 10⁸, o que não tem unidade de comprimento de onda. O valor 0,5 m apareceria se a razão fosse invertida (f/v)."
+        },
+        {
+          "id": "fis-8ef-04-ex2",
+          "prompt": "Sobre as radiações do espectro eletromagnético, qual afirmação está correta?",
+          "options": [
+            "Os raios X precisam de um meio material para se propagar e por isso não atravessam o vácuo",
+            "As ondas de rádio têm a maior frequência do espectro e por isso são as mais perigosas",
+            "A luz visível corresponde às frequências mais altas do espectro, acima dos raios gama",
+            "Os raios ultravioleta têm frequência maior que a luz visível, transportam mais energia e podem causar queimaduras na pele"
+          ],
+          "answer": 3,
+          "explanation": "Todas as ondas eletromagnéticas se propagam no vácuo, então a primeira alternativa está errada. As ondas de rádio têm as menores frequências do espectro, e a luz visível fica abaixo do ultravioleta, dos raios X e dos raios gama. O ultravioleta tem frequência e energia maiores que a luz visível e, em excesso, danifica as células da pele e dos olhos."
         }
       ]
     }

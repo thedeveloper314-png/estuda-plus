@@ -95,6 +95,103 @@
           "explanation": "A cada ciclo, o número de cópias dobra. Após n ciclos, o total é 2ⁿ. Para n = 5, 2⁵ = 32 cópias. O valor 10 seria 2 × 5, e 64 seria o resultado de 6 ciclos."
         }
       ]
+    },
+    {
+      "id": "bio-prevest-03",
+      "title": "Origem da vida: hipóteses, experimentos e evidências",
+      "summary": "Como surgiu a primeira vida na Terra é uma das grandes questões da ciência. A Terra tem cerca de 4,6 bilhões de anos, e as evidências mais antigas de vida, cerca de 3,5 bilhões. A hipótese mais aceita é a da evolução química, ou abiogênese: a vida teria surgido de moléculas orgânicas formadas a partir de compostos inorgânicos simples, nas condições da Terra primitiva. Oparin e Haldane propuseram, na década de 1920, uma atmosfera primitiva com metano, amônia, hidrogênio e vapor de água, sem oxigênio livre. Raios, radiação ultravioleta e calor teriam formado moléculas orgânicas nos oceanos, na chamada sopa primordial.\n\nEm 1953, Stanley Miller e Harold Urey testaram a ideia: em um frasco com gases primitivos e descargas elétricas, obtiveram aminoácidos. Hoje a composição da atmosfera primitiva é debatida, mas o experimento mostrou que moléculas orgânicas podem se formar abioticamente. Depois viriam polímeros e vesículas lipídicas capazes de manter um meio interno. A hipótese do mundo do RNA propõe que o RNA tenha sido a primeira macromolécula com função genética e catalítica, antes do DNA e das proteínas. A panspermia sugere que a vida poderia ter chegado do espaço, mas apenas desloca a pergunta sobre sua origem.",
+      "formulas": [
+        "Abiogênese (evolução química): compostos inorgânicos → moléculas orgânicas → polímeros → protocélulas",
+        "Experimento de Miller–Urey (1953): gases + descargas elétricas → aminoácidos",
+        "Hipótese do mundo do RNA: RNA com informação e atividade catalítica (ribozimas)",
+        "Panspermia: vida vinda do espaço; não explica a origem primeira, apenas a desloca"
+      ],
+      "examples": [
+        "No experimento de Miller, um balão com metano, amônia, hidrogênio e vapor de água foi submetido a descargas elétricas que simulavam raios, e um condensador simulava chuva. Após alguns dias, a análise revelou vários aminoácidos, mostrando que componentes das proteínas podem se formar sem seres vivos. Críticas posteriores questionaram a composição da atmosfera usada, mas o experimento abriu caminho para novas pesquisas.",
+        "Cientistas procuram em rochas antigas e em meteoritos moléculas orgânicas e estruturas semelhantes a células. A descoberta de compostos orgânicos em meteoritos mostra que a química do carbono é comum no Sistema Solar, mas nenhuma amostra extraterrestre trouxe evidências confirmadas de vida. Até hoje não há evidência de vida fora da Terra."
+      ],
+      "keyPoints": [
+        "A hipótese mais aceita para a origem da vida é a evolução química, ou abiogênese.",
+        "Miller e Urey obtiveram aminoácidos a partir de gases simples e descargas elétricas.",
+        "A panspermia não explica a origem primeira da vida, apenas a desloca para outro lugar.",
+        "A hipótese do mundo do RNA propõe que o RNA precedeu o DNA e as proteínas.",
+        "Há evidências de vida na Terra desde pelo menos 3,5 bilhões de anos atrás."
+      ],
+      "exercises": [
+        {
+          "id": "bio-prevest-03-ex1",
+          "prompt": "O experimento de Miller e Urey, de 1953, foi importante porque:",
+          "options": [
+            "Comprovou que a atmosfera primitiva tinha exatamente a composição proposta por Oparin.",
+            "Demonstrou que a vida pode ser criada em laboratório a partir de matéria sem vida.",
+            "Mostrou que aminoácidos podem se formar a partir de gases simples submetidos a descargas elétricas.",
+            "Provou que o RNA foi a primeira molécula da vida."
+          ],
+          "answer": 2,
+          "explanation": "Miller simulou uma suposta atmosfera primitiva e obteve aminoácidos, mostrando que compostos orgânicos podem se formar abioticamente. O experimento não criou vida nem testou o mundo do RNA, e a composição exata da atmosfera primitiva continua sendo debatida."
+        },
+        {
+          "id": "bio-prevest-03-ex2",
+          "prompt": "A hipótese do mundo do RNA propõe que:",
+          "options": [
+            "O RNA foi a primeira molécula capaz de armazenar informação e catalisar reações, antes do DNA e das proteínas.",
+            "A vida veio de outro planeta, trazida por meteoritos.",
+            "O DNA surgiu antes de todas as outras moléculas, sem necessidade de energia.",
+            "A vida surgiu na atmosfera, antes da formação dos oceanos."
+          ],
+          "answer": 0,
+          "explanation": "O RNA pode armazenar informação em sua sequência de bases e, na forma de ribozimas, catalisar reações, como a formação de ligações peptídicas. Por isso é um forte candidato a primeira macromolécula com funções hoje divididas entre DNA e proteínas. A panspermia é outra hipótese, e a origem da vida é mais provável em ambientes aquáticos."
+        }
+      ]
+    },
+    {
+      "id": "bio-prevest-04",
+      "title": "Genética de populações, especiação e filogenia",
+      "summary": "A evolução pode ser medida como mudança nas frequências de alelos de uma população ao longo das gerações. O equilíbrio de Hardy-Weinberg descreve uma população hipotética ideal, sem mutação, sem migração, sem seleção, sem deriva e com acasalamentos aleatórios. Nessa condição, as frequências gênicas e genotípicas permanecem constantes: p + q = 1 e p² + 2pq + q² = 1, em que p e q são as frequências alélicas. Quando não se mantêm, algum fator evolutivo está atuando: seleção natural, mutação, fluxo gênico, deriva genética ou acasalamento não aleatório. A deriva é especialmente forte em populações pequenas e pode causar o efeito do fundador e o gargalo populacional.\n\nEspeciação é a formação de novas espécies, geralmente quando populações ficam reprodutivamente isoladas. Na especiação alopátrica, uma barreira geográfica separa populações, que acumulam diferenças por seleção, mutação e deriva e podem se tornar incompatíveis. Na simpátrica, novas espécies surgem sem barreira geográfica, por poliploidia em plantas ou por especializações ecológicas e comportamentais. O isolamento reprodutivo pode ser pré-zigótico, quando a fecundação não ocorre, ou pós-zigótico, quando há híbridos inviáveis ou estéreis. A filogenia reconstrói o parentesco evolutivo em árvores, usando caracteres morfológicos, fósseis e dados moleculares; grupos monofiléticos reúnem o ancestral e todos os seus descendentes.",
+      "formulas": [
+        "Equilíbrio de Hardy-Weinberg: p + q = 1 e p² + 2pq + q² = 1",
+        "Frequências genotípicas esperadas: AA = p²; Aa = 2pq; aa = q²",
+        "Fatores que alteram o equilíbrio: mutação, seleção, fluxo gênico, deriva e acasalamento não aleatório",
+        "Especiação alopátrica: com barreira geográfica; simpátrica: sem barreira geográfica",
+        "Grupo monofilético: ancestral comum + todos os seus descendentes"
+      ],
+      "examples": [
+        "Em uma população em equilíbrio, o alelo recessivo a tem frequência q = 0,2, então p = 0,8. A frequência esperada de heterozigotos é 2pq = 2 × 0,8 × 0,2 = 0,32, ou 32%. Se, em uma amostra real, os heterozigotos forem muito mais raros e os homozigotos mais frequentes, pode haver seleção, deriva ou acasalamentos entre parentes.",
+        "Uma população de insetos é dividida quando uma estrada asfaltada e larga surge no meio do habitat. As duas populações ficam isoladas, acumulam diferenças genéticas e, após muitas gerações, podem não se cruzar com sucesso. Esse é um cenário de especiação alopátrica, em que a barreira geográfica inicia o isolamento reprodutivo."
+      ],
+      "keyPoints": [
+        "No equilíbrio de Hardy-Weinberg, as frequências alélicas e genotípicas não mudam entre gerações.",
+        "p² + 2pq + q² = 1 prevê genótipos AA, Aa e aa a partir de p e q.",
+        "Seleção, mutação, fluxo gênico, deriva e acasalamento não aleatório alteram o equilíbrio.",
+        "Especiação exige isolamento reprodutivo e pode ocorrer com ou sem barreira geográfica.",
+        "A filogenia usa caracteres homólogos e dados moleculares para reconstruir o parentesco."
+      ],
+      "exercises": [
+        {
+          "id": "bio-prevest-04-ex1",
+          "prompt": "Em uma população em equilíbrio de Hardy-Weinberg, a frequência do alelo dominante A é p = 0,7 e a do alelo recessivo a é q = 0,3. Qual é a frequência esperada de indivíduos heterozigotos Aa?",
+          "options": [
+            "0,09",
+            "0,49",
+            "0,42",
+            "0,21"
+          ],
+          "answer": 2,
+          "explanation": "A frequência de heterozigotos é 2pq = 2 × 0,7 × 0,3 = 0,42, ou 42%. Os valores 0,49 e 0,09 correspondem a p² (AA) e q² (aa), respectivamente; 0,21 surgiria de p × q, esquecendo o fator 2."
+        },
+        {
+          "id": "bio-prevest-04-ex2",
+          "prompt": "Duas populações de uma espécie de planta foram separadas por uma cordilheira. Após milhares de anos, cruzamentos entre elas geram sementes, mas as plantas resultantes são estéreis. Esse caso caracteriza:",
+          "options": [
+            "Especiação simpátrica, pois não houve barreira geográfica.",
+            "Especiação alopátrica com isolamento reprodutivo pós-zigótico.",
+            "Apenas variação individual, sem processo evolutivo.",
+            "Especiação alopátrica com isolamento reprodutivo pré-zigótico."
+          ],
+          "answer": 1,
+          "explanation": "A cordilheira funcionou como barreira geográfica, característica da especiação alopátrica. Como os híbridos nascem, mas são estéreis, o isolamento é pós-zigótico. No isolamento pré-zigótico, a fecundação nem chegaria a ocorrer."
+        }
+      ]
     }
   ]
 }

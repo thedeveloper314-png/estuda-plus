@@ -95,6 +95,104 @@
           "explanation": "Na norma culta, o verbo 'ter' concorda com o sujeito 'os alunos' na 3ª pessoa do plural, com acento diferencial: 'têm'. O substantivo 'livros' vai ao plural. As outras alternativas trazem erros de concordância verbal ('tem') e nominal ('os aluno', 'bons livro')."
         }
       ]
+    },
+    {
+      "id": "por-prevest-03",
+      "title": "Semântica: denotação, conotação, polissemia e ambiguidade",
+      "summary": "Semântica é o estudo dos sentidos das palavras e das frases no contexto. A denotação é o sentido literal, aquilo que a palavra indica de forma objetiva e costuma aparecer nos dicionários: em 'a pedra quebrou o vidro', pedra designa o material. A conotação é o sentido figurado, criado por associações culturais e pelo contexto: em 'ela tem um coração de pedra', pedra remete à frieza, à falta de sentimentos.\n\nMuitas palavras são polissêmicas, isto é, têm vários sentidos relacionados entre si: 'banco' pode ser lugar de sentar, instituição financeira ou banco de dados. A ambiguidade ocorre quando um enunciado admite mais de uma leitura, como em 'Vi o incêndio do prédio'. Na prova e na redação, a ambiguidade involuntária é um problema, mas na publicidade, no humor e na literatura ela é explorada de propósito. Outros fenômenos são a sinonímia (sentidos próximos, nunca idênticos), a antonímia (opostos), a homonímia (mesma pronúncia ou grafia, sentidos diferentes: 'conserto' e 'concerto') e a paronímia (palavras parecidas, mas diferentes: 'ratificar' e 'retificar'). Vale lembrar ainda o campo semântico, o conjunto de palavras de uma mesma área de sentido. Em questões do ENEM, pergunte: qual efeito de sentido essa escolha produz no texto?",
+      "formulas": [
+        "Denotação = sentido literal/dicionário; conotação = sentido figurado/contextual.",
+        "Polissemia = uma palavra, vários sentidos relacionados ('banco'); ambiguidade = enunciado com mais de uma leitura.",
+        "Sinonímia = sentidos próximos; antonímia = sentidos opostos.",
+        "Homonímia = mesma forma ou som, sentidos diferentes ('conserto'/'concerto'); paronímia = formas parecidas ('ratificar'/'retificar').",
+        "Campo semântico = conjunto de palavras de um mesmo universo de sentido."
+      ],
+      "examples": [
+        "'O lobo atacou as ovelhas' (denotação: o animal atacou os rebanhos) x 'Aquele político é um lobo' (conotação: pessoa astuta ou perigosa). A mesma palavra ganha sentidos diferentes conforme o contexto.",
+        "'Ele ratificou o contrato' significa que ele confirmou o contrato; 'retificou o contrato' significa que corrigiu o contrato. Ratificar e retificar são parônimos: parecidos na forma, muito diferentes no sentido."
+      ],
+      "keyPoints": [
+        "Denotação é o sentido literal; conotação, o sentido figurado que depende do contexto.",
+        "Polissemia é a multiplicidade de sentidos de uma palavra; ambiguidade é a dupla leitura de um enunciado.",
+        "Sinônimos têm sentidos próximos, não idênticos; antônimos se opõem.",
+        "Homônimos têm mesma forma ou som; parônimos são parecidos, mas não iguais.",
+        "Em interpretação, identifique o efeito de sentido da palavra no contexto."
+      ],
+      "exercises": [
+        {
+          "id": "por-prevest-03-ex1",
+          "prompt": "Leia a frase de uma campanha: 'Cuidar da natureza é cuidar da nossa casa.' Nela, a palavra 'casa' foi empregada com sentido:",
+          "options": [
+            "denotativo, pois indica uma construção concreta.",
+            "conotativo, pois representa o planeta Terra, sugerindo que devemos protegê-lo como protegemos nossa moradia.",
+            "ambíguo, pois não é possível saber se é literal ou figurado.",
+            "paronímico, pois 'casa' e 'caça' se parecem."
+          ],
+          "answer": 1,
+          "explanation": "A campanha usa 'casa' em sentido figurado (conotativo) para falar do planeta como um lugar que é nosso e deve ser cuidado. Não é sentido literal (denotativo), o contexto não deixa a leitura ambígua, e paronímia é a semelhança entre palavras diferentes ('casa'/'caça'), o que não explica o uso."
+        },
+        {
+          "id": "por-prevest-03-ex2",
+          "prompt": "Complete: 'A empresa decidiu ______ o relatório para corrigir os erros e depois ______ as decisões da reunião, confirmando-as.'",
+          "options": [
+            "retificar; ratificar",
+            "ratificar; retificar",
+            "retificar; retificar",
+            "ratificar; ratificar"
+          ],
+          "answer": 0,
+          "explanation": "'Retificar' significa corrigir; 'ratificar' significa confirmar, validar. Por isso, a ordem é retificar o relatório (corrigir) e ratificar as decisões (confirmar). As palavras são parônimas, e trocá-las inverte o sentido do enunciado."
+        }
+      ]
+    },
+    {
+      "id": "por-prevest-04",
+      "title": "Intertextualidade: paráfrase, paródia e o diálogo entre textos e imagens",
+      "summary": "A intertextualidade acontece quando um texto conversa com outro, retomando, citando, imitando ou contestando produções da cultura. Um poema pode citar outro poema, uma charge pode reproduzir uma pintura famosa, uma propaganda pode tomar emprestado o enredo de um conto de fadas ou um bordão popular — e o sentido desses textos só se completa quando o leitor reconhece essa relação. Por isso, na prova do ENEM, a intertextualidade costuma aparecer misturada à ironia, ao humor e à crítica social.\n\nAlguns tipos são mais cobrados. A citação ou epígrafe traz explicitamente um trecho de outro autor. A paráfrase reescreve um texto mantendo o sentido original, com outras palavras. A paródia retoma uma obra conhecida e a subverte, geralmente para criticar ou provocar humor. Há também a alusão, referência mais discreta, sem citação direta, e a apropriação, muito usada em campanhas e memes. O diálogo entre linguagens diferentes — poesia e pintura, música e publicidade, cinema e literatura — cria efeitos de sentido novos. Para responder bem, pergunte: qual texto ou obra é retomado? Para que e com qual intenção? O que se repete e o que muda?",
+      "formulas": [
+        "Intertextualidade = relação de sentido entre dois ou mais textos (verbais, visuais, sonoros).",
+        "Citação/epígrafe: referência explícita; alusão: referência indireta e discreta.",
+        "Paráfrase = reescrita que preserva o sentido; paródia = retomada que subverte e critica.",
+        "Apropriação = uso de imagem, obra ou elemento conhecido em um novo contexto (campanhas, memes).",
+        "Perguntas-chave: qual obra é retomada? O que muda? Qual a intenção (humor, crítica, homenagem)?"
+      ],
+      "examples": [
+        "Uma campanha que usa o personagem Chapeuzinho Vermelho e o lobo para divulgar segurança no trânsito faz uma paródia: o conto é reconhecido, mas passa a significar outra coisa, com humor e crítica.",
+        "Um artigo que afirma que 'o tropicalismo ainda canta' sem apresentar o movimento faz uma alusão: o leitor precisa compartilhar esse repertório para compreender a referência."
+      ],
+      "keyPoints": [
+        "Intertextualidade é o diálogo de um texto com outros textos e manifestações culturais.",
+        "Citação e epígrafe são referências explícitas; alusão é indireta.",
+        "Paráfrase mantém o sentido; paródia vira o sentido para criticar ou fazer rir.",
+        "Apropriação reaproveita obras e imagens em novos contextos, como memes e campanhas.",
+        "Entender a relação entre os textos é necessário para identificar crítica, humor e homenagem."
+      ],
+      "exercises": [
+        {
+          "id": "por-prevest-04-ex1",
+          "prompt": "Um cartaz de campanha mostra a Mona Lisa segurando um copo de água com o texto 'Até o sorriso mais famoso precisa de hidratação'. A relação que o cartaz estabelece com a pintura de Leonardo da Vinci é de:",
+          "options": [
+            "paráfrase, pois repete exatamente o sentido da obra original.",
+            "plágio, pois copia a obra sem qualquer modificação.",
+            "paródia com apropriação, pois retoma uma obra conhecida e a ressignifica com humor para a campanha.",
+            "alusão, pois não é possível reconhecer a obra original."
+          ],
+          "answer": 2,
+          "explanation": "O cartaz retoma uma imagem famosa e a recoloca em outro contexto, com uma nova mensagem e humor: trata-se de paródia com apropriação. Não é paráfrase (não conserva o sentido original), plágio (há ressignificação em uma campanha) nem alusão discreta, já que a obra é explicitamente reproduzida."
+        },
+        {
+          "id": "por-prevest-04-ex2",
+          "prompt": "Assinale a alternativa em que há paráfrase.",
+          "options": [
+            "Uma letra de música que zomba de outra canção famosa, invertendo seu sentido.",
+            "Uma releitura de um poema que conserva seu sentido com outras palavras, em linguagem mais simples.",
+            "Um texto que menciona apenas o nome de um escritor famoso sem explicar sua obra.",
+            "Um meme que imita uma cena de filme com outro final, em tom de piada."
+          ],
+          "answer": 1,
+          "explanation": "A paráfrase reescreve um texto mantendo o sentido original, geralmente com palavras mais simples. A subverte a canção (paródia); C faz apenas uma menção; D recria a cena com novo final e humor (paródia)."
+        }
+      ]
     }
   ]
 }

@@ -95,6 +95,103 @@
           "explanation": "Na dupla fecundação, um núcleo espermático fecunda a oosfera e forma o zigoto (2n); o outro se une aos dois núcleos polares do saco embrionário, formando o endosperma (3n). O endosperma nutre o embrião durante o desenvolvimento da semente."
         }
       ]
+    },
+    {
+      "id": "bio-3em-03",
+      "title": "Zoologia: invertebrados e seus planos corporais",
+      "summary": "Os animais são eucariontes pluricelulares e heterótrofos e, em sua maioria, têm células especializadas em tecidos. Os invertebrados não possuem coluna vertebral e reúnem a maior parte das espécies animais conhecidas. Na evolução animal surgiram novidades como a simetria bilateral, os três folhetos germinativos e as cavidades corporais. Na simetria bilateral há uma cabeça definida, com concentração de órgãos sensoriais e nervosos, a cefalização. Poríferos, como as esponjas, não têm tecidos verdadeiros nem simetria e filtram a água por poros.\n\nOs cnidários, como águas-vivas, anêmonas e corais, são diblásticos e têm cnidócitos, células que injetam toxina para capturar presas e se defender. Platelmintos, como planárias e tênias, são triblásticos, achatados e acelomados; nematelmintos, como lombrigas, têm corpo cilíndrico e pseudoceloma; moluscos, como caracóis e polvos, têm corpo mole, manto e, em muitos, concha; anelídeos, como minhocas, têm corpo segmentado; artrópodes, como insetos, crustáceos e aracnídeos, têm exoesqueleto de quitina e apêndices articulados; equinodermos, como estrelas e ouriços, têm endoesqueleto e espinhos. Muitos invertebrados são polinizadores, decompositores ou parasitos.",
+      "formulas": [
+        "Poríferos: sem tecidos verdadeiros; cnidários: diblásticos, com cnidócitos",
+        "Platelmintos: triblásticos, acelomados; nematelmintos: pseudocelomados",
+        "Moluscos: manto e concha; anelídeos: corpo segmentado; artrópodes: exoesqueleto de quitina e apêndices articulados",
+        "Equinodermos: deuterostômios, endoesqueleto e simetria radial na fase adulta"
+      ],
+      "examples": [
+        "Uma tênia adulta vive no intestino humano e não tem sistema digestório: absorve nutrientes já digeridos pelo hospedeiro através da superfície do corpo, coberta por uma cutícula resistente. Seus segmentos, chamados proglotes, produzem ovos que saem nas fezes. Para evitar a teníase, deve-se consumir carne bovina ou suína bem cozida e com inspeção sanitária.",
+        "Os insetos formam o grupo com maior número de espécies descritas. O exoesqueleto de quitina protege o corpo e reduz a perda de água, uma adaptação importante à vida terrestre, e os apêndices articulados permitem locomoção e manipulação de alimentos. Muitos insetos são polinizadores essenciais para a agricultura."
+      ],
+      "keyPoints": [
+        "Os invertebrados não têm coluna vertebral, e os artrópodes formam o grupo mais numeroso.",
+        "Cnidários têm cnidócitos e simetria radial; poríferos não têm tecidos verdadeiros.",
+        "Platelmintos são acelomados; nematelmintos têm pseudoceloma.",
+        "Artrópodes têm exoesqueleto de quitina e apêndices articulados.",
+        "Muitos invertebrados atuam como polinizadores, decompositores ou parasitos."
+      ],
+      "exercises": [
+        {
+          "id": "bio-3em-03-ex1",
+          "prompt": "Qual característica é típica dos cnidários, como águas-vivas e anêmonas?",
+          "options": [
+            "Exoesqueleto de quitina e apêndices articulados",
+            "Presença de cnidócitos, células que injetam toxina para capturar presas e se defender",
+            "Corpo segmentado com clitelo e cerdas",
+            "Endoesqueleto calcário com espinhos"
+          ],
+          "answer": 1,
+          "explanation": "Os cnidócitos são células urticantes exclusivas dos cnidários, usadas na captura de presas e na defesa. Exoesqueleto de quitina e apêndices articulados são dos artrópodes; segmentação com clitelo lembra os anelídeos; endoesqueleto com espinhos é dos equinodermos."
+        },
+        {
+          "id": "bio-3em-03-ex2",
+          "prompt": "Os nematelmintos diferem dos platelmintos, entre outros aspectos, por:",
+          "options": [
+            "Serem acelomados e achatados dorsoventralmente.",
+            "Não possuírem três folhetos germinativos.",
+            "Apresentarem pseudoceloma e corpo cilíndrico.",
+            "Terem exoesqueleto e apêndices articulados."
+          ],
+          "answer": 2,
+          "explanation": "Os nematelmintos são triblásticos, têm corpo cilíndrico e uma cavidade corporal não revestida completamente por mesoderma, o pseudoceloma. Os platelmintos são achatados e acelomados, sem cavidade corporal. Ambos são triblásticos, e exoesqueleto com apêndices articulados é característica dos artrópodes."
+        }
+      ]
+    },
+    {
+      "id": "bio-3em-04",
+      "title": "Cordados e vertebrados: adaptações e evolução",
+      "summary": "Os cordados compartilham características presentes ao menos na fase embrionária: notocorda, tubo nervoso dorsal, fendas ou bolsas faríngeas, cauda muscular pós-anal e endóstilo ou glândula tireoide. Entre eles, os vertebrados têm coluna vertebral, crânio e encéfalo desenvolvido e incluem peixes, anfíbios, répteis, aves e mamíferos. Peixes cartilaginosos, como tubarões e raias, têm esqueleto de cartilagem, enquanto peixes ósseos têm esqueleto ósseo e, na maioria, bexiga natatória, que ajuda no controle da flutuabilidade.\n\nA conquista do ambiente terrestre exigiu adaptações. Anfíbios, como sapos e rãs, têm pele úmida, respiram por pulmões e pela pele e dependem da água na reprodução; a larva aquática sofre metamorfose. Répteis têm pele seca com escamas de queratina, que reduz a perda de água, e o ovo amniota com casca, que protege o embrião do ressecamento. Aves têm penas, ossos leves e sacos aéreos associados ao voo. Mamíferos têm glândulas mamárias, pelos, dentes diferenciados e diafragma. Aves e mamíferos são endotérmicos e mantêm a temperatura corporal relativamente constante, enquanto peixes, anfíbios e répteis são ectotérmicos. Aves e crocodilianos têm ancestral comum mais recente entre si do que com os lagartos, por isso as aves são consideradas um ramo de répteis na classificação filogenética.",
+      "formulas": [
+        "Cordados: notocorda, tubo nervoso dorsal, fendas faríngeas, cauda pós-anal e endóstilo/tireoide",
+        "Vertebrados: peixes, anfíbios, répteis, aves e mamíferos",
+        "Anfíbios: pele úmida e metamorfose; répteis: escamas de queratina e ovo amniota com casca",
+        "Aves: penas, ossos leves, sacos aéreos; mamíferos: pelos, glândulas mamárias, diafragma",
+        "Ectotérmicos: temperatura depende do ambiente; endotérmicos: mantêm a temperatura com o próprio metabolismo"
+      ],
+      "examples": [
+        "As aves e os morcegos têm asas e voam, mas as asas das aves são formadas por penas presas aos membros anteriores, e as dos morcegos, por uma membrana de pele entre os dedos. São órgãos análogos, resultado de evolução convergente. Já a presença de penas em fósseis de dinossauros e as semelhanças com os crocodilianos indicam que as aves surgiram dentro do grupo dos répteis.",
+        "O sapo e o lagarto vivem em terra firme, mas o sapo precisa de ambientes úmidos e volta à água para se reproduzir, pois seus ovos não têm casca. O lagarto tem pele seca e põe ovos com casca, adaptados ao desenvolvimento em ambiente terrestre, o que explica sua maior independência da água."
+      ],
+      "keyPoints": [
+        "Todos os cordados têm notocorda, tubo nervoso dorsal e fendas faríngeas ao menos na fase embrionária.",
+        "Anfíbios dependem da água para se reproduzir; répteis têm ovo amniota com casca.",
+        "Aves e mamíferos são endotérmicos; peixes, anfíbios e répteis são ectotérmicos.",
+        "Penas, ossos leves e sacos aéreos são adaptações das aves ao voo.",
+        "Na classificação filogenética, as aves são parentes próximas dos crocodilianos."
+      ],
+      "exercises": [
+        {
+          "id": "bio-3em-04-ex1",
+          "prompt": "Qual característica permite aos répteis maior independência da água para a reprodução, em comparação com os anfíbios?",
+          "options": [
+            "Pele úmida e respiração cutânea",
+            "Ovo amniota com casca, que protege o embrião do ressecamento",
+            "Larva aquática com metamorfose",
+            "Glândulas mamárias para alimentar os filhotes"
+          ],
+          "answer": 1,
+          "explanation": "O ovo amniota com casca mantém o embrião em ambiente úmido dentro de um ovo posto em terra firme, adaptação dos répteis, das aves e dos mamíferos. Pele úmida e larva aquática são características dos anfíbios; glândulas mamárias são dos mamíferos."
+        },
+        {
+          "id": "bio-3em-04-ex2",
+          "prompt": "Aves e crocodilianos compartilham um ancestral comum mais recente entre si do que cada um deles em relação aos lagartos. O que isso indica?",
+          "options": [
+            "Aves e crocodilianos são mais próximos evolutivamente entre si do que com os lagartos.",
+            "Aves são mamíferos que desenvolveram penas.",
+            "Crocodilianos são anfíbios adaptados ao ambiente terrestre.",
+            "As asas de aves e de morcegos são órgãos homólogos, com a mesma origem embrionária."
+          ],
+          "answer": 0,
+          "explanation": "Compartilhar um ancestral comum mais recente indica maior parentesco evolutivo. Por isso, na classificação filogenética, as aves formam um ramo dentro do grupo dos répteis, próximas dos crocodilianos. Asas de aves e de morcegos têm a mesma função, mas origens diferentes, sendo órgãos análogos."
+        }
+      ]
     }
   ]
 }

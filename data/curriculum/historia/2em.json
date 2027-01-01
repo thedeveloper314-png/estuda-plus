@@ -97,6 +97,104 @@
           "explanation": "Os ludistas invadiam fábricas e quebravam máquinas, vendo-as como causa do desemprego e da redução de salários. A luta pela Carta do Povo era do cartismo, movimento posterior e mais organizado politicamente."
         }
       ]
+    },
+    {
+      "id": "his-2em-03",
+      "title": "Imperialismo e partilha da África: corrida colonial e resistências",
+      "summary": "Entre 1870 e 1914, as potências europeias lançaram-se à conquista de territórios na África e na Ásia, no processo conhecido como **imperialismo**. A Segunda Revolução Industrial aumentou a busca por matérias-primas (borracha, cobre, algodão, óleos), mercados consumidores e áreas para investimentos de capital; a disputa por prestígio e poder nacional também alimentou a corrida. Em 1884–1885, a **Conferência de Berlim**, convocada para regular a ocupação da África, estabeleceu regras como a necessidade de 'ocupação efetiva' e proclamou o livre comércio na bacia do Congo. Ela não partilhou o continente em si, mas acelerou a divisão nas décadas seguintes.\n\nA conquista foi violenta. No **Estado Livre do Congo**, propriedade pessoal do rei belga Leopoldo II, a exploração da borracha causou a morte de milhões de pessoas. Ainda assim, houve **resistências**: em 1896, a Etiópia, sob Menelik II, derrotou a Itália na **Batalha de Adwa** e manteve sua independência; zulus e povos da África Oriental e Sudoeste também lutaram. O domínio colonial impôs fronteiras arbitrárias, exploração econômica e ideias racistas de 'missão civilizadora', deixando consequências duradouras. Na Ásia, a Índia ficou sob domínio britânico, e a China sofreu as Guerras do Ópio.",
+      "formulas": [
+        "Imperialismo (1870–1914): matérias-primas + mercados + capitais + prestígio nacional",
+        "Conferência de Berlim (1884–1885): regras da ocupação e 'ocupação efetiva'",
+        "Congo Belga: exploração de Leopoldo II e genocídio ligado à borracha",
+        "Resistência: Batalha de Adwa (1896), vitória da Etiópia sobre a Itália",
+        "Justificativas: racismo pseudocientífico e 'missão civilizadora'"
+      ],
+      "examples": [
+        "Em Adwa, em 1896, tropas etíopes bem organizadas e armadas derrotaram o exército italiano, garantindo que a Etiópia fosse um dos poucos territórios africanos a escapar do domínio colonial naquela corrida.",
+        "As fronteiras atuais de muitos países africanos foram desenhadas em salas de reuniões europeias, dividindo povos e juntando outros rivais e criando fontes de conflitos que persistem."
+      ],
+      "keyPoints": [
+        "O imperialismo do século XIX foi impulsionado pelo capitalismo industrial e pela competição entre potências.",
+        "A Conferência de Berlim (1884–1885) definiu regras que aceleraram a partilha da África.",
+        "O Congo Belga foi palco de exploração e violência extrema sob Leopoldo II.",
+        "A Etiópia resistiu e venceu a Itália em Adwa (1896).",
+        "O racismo e a ideia de 'missão civilizadora' justificaram a dominação colonial."
+      ],
+      "exercises": [
+        {
+          "id": "his-2em-03-ex1",
+          "prompt": "A Conferência de Berlim (1884–1885) é frequentemente associada à partilha da África. Historiograficamente, é mais preciso afirmar que ela:",
+          "options": [
+            "Reuniu líderes africanos para decidir suas próprias fronteiras",
+            "Criou regras para a ocupação europeia, como a 'ocupação efetiva', e oficializou o livre comércio no Congo, acelerando a corrida colonial",
+            "Proibiu qualquer intervenção europeia no continente africano",
+            "Transferiu o Congo para a administração da ONU"
+          ],
+          "answer": 1,
+          "explanation": "Berlim foi uma reunião diplomática entre potências europeias e não contou com representantes africanos. Ela fixou regras sobre ocupação e comércio, mas o continente já vinha sendo dividido antes e a partilha se intensificou depois, especialmente após a descoberta de riquezas minerais."
+        },
+        {
+          "id": "his-2em-03-ex2",
+          "prompt": "A Batalha de Adwa, travada em 1896 entre a Etiópia e a Itália, é importante porque:",
+          "options": [
+            "Marcou a vitória etíope, que garantiu a independência do país frente à Itália",
+            "Foi o primeiro confronto da Primeira Guerra Mundial",
+            "Resultou na anexação da Etiópia pela França",
+            "Encerrou a Conferência de Berlim"
+          ],
+          "answer": 0,
+          "explanation": "A Etiópia, sob Menelik II, derrotou o exército italiano em Adwa, preservando sua independência em um período de intensa partilha colonial. O confronto não faz parte da Primeira Guerra Mundial e não envolveu a França."
+        }
+      ]
+    },
+    {
+      "id": "his-2em-04",
+      "title": "Era Napoleônica, Congresso de Viena e a Europa da Restauração",
+      "summary": "Em 1799, o general **Napoleão Bonaparte** tomou o poder por meio do golpe do 18 de Brumário, encerrando a fase revolucionária na França. Como cônsul e, a partir de 1804, imperador, ele consolidou conquistas burguesas, reuniu leis no **Código Civil** (1804), reorganizou a administração e os impostos e firmou acordos com a Igreja. Ao mesmo tempo, governou de forma autoritária, censurou a imprensa e sufocou revoltas. Suas vitórias militares (Austerlitz, 1805) ampliaram o domínio francês sobre boa parte da Europa.\n\nPara derrotar a Inglaterra, Napoleão decretou o **Bloqueio Continental** (1806), proibindo os europeus de comercializar com os britânicos. Portugal recusou-se a aderir, e a França invadiu o país em 1807, levando a família real portuguesa a fugir para o Brasil. A campanha fracassada na Rússia (1812) e as derrotas seguintes levaram à abdicação de Napoleão em 1814 e à sua derrota definitiva em Waterloo (1815). O **Congresso de Viena** (1814–1815), liderado por Metternich, buscou restaurar reis e equilibrar o poder europeu, mas não conseguiu apagar as ideias revolucionárias e os nacionalismos.",
+      "formulas": [
+        "1799: golpe do 18 de Brumário → Consulado; 1804: Império e Código Civil",
+        "1806: Bloqueio Continental contra a Inglaterra",
+        "1807: invasão de Portugal pela França → fuga da corte para o Brasil",
+        "1812: campanha da Rússia → 1814: abdicação; 1815: Waterloo",
+        "Congresso de Viena (1814–1815): legitimidade, equilíbrio de poder e restauração"
+      ],
+      "examples": [
+        "O Código Civil Napoleônico (1804) garantiu igualdade jurídica dos cidadãos e proteção da propriedade privada, princípios que influenciaram códigos de vários países, inclusive o Brasil.",
+        "Quando as tropas francesas invadiram Portugal em 1807, Dom João e a corte portuguesa embarcaram para o Rio de Janeiro, decisão que, em 1808, abriu os portos brasileiros ao comércio exterior."
+      ],
+      "keyPoints": [
+        "Napoleão chegou ao poder em 1799 e se coroou imperador em 1804.",
+        "O Código Civil consolidou direitos da burguesia e influenciou diversos países.",
+        "O Bloqueio Continental (1806) buscava enfraquecer a Inglaterra e levou à invasão de Portugal.",
+        "Derrotado em 1814 e em Waterloo (1815), Napoleão encerrou sua trajetória no poder.",
+        "O Congresso de Viena tentou restaurar a ordem monárquica, mas as ideias revolucionárias permaneceram."
+      ],
+      "exercises": [
+        {
+          "id": "his-2em-04-ex1",
+          "prompt": "O Bloqueio Continental, decretado por Napoleão em 1806, consistia em:",
+          "options": [
+            "Uma aliança militar entre França e Inglaterra contra a Prússia",
+            "A proibição de que países europeus comercializassem com a Inglaterra, para enfraquecer economicamente o principal rival",
+            "Um tratado que devolveu as colônias americanas à Espanha",
+            "O fechamento dos portos franceses a produtos brasileiros"
+          ],
+          "answer": 1,
+          "explanation": "Napoleão tentou asfixiar a economia inglesa proibindo os países europeus de comerciar com ela. Como Portugal se recusou a cumprir o bloqueio, a França invadiu o país em 1807, o que precipitou a vinda da corte portuguesa para o Brasil."
+        },
+        {
+          "id": "his-2em-04-ex2",
+          "prompt": "O Congresso de Viena (1814–1815) teve como objetivo principal:",
+          "options": [
+            "Criar a União Europeia e abolir as monarquias",
+            "Consolidar as conquistas da Revolução Francesa em toda a Europa",
+            "Restaurar as monarquias e reorganizar o mapa europeu segundo os princípios de legitimidade e equilíbrio de poder",
+            "Apoiar as independências das colônias espanholas na América"
+          ],
+          "answer": 2,
+          "explanation": "Após a derrota de Napoleão, as potências vencedoras, sob a condução do austríaco Metternich, buscaram restaurar as dinastias depostas e impedir nova hegemonia francesa. Apesar da restauração, as ideias liberais e nacionais continuaram se difundindo e alimentaram as revoluções do século XIX."
+        }
+      ]
     }
   ]
 }

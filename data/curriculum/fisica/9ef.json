@@ -75,7 +75,12 @@
         {
           "id": "fis-9ef-02-ex1",
           "prompt": "Um astronauta de 80 kg está na superfície da Lua, onde g ≈ 1,6 m/s². Qual é a massa e qual é o peso dele na Lua?",
-          "options": ["128 kg e 80 N", "80 kg e 800 N", "80 kg e 128 N", "12,8 kg e 800 N"],
+          "options": [
+            "128 kg e 80 N",
+            "80 kg e 800 N",
+            "80 kg e 128 N",
+            "12,8 kg e 800 N"
+          ],
           "answer": 2,
           "explanation": "A massa é a mesma em qualquer lugar: 80 kg. O peso é P = m · g = 80 · 1,6 = 128 N. Os 800 N seriam o peso dessa pessoa na Terra, com g ≈ 10 m/s²."
         },
@@ -90,6 +95,104 @@
           ],
           "answer": 3,
           "explanation": "A força gravitacional é inversamente proporcional ao quadrado da distância (F ∝ 1/d²). Dobrando d, o denominador fica 2² = 4 vezes maior, então a força cai para 1/4, ou seja, fica 4 vezes menor."
+        }
+      ]
+    },
+    {
+      "id": "fis-9ef-03",
+      "title": "Do Sistema Solar ao Universo: estrelas, galáxias, ano-luz e o Big Bang",
+      "summary": "O Sistema Solar é formado pelo Sol e pelos corpos que giram ao seu redor: oito planetas, planetas anões como Plutão, luas, asteroides e cometas. O Sol é uma estrela: uma enorme esfera de gás que produz luz e calor por fusão nuclear. Depois do Sol, a estrela mais próxima está a cerca de 4 anos-luz. O ano-luz é uma unidade de distância, não de tempo: é o quanto a luz percorre em um ano (cerca de 9,5 trilhões de quilômetros), a 300 000 km/s.\n\nAs estrelas nascem de nuvens de gás e poeira, brilham por milhões ou bilhões de anos e terminam como anãs brancas, estrelas de nêutrons ou buracos negros, conforme sua massa. O Sol é uma estrela de porte médio e tem cerca de 4,6 bilhões de anos. As estrelas se reúnem em galáxias: a nossa é a Via Láctea, com centenas de bilhões de estrelas, e há bilhões de galáxias no Universo observável. A teoria mais aceita para a origem do Universo é o Big Bang: há cerca de 13,8 bilhões de anos, o Universo, muito quente e denso, começou a se expandir. As galáxias ainda se afastam, o que sustenta essa teoria.",
+      "formulas": [
+        "1 ano-luz ≈ 9,5 × 10¹² km (distância percorrida pela luz em 1 ano); é medida de distância, não de tempo",
+        "Velocidade da luz no vácuo: c ≈ 3,0 × 10⁸ m/s ≈ 300 000 km/s",
+        "Ordem no Sistema Solar: Mercúrio, Vênus, Terra, Marte, Júpiter, Saturno, Urano e Netuno",
+        "Sol: estrela de porte médio, com cerca de 4,6 bilhões de anos; energia produzida por fusão nuclear",
+        "Big Bang: expansão do Universo iniciada há cerca de 13,8 bilhões de anos"
+      ],
+      "examples": [
+        "A luz do Sol leva cerca de 8 minutos para chegar à Terra. Se o Sol apagasse de repente, só perceberíamos oito minutos depois. Já a luz da estrela mais próxima, Proxima Centauri, leva mais de 4 anos para nos alcançar: vemos essa estrela como ela era há mais de 4 anos.",
+        "A Via Láctea tem cerca de 100 mil anos-luz de diâmetro. Mesmo viajando à velocidade da luz (300 000 km/s), uma nave levaria 100 mil anos para atravessá-la de um lado ao outro, o que mostra o tamanho gigantesco de nossa galáxia."
+      ],
+      "keyPoints": [
+        "O ano-luz mede distância: é o quanto a luz percorre em um ano (≈ 9,5 trilhões de km).",
+        "O Sol é uma estrela de porte médio que produz energia por fusão nuclear.",
+        "As estrelas nascem de nuvens de gás e poeira e têm ciclos de vida que dependem da massa.",
+        "A Via Láctea é nossa galáxia; existem bilhões de galáxias no Universo.",
+        "O Big Bang, há cerca de 13,8 bilhões de anos, é o modelo aceito para a origem do Universo em expansão."
+      ],
+      "exercises": [
+        {
+          "id": "fis-9ef-03-ex1",
+          "prompt": "Quando observamos uma estrela que está a 100 anos-luz da Terra, o que estamos vendo?",
+          "options": [
+            "A estrela como ela é hoje, pois a luz chega instantaneamente",
+            "A estrela como ela era há 100 anos, pois sua luz levou 100 anos para chegar até nós",
+            "A estrela como ela será daqui a 100 anos",
+            "O passado da Terra, refletido pela estrela"
+          ],
+          "answer": 1,
+          "explanation": "A luz viaja a 300 000 km/s, o que é rápido, mas finito. A distância de 1 ano-luz é o que a luz percorre em um ano; portanto, a luz de uma estrela a 100 anos-luz levou 100 anos para chegar à Terra, e vemos a imagem dela com 100 anos de atraso."
+        },
+        {
+          "id": "fis-9ef-03-ex2",
+          "prompt": "Qual afirmação sobre o ano-luz está correta?",
+          "options": [
+            "É uma unidade de tempo usada para medir a idade das estrelas",
+            "É a velocidade com que a luz viaja no espaço",
+            "É a distância que a luz percorre em um ano, cerca de 9,5 trilhões de quilômetros",
+            "É o tempo que a luz do Sol leva para chegar à Terra"
+          ],
+          "answer": 2,
+          "explanation": "Apesar do nome, o ano-luz é uma unidade de distância: a luz percorre cerca de 300 000 km a cada segundo, o que soma aproximadamente 9,5 trilhões de quilômetros em um ano. O tempo que a luz solar leva até a Terra é de cerca de 8 minutos, e a velocidade da luz é medida em km/s."
+        }
+      ]
+    },
+    {
+      "id": "fis-9ef-04",
+      "title": "Eletrostática: cargas elétricas, força de Coulomb e campo elétrico",
+      "summary": "A matéria é feita de átomos com prótons (carga positiva) e elétrons (carga negativa). Um corpo neutro tem quantidades iguais das duas cargas. Ao atritar dois materiais, elétrons passam de um para o outro: um fica negativo (ganhou elétrons) e o outro positivo (perdeu elétrons). Cargas de mesmo sinal se repelem e cargas de sinais opostos se atraem. Um corpo eletrizado também atrai corpos neutros, pois induz neles uma separação temporária de cargas — por isso um balão esfregado no cabelo gruda na parede.\n\nA força entre duas cargas puntiformes é dada pela lei de Coulomb: F = k · |q₁ · q₂|/d², em que k ≈ 9 × 10⁹ N·m²/C² e d é a distância entre elas. Ela é proporcional ao produto das cargas e inversamente proporcional ao quadrado da distância: dobrando d, cai para um quarto. A região ao redor de uma carga onde outras sentem força é o campo elétrico, de intensidade E = k · |Q|/d². As linhas de campo saem das cargas positivas e entram nas negativas. Nos condutores em equilíbrio, as cargas se acumulam na superfície, e pontas finas concentram cargas: é o princípio do para-raios, que oferece um caminho seguro para a descarga.",
+      "formulas": [
+        "Lei de Coulomb: F = k · |q₁ · q₂|/d², com k ≈ 9 × 10⁹ N·m²/C²",
+        "F ∝ 1/d²: dobrando a distância, a força fica 4 vezes menor",
+        "Campo elétrico de carga puntiforme: E = k · |Q|/d²",
+        "Cargas de mesmo sinal se repelem; cargas de sinais opostos se atraem",
+        "Linhas de campo: saem das cargas positivas e entram nas negativas"
+      ],
+      "examples": [
+        "Duas cargas de 2 × 10⁻⁶ C e 3 × 10⁻⁶ C estão separadas por 0,3 m no vácuo. F = 9 × 10⁹ · (2 × 10⁻⁶ · 3 × 10⁻⁶)/(0,3)² = 9 × 10⁹ · 6 × 10⁻¹²/0,09 = 0,6 N. Como as duas são positivas, a força é de repulsão.",
+        "Um balão de borracha atritado com um casaco de lã ganha elétrons e fica negativo; o casaco perde elétrons e fica positivo. Ao aproximar o balão de uma parede neutra, ele induz cargas positivas na superfície próxima e é atraído, ficando grudado."
+      ],
+      "keyPoints": [
+        "Cargas de mesmo sinal se repelem; de sinais opostos se atraem.",
+        "Eletrização por atrito: um corpo ganha elétrons (negativo) e o outro perde (positivo).",
+        "Lei de Coulomb: F = k|q₁q₂|/d² — proporcional às cargas e ao inverso do quadrado da distância.",
+        "Campo elétrico é a região de influência de uma carga: E = k|Q|/d².",
+        "Pontas concentram cargas em condutores: é a base do para-raios."
+      ],
+      "exercises": [
+        {
+          "id": "fis-9ef-04-ex1",
+          "prompt": "Duas cargas elétricas puntiformes estão separadas por uma distância d e se atraem com força F. Se a distância entre elas for triplicada, mantendo as cargas, a nova força será:",
+          "options": [
+            "3F",
+            "9F",
+            "F/3",
+            "F/9"
+          ],
+          "answer": 3,
+          "explanation": "Pela lei de Coulomb, F é inversamente proporcional ao quadrado da distância (F ∝ 1/d²). Triplicando d, o denominador fica 3² = 9 vezes maior e a força cai para F/9. Dizer F/3 esqueceria o quadrado na distância."
+        },
+        {
+          "id": "fis-9ef-04-ex2",
+          "prompt": "Um corpo inicialmente neutro é atritado com uma flanela e fica com carga negativa. O que aconteceu e como se comportam dois corpos eletrizados assim?",
+          "options": [
+            "Ele ganhou prótons e será atraído por outro corpo negativo",
+            "Ele perdeu elétrons e será repelido por outro corpo negativo",
+            "Ele ganhou elétrons e será repelido por outro corpo também negativo",
+            "Ele perdeu prótons e será atraído por qualquer corpo"
+          ],
+          "answer": 2,
+          "explanation": "Ao atritar, elétrons passam de um corpo para o outro; quem ganha elétrons fica negativo. Cargas de mesmo sinal se repelem, então dois corpos negativos se repelem. Perder elétrons deixaria o corpo positivo, e ganhar prótons não é o que ocorre no atrito."
         }
       ]
     }

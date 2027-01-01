@@ -95,6 +95,102 @@
           "explanation": "A Competência 3 avalia o projeto de texto: como o autor seleciona, relaciona, organiza e interpreta informações para defender um ponto de vista. A proposta de intervenção pertence à Competência 5; a norma culta, à Competência 1; os conectivos e retomadas, à Competência 4."
         }
       ]
+    },
+    {
+      "id": "red-3em-03",
+      "title": "Temas sensíveis e direitos humanos: argumentar sem banalização",
+      "summary": "Alguns temas do ENEM envolvem violência, discriminação, pobreza, saúde mental ou grupos vulneráveis. Nessas propostas, a redação precisa discutir o problema com seriedade e respeito aos direitos humanos, como prevê a Declaração Universal de 1948 e a Constituição de 1988. Defender a dignidade das pessoas não é 'ter opinião política': é uma condição para que o texto seja aceito e avaliado com justiça.\n\nO perigo mais comum é o senso comum disfarçado de argumento. Frases como 'o pobre é pobre porque não quer trabalhar' ou 'quem sofre bullying é porque não soube se impor' culpabilizam a vítima, revelam preconceito e são base fraca para o raciocínio. Outro erro é banalizar a violência com ironia ou tratar um crime como simples escolha individual, ignorando causas sociais. Em vez disso, contextualize: de onde vem o problema? Quem são os atingidos? Quais políticas ou instituições poderiam atuar? Uma redação se sustenta em dados, história e explicação, não em acusações. Tema sensível pede empatia, cuidado com as palavras e propostas que respeitem a dignidade humana.",
+      "formulas": [
+        "Tema sensível = problema social que exige respeito aos direitos humanos e à dignidade.",
+        "Evite culpabilizar vítimas, generalizações e discursos de ódio.",
+        "Não banalize violência com ironia ou como 'escolha individual'.",
+        "Perguntas úteis: o que causa o problema? Quem é afetado? Quais instituições podem atuar?",
+        "Sustente a opinião com dados, contexto e argumentos, não com acusações."
+      ],
+      "examples": [
+        "Frágil: 'Os moradores de rua estão nessa situação porque não querem trabalhar.' Adequado: 'A permanência de pessoas em situação de rua está ligada à falta de políticas de moradia, ao desemprego e ao rompimento de vínculos familiares, fatores que exigem acolhimento e reinserção social.' A primeira frase culpa a vítima; a segunda explica o problema.",
+        "Em um tema sobre bullying: 'A exposição de estudantes a humilhações na escola não se resolve apenas com punições, mas com acompanhamento psicológico e projetos de convivência, porque vítimas e agressores precisam de apoio e orientação.' A proposta trata o tema com seriedade e evita culpabilizar quem sofre."
+      ],
+      "keyPoints": [
+        "Temas sensíveis exigem respeito aos direitos humanos e à dignidade.",
+        "Culpar vítimas e repetir preconceitos invalida o argumento.",
+        "Contextualize causas e consequências antes de opinar.",
+        "Propostas devem acolher e incluir, sem banalizar a violência."
+      ],
+      "exercises": [
+        {
+          "id": "red-3em-03-ex1",
+          "prompt": "Tema: 'Caminhos para combater o bullying nas escolas'. Qual frase é inadequada para uma redação porque culpabiliza a vítima?",
+          "options": [
+            "O bullying agride a dignidade de estudantes e prejudica a aprendizagem.",
+            "A quem sofre bullying falta apenas coragem: se reagisse, o problema acabaria.",
+            "Escolas podem criar canais de acolhimento e mediação de conflitos.",
+            "A formação de professores ajuda a identificar sinais de violência silenciosa."
+          ],
+          "answer": 1,
+          "explanation": "A alternativa B transfere a responsabilidade pelo bullying para quem sofre, ignorando a dinâmica da violência e culpabilizando a vítima. As demais tratam o problema com seriedade e apontam causas ou soluções respeitosas."
+        },
+        {
+          "id": "red-3em-03-ex2",
+          "prompt": "Leia: 'Pessoas em situação de rua permanecem nas calçadas porque não gostam de trabalhar.' O principal problema dessa afirmação é:",
+          "options": [
+            "Ela é longa demais para uma redação.",
+            "Ela usa linguagem formal em excesso.",
+            "Ela apresenta uma explicação simplista que culpa a vítima e ignora causas sociais, como desemprego e falta de moradia.",
+            "Ela está correta, pois todos os casos são iguais."
+          ],
+          "answer": 2,
+          "explanation": "A frase reduz um problema social complexo à escolha individual, culpabilizando quem está em situação de rua e ignorando fatores como desemprego, moradia e vínculos familiares. Não se trata de extensão nem de formalidade, e generalizar todos os casos é outro erro."
+        }
+      ]
+    },
+    {
+      "id": "red-3em-04",
+      "title": "Conclusão dissertativa: retomar a tese, sintetizar e fechar o texto",
+      "summary": "A conclusão é o último parágrafo da dissertação e não pode ser apenas 'um ponto final'. Ela precisa fechar o raciocínio: retomar a tese com outras palavras, sintetizar o que foi defendido nos parágrafos de desenvolvimento e apresentar uma proposta de intervenção que responda ao problema. No ENEM, a proposta costuma vir na conclusão, mas em outros exames e contextos a conclusão pode terminar com uma síntese ou uma reflexão.\n\nUma conclusão fraca repete a introdução quase igual ou introduz um assunto novo que não foi discutido. Uma boa conclusão usa conectivos de fechamento ('portanto', 'dessa forma', 'em síntese'), retoma os dois argumentos de forma resumida e encadeia a proposta de maneira natural, ligada ao que foi apontado no desenvolvimento. Os cinco elementos da proposta — agente, ação, meio, finalidade e detalhamento — devem aparecer de forma clara, preferencialmente no mesmo parágrafo. Evite frases de efeito, citações soltas e soluções mágicas. A conclusão deve ser proporcional ao texto: de três a cinco linhas, com afirmações concretas e sem repetir literalmente frases já escritas.",
+      "formulas": [
+        "Conclusão = retomada da tese + síntese dos argumentos + proposta de intervenção.",
+        "Conectivos de fechamento: 'portanto', 'dessa forma', 'em síntese', 'diante disso'.",
+        "Proposta completa: agente, ação, meio, finalidade e detalhamento.",
+        "Não introduza tema novo nem copie a introdução.",
+        "Tamanho usual: 3 a 5 linhas, com afirmações concretas."
+      ],
+      "examples": [
+        "'Portanto, a falta de letramento digital e o medo de golpes afastam os idosos dos serviços digitais. Diante disso, o Ministério da Educação e as prefeituras devem oferecer cursos gratuitos de inclusão digital em centros comunitários, com turmas adaptadas ao ritmo desse público, a fim de garantir o acesso aos serviços públicos.' Retoma a tese, sintetiza os argumentos e apresenta a proposta com seus elementos.",
+        "Conclusão fraca: 'Em conclusão, a tecnologia é muito importante nos dias de hoje e todos devem usá-la.' O parágrafo é genérico, não retoma a tese defendida e não apresenta proposta."
+      ],
+      "keyPoints": [
+        "A conclusão retoma a tese e sintetiza os argumentos.",
+        "No ENEM, a proposta de intervenção costuma integrar a conclusão.",
+        "Use conectivos de fechamento e evite repetir a introdução.",
+        "Não traga tema novo nem frases de efeito sem ligação com o texto."
+      ],
+      "exercises": [
+        {
+          "id": "red-3em-04-ex1",
+          "prompt": "Qual conclusão está mais adequada para uma redação sobre os desafios da inclusão digital de idosos?",
+          "options": [
+            "Em conclusão, a tecnologia é muito importante e todos devem usar.",
+            "Portanto, a falta de letramento digital e o medo de golpes afastam os idosos dos serviços. Diante disso, o Ministério da Educação e as prefeituras devem oferecer cursos gratuitos em centros comunitários, com turmas adaptadas, a fim de garantir o acesso aos serviços públicos.",
+            "Agora vou falar sobre a história da internet no mundo, que começou nos anos 1960.",
+            "Os idosos não gostam de tecnologia, e isso nunca vai mudar, então não há o que fazer."
+          ],
+          "answer": 1,
+          "explanation": "A alternativa B retoma a tese, usa conectivos de fechamento e apresenta uma proposta com agente, ação, meio, finalidade e detalhamento. A é genérica e não retoma o que foi defendido; C introduz tema novo; D desiste do problema e não propõe solução."
+        },
+        {
+          "id": "red-3em-04-ex2",
+          "prompt": "Um estudante termina a redação com o parágrafo: 'Portanto, o bullying prejudica a aprendizagem. Dessa forma, as escolas devem criar canais de acolhimento e mediação de conflitos, com apoio de psicólogos, a fim de garantir um ambiente seguro.' Qual elemento da proposta de intervenção está ausente ou pouco desenvolvido nessa conclusão?",
+          "options": [
+            "A retomada do problema.",
+            "O uso de conectivo de fechamento.",
+            "O agente da proposta.",
+            "O detalhamento de como o serviço de apoio funcionaria."
+          ],
+          "answer": 3,
+          "explanation": "O parágrafo retoma o problema, usa 'portanto' e 'dessa forma' e indica agente (escolas), ação (criar canais), meio (mediação com psicólogos) e finalidade (ambiente seguro). Falta detalhar como esses canais funcionariam, por exemplo, como os estudantes teriam acesso ao apoio."
+        }
+      ]
     }
   ]
 }

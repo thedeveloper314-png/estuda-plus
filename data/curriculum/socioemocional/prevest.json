@@ -95,6 +95,104 @@
           "explanation": "Cansaço e desânimo persistentes são sinais de esgotamento que pedem ajuste na rotina, pausas, lazer e apoio de pessoas de confiança, como professores e familiares. Aumentar a carga, desistir ou ignorar tenderiam a agravar o problema."
         }
       ]
+    },
+    {
+      "id": "soc-prevest-03",
+      "title": "Rede de apoio na preparação: família, amizades e pedir ajuda",
+      "summary": "Na preparação para o ENEM e os vestibulares, é comum achar que estudar exige se isolar: 'depois eu falo com todo mundo'. Só que semanas de isolamento costumam deixar a rotina mais pesada e a cabeça mais sobrecarregada. Família, amigos, professores e grupos de estudo formam uma rede de apoio que ajuda a manter o ânimo, esclarecer dúvidas e perceber quando algo não vai bem. Rede de apoio é troca: você também pode oferecer presença e cuidado.\n\nÀs vezes, a família não entende a rotina de estudos ou os amigos se sentem esquecidos. Em vez de acumular incômodo, vale usar a mensagem-eu: dizer o que sente, o que precisa e propor um combinado possível, como estudar em um horário fixo e reservar um tempo para conviver. Pedir ajuda a quem entende do conteúdo destrava estudos e economiza tempo. Se a pressão virar sofrimento intenso ou prolongado, procure um adulto de confiança e apoio profissional; o CVV atende gratuitamente no 188.",
+      "formulas": [
+        "Rede de apoio = pessoas com quem posso conversar, pedir ajuda e também cuidar",
+        "Mensagem-eu: 'eu me sinto ... quando ... porque ...; eu gostaria que ...'",
+        "Pedir ajuda não atrasa a preparação: destrava e poupa tempo",
+        "Amizades também pedem manutenção: contato breve, combinados claros e presença",
+        "Se a pressão virar sofrimento prolongado, avise um adulto de confiança; CVV 188"
+      ],
+      "examples": [
+        "A família cobra que o estudante ajude em casa justamente no horário em que ele estuda melhor. Ele propõe um acordo: faz as tarefas antes da aula e estuda sem interrupções das 19h às 21h.",
+        "Um amigo vive desabafando sobre o medo de não passar. Você ouve, dá apoio e lembra que ele pode conversar com o professor ou com a orientadora, sem assumir sozinho o papel de resolver o problema dele."
+      ],
+      "keyPoints": [
+        "Isolar-se na preparação costuma aumentar o cansaço e a ansiedade.",
+        "Família, amigos e professores podem formar uma rede de apoio.",
+        "A mensagem-eu ajuda a pedir o que se precisa sem acusar.",
+        "Pedir ajuda destrava estudos e economiza tempo.",
+        "Amizades também precisam de cuidado e de limites."
+      ],
+      "exercises": [
+        {
+          "id": "soc-prevest-03-ex1",
+          "prompt": "Um estudante está se isolando de amigos e familiares para 'estudar mais'. Qual análise é mais adequada?",
+          "options": [
+            "Isolar-se é uma boa estratégia, porque qualquer pausa faz perder tempo.",
+            "Pedir ajuda a colegas ou professores atrasa a preparação e deve ser evitado.",
+            "A rede de apoio ajuda a manter o ânimo e a resolver dúvidas, e o isolamento total costuma aumentar o cansaço.",
+            "Amigos e família só atrapalham quem quer passar no ENEM."
+          ],
+          "answer": 2,
+          "explanation": "Apoio de pessoas de confiança protege o ânimo e ajuda a destravar dúvidas, enquanto o isolamento prolongado tende a aumentar a sobrecarga. A preparação não exige cortar todas as relações, e sim combinados realistas de tempo."
+        },
+        {
+          "id": "soc-prevest-03-ex2",
+          "prompt": "A família reclama que você passa muito tempo estudando, mas vocês nunca conversaram sobre a rotina. Qual atitude mais ajuda?",
+          "options": [
+            "Discutir e bater a porta do quarto.",
+            "Ignorar as reclamações e continuar estudando em silêncio.",
+            "Pedir que os familiares façam um curso para entender o ENEM.",
+            "Conversar com calma, explicar sua rotina e propor um combinado possível de horários e tarefas."
+          ],
+          "answer": 3,
+          "explanation": "Explicar a rotina e propor um acordo possível transforma a reclamação em diálogo e reduz o conflito. Bater a porta, ignorar ou exigir que os outros mudem sozinhos tende a aumentar a tensão e deixar todos sem entendimento."
+        }
+      ]
+    },
+    {
+      "id": "soc-prevest-04",
+      "title": "Da espera ao resultado: lidar com a incerteza e planejar o próximo passo",
+      "summary": "Depois das provas, começa uma espera que costuma ser desconfortável. O resultado ainda não chegou e, enquanto isso, grupos comparam respostas, redes sociais mostram colegas animados e a cabeça cria mil cenários. Conviver com incerteza dá ansiedade, e é normal se sentir assim. Durante esse período, ajuda limitar o tempo em comparações de gabarito, manter uma rotina com sono, movimento e descanso, e lembrar que uma prova não é a única medida do que você aprendeu.\n\nEm vez de só esperar, vale preparar os próximos passos: listar cursos e instituições de interesse, conferir nos documentos oficiais os prazos e regras de programas de acesso ao ensino superior, e pensar em alternativas como cursos técnicos, trabalho ou estudar novamente. Se o resultado vier abaixo do esperado, é natural sentir tristeza e frustração; dê tempo a essas emoções, converse com pessoas de confiança e transforme o resultado em informação para um novo plano. Se a tristeza persistir por semanas e atrapalhar a rotina, busque apoio profissional; o CVV atende no 188.",
+      "formulas": [
+        "Espera = tempo de incerteza; ajudam sono e movimento regulares e limite às comparações",
+        "Plano de próximos passos: opções de curso + instituições + prazos oficiais + plano B",
+        "Prazos e regras de SISU, Prouni e Fies mudam a cada edição: confira nos documentos oficiais",
+        "Resultado não define seu valor: é informação para o próximo planejamento",
+        "Tristeza prolongada ou sensação de vazio pedem apoio; CVV 188"
+      ],
+      "examples": [
+        "Depois do ENEM, um estudante passa horas comparando respostas em grupos e fica cada vez mais ansioso. Ele combina consigo mesmo olhar esses grupos por no máximo dez minutos e volta a fazer caminhadas à tarde.",
+        "Uma estudante não passa na primeira chamada do curso que queria. Ela sente tristeza, conversa com a família, pesquisa outra chamada, um curso técnico como alternativa e decide como estudar na próxima tentativa."
+      ],
+      "keyPoints": [
+        "A incerteza da espera é desconfortável e pode gerar ansiedade.",
+        "Limitar comparações e manter rotina saudável ajuda nesse período.",
+        "Conhecer prazos e regras oficiais evita decisões apressadas.",
+        "Ter alternativas fortalece o planejamento.",
+        "Um resultado ruim não define seu valor; tristeza persistente pede apoio."
+      ],
+      "exercises": [
+        {
+          "id": "soc-prevest-04-ex1",
+          "prompt": "Depois das provas, um estudante passa o dia inteiro em grupos que só comparam respostas e criam previsões de nota. Qual atitude tende a ajudar mais?",
+          "options": [
+            "Participar desses grupos sem parar até o resultado sair.",
+            "Rolar o feed de redes sociais até tarde para não pensar na prova.",
+            "Evitar qualquer atividade de lazer até o resultado.",
+            "Limitar o tempo em comparações e cuidar de uma rotina com sono, movimento e atividades prazerosas."
+          ],
+          "answer": 3,
+          "explanation": "Limitar a exposição a comparações e manter uma rotina saudável reduz a ansiedade e o desgaste emocional durante a espera. Ficar o dia todo comparando respostas, trocar o sono pelo celular ou eliminar o lazer aumenta o estresse."
+        },
+        {
+          "id": "soc-prevest-04-ex2",
+          "prompt": "Uma estudante não passou no curso que queria na primeira tentativa. Qual caminho é mais construtivo?",
+          "options": [
+            "Reconhecer o que sente, conversar com pessoas de confiança e avaliar alternativas, como outra chamada, outro caminho de formação ou um novo plano de estudos.",
+            "Concluir que fracassou na vida e abandonar os estudos.",
+            "Evitar o assunto com todos e fingir que não se importou.",
+            "Culpar apenas a prova e decidir que estudar não serve para nada."
+          ],
+          "answer": 0,
+          "explanation": "Acolher o próprio sentimento e transformar o resultado em informação para novos planos permite seguir em frente com outras opções. Desistir, isolar-se ou culpar a prova nega a chance de aprender com a experiência e buscar alternativas reais."
+        }
+      ]
     }
   ]
 }

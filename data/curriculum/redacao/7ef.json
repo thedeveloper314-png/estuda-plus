@@ -95,6 +95,102 @@
           "explanation": "'Além disso' acrescenta uma nova informação à anterior, por isso expressa adição. Para oposição, usaríamos 'mas', 'porém' ou 'contudo'; para conclusão, 'portanto' ou 'assim'; para tempo, 'depois' ou 'em seguida'."
         }
       ]
+    },
+    {
+      "id": "red-7ef-03",
+      "title": "Resumo escolar: como sintetizar um conteúdo sem copiar",
+      "summary": "Resumir é reduzir um texto às suas ideias principais, com as próprias palavras. Na escola, o resumo aparece quando você estuda um capítulo, prepara uma apresentação ou registra uma aula. Copiar trechos do livro não é resumir: copiar é uma colagem; resumir exige compreender, selecionar e reescrever. O caminho tem três passos: ler o texto inteiro para entender o assunto geral, reler por parágrafos anotando a ideia central de cada um e, por fim, fechar o livro e escrever com suas palavras, ligando as ideias com conectivos.\n\nA reescrita com as próprias palavras se chama paráfrase e não é trapaça: é prova de compreensão. Alguns recursos ajudam: trocar palavras por sinônimos adequados, mudar a ordem das orações e transformar exemplos em afirmações mais gerais. O cuidado principal é não mudar o sentido nem inventar informações. Um bom resumo informa do que trata o original, quais são seus pontos principais e como eles se organizam, sem opinião própria nem exemplos longos. Em geral tem de um quarto a um terço do tamanho do texto original e não dispensa citar o autor ou a fonte consultada.",
+      "formulas": [
+        "Resumo = ideias principais do original + palavras próprias + ordem lógica.",
+        "Passos: ler tudo → anotar a ideia central de cada parágrafo → fechar o texto e reescrever.",
+        "Paráfrase: sinônimos adequados, mudança na ordem das frases, generalização de exemplos.",
+        "Tamanho comum: 1/4 a 1/3 do original; sempre citar autor ou fonte.",
+        "Não pode: copiar frases inteiras, opinar ou inventar dados."
+      ],
+      "examples": [
+        "Original: 'A fotossíntese ocorre nos cloroplastos das células vegetais e utiliza luz solar, água e gás carbônico para produzir glicose e liberar oxigênio.' Resumo: 'Segundo o texto, as plantas produzem glicose e liberam oxigênio por meio da fotossíntese, processo que usa luz, água e gás carbônico.' As ideias centrais permanecem, com outras palavras e outra ordem.",
+        "Resumo incorreto: 'A fotossíntese ocorre nos cloroplastos das células vegetais e utiliza luz solar, água e gás carbônico.' O trecho foi copiado literalmente do original, sem reelaboração com as próprias palavras."
+      ],
+      "keyPoints": [
+        "Resumir é selecionar as ideias principais e reescrevê-las com as próprias palavras.",
+        "Ler, anotar e reescrever de memória são os três passos do resumo.",
+        "Paráfrase mantém o sentido, mas muda vocabulário e organização das frases.",
+        "Um resumo não traz opinião nem invenções e sempre indica a fonte."
+      ],
+      "exercises": [
+        {
+          "id": "red-7ef-03-ex1",
+          "prompt": "Leia o trecho: 'A água do planeta circula continuamente entre a superfície, a atmosfera e o subsolo. Esse movimento, chamado ciclo da água, envolve evaporação, condensação, precipitação e infiltração.' Qual alternativa é um resumo adequado desse trecho?",
+          "options": [
+            "A água do planeta circula continuamente entre a superfície, a atmosfera e o subsolo, envolvendo evaporação e chuva.",
+            "O ciclo da água é o movimento contínuo da água entre superfície, atmosfera e subsolo, passando por evaporação, condensação, precipitação e infiltração.",
+            "A água deveria ser mais bem cuidada, porque o ciclo da água é muito importante para todos.",
+            "Evaporação é quando a água vira vapor, condensação é o contrário e precipitação é a chuva."
+          ],
+          "answer": 1,
+          "explanation": "A alternativa B reúne as ideias principais com outras palavras e organização, sem copiar frases inteiras. A copia trechos do original e omite etapas do ciclo, C opina em vez de resumir e D explica apenas alguns termos."
+        },
+        {
+          "id": "red-7ef-03-ex2",
+          "prompt": "Um estudante precisa fazer um resumo de um capítulo de história. Qual atitude está de acordo com as orientações de um bom resumo?",
+          "options": [
+            "Copiar os parágrafos que julgar mais importantes para não errar as palavras do autor.",
+            "Escrever logo na primeira leitura, sem anotar nada, para ganhar tempo.",
+            "Acrescentar sua opinião sobre o capítulo para deixar o resumo mais interessante.",
+            "Ler o capítulo inteiro, anotar a ideia central de cada parte e reescrever com as próprias palavras, indicando a fonte."
+          ],
+          "answer": 3,
+          "explanation": "O bom resumo segue os passos: leitura completa, seleção das ideias centrais e reescrita com palavras próprias, citando a fonte. Copiar parágrafos (A) não é resumir; escrever sem ler nem anotar (B) prejudica a compreensão; acrescentar opinião (C) foge da função do resumo."
+        }
+      ]
+    },
+    {
+      "id": "red-7ef-04",
+      "title": "Texto instrucional: receita, regras de jogo e tutoriais passo a passo",
+      "summary": "O texto instrucional ensina como fazer algo: uma receita, as regras de um jogo de tabuleiro, um manual de montagem ou um tutorial para usar um aplicativo. Diferente da narração, não conta o que aconteceu; diferente da descrição, não basta mostrar como algo é: ele orienta ações em uma ordem que precisa dar certo. Por isso a clareza é sua principal qualidade.\n\nAlguns recursos são típicos desse tipo de texto. Os verbos aparecem no imperativo ou no infinitivo ('misture', 'misturar'), e a ordem dos passos é marcada por números, títulos ou conectivos de tempo ('primeiro', 'em seguida', 'por último'). Materiais e ingredientes costumam vir antes do modo de fazer, e avisos como 'atenção' ou 'cuidado' destacam riscos. Frases curtas, um passo por vez e palavras precisas evitam que o leitor erre. Depois de escrever, vale testar mentalmente cada etapa: se o leitor consegue executar na ordem indicada, o texto funciona; se não, é sinal de que falta detalhe ou sobra confusão.",
+      "formulas": [
+        "Instrucional = ensinar a fazer algo, com ações em ordem.",
+        "Estrutura comum: título + materiais/ingredientes → modo de fazer/passos → dicas ou avisos.",
+        "Verbos no imperativo ('bata', 'gire') ou no infinitivo ('bater', 'girar').",
+        "Marcadores de ordem: primeiro, em seguida, depois, por último.",
+        "Um passo por frase; palavras precisas; avisos de segurança em destaque."
+      ],
+      "examples": [
+        "'Pudim de leite condensado. Ingredientes: 1 lata de leite condensado, 2 latas de leite, 3 ovos. Modo de fazer: 1) Bata todos os ingredientes no liquidificador. 2) Despeje a mistura na forma e cubra com papel-alumínio. 3) Asse em banho-maria por cerca de 40 minutos.' Ingredientes listados antes, verbos no imperativo e passos numerados.",
+        "'Regras do jogo: primeiro, cada jogador recebe sete cartas. Em seguida, o primeiro jogador descarta uma carta. Depois, os demais seguem no sentido horário. Por último, vence quem ficar sem cartas.' A sequência é marcada por conectivos de ordem."
+      ],
+      "keyPoints": [
+        "O texto instrucional orienta como fazer algo, por meio de passos ordenados.",
+        "Ingredientes ou materiais vêm antes do procedimento.",
+        "Verbos no imperativo e conectivos de ordem guiam a execução.",
+        "Frases curtas e um passo por vez tornam as instruções mais claras."
+      ],
+      "exercises": [
+        {
+          "id": "red-7ef-04-ex1",
+          "prompt": "Leia: 'Em seguida, dobre a folha ao meio e passe o dedo na dobra para marcar bem. Depois, abra a folha e junte os cantos superiores até a marca central.' O trecho pertence a qual tipo de texto?",
+          "options": [
+            "Narração, pois conta uma história com personagens.",
+            "Texto instrucional, pois ensina a realizar uma tarefa com verbos no imperativo e passos em ordem.",
+            "Artigo de opinião, pois defende um ponto de vista.",
+            "Descrição, pois apenas apresenta características de um objeto."
+          ],
+          "answer": 1,
+          "explanation": "Os verbos no imperativo ('dobre', 'passe', 'abra', 'junte') e os conectivos de ordem ('em seguida', 'depois') orientam a execução de uma tarefa: é texto instrucional. Não há personagens, opinião nem apenas características de um objeto."
+        },
+        {
+          "id": "red-7ef-04-ex2",
+          "prompt": "Um aluno vai escrever as regras de um jogo criado pela turma. Qual escolha deixa as instruções mais claras?",
+          "options": [
+            "Escrever um parágrafo longo, sem numeração, explicando o jogo todo de uma vez.",
+            "Usar frases vagas como 'faça o que for necessário' e deixar as regras para a explicação oral.",
+            "Colocar os passos em ordem numerada, com frases curtas e verbos no imperativo.",
+            "Contar uma história com personagens para ver se os leitores se empolgam."
+          ],
+          "answer": 2,
+          "explanation": "Passos numerados, frases curtas e verbos no imperativo tornam as regras fáceis de seguir, um passo por vez. Parágrafo longo sem numeração (A) e frases vagas (B) dificultam a execução; contar uma história (D) não orienta como jogar."
+        }
+      ]
     }
   ]
 }

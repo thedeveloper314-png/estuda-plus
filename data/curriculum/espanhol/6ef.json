@@ -80,6 +80,103 @@
           "explanation": "Palavras terminadas em consoante recebem '-es' ('ciudad → ciudades'); palavras terminadas em '-z' trocam o z por c e recebem '-es' ('luz → luces'). O artigo feminino plural das duas é 'las'."
         }
       ]
+    },
+    {
+      "id": "esp-6ef-03",
+      "title": "Los números, la hora y la fecha: días, meses y cumpleaños",
+      "summary": "Para falar de quantidades, horas e datas em espanhol precisamos dos **números**, dos **días de la semana** e dos **meses**. Os números de 0 a 20 são: *cero, uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez, once, doce, trece, catorce, quince, dieciséis, diecisiete, dieciocho, diecinueve, veinte*. Depois vêm *veintiuno, veintidós, veintitrés... treinta, cuarenta, cincuenta, sesenta, setenta, ochenta, noventa, cien*. Para perguntar: *¿Cuántos hermanos tienes? — Tengo dos*; *¿Cuántos años tienes? — Tengo once*.\n\nOs dias da semana são *lunes, martes, miércoles, jueves, viernes, sábado y domingo*, e os meses são *enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre y diciembre*. Para perguntar as horas: *¿Qué hora es? — Es la una; Son las dos y media; Son las tres y cuarto; Son las cinco menos diez*. Para datas: *¿Qué día es hoy? — Hoy es lunes, 5 de mayo*; *Mi cumpleaños es el 12 de marzo*. Atenção: usamos *son las* para horas plurais e *es la una* para a uma. Para perguntar a que horas algo acontece: *¿A qué hora empieza la clase? — A las ocho*.",
+      "formulas": [
+        "Números: cero–veinte; decenas: treinta, cuarenta, cincuenta... cien",
+        "¿Qué hora es? — Es la una / Son las dos y media / Son las tres y cuarto / Son las cinco menos diez",
+        "¿A qué hora...? — A las ocho; por la mañana / por la tarde / por la noche",
+        "Días: lunes, martes, miércoles, jueves, viernes, sábado, domingo",
+        "Fecha: Hoy es lunes, 5 de mayo. / Mi cumpleaños es el 12 de marzo."
+      ],
+      "examples": [
+        "'¿Qué hora es? — Son las cuatro y cuarto.' — Que horas são? — São quatro e quinze. Usamos 'y cuarto' para os quinze minutos e o verbo vai no plural com 'las'.",
+        "'¿Cuándo es tu cumpleaños? — Mi cumpleaños es el 1 de septiembre.' — Quando é o seu aniversário? — Meu aniversário é 1º de setembro. Em espanhol, o dia vem antes do mês: 'el 1 de septiembre'."
+      ],
+      "keyPoints": [
+        "Números essenciais: del cero al veinte y las decenas hasta cien.",
+        "'Es la una' (singular) e 'Son las dos' (plural) para dizer as horas.",
+        "'y media' = 30 min; 'y cuarto' = 15 min; 'menos cuarto' = 45 min.",
+        "Datas em espanhol: dia + de + mês (el 12 de marzo).",
+        "Dias da semana e meses escrevem-se com letra minúscula em espanhol."
+      ],
+      "exercises": [
+        {
+          "id": "esp-6ef-03-ex1",
+          "prompt": "Complete: '¿Qué hora es? — ___ las tres y ___.'",
+          "options": [
+            "Son / media",
+            "Es / media",
+            "Son / medio",
+            "Es / cuarto"
+          ],
+          "answer": 0,
+          "explanation": "Com 'las tres' usamos 'Son' (plural) e 'media' (meia hora, feminino). 'Es' só aparece com 'la una', e 'medio' é a forma masculina usada em outras expressões, como 'un metro y medio'."
+        },
+        {
+          "id": "esp-6ef-03-ex2",
+          "prompt": "Qual frase expressa corretamente uma data em espanhol?",
+          "options": [
+            "Hoy es mayo, el 5 lunes.",
+            "Hoy es 5 de mayo lunes.",
+            "Hoy es lunes, mayo de 5.",
+            "Hoy es lunes, 5 de mayo."
+          ],
+          "answer": 3,
+          "explanation": "A ordem correta é dia da semana + dia + de + mês: 'Hoy es lunes, 5 de mayo' (Hoje é segunda-feira, 5 de maio). Em espanhol, o dia vem antes do mês, e dias e meses são escritos com letra minúscula."
+        }
+      ]
+    },
+    {
+      "id": "esp-6ef-04",
+      "title": "La escuela y el aula: objetos escolares, asignaturas y el verbo hay",
+      "summary": "Para falar do dia a dia na escola, precisamos conhecer os **objetos del aula**: *el libro* (o livro), *el cuaderno* (o caderno), *el lápiz* (o lápis), *el bolígrafo* (a caneta), *la goma* (a borracha), *la regla* (a régua), *el estuche* (o estojo), *la mochila* (a mochila), *el pupitre* (a carteira), *la silla* (a cadeira), *la pizarra* (a lousa) e *el ordenador* (o computador; na América Latina também se diz *la computadora*).\n\nAs **asignaturas** são *matemáticas, lengua española, inglés, ciencias, historia, geografía, educación física, música y plástica*. Na escola também existem lugares como *el aula* (a sala), *el patio* (o pátio), *la biblioteca* (a biblioteca) e *el recreo* (o recreio). Para dizer que algo existe, usamos **hay**, que é invariável: *Hay veinte alumnos en el aula* (Há vinte alunos na sala); *¿Cuántas asignaturas hay hoy? — Hay cuatro*; *No hay clases el sábado*. Nunca dizemos *hacen veinte alumnos*. Para localizar algo, usamos *estar*: *¿Dónde está la biblioteca? — Está cerca del patio*.",
+      "formulas": [
+        "Objetos: el libro, el cuaderno, el lápiz, el bolígrafo, la goma, la mochila, el estuche, la pizarra",
+        "Asignaturas: matemáticas, lengua española, inglés, ciencias, historia, geografía, educación física, música",
+        "hay + singular/plural (invariável): Hay un libro. / Hay veinte alumnos.",
+        "¿Cuántos/Cuántas... hay? — Hay... / ¿Dónde está...? — Está en el aula."
+      ],
+      "examples": [
+        "'¿Cuántos pupitres hay en tu aula? — Hay veinticinco pupitres.' — Quantas carteiras há na sua sala? — Há vinte e cinco carteiras. 'Hay' não muda: serve para singular e plural.",
+        "'Mi asignatura favorita es educación física, pero hoy no hay clases de inglés.' — Minha matéria favorita é educação física, mas hoje não há aulas de inglês. As matérias vão com letra minúscula em espanhol."
+      ],
+      "keyPoints": [
+        "'Hay' indica existência e é invariável: Hay un libro / Hay muchos libros.",
+        "Objetos do dia a dia: el cuaderno, el lápiz, el bolígrafo, la goma, la mochila.",
+        "Asignaturas: matemáticas, lengua española, inglés, ciencias, historia, geografía...",
+        "Use 'estar' para localizar: ¿Dónde está la biblioteca? — Está cerca del patio.",
+        "'el ordenador' (Espanha) e 'la computadora' (América Latina) têm o mesmo sentido."
+      ],
+      "exercises": [
+        {
+          "id": "esp-6ef-04-ex1",
+          "prompt": "Complete: '___ veinte alumnos en mi clase y ___ un mapa en la pared.'",
+          "options": [
+            "Tiene / hay",
+            "Hay / está",
+            "Hay / hay",
+            "Son / está"
+          ],
+          "answer": 2,
+          "explanation": "'Hay' indica existência e serve para singular e plural, por isso 'Hay veinte alumnos' e 'hay un mapa'. 'Tiene' significa 'tem' e exige sujeito; 'son' não indica existência, e 'está' precisa de um sujeito definido, como 'el mapa está en la pared'."
+        },
+        {
+          "id": "esp-6ef-04-ex2",
+          "prompt": "Qual pergunta está correta para saber quantas matérias há hoje?",
+          "options": [
+            "¿Cuántas asignaturas hay hoy?",
+            "¿Cuántas asignaturas son hoy?",
+            "¿Cuánto asignaturas hay hoy?",
+            "¿Cuántas asignaturas están hoy?"
+          ],
+          "answer": 0,
+          "explanation": "Para perguntar quantidade com 'hay', usamos 'cuántas' com substantivo feminino plural ('asignaturas'): '¿Cuántas asignaturas hay hoy?'. 'Están' indica localização e 'cuánto' não concorda no feminino plural."
+        }
+      ]
     }
   ]
 }

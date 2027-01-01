@@ -27,14 +27,24 @@
         {
           "id": "fis-3em-01-ex1",
           "prompt": "Um chuveiro ligado a 220 V puxa corrente de 20 A. Qual é a resistência do chuveiro e a potência que ele consome?",
-          "options": ["4 400 Ω e 11 W", "22 Ω e 220 W", "11 Ω e 1 100 W", "11 Ω e 4 400 W"],
+          "options": [
+            "4 400 Ω e 11 W",
+            "22 Ω e 220 W",
+            "11 Ω e 1 100 W",
+            "11 Ω e 4 400 W"
+          ],
           "answer": 3,
           "explanation": "Pela lei de Ohm: R = U/i = 220/20 = 11 Ω. A potência é P = U · i = 220 · 20 = 4 400 W. Atenção: R · i não é fórmula de potência; usando P = R · i² = 11 · 400 = 4 400 W, o resultado se confirma."
         },
         {
           "id": "fis-3em-01-ex2",
           "prompt": "Dois resistores de 4 Ω e 12 Ω são associados em paralelo. Qual é a resistência equivalente da associação?",
-          "options": ["16 Ω", "8 Ω", "3 Ω", "48 Ω"],
+          "options": [
+            "16 Ω",
+            "8 Ω",
+            "3 Ω",
+            "48 Ω"
+          ],
           "answer": 2,
           "explanation": "Para dois resistores em paralelo: R_eq = (R₁ · R₂)/(R₁ + R₂) = (4 · 12)/(4 + 12) = 48/16 = 3 Ω. O valor 16 Ω seria a associação em série; em paralelo a equivalente é sempre menor que a do menor resistor (4 Ω)."
         }
@@ -85,6 +95,104 @@
           ],
           "answer": 1,
           "explanation": "Ao descer para um nível menos energético, o elétron devolve energia emitindo um fóton cuja energia é exatamente a diferença entre os níveis (ΔE = h · f). Quando sobe de nível, o processo é o inverso: ele absorve um fóton."
+        }
+      ]
+    },
+    {
+      "id": "fis-3em-03",
+      "title": "Força magnética: cargas em movimento, fios com corrente e motores",
+      "summary": "A força magnética age sobre cargas elétricas em movimento, inclusive nos fios percorridos por corrente. A intensidade da força sobre uma carga q que se move com velocidade v formando um ângulo θ com um campo magnético B é F = q · v · B · sen θ. Se a carga se move paralelamente ao campo (θ = 0°) ou está em repouso, a força é nula; se o movimento é perpendicular, F = q · v · B é máxima.\n\nA força é sempre perpendicular à velocidade e ao campo magnético, e seu sentido é dado pela regra da mão direita (invertido para cargas negativas). Por ser perpendicular à velocidade, a força não altera o módulo v nem realiza trabalho: só muda a direção, podendo curvar a trajetória em círculos. Em um fio retilíneo de comprimento L com corrente i imerso em um campo B, a força é F = B · i · L · sen θ. Esse princípio está nos motores elétricos e alto-falantes. Ela também, junto com a gravidade, dá origem às auroras polares: partículas do vento solar espiralam ao longo das linhas do campo magnético terrestre e colidem com a atmosfera.",
+      "formulas": [
+        "Força magnética sobre carga: F = q · v · B · sen θ (N, C, m/s, T)",
+        "F máxima quando v é perpendicular a B (θ = 90°, sen θ = 1); nula quando v é paralela a B",
+        "Força sobre fio retilíneo: F = B · i · L · sen θ",
+        "A força magnética é perpendicular à velocidade: não altera o módulo v nem realiza trabalho",
+        "Regra da mão direita: polegar em v, dedos em B, palma aponta F (invertida para carga negativa)"
+      ],
+      "examples": [
+        "Um próton (q = 1,6 × 10⁻¹⁹ C) entra perpendicularmente em um campo magnético de 0,5 T com velocidade de 2,0 × 10⁶ m/s. A força é F = q · v · B = 1,6 × 10⁻¹⁹ · 2,0 × 10⁶ · 0,5 = 1,6 × 10⁻¹³ N. Como a força é perpendicular à velocidade, o próton descreve uma trajetória circular, sem ganhar velocidade.",
+        "Um fio de 0,5 m conduz corrente de 4 A, perpendicularmente a um campo magnético de 0,2 T. A força sobre o fio é F = B · i · L = 0,2 · 4 · 0,5 = 0,4 N. Em um motor elétrico, esse tipo de força atua sobre as espiras da bobina, fazendo o eixo girar e movimentando ventiladores, liquidificadores e carros elétricos."
+      ],
+      "keyPoints": [
+        "Força magnética: F = q · v · B · sen θ sobre cargas em movimento; nula para carga em repouso ou velocidade paralela a B.",
+        "A força é perpendicular à velocidade: não muda o módulo v, só a direção (movimento circular).",
+        "Em fios com corrente: F = B · i · L · sen θ.",
+        "O sentido da força é dado pela regra da mão direita e se inverte para cargas negativas.",
+        "Motores, alto-falantes, aceleradores de partículas e auroras usam a força magnética."
+      ],
+      "exercises": [
+        {
+          "id": "fis-3em-03-ex1",
+          "prompt": "Uma partícula de carga 2,0 × 10⁻⁶ C move-se com velocidade de 5,0 × 10⁴ m/s perpendicularmente a um campo magnético de 0,4 T. Qual é a intensidade da força magnética?",
+          "options": [
+            "4,0 × 10⁻² N",
+            "4,0 × 10⁻¹ N",
+            "2,0 × 10⁻² N",
+            "4,0 × 10¹ N"
+          ],
+          "answer": 0,
+          "explanation": "F = q · v · B · sen 90° = 2,0 × 10⁻⁶ · 5,0 × 10⁴ · 0,4 = 4,0 × 10⁻² N. Os expoentes somam-se: 10⁻⁶ × 10⁴ = 10⁻². O valor 4,0 × 10⁻¹ N erraria a potência de 10."
+        },
+        {
+          "id": "fis-3em-03-ex2",
+          "prompt": "Em um motor elétrico, uma espira percorrida por corrente fica imersa em um campo magnético. Por que isso faz o motor girar?",
+          "options": [
+            "Porque o campo magnético aquece a espira e a faz derreter",
+            "Porque as forças magnéticas sobre os lados da espira atuam em sentidos opostos e formam um par que a faz girar",
+            "Porque a corrente elétrica é atraída por qualquer ímã sem relação com o campo",
+            "Porque a força magnética aumenta a velocidade da corrente dentro do fio"
+          ],
+          "answer": 1,
+          "explanation": "Em lados opostos da espira, as correntes têm sentidos contrários; com isso, as forças magnéticas atuam em sentidos opostos e formam um par que faz a espira girar em torno do eixo. Esse é o princípio dos motores elétricos. Aquecer a espira é efeito Joule indesejado, e a força magnética não 'acelera a corrente'."
+        }
+      ]
+    },
+    {
+      "id": "fis-3em-04",
+      "title": "Radioatividade e física nuclear: meia-vida, fissão e fusão",
+      "summary": "Alguns núcleos atômicos são instáveis e emitem partículas ou energia para se tornarem mais estáveis: é a radioatividade. As emissões principais são as partículas alfa (dois prótons e dois nêutrons, pouco penetrantes), as beta (elétrons rápidos, penetração média) e a radiação gama (ondas eletromagnéticas de altíssima energia, muito penetrantes). A meia-vida de um radioisótopo é o tempo necessário para que metade dos núcleos radioativos de uma amostra se desintegre. Se uma amostra tem meia-vida de 8 dias, após 8 dias resta metade; após 16, um quarto; após 24, um oitavo.\n\nA radioatividade tem usos importantes: datação pelo carbono-14, radiografias, radioterapia contra o câncer e esterilização de materiais cirúrgicos. Mas a radiação ionizante em excesso danifica o DNA, por isso se usam aventais de chumbo e dosímetros. A energia nuclear pode ser liberada de duas formas. Na fissão, um núcleo pesado, como o de urânio-235, é dividido por um nêutron, liberando energia e mais nêutrons — é o que ocorre nos reatores nucleares. Na fusão, núcleos leves, como os de hidrogênio, unem-se formando hélio, como acontece no interior do Sol. Em ambos os processos, uma pequena parte da massa se converte em energia, conforme E = m · c².",
+      "formulas": [
+        "Meia-vida: após n meias-vidas, resta (1/2)ⁿ da amostra inicial",
+        "Emissões: alfa (núcleos de hélio), beta (elétrons rápidos) e gama (radiação eletromagnética)",
+        "Fissão nuclear: núcleo pesado (urânio-235) se divide ao absorver um nêutron — reatores",
+        "Fusão nuclear: núcleos leves (hidrogênio) se unem formando hélio — interior do Sol",
+        "E = m · c²: pequena perda de massa converte-se em grande quantidade de energia"
+      ],
+      "examples": [
+        "Um resíduo hospitalar contém iodo-131, com meia-vida de 8 dias. Após 32 dias (4 meias-vidas), resta (1/2)⁴ = 1/16 da atividade inicial. Se a amostra tinha 80 MBq, resta 80/16 = 5 MBq. Por isso resíduos radioativos precisam ficar armazenados até a atividade cair a níveis seguros.",
+        "No Sol, a cada segundo cerca de 600 milhões de toneladas de hidrogênio se fundem em hélio, com parte da massa convertida em energia. É essa fusão nuclear que produz a luz e o calor que chegam à Terra. Nos reatores terrestres, por outro lado, usa-se a fissão do urânio-235, pois a fusão exige temperaturas altíssimas, difíceis de manter e controlar aqui na Terra."
+      ],
+      "keyPoints": [
+        "Radioatividade: núcleos instáveis emitem alfa, beta e gama.",
+        "Meia-vida: tempo para metade da amostra se desintegrar; após n meias-vidas, resta (1/2)ⁿ.",
+        "Fissão: núcleo pesado se divide (urânio em reatores). Fusão: núcleos leves se unem (estrelas).",
+        "E = m · c²: a perda de massa explica a enorme energia liberada.",
+        "Radiação ionizante traz benefícios na medicina, mas exige blindagem e controle."
+      ],
+      "exercises": [
+        {
+          "id": "fis-3em-04-ex1",
+          "prompt": "Um isótopo radioativo tem meia-vida de 6 horas. Uma amostra inicial de 40 g fica armazenada por 18 horas. Qual massa desse isótopo resta?",
+          "options": [
+            "2,5 g",
+            "5 g",
+            "10 g",
+            "20 g"
+          ],
+          "answer": 1,
+          "explanation": "18 horas correspondem a 18 ÷ 6 = 3 meias-vidas. Após cada uma, a massa cai pela metade: 40 → 20 → 10 → 5 g, ou seja, 40 · (1/2)³ = 5 g. O valor 10 g seria após apenas 2 meias-vidas, e 20 g após 1."
+        },
+        {
+          "id": "fis-3em-04-ex2",
+          "prompt": "Qual é a diferença essencial entre fissão e fusão nuclear?",
+          "options": [
+            "A fissão divide núcleos pesados, como o urânio-235; a fusão une núcleos leves, como o hidrogênio",
+            "A fissão une núcleos leves; a fusão divide núcleos pesados",
+            "A fissão não libera energia; apenas a fusão libera",
+            "As duas ocorrem apenas em condições de temperatura ambiente"
+          ],
+          "answer": 0,
+          "explanation": "Na fissão, um nêutron provoca a divisão de um núcleo pesado, como o urânio-235, liberando energia e mais nêutrons; é o processo dos reatores nucleares. Na fusão, núcleos leves se unem formando núcleos mais pesados, como no interior do Sol, e o processo exige temperaturas altíssimas. Ambas liberam energia pela conversão de massa em energia."
         }
       ]
     }

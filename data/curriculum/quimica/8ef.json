@@ -95,6 +95,104 @@
           "explanation": "Os elétrons deslocalizados podem se mover pelo metal, transportando carga, por isso os metais conduzem eletricidade no estado sólido. Eles também explicam a maleabilidade e a ductilidade, e não a fragilidade. Muitos metais não são solúveis em água."
         }
       ]
+    },
+    {
+      "id": "qui-8ef-03",
+      "title": "Oxidação e redução no cotidiano: ferrugem, alimentos e energia",
+      "summary": "Muitas transformações do dia a dia são reações de oxirredução, ou redox, nas quais elétrons passam de uma substância para outra. Oxidação é a perda de elétrons; redução é o ganho de elétrons. As duas acontecem juntas, pois os elétrons perdidos por um átomo são recebidos por outro. A combustão, a respiração celular e a ferrugem são exemplos de oxidação. Na ferrugem, o ferro metálico reage com oxigênio e água: 4 Fe + 3 O₂ + 6 H₂O → 4 Fe(OH)₃, formando uma camada marrom-avermelhada, porosa e quebradiça.\n\nA ferrugem enfraquece estruturas de ferro e aço. Para evitá-la, protegemos o metal do contato com oxigênio e água usando pintura, óleo, verniz ou uma camada de zinco, chamada galvanização. No zinco, ele se oxida antes do ferro e o protege mesmo onde a camada é riscada. Nos alimentos, a oxidação também age: a maçã cortada escurece e óleos e gorduras podem ficar rançosos. Refrigeração, embalagens a vácuo e antioxidantes, como a vitamina C, atrasam essas transformações. Já a respiração é uma oxidação lenta e controlada de nutrientes, que libera energia aos poucos em vez de calor e luz como a combustão.",
+      "formulas": [
+        "Oxidação: perda de elétrons; redução: ganho de elétrons",
+        "Ferrugem: 4 Fe + 3 O₂ + 6 H₂O → 4 Fe(OH)₃",
+        "Oxidação do ferro: Fe⁰ → Fe³⁺ + 3 elétrons",
+        "A corrosão do ferro exige contato com oxigênio e água",
+        "Galvanização: camada de zinco protege o aço da oxidação"
+      ],
+      "examples": [
+        "Um portão de ferro pintado demora muito mais para enferrujar. A tinta funciona como uma barreira que impede o contato do ferro com o oxigênio e a água do ar. Se a pintura descascar, a ferrugem começa naquele ponto e se espalha, porque a camada de ferrugem é porosa e deixa a água e o oxigênio penetrarem.",
+        "Uma maçã cortada fica escura depois de alguns minutos exposta ao ar. Enzimas da fruta reagem com o oxigênio e oxidam compostos presentes na polpa, formando pigmentos marrons. Passar suco de limão ajuda a retardar o escurecimento porque a vitamina C é um antioxidante e o meio mais ácido reduz a ação das enzimas."
+      ],
+      "keyPoints": [
+        "Em toda oxirredução, elétrons passam de uma espécie para outra.",
+        "Oxidação é perda de elétrons; redução é ganho de elétrons.",
+        "A ferrugem é a oxidação do ferro na presença de oxigênio e água.",
+        "Pintar e galvanizar protegem o ferro da corrosão.",
+        "A respiração celular é uma oxidação lenta que libera energia aos poucos."
+      ],
+      "exercises": [
+        {
+          "id": "qui-8ef-03-ex1",
+          "prompt": "Um portão de ferro apresenta pontos de ferrugem. Qual medida ajuda a proteger o metal e por quê?",
+          "options": [
+            "Lavar o portão com água salgada, que acelera a formação de ferrugem.",
+            "Pintar o portão, isolando o ferro do contato com o oxigênio e a água.",
+            "Aquecer o portão ao ar livre, pois o calor retira todo o oxigênio do ar.",
+            "Retirar a camada de zinco das peças galvanizadas."
+          ],
+          "answer": 1,
+          "explanation": "A ferrugem precisa de oxigênio e água para acontecer. A pintura cria uma barreira que dificulta esse contato e atrasa a oxidação. Água salgada acelera a corrosão de metais, o aquecimento ao ar não elimina o oxigênio e retirar o zinco deixa o aço mais exposto à ferrugem."
+        },
+        {
+          "id": "qui-8ef-03-ex2",
+          "prompt": "Na reação 4 Fe + 3 O₂ + 6 H₂O → 4 Fe(OH)₃, o que acontece com o ferro?",
+          "options": [
+            "Sofre redução, ganhando elétrons.",
+            "Não sofre alteração no número de oxidação.",
+            "Sofre oxidação, perdendo elétrons e passando do Nox 0 para +3.",
+            "Sofre oxidação, ganhando elétrons."
+          ],
+          "answer": 2,
+          "explanation": "No ferro metálico, o Nox é 0; no Fe(OH)₃, o ferro tem Nox +3. Como o Nox aumentou de 0 para +3, o ferro perdeu elétrons e sofreu oxidação. Quem ganha esses elétrons é o oxigênio, que sofre redução; por isso oxidação e redução ocorrem ao mesmo tempo."
+        }
+      ]
+    },
+    {
+      "id": "qui-8ef-04",
+      "title": "Química dos alimentos: nutrientes, conservação e rótulos",
+      "summary": "Os alimentos são misturas de substâncias. A água, os carboidratos, os lipídios, as proteínas, as vitaminas, os minerais e as fibras formam essa mistura. Carboidratos, como o amido e os açúcares, e lipídios, como os óleos e as gorduras, são as principais fontes de energia. As proteínas fornecem aminoácidos para construir e reparar tecidos, como músculos e pele, e formam enzimas. Vitaminas e minerais são necessários em pequenas quantidades para regular o funcionamento do corpo. Muitas são macromoléculas: o amido e a celulose são polímeros de glicose, e as proteínas são polímeros de aminoácidos.\n\nOs alimentos se deterioram porque microrganismos, como bactérias e fungos, se multiplicam neles e porque reações de oxidação alteram suas substâncias. Para conservar, usamos frio, que reduz a velocidade das reações e do crescimento microbiano; secagem, salga e defumação, que retiram água; pasteurização, que aquece e resfria rapidamente o alimento; fermentação, que produz iogurte, queijo e vinagre; e embalagens a vácuo ou enlatamento. No rótulo, os ingredientes aparecem em ordem decrescente de quantidade: o primeiro é o mais abundante. A tabela nutricional informa a quantidade de nutrientes por porção, e o prazo de validade só vale se a embalagem for mantida fechada e nas condições indicadas.",
+      "formulas": [
+        "Carboidratos e lipídios: principais fontes de energia",
+        "Proteínas: polímeros de aminoácidos",
+        "Amido + iodo → coloração azul-violeta (teste de amido)",
+        "Conservação pelo frio: temperatura menor → reações e microrganismos mais lentos",
+        "Rótulo: ingredientes em ordem decrescente de quantidade"
+      ],
+      "examples": [
+        "O leite pasteurizado é aquecido a cerca de 72 a 75 °C por alguns segundos e resfriado rapidamente. Esse processo elimina microrganismos causadores de doenças sem cozinhar o leite. Depois, ele deve ficar refrigerado; aberto, dura poucos dias porque pode ser contaminado de novo. Já o iogurte é feito com bactérias do ácido lático, que fermentam a lactose e produzem ácido lático, deixando o meio ácido e menos favorável a microrganismos indesejáveis.",
+        "Em um rótulo de pão de forma, a lista começa com farinha de trigo, seguida de água, açúcar, gordura vegetal e sal. Isso indica que a farinha é o ingrediente em maior quantidade e o sal, um dos menores. Se pingarmos solução de iodo no miolo do pão, ele fica azul-violeta, confirmando a presença de amido, um carboidrato presente na farinha."
+      ],
+      "keyPoints": [
+        "Os alimentos são misturas de água, macronutrientes, vitaminas, minerais e fibras.",
+        "Carboidratos e lipídios fornecem energia; proteínas constroem e reparam tecidos.",
+        "Amido, celulose e proteínas são macromoléculas formadas por unidades menores.",
+        "Frio, secagem, salga, pasteurização e fermentação conservam alimentos por mecanismos diferentes.",
+        "No rótulo, os ingredientes aparecem em ordem decrescente de quantidade."
+      ],
+      "exercises": [
+        {
+          "id": "qui-8ef-04-ex1",
+          "prompt": "Por que a carne salgada ou desidratada dura mais tempo antes de estragar?",
+          "options": [
+            "Porque o sal aumenta a quantidade de água disponível para as bactérias.",
+            "Porque a retirada de água dificulta o crescimento de microrganismos e diminui reações de deterioração.",
+            "Porque retira todo o oxigênio do alimento.",
+            "Porque aumenta o pH da carne."
+          ],
+          "answer": 1,
+          "explanation": "Microrganismos precisam de água para viver e se multiplicar, e muitas reações químicas da deterioração também ocorrem em meio aquoso. A salga e a secagem reduzem a água disponível, atrasando o estrago. O sal não aumenta a água disponível nem elimina todo o oxigênio, e o controle de pH é outro processo de conservação."
+        },
+        {
+          "id": "qui-8ef-04-ex2",
+          "prompt": "Em um rótulo de biscoito, a lista de ingredientes traz: \"farinha de trigo, açúcar, gordura vegetal, sal\". O que isso indica?",
+          "options": [
+            "A farinha de trigo é o ingrediente em maior quantidade, seguida do açúcar.",
+            "O sal é o ingrediente mais abundante do produto.",
+            "O biscoito não contém carboidratos.",
+            "O açúcar é a principal fonte de proteínas do produto."
+          ],
+          "answer": 0,
+          "explanation": "Por lei, os ingredientes são listados em ordem decrescente de quantidade. Assim, a farinha de trigo aparece primeiro e está em maior quantidade que o açúcar, a gordura e o sal. O sal é o último da lista, portanto é o menos abundante; a farinha contém carboidratos, e o açúcar fornece energia, não proteínas."
+        }
+      ]
     }
   ]
 }

@@ -97,6 +97,104 @@
           "explanation": "A Constituição de 1988 reduziu a idade mínima para votar de 18 para 16 anos (voto facultativo) e reconheceu saúde, educação, moradia e assistência social como direitos. A CLT é de 1943 e a abolição ocorreu em 1888."
         }
       ]
+    },
+    {
+      "id": "his-prevest-03",
+      "title": "História das mulheres: patriarcado, lutas e direitos no Brasil e no mundo",
+      "summary": "Durante muito tempo, as mulheres foram invisibilizadas pela história escrita por homens adultos e brancos, mas a historiografia recente as colocou no centro do debate. O **patriarcado** é um sistema de poder que atribui aos homens a autoridade nas instituições, no trabalho e na família. Na Atenas democrática, elas estavam excluídas da cidadania; na colônia brasileira, eram submetidas ao casamento, à clausura e ao controle da sexualidade, enquanto as mulheres escravizadas enfrentavam, além do trabalho forçado, a violência sexual. Ainda assim, resistiram: **Dandara**, na República de Palmares, e **Tereza de Benguela**, no Quilombo do Quariterê, são exemplos de liderança.\n\nNo século XVIII, **Olympe de Gouges** publicou a Declaração dos Direitos da Mulher e da Cidadã (1791) e foi guilhotinada em 1793. No século XIX, o movimento **sufragista** lutou pelo voto: a Nova Zelândia garantiu o voto feminino em 1893, e no Brasil o Código Eleitoral de 1932 assegurou o direito de votar às mulheres. Após 1945, as lutas ampliaram-se com o feminismo, a entrada das mulheres no mercado de trabalho e a pílula anticoncepcional (1960). No Brasil, a Lei Maria da Penha (2006) e a Lei do Feminicídio (2015) são marcos contra a violência, ainda que a desigualdade salarial e a sub-representação política persistam.",
+      "formulas": [
+        "Patriarcado: sistema de poder que hierarquiza gêneros nas instituições e na família",
+        "Olympe de Gouges: Declaração dos Direitos da Mulher e da Cidadã (1791)",
+        "Nova Zelândia (1893): primeiro país a garantir o voto feminino; Brasil: Código Eleitoral de 1932",
+        "Lei Maria da Penha (2006) e Lei do Feminicídio (2015)",
+        "Interseccionalidade: raça, classe e gênero se combinam nas desigualdades"
+      ],
+      "examples": [
+        "Olympe de Gouges usou a linguagem iluminista dos 'direitos do homem' para reivindicar direitos para as mulheres; a revolução que proclamava igualdade a executou.",
+        "A Lei Maria da Penha (Lei 11.340/2006) surgiu depois que o Brasil foi responsabilizado por negligência em caso de violência doméstica; tornou-se referência internacional na proteção a mulheres."
+      ],
+      "keyPoints": [
+        "O patriarcado estruturou sociedades antigas e modernas, excluindo mulheres de direitos e instituições.",
+        "Mulheres negras e indígenas enfrentaram formas combinadas de opressão, como mostra a interseccionalidade.",
+        "Olympe de Gouges publicou a Declaração dos Direitos da Mulher e da Cidadã em 1791.",
+        "O voto feminino foi conquistado na Nova Zelândia em 1893 e no Brasil em 1932.",
+        "Leis recentes, como a Lei Maria da Penha e a Lei do Feminicídio, ampliaram a proteção, mas desigualdades permanecem."
+      ],
+      "exercises": [
+        {
+          "id": "his-prevest-03-ex1",
+          "prompt": "No Brasil, o direito de voto às mulheres foi assegurado pelo Código Eleitoral de 1932, durante o governo de Getúlio Vargas. Essa conquista foi resultado:",
+          "options": [
+            "De uma concessão isolada do governo, sem participação de mulheres",
+            "Da luta de militantes feministas e sufragistas, com destaque para Bertha Lutz, que pressionaram o Legislativo e a opinião pública",
+            "De uma exigência feita pela Igreja Católica",
+            "De uma decisão da ONU, criada em 1945"
+          ],
+          "answer": 1,
+          "explanation": "O sufrágio feminino no Brasil resultou de décadas de mobilização de mulheres, especialmente o movimento liderado por Bertha Lutz e pela Federação Brasileira pelo Progresso Feminino. A ONU só foi criada em 1945, e a conquista não foi uma concessão sem pressão."
+        },
+        {
+          "id": "his-prevest-03-ex2",
+          "prompt": "O conceito de interseccionalidade, importante para a história das mulheres, destaca que:",
+          "options": [
+            "Todas as mulheres vivem a opressão da mesma maneira",
+            "As desigualdades de gênero devem ser analisadas isoladamente das de raça e classe",
+            "Gênero, raça, classe e sexualidade se combinam e produzem experiências diferentes de opressão e de resistência",
+            "O patriarcado deixou de existir no século XXI"
+          ],
+          "answer": 2,
+          "explanation": "A interseccionalidade mostra que os efeitos do patriarcado variam conforme outros marcadores sociais, como raça e classe, de modo que uma mulher negra e pobre enfrenta opressões diferentes de uma mulher branca e rica. Ela foi formulada por autoras como Kimberlé Crenshaw e é central ao feminismo negro."
+        }
+      ]
+    },
+    {
+      "id": "his-prevest-04",
+      "title": "Fontes históricas, memória e patrimônio: como se escreve a História",
+      "summary": "A História não é a simples reprodução do passado: é um conhecimento construído com métodos, perguntas e **fontes históricas**, que podem ser escritas (documentos, cartas, jornais), materiais (utensílios, ruínas, objetos), orais (entrevistas, tradições), visuais (fotografias, pinturas) ou sonoras. No século XIX, o positivismo de Leopold Ranke valorizava documentos oficiais; no século XX, a **Escola dos Annales** (Bloch e Febvre, a partir de 1929) ampliou o uso de fontes, incorporou a longa duração e a vida cotidiana, e a história social e cultural deu voz a trabalhadores, mulheres, povos indígenas e africanos. O historiador faz crítica externa e interna das fontes e evita o **anacronismo**, isto é, julgar o passado com valores do presente.\n\nA História também se relaciona com a **memória**, que é seletiva e disputada socialmente. O **patrimônio histórico e cultural** material e imaterial é preservado por instrumentos como o tombamento e o registro (IPHAN, criado em 1937; Registro do Patrimônio Imaterial, 2000), reconhecidos pela Constituição de 1988 em seu artigo 216. Durante décadas, o patrimônio oficial valorizou a herança colonial e europeia, mas hoje abrange festas, ofícios, línguas e saberes afro-brasileiros e indígenas. Memória e patrimônio são campos de disputa política, e o **negacionismo** — a negação de fatos amplamente documentados, como o Holocausto — não se confunde com a legítima revisão historiográfica.",
+      "formulas": [
+        "Fontes históricas: escritas, materiais, orais, visuais e sonoras",
+        "Escola dos Annales (1929, Bloch e Febvre): ampliação das fontes e crítica ao positivismo",
+        "Crítica externa (autenticidade) e interna (conteúdo); combate ao anacronismo",
+        "Patrimônio: tombamento (IPHAN, 1937) e registro imaterial (2000); Constituição de 1988, art. 216",
+        "Memória × História: seletividade, disputas e negacionismo"
+      ],
+      "examples": [
+        "Um único documento oficial pode contar a visão do governo, mas não a dos vencidos; por isso, os historiadores cruzam jornais, cartas, fotografias, objetos arqueológicos e relatos orais para construir interpretações mais amplas.",
+        "O reconhecimento do ofício das baianas de acarajé como patrimônio imaterial (2005) mostra como saberes afro-brasileiros, antes desvalorizados, passaram a ser reconhecidos como parte da cultura nacional."
+      ],
+      "keyPoints": [
+        "A História produz conhecimento a partir de fontes diversas e de métodos críticos.",
+        "A Escola dos Annales ampliou as fontes e criticou a história centrada apenas em grandes personagens e documentos oficiais.",
+        "O historiador deve evitar o anacronismo e distinguir interpretação de negação de fatos.",
+        "O patrimônio material e imaterial é preservado pelo tombamento e pelo registro, com base na Constituição de 1988.",
+        "Memória e patrimônio são campos de disputa e inclusão de grupos historicamente silenciados."
+      ],
+      "exercises": [
+        {
+          "id": "his-prevest-04-ex1",
+          "prompt": "A Escola dos Annales, fundada por Marc Bloch e Lucien Febvre em 1929, trouxe uma renovação para a historiografia porque:",
+          "options": [
+            "Restringiu a pesquisa histórica apenas a documentos oficiais do Estado",
+            "Ampliou o conceito de fonte histórica, incluindo objetos, imagens, dados econômicos e aspectos do cotidiano, e criticou a história positivista",
+            "Defendeu que o passado deve ser julgado apenas com valores do presente",
+            "Substituiu a pesquisa documental pela ficção literária"
+          ],
+          "answer": 1,
+          "explanation": "Os Annales criticaram a história tradicional focada em grandes nomes e documentos escritos oficiais, propondo novas fontes, métodos e objetos, como a vida econômica e as mentalidades. O anacronismo e a ficção não fazem parte do método histórico."
+        },
+        {
+          "id": "his-prevest-04-ex2",
+          "prompt": "Sobre patrimônio cultural e memória no Brasil, é correto afirmar que:",
+          "options": [
+            "O patrimônio imaterial abrange apenas construções antigas tombadas pelo governo",
+            "A Constituição de 1988 excluiu do patrimônio nacional as manifestações de origem africana e indígena",
+            "O tombamento e o registro são instrumentos de preservação, e a Constituição de 1988 reconhece tanto o patrimônio material quanto o imaterial, incluindo saberes e festas populares",
+            "O negacionismo histórico é uma forma legítima de revisão historiográfica baseada em novas fontes"
+          ],
+          "answer": 2,
+          "explanation": "A Constituição de 1988 (art. 216) define patrimônio como bens materiais e imateriais, incluindo formas de expressão, modos de criar e viver e obras, e o IPHAN utiliza tombamento e registro para preservá-los. O negacionismo nega fatos documentados, diferentemente da revisão historiográfica, que se baseia em evidências."
+        }
+      ]
     }
   ]
 }

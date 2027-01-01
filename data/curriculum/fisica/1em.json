@@ -75,16 +75,124 @@
         {
           "id": "fis-1em-02-ex1",
           "prompt": "Uma força resultante de 20 N atua sobre um corpo de 4 kg. Qual é a aceleração adquirida?",
-          "options": ["0,2 m/s²", "4 m/s²", "5 m/s²", "80 m/s²"],
+          "options": [
+            "0,2 m/s²",
+            "4 m/s²",
+            "5 m/s²",
+            "80 m/s²"
+          ],
           "answer": 2,
           "explanation": "Pela 2ª lei de Newton, a = F/m = 20/4 = 5 m/s². Multiplicar 20 · 4 = 80 confunde a fórmula; dividir massa por força dá 0,2."
         },
         {
           "id": "fis-1em-02-ex2",
           "prompt": "Um bloco de 5 kg está em repouso sobre uma mesa horizontal, com g = 10 m/s². Quais são o peso do bloco e a força normal exercida pela mesa?",
-          "options": ["5 N e 5 N", "50 N e 50 N", "50 N e 5 N", "500 N e 500 N"],
+          "options": [
+            "5 N e 5 N",
+            "50 N e 50 N",
+            "50 N e 5 N",
+            "500 N e 500 N"
+          ],
           "answer": 1,
           "explanation": "Peso: P = m · g = 5 · 10 = 50 N, para baixo. Como o bloco está em repouso, a resultante é nula; a normal da mesa precisa equilibrar o peso, valendo 50 N para cima."
+        }
+      ]
+    },
+    {
+      "id": "fis-1em-03",
+      "title": "Lançamento de projéteis: composição de movimentos e queda livre",
+      "summary": "Quando lançamos uma bola para frente, ela descreve uma curva chamada parábola. O lançamento de projéteis é estudado separando o movimento em duas direções independentes: na horizontal, o corpo se move com velocidade constante (MRU), pois não há força horizontal (desprezando o ar); na vertical, ele sofre a ação da gravidade, com aceleração g para baixo (MRUV). No lançamento horizontal, a velocidade inicial vertical é zero, então o tempo de queda é o mesmo de um objeto abandonado da mesma altura: t = √(2h/g).\n\nNo lançamento oblíquo, a velocidade inicial v₀ é decomposta em v₀x = v₀ · cos θ e v₀y = v₀ · sen θ. Na subida, a componente vertical diminui a cada segundo até se anular no ponto mais alto; depois, inverte-se. Por isso a trajetória é simétrica: o tempo de subida é igual ao de descida e o alcance é máximo para θ = 45°. A altura máxima é H = v₀y²/(2g), e o alcance horizontal é A = v₀² · sen(2θ)/g. A componente v₀x permanece constante durante o voo, o que dá o alcance A = v₀x · t_total. Na prática, a resistência do ar altera a trajetória e reduz o alcance.",
+      "formulas": [
+        "Lançamento horizontal: x = v₀ · t e y = g · t²/2 (queda livre na vertical)",
+        "Tempo de queda no lançamento horizontal: t = √(2h/g)",
+        "Oblíquo: v₀x = v₀ · cos θ e v₀y = v₀ · sen θ",
+        "Altura máxima: H = v₀y²/(2g); alcance: A = v₀² · sen(2θ)/g",
+        "No ponto mais alto, a componente vertical da velocidade é nula (v_y = 0)"
+      ],
+      "examples": [
+        "Uma bolinha rola sobre uma mesa de 0,8 m de altura e cai com velocidade horizontal de 6 m/s (g = 10 m/s²). Tempo de queda: t = √(2 · 0,8/10) = √0,16 = 0,4 s. O alcance horizontal é x = v₀ · t = 6 · 0,4 = 2,4 m da base da mesa. A velocidade vertical ao chegar ao chão é v_y = g · t = 4 m/s.",
+        "Uma bola é chutada com v₀ = 20 m/s a 30° do chão (sen 30° = 0,5; cos 30° ≈ 0,87; g = 10 m/s²). v₀y = 20 · 0,5 = 10 m/s, então a altura máxima é H = 10²/(2 · 10) = 5 m. O tempo de subida é 1 s e o de voo é 2 s; com v₀x = 20 · 0,87 = 17,4 m/s, o alcance é A = 17,4 · 2 ≈ 34,8 m."
+      ],
+      "keyPoints": [
+        "Horizontal e vertical são independentes: MRU na horizontal e queda livre na vertical.",
+        "No lançamento horizontal, o tempo de queda depende apenas da altura: t = √(2h/g).",
+        "No lançamento oblíquo: v₀x = v₀ cos θ (constante) e v₀y = v₀ sen θ (muda com g).",
+        "No ponto mais alto, v_y = 0; a velocidade total é apenas horizontal.",
+        "Alcance máximo com θ = 45° (sem resistência do ar); o alcance é A = v₀² sen(2θ)/g."
+      ],
+      "exercises": [
+        {
+          "id": "fis-1em-03-ex1",
+          "prompt": "Um avião voa horizontalmente a 80 m de altura com velocidade de 50 m/s e solta uma caixa (g = 10 m/s², despreze o ar). Quanto tempo a caixa leva para atingir o solo e qual a distância horizontal percorrida antes de tocar o chão?",
+          "options": [
+            "4 s e 200 m",
+            "2 s e 100 m",
+            "8 s e 400 m",
+            "4 s e 50 m"
+          ],
+          "answer": 0,
+          "explanation": "Na vertical, o movimento é queda livre com v₀y = 0: 80 = 10 · t²/2 → t² = 16 → t = 4 s. Na horizontal, a velocidade de 50 m/s permanece constante: d = 50 · 4 = 200 m. A alternativa 4 s e 50 m confundiria a distância com a velocidade horizontal."
+        },
+        {
+          "id": "fis-1em-03-ex2",
+          "prompt": "Em um lançamento oblíquo sem resistência do ar, o que acontece com as componentes da velocidade no ponto mais alto da trajetória?",
+          "options": [
+            "As duas componentes são nulas, e a bola para no ar",
+            "A componente horizontal é nula e a vertical é máxima",
+            "A componente vertical é nula e a componente horizontal permanece igual à inicial",
+            "As duas componentes dobram de valor por causa da gravidade"
+          ],
+          "answer": 2,
+          "explanation": "A gravidade só age na vertical, reduzindo v_y até zero no ponto mais alto; por isso a componente vertical se anula nesse instante. Como não há força horizontal e a resistência do ar é desprezada, v_x = v₀ · cos θ permanece constante durante todo o voo, e a velocidade total no topo é apenas horizontal."
+        }
+      ]
+    },
+    {
+      "id": "fis-1em-04",
+      "title": "Movimento circular: período, frequência e força centrípeta",
+      "summary": "No movimento circular uniforme (MCU), um corpo percorre uma circunferência com velocidade de mesmo módulo, mas direção que muda a cada instante. Por isso a velocidade vetorial varia e existe aceleração: a aceleração centrípeta, dirigida para o centro da trajetória, com módulo a_c = v²/R, em que R é o raio. O período T é o tempo de uma volta completa; a frequência f é o número de voltas por segundo, medida em hertz (Hz), com f = 1/T. A velocidade tangencial é v = 2πR/T = 2πR · f.\n\nPela 2ª lei de Newton, a aceleração centrípeta exige uma força resultante apontada para o centro, chamada força centrípeta, de intensidade F_c = m · v²/R. Essa força não é um novo tipo de força: é o papel da tração de um fio, do atrito dos pneus ou da gravidade nos satélites. Numa curva plana, o atrito entre pneus e asfalto fornece a força centrípeta; na estrada molhada, ele diminui e o carro pode derrapar. Quando a força que mantém o corpo no círculo deixa de existir, ele sai pela tangente, em movimento retilíneo, por inércia — como a água que escapa de um pneu girando.",
+      "formulas": [
+        "Período e frequência: f = 1/T; 1 Hz = 1 volta por segundo",
+        "Velocidade angular: ω = 2π/T = 2π · f; velocidade tangencial: v = ω · R",
+        "Aceleração centrípeta: a_c = v²/R = ω² · R (aponta para o centro)",
+        "Força centrípeta: F_c = m · v²/R = m · ω² · R",
+        "Se a força resultante cessa, o corpo sai pela tangente (inércia)"
+      ],
+      "examples": [
+        "Uma partícula em MCU completa 60 voltas por minuto em uma trajetória de raio 0,5 m. Frequência: f = 60/60 = 1 Hz; período T = 1 s. Velocidade: v = 2πR/T = 2 · 3,14 · 0,5/1 ≈ 3,14 m/s. Aceleração centrípeta: a_c = v²/R ≈ 3,14²/0,5 ≈ 19,7 m/s².",
+        "Um carro de 1 000 kg faz uma curva de raio 50 m a 10 m/s. A força centrípeta necessária é F_c = m · v²/R = 1 000 · 100/50 = 2 000 N, fornecida pelo atrito dos pneus. Se o carro fizer a mesma curva a 20 m/s, a força necessária quadruplica: 8 000 N, pois a força depende do quadrado da velocidade."
+      ],
+      "keyPoints": [
+        "No MCU, o módulo da velocidade é constante, mas a direção muda: existe aceleração e força para o centro.",
+        "f = 1/T; v = 2πR/T = ω · R.",
+        "Aceleração centrípeta: a_c = v²/R, apontada para o centro da circunferência.",
+        "Força centrípeta: F_c = m · v²/R; pode ser tração, atrito, gravidade ou normal.",
+        "Sem a força centrípeta, o corpo sai pela tangente por inércia."
+      ],
+      "exercises": [
+        {
+          "id": "fis-1em-04-ex1",
+          "prompt": "Um corpo de 2 kg gira em movimento circular uniforme em uma trajetória de raio 0,5 m, preso por uma corda, com velocidade de 4 m/s. Qual é a intensidade da força centrípeta?",
+          "options": [
+            "4 N",
+            "16 N",
+            "32 N",
+            "64 N"
+          ],
+          "answer": 3,
+          "explanation": "F_c = m · v²/R = 2 · 4²/0,5 = 2 · 16/0,5 = 64 N. O valor 16 N corresponde apenas a v², e 32 N viria de esquecer de dividir pelo raio 0,5 m."
+        },
+        {
+          "id": "fis-1em-04-ex2",
+          "prompt": "Um satélite orbita a Terra em movimento circular uniforme. O que fornece a força centrípeta que o mantém em órbita?",
+          "options": [
+            "A força gravitacional que a Terra exerce sobre o satélite",
+            "Uma força centrípeta diferente da gravidade, criada pela órbita",
+            "A ausência de forças, já que o satélite está em órbita",
+            "A força de atrito com o ar, que empurra o satélite para o centro"
+          ],
+          "answer": 0,
+          "explanation": "A gravidade terrestre aponta para o centro da órbita e cumpre o papel de força centrípeta, mantendo o satélite em movimento circular. Força centrípeta é apenas o nome do papel exercido pela resultante; não é uma força nova. Sem gravidade, o satélite seguiria em linha reta pela tangente, não em órbita."
         }
       ]
     }

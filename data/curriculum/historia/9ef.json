@@ -97,6 +97,104 @@
           "explanation": "As Diretas Já reuniram multidões em todo o país para exigir eleições diretas para presidente. A emenda Dante de Oliveira foi derrotada no Congresso, e a transição acabou ocorrendo por eleição indireta no Colégio Eleitoral, em 1985."
         }
       ]
+    },
+    {
+      "id": "his-9ef-03",
+      "title": "Brasil após 1988: Nova República, Plano Real e democracia atual",
+      "summary": "Com a Constituição de 1988, o Brasil consolidou a democracia após a ditadura militar, mas enfrentou anos de hiperinflação. Em 1989 ocorreu a primeira eleição presidencial direta desde 1960: **Fernando Collor** venceu **Lula** e, em 1990, assumiu com o discurso de modernizar o país. Seu governo confiscou poupanças e contas no **Plano Collor** e foi abalado por denúncias de corrupção, levando ao **impeachment**, em 1992, após grandes manifestações dos 'caras pintadas'. O vice, Itamar Franco, assumiu, e sua equipe econômica preparou o **Plano Real** (1994), que criou a nova moeda e controlou a inflação.\n\nNos governos de **Fernando Henrique Cardoso** (1995–2002) houve privatizações de empresas estatais, como a Telebrás, e a aprovação da Lei de Responsabilidade Fiscal (2000). O governo **Lula** (2003–2010) ampliou programas sociais como o Bolsa Família e o crédito ao consumo, enquanto o país se tornou grande exportador de commodities. O primeiro mandato de **Dilma Rousseff** (2011–2014) e seu segundo mandato foram marcados por desaceleração econômica e protestos; em 2016, ela sofreu impeachment. O período também viu avanços e retrocessos em direitos e o fortalecimento de movimentos negro, feminista, indígena e LGBTQIA+.",
+      "formulas": [
+        "1989: primeira eleição direta para presidente após 1960 (Collor × Lula)",
+        "1992: impeachment de Collor após denúncias de corrupção e protestos",
+        "1994: Plano Real estabiliza a economia e cria a nova moeda",
+        "FHC (1995–2002): privatizações + Lei de Responsabilidade Fiscal (2000)",
+        "Lula (2003–2010): Bolsa Família (2003) e expansão do consumo; Dilma (2011–2016)"
+      ],
+      "examples": [
+        "O Plano Real criou a Unidade Real de Valor (URV) para desatrelar preços da moeda antiga e, depois, o real, reduzindo a inflação que passava de 2.000% ao ano.",
+        "Em 1992, jovens saíram às ruas com o rosto pintado de verde e amarelo, no movimento dos 'caras pintadas', pressionando o Congresso a votar o impeachment de Collor."
+      ],
+      "keyPoints": [
+        "A eleição de 1989 marcou o retorno das eleições diretas para presidente.",
+        "Collor sofreu impeachment em 1992, em meio a denúncias de corrupção e protestos populares.",
+        "O Plano Real (1994) estabilizou a economia e criou a atual moeda.",
+        "Os governos FHC e Lula tiveram projetos econômicos e sociais distintos.",
+        "O impeachment de Dilma Rousseff ocorreu em 2016."
+      ],
+      "exercises": [
+        {
+          "id": "his-9ef-03-ex1",
+          "prompt": "O Plano Real, lançado em 1994 durante o governo Itamar Franco, teve como principal resultado:",
+          "options": [
+            "O fim do voto direto e o retorno ao regime militar",
+            "O controle da hiperinflação e a criação de uma nova moeda, o real",
+            "O confisco das poupanças da população",
+            "A privatização da Petrobras e do Banco do Brasil"
+          ],
+          "answer": 1,
+          "explanation": "O Plano Real combinou ajuste fiscal, uma moeda de transição (a URV) e o real, derrubando a inflação que corroía o poder de compra. O confisco de poupanças foi o Plano Collor, em 1990, e a Petrobras não foi privatizada."
+        },
+        {
+          "id": "his-9ef-03-ex2",
+          "prompt": "O impeachment do presidente Fernando Collor, em 1992, ocorreu porque:",
+          "options": [
+            "Collor dissolveu o Congresso Nacional e fechou os partidos",
+            "Collor perdeu uma guerra contra a Argentina",
+            "O país foi invadido por tropas estrangeiras",
+            "O Congresso o acusou de corrupção, em meio a denúncias e à mobilização popular dos 'caras pintadas'"
+          ],
+          "answer": 3,
+          "explanation": "Collor foi acusado de receber vantagens indevidas em um esquema de corrupção envolvendo seu tesoureiro. Após investigação parlamentar e grandes manifestações estudantis, o Congresso aprovou seu impeachment em 1992, e Itamar Franco assumiu."
+        }
+      ]
+    },
+    {
+      "id": "his-9ef-04",
+      "title": "América Latina no século XX: revoluções, ditaduras e redemocratização",
+      "summary": "O século XX na América Latina foi marcado por revoluções sociais, regimes autoritários e lutas pela democracia. A **Revolução Mexicana**, iniciada em 1910, envolveu camponeses como Emiliano Zapata e Pancho Villa e resultou na Constituição de 1917, que reconheceu direitos trabalhistas e a reforma agrária; o partido surgido dela, o PRI, governou o México até 2000. A **Revolução Cubana**, em 1959, derrubou a ditadura de Fulgêncio Batista e levou Fidel Castro ao poder, aproximando a ilha da União Soviética e provocando o embargo dos Estados Unidos.\n\nA partir dos anos 1960, a **Guerra Fria** influenciou golpes militares na região: Brasil (1964), Argentina (1976), Chile (1973) e outros países viveram ditaduras que cassaram direitos, torturaram e desapareceram com opositores, às vezes com coordenação entre si. A resistência veio de sindicatos, estudantes, artistas, igrejas e organizações de direitos humanos, como as Mães da Praça de Maio. No Chile, o plebiscito de 1988, com maioria pelo 'não' a Pinochet, abriu caminho para a redemocratização. Nos anos 2000, governos de centro-esquerda ampliaram políticas sociais, mas a região continua marcada por desigualdade e violência.",
+      "formulas": [
+        "Revolução Mexicana (1910) → Constituição de 1917 → hegemonia do PRI (1929–2000)",
+        "Revolução Cubana (1959): Fidel Castro derruba Batista; aproximação com a URSS",
+        "Ditaduras militares: Brasil (1964–85), Chile (1973–90), Argentina (1976–83)",
+        "Chile: plebiscito de 1988 diz 'não' a Pinochet; redemocratização nos anos 1980–90",
+        "Resistência: Mães da Praça de Maio, sindicatos, estudantes e direitos humanos"
+      ],
+      "examples": [
+        "As Mães da Praça de Maio, na Argentina, passaram a marchar em Buenos Aires exigindo informações sobre seus filhos desaparecidos durante a ditadura (1976–1983), tornando-se símbolo da luta pelos direitos humanos.",
+        "As campanhas de alfabetização e as reformas de Cárdenas no México (1934–1940), que nacionalizaram o petróleo em 1938, mostram como a herança revolucionária moldou políticas nacionalistas."
+      ],
+      "keyPoints": [
+        "A Revolução Mexicana (1910) gerou a Constituição de 1917 e o domínio do PRI até 2000.",
+        "A Revolução Cubana (1959) levou Fidel Castro ao poder e se tornou símbolo da Guerra Fria.",
+        "Ditaduras militares dominaram vários países entre os anos 1960 e 1980.",
+        "Movimentos de resistência, como as Mães da Praça de Maio, denunciaram violações de direitos humanos.",
+        "O plebiscito chileno de 1988 abriu caminho para o fim da ditadura de Pinochet."
+      ],
+      "exercises": [
+        {
+          "id": "his-9ef-04-ex1",
+          "prompt": "A Constituição mexicana de 1917, resultante da Revolução Mexicana, teve importância por:",
+          "options": [
+            "Restabelecer o domínio colonial espanhol sobre o México",
+            "Reconhecer direitos trabalhistas e a reforma agrária, servindo de referência para outros países",
+            "Proibir qualquer reforma de terras e privatizar todas as empresas",
+            "Criar uma monarquia constitucional sob um príncipe europeu"
+          ],
+          "answer": 1,
+          "explanation": "A Constituição de 1917 incorporou demandas dos revolucionários, como jornada de trabalho, direito de organização sindical e distribuição de terras. Foi uma das primeiras constituições sociais do mundo, inspirando legislações em outros países."
+        },
+        {
+          "id": "his-9ef-04-ex2",
+          "prompt": "O plebiscito realizado no Chile em 1988 foi decisivo porque:",
+          "options": [
+            "Aprovou a continuidade de Pinochet no poder por mais dez anos",
+            "Reduziu os poderes do presidente e aumentou os do Parlamento",
+            "A maioria da população votou pelo 'não' à continuação de Pinochet, abrindo caminho para o fim da ditadura",
+            "Determinou a anexação do Chile à Argentina"
+          ],
+          "answer": 2,
+          "explanation": "Em 1988, os chilenos foram consultados se Pinochet deveria permanecer no poder por mais oito anos; cerca de 56% votaram 'não'. A derrota levou a eleições em 1989 e à posse de Patrício Aylwin em 1990, encerrando a ditadura."
+        }
+      ]
     }
   ]
 }

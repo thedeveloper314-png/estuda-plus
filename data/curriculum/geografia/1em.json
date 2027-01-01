@@ -94,6 +94,99 @@
           "explanation": "Intemperismo físico fragmenta a rocha sem mudar sua composição (ex.: geada, raízes, choque térmico). O químico transforma minerais por reações com água, O₂, CO₂, ácidos orgânicos (ex.: feldspato → argila). Ambos atuam juntos na natureza."
         }
       ]
+    },
+    {
+      "id": "geo-1em-03",
+      "title": "Biogeografia: biomas e formações vegetais do planeta",
+      "summary": "A **biogeografia** estuda a distribuição dos seres vivos na superfície da Terra e as relações entre eles e o ambiente. A vegetação de cada região é resultado da combinação de fatores como clima (luz, temperatura e umidade), solo, relevo, fogo e ação humana. Onde há calor e chuva abundante o ano todo, desenvolve-se a **floresta tropical pluvial**, sempre-verde, densa e estratificada, com árvores emergentes, dossel e sub-bosque. Já a **savana**, típica de regiões tropicais com estação seca, apresenta gramíneas e árvores retorcidas.\n\nNas zonas temperadas, as **florestas decíduas** perdem as folhas no inverno, enquanto as **pradarias e estepes** dominam áreas mais secas de solos férteis. Os **desertos** abrigam vegetação xerófila, adaptada à falta de água, com cactos, espinhos e raízes profundas; o **mediterrâneo** combina arbustos resistentes à seca no verão. Mais ao norte aparecem a **taiga**, de coníferas, e a **tundra**, de musgos e liquens sobre o permafrost. A destruição desses biomas reduz a biodiversidade, altera o ciclo da água e libera carbono, agravando as mudanças climáticas.",
+      "formulas": [
+        "Biogeografia = distribuição da vida; a vegetação reflete clima, solo, relevo, fogo e ação humana",
+        "Biomas frios: tundra (musgos, liquens, permafrost) e taiga (coníferas)",
+        "Biomas temperados: florestas decíduas, pradarias e estepes, vegetação mediterrânea",
+        "Biomas tropicais: floresta pluvial/equatorial (perene e estratificada), savanas e desertos",
+        "Adaptações: xerófitas (cactos, espinhos), caducifólias (perdem folhas no inverno), coníferas (agulhas e resina)"
+      ],
+      "examples": [
+        "Na Floresta Amazônica, a copa das árvores forma um dossel quase contínuo que recebe grande parte da luz, enquanto o sub-bosque é sombreado e úmido. Essa estratificação cria muitos nichos e explica a enorme biodiversidade do bioma.",
+        "Na taiga siberiana e canadense, as coníferas têm folhas em forma de agulha e resinas que reduzem a perda de água e suportam o frio. Já na tundra, o solo permanece congelado boa parte do ano (permafrost), limitando o crescimento das plantas."
+      ],
+      "keyPoints": [
+        "A vegetação de cada região resulta da combinação de clima, solo, relevo, fogo e ação humana.",
+        "A floresta tropical pluvial é perene, densa e organizada em estratos.",
+        "Savanas têm estação seca marcada; desertos abrigam vegetação xerófila adaptada à escassez de água.",
+        "Tundra e taiga são biomas frios, com musgos e liquens ou coníferas, respectivamente.",
+        "A perda de biomas ameaça a biodiversidade e interfere no clima e no ciclo da água."
+      ],
+      "exercises": [
+        {
+          "id": "geo-1em-03-ex1",
+          "prompt": "As pradarias e estepes desenvolvem-se tipicamente em regiões de:",
+          "options": [
+            "Clima equatorial úmido, com chuvas todos os dias",
+            "Clima polar, com solo permanentemente congelado",
+            "Clima temperado com chuvas moderadas, solos férteis e predomínio de gramíneas",
+            "Desertos quentes, com menos de 100 mm de chuva por ano"
+          ],
+          "answer": 2,
+          "explanation": "Pradarias e estepes ocorrem em regiões temperadas de chuvas moderadas, onde o solo fértil (como o chernozem) favorece gramíneas e a formação de importantes áreas agrícolas. A floresta equatorial é úmida, a tundra é polar e os desertos são muito secos."
+        },
+        {
+          "id": "geo-1em-03-ex2",
+          "prompt": "Cactos e arbustos com espinhos, folhas reduzidas e raízes profundas são adaptações típicas de:",
+          "options": [
+            "Tundra",
+            "Vegetação xerófila de desertos e regiões semiáridas",
+            "Taiga",
+            "Floresta pluvial tropical"
+          ],
+          "answer": 1,
+          "explanation": "Espinhos reduzem a perda de água por transpiração, e raízes profundas buscam umidade no subsolo: são adaptações à escassez de água (xerofitismo). A tundra e a taiga são frias, e a floresta pluvial tem água abundante."
+        }
+      ]
+    },
+    {
+      "id": "geo-1em-04",
+      "title": "Oceanos: dinâmica das águas, recursos e geopolítica marítima",
+      "summary": "Os oceanos cobrem cerca de 71% da superfície da Terra e se dividem em Pacífico (o maior e mais profundo), Atlântico, Índico, Glacial Ártico e Austral. Suas águas estão em movimento constante: as **correntes marinhas** superficiais são impulsionadas pelos ventos e pela rotação da Terra, enquanto as correntes de densidade dependem da temperatura e da salinidade. Elas transportam calor dos trópicos para as altas latitudes e influenciam o clima dos continentes, como a corrente quente do Golfo, que ameniza o inverno europeu, e a corrente fria de Humboldt, na costa oeste da América do Sul.\n\nAs **marés** resultam da atração gravitacional da Lua e do Sol, e a **ressurgência** traz águas profundas ricas em nutrientes para a superfície, sustentando importantes áreas de pesca. Os oceanos fornecem pescado, transporte e petróleo e gás em plataformas offshore, como o pré-sal brasileiro. Porém, sofrem com sobrepesca, poluição por plásticos, acidificação, branqueamento de corais e elevação do nível do mar. A Convenção da ONU sobre o Direito do Mar (1982) criou a **Zona Econômica Exclusiva (ZEE)** de até 200 milhas, onde cada país costeiro pode explorar recursos.",
+      "formulas": [
+        "Oceanos: Pacífico (maior e mais profundo), Atlântico, Índico, Glacial Ártico e Austral; ~71% da superfície",
+        "Correntes: superficiais (ventos + rotação da Terra) e de densidade (temperatura e salinidade); quentes e frias",
+        "Marés: atração gravitacional da Lua e do Sol; ressurgência leva nutrientes às camadas superficiais",
+        "Direito do Mar (UNCLOS, 1982): mar territorial (12 milhas), ZEE (até 200 milhas) e águas internacionais",
+        "Ameaças: sobrepesca, plásticos, acidificação, branqueamento de corais e elevação do nível do mar"
+      ],
+      "examples": [
+        "Na costa do Peru, a corrente fria de Humboldt e a ressurgência trazem nutrientes que alimentam grande quantidade de plâncton e peixes. Por isso a região está entre as mais produtivas do mundo para a pesca de anchova.",
+        "O pré-sal brasileiro está em águas profundas além da costa do Sudeste, dentro da ZEE do país. Explorar petróleo nessas áreas exige tecnologia avançada e traz riscos ambientais que precisam ser avaliados e fiscalizados."
+      ],
+      "keyPoints": [
+        "Os oceanos cobrem cerca de 71% da superfície terrestre e regulam o clima do planeta.",
+        "As correntes marinhas distribuem calor e influenciam o clima das costas.",
+        "A ressurgência leva nutrientes das profundezas e sustenta zonas de pesca.",
+        "A ZEE garante ao país costeiro direitos sobre recursos até 200 milhas da costa.",
+        "Sobrepesca, plásticos, acidificação e aquecimento ameaçam a saúde dos oceanos."
+      ],
+      "exercises": [
+        {
+          "id": "geo-1em-04-ex1",
+          "prompt": "O fenômeno da ressurgência (upwelling) é importante para a pesca porque:",
+          "options": [
+            "Traz águas profundas ricas em nutrientes para a superfície, favorecendo o plâncton e os peixes",
+            "Aquece as águas costeiras e provoca a morte dos peixes",
+            "Aumenta a salinidade das águas superficiais e impede a reprodução",
+            "Afasta as correntes marítimas e deixa o mar parado"
+          ],
+          "answer": 0,
+          "explanation": "Na ressurgência, águas frias e profundas sobem à superfície carregando nutrientes (nitratos e fosfatos), que alimentam o fitoplâncton e, em seguida, peixes e aves marinhas. Águas mais frias também retêm mais oxigênio, favorecendo a vida marinha."
+        },
+        {
+          "id": "geo-1em-04-ex2",
+          "prompt": "Segundo a Convenção das Nações Unidas sobre o Direito do Mar, a Zona Econômica Exclusiva (ZEE) estende-se normalmente até:",
+          "options": ["12 milhas náuticas", "24 milhas náuticas", "100 milhas náuticas", "200 milhas náuticas"],
+          "answer": 3,
+          "explanation": "O mar territorial vai até 12 milhas náuticas, onde o país tem soberania plena. A ZEE vai até 200 milhas e garante direitos sobre exploração de recursos naturais, além de responsabilidades de conservação. As águas além disso são consideradas águas internacionais."
+        }
+      ]
     }
   ]
 }

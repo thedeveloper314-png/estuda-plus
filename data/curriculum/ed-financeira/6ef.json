@@ -97,6 +97,102 @@
           "explanation": "25% de 80 é 25/100 × 80 = 20. Esse é o valor do desconto, não o preço final. Subtraindo: 80 − 20 = R$ 60,00. Também é possível multiplicar direto por 0,75: 80 × 0,75 = 60."
         }
       ]
+    },
+    {
+      "id": "fin-6ef-03",
+      "title": "Mesada com propósito: gastar, guardar e compartilhar",
+      "summary": "A mesada, ou qualquer dinheiro que um estudante recebe de presente ou de pequenos trabalhos, pode ser organizada com um método simples: dividir o valor em três destinos. Uma parte vai para os gastos do dia a dia, como lanche, cinema ou material; outra vai para **guardar** e realizar uma meta; e uma terceira parte pode ser separada para **compartilhar**, ajudando alguém, uma causa ou um presente coletivo. Não existe uma porcentagem única e obrigatória: o ideal é combinar as proporções com os pais ou responsáveis e ajustar conforme a realidade de cada família.\n\nAntes de gastar, vale definir uma **meta de curto prazo** — por exemplo, juntar R$ 120,00 em quatro meses para comprar um tênis ou um livro. Dividindo o valor pelo número de meses, chega-se a R$ 30,00 por mês. Registrar cada entrada e saída em um caderno ou planilha ajuda a saber se a meta está sendo cumprida e mostra para onde o dinheiro está indo. Guardar primeiro, logo que o dinheiro chega, funciona melhor do que esperar sobrar no fim do mês. E lembre-se: decisões sobre dinheiro na sua idade devem sempre envolver um adulto responsável.",
+      "formulas": [
+        "Mesada = parte para gastar + parte para guardar + parte para compartilhar.",
+        "Valor guardado por mês = meta ÷ número de meses.",
+        "Saldo do cofrinho = valor guardado anteriormente + novo depósito − valor retirado.",
+        "Poupar primeiro: separar a parte da meta assim que o dinheiro entra."
+      ],
+      "examples": [
+        "Uma estudante recebe R$ 60,00 de mesada por mês e combina com a mãe: R$ 35,00 para gastos, R$ 20,00 para guardar e R$ 5,00 para compartilhar. Em um ano, ela terá guardado 12 × R$ 20,00 = R$ 240,00, sem contar eventuais rendimentos nem retiradas.",
+        "Um estudante quer juntar R$ 150,00 em 5 meses para um curso de desenho. Dividindo 150 ÷ 5, precisa separar R$ 30,00 por mês. Se em um mês guardar apenas R$ 20,00, ficará R$ 10,00 atrasado e precisará compensar nos meses seguintes ou ajustar o prazo com um adulto."
+      ],
+      "keyPoints": [
+        "Divida a mesada em três destinos: gastar, guardar e compartilhar.",
+        "As proporções podem ser combinadas com a família e não existe regra única.",
+        "Meta de curto prazo: valor dividido pelo número de meses.",
+        "Guardar logo que o dinheiro entra facilita cumprir a meta.",
+        "Registrar entradas e saídas mostra para onde o dinheiro vai."
+      ],
+      "exercises": [
+        {
+          "id": "fin-6ef-03-ex1",
+          "prompt": "Uma estudante recebe R$ 50,00 de mesada e decide guardar 40% desse valor para uma meta. Quanto ela guarda por mês?",
+          "options": [
+            "R$ 10,00",
+            "R$ 15,00",
+            "R$ 20,00",
+            "R$ 40,00"
+          ],
+          "answer": 2,
+          "explanation": "40% de R$ 50,00 é 0,40 × 50 = R$ 20,00. O valor R$ 10,00 corresponderia a 20% da mesada, e R$ 40,00 seria guardar 80%, deixando pouco para os gastos e para compartilhar."
+        },
+        {
+          "id": "fin-6ef-03-ex2",
+          "prompt": "Um estudante quer juntar R$ 180,00 em 6 meses para comprar uma bicicleta. Qual é a estratégia mais adequada?",
+          "options": [
+            "Guardar R$ 30,00 por mês e registrar o saldo para acompanhar a meta.",
+            "Gastar tudo no primeiro mês e tentar recuperar no último.",
+            "Pedir o valor emprestado a um colega e pagar depois, sem avisar aos responsáveis.",
+            "Comprar a bicicleta agora, parcelar em muitas vezes e só contar aos pais depois."
+          ],
+          "answer": 0,
+          "explanation": "Dividindo R$ 180,00 por 6 meses, chega-se a R$ 30,00 por mês, um valor planejado e possível de acompanhar com registro. Gastar tudo antes, pegar dinheiro emprestado escondido ou parcelar sem avisar cria dívidas e contraria o planejamento familiar."
+        }
+      ]
+    },
+    {
+      "id": "fin-6ef-04",
+      "title": "Do trabalho à renda: de onde vem o dinheiro das famílias",
+      "summary": "O dinheiro que uma família usa para pagar moradia, alimentação, transporte e lazer não aparece do nada: ele vem do **trabalho** e de outras fontes de **renda**. A maior parte das pessoas recebe dinheiro em troca de um trabalho, que pode ser com carteira assinada, autônomo, temporário ou em um pequeno negócio da família. Também existem outras entradas, como aluguéis de um imóvel, vendas de produtos que a família fabrica e benefícios como aposentadoria ou pensão.\n\nChamamos de **renda** o total de dinheiro que entra em determinado período, geralmente um mês. Quando o dinheiro recebido não é gasto todo, surge a **sobra**, que pode ser guardada para necessidades futuras. O valor do trabalho também ajuda a entender os preços das coisas: por trás de um produto ou serviço existem horas de trabalho, matérias-primas, transporte e outras despesas. Em casa, conversar com os pais ou responsáveis sobre como o orçamento familiar é decidido — sem perguntar valores íntimos — ajuda a compreender que cada escolha de consumo precisa caber na renda disponível.",
+      "formulas": [
+        "Renda mensal = soma de tudo o que entra em dinheiro no mês (salários, vendas, aluguéis, benefícios).",
+        "Sobra = renda − gastos do período.",
+        "Renda do trabalho = valor recebido por hora × horas trabalhadas.",
+        "O preço de um produto ou serviço inclui custos de materiais, trabalho, transporte e outras despesas."
+      ],
+      "examples": [
+        "Uma pessoa trabalha 40 horas por mês recebendo R$ 15,00 por hora. Sua renda é 40 × 15 = R$ 600,00 no mês. Se gastar R$ 450,00, a sobra será R$ 150,00.",
+        "Uma família tem renda de R$ 2.500,00 vinda do salário de um adulto e de R$ 300,00 de vendas de doces feitos em casa. A renda total é R$ 2.800,00 no mês; se as despesas forem R$ 2.600,00, sobram R$ 200,00."
+      ],
+      "keyPoints": [
+        "A renda vem principalmente do trabalho, mas pode incluir vendas, aluguéis e benefícios.",
+        "Renda é o total que entra no período; sobra é o que resta após os gastos.",
+        "A renda do trabalho pode ser calculada multiplicando a remuneração por hora pelo número de horas.",
+        "Os preços incluem custos de materiais, trabalho e transporte.",
+        "Decisões sobre o dinheiro da casa devem ser conversadas com os responsáveis."
+      ],
+      "exercises": [
+        {
+          "id": "fin-6ef-04-ex1",
+          "prompt": "Uma pessoa recebe R$ 12,00 por hora e trabalhou 25 horas em uma semana. Quanto ela recebeu por esse trabalho?",
+          "options": [
+            "R$ 240,00",
+            "R$ 300,00",
+            "R$ 37,00",
+            "R$ 360,00"
+          ],
+          "answer": 1,
+          "explanation": "Basta multiplicar o valor da hora pelas horas trabalhadas: 12 × 25 = R$ 300,00. R$ 37,00 vem da soma 12 + 25, que não representa o pagamento; R$ 240,00 seria o valor de 20 horas, e R$ 360,00, de 30 horas."
+        },
+        {
+          "id": "fin-6ef-04-ex2",
+          "prompt": "Qual afirmação sobre renda e trabalho está correta?",
+          "options": [
+            "A renda da família vem apenas do salário de empregos com carteira assinada.",
+            "O trabalho autônomo não gera renda.",
+            "Sobra é o total de dinheiro que entra no mês.",
+            "A renda é tudo o que entra em dinheiro no período, e a sobra é o que resta depois dos gastos."
+          ],
+          "answer": 3,
+          "explanation": "Renda é o total de entradas no período, incluindo salários, trabalhos autônomos, vendas e benefícios. A sobra é o que permanece depois de pagar os gastos. Por isso, trabalho autônomo também gera renda, e sobra não se confunde com o total que entra."
+        }
+      ]
     }
   ]
 }

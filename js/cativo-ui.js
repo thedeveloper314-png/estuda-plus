@@ -629,8 +629,6 @@
     bindAuth();
     bindTrilhas();
     bindGlobalEvents();
-    bindCookieBar();
-    bindFeedback();
     updateAuthUI();
     // Link de recuperação de senha do Supabase: abre o modal já pedindo a nova senha.
     if (window.CativoAuth && CativoAuth.consumeRecoveryFromUrl) {
@@ -646,112 +644,6 @@
       }).catch(() => {});
     }
     window.CativoUI = { openAuth, closeAuth, renderTrilhas, completeModule };
-  }
-
-  function bindCookieBar() {
-    const bar = $("cookieBar");
-    const btn = $("cookieAccept");
-    if (!bar || !btn) return;
-    const accepted = localStorage.getItem("cookieAccepted") === "true";
-    if (accepted) {
-      bar.hidden = true;
-      document.body.classList.remove("cookie-visible");
-    } else {
-      bar.hidden = false;
-      document.body.classList.add("cookie-visible");
-    }
-    btn.addEventListener("click", () => {
-      localStorage.setItem("cookieAccepted", "true");
-      bar.hidden = true;
-      document.body.classList.remove("cookie-visible");
-    });
-  }
-
-  function bindFeedback() {
-    const btn = $("sidebarFeedbackBtn");
-    if (!btn) return;
-    btn.addEventListener("click", () => {
-      const modal = $("feedbackModal");
-      if (!modal) return;
-      ui.lastFocus = document.activeElement;
-      modal.hidden = false;
-      document.body.classList.add("modal-open");
-      if ($("feedbackError")) $("feedbackError").textContent = "";
-      if ($("feedbackSuccess")) $("feedbackSuccess").classList.add("hidden");
-      if ($("feedbackForm")) $("feedbackForm").reset();
-      setTimeout(() => { const first = modal.querySelector("select, button, textarea"); if (first) first.focus(); }, 30);
-    });
-    if ($("feedbackClose")) $("feedbackClose").addEventListener("click", () => closeFeedback());
-    if ($("feedbackDone")) $("feedbackDone").addEventListener("click", () => closeFeedback());
-    if ($("feedbackModal")) $("feedbackModal").addEventListener("click", (e) => { if (e.target === $("feedbackModal")) closeFeedback(); });
-    if ($("feedbackForm")) {
-      $("feedbackForm").addEventListener("submit", async (e) => {
-        e.preventDefault();
-        const category = $("feedbackCategory").value;
-        const stars = parseInt($("feedbackStars").dataset.rating || "0", 10);
-        const message = $("feedbackMessage").value.trim();
-        const error = $("feedbackError");
-        const btn = $("feedbackSubmit");
-        error.textContent = "";
-        if (!category) { error.textContent = "Selecione uma categoria."; return; }
-        if (!stars) { error.textContent = "Dê uma nota de 1 a 5 estrelas."; return; }
-        if (!message) { error.textContent = "Escreva sua mensagem."; return; }
-        btn.disabled = true;
-        try {
-          const user = window.CativoAuth ? CativoAuth.getUser() : null;
-          if (user && window.CativoProgressStore) {
-            await CativoProgressStore.submitFeedback(user.id, { category, stars, message });
-          } else {
-            const queue = JSON.parse(localStorage.getItem("feedbackQueue") || "[]");
-            queue.push({ category, stars, message, createdAt: Date.now() });
-            localStorage.setItem("feedbackQueue", JSON.stringify(queue));
-          }
-          closeFeedback();
-          App.toast("Obrigado pelo feedback!");
-        } catch (err) {
-          error.textContent = err && err.message ? err.message : "Não foi possível enviar.";
-        } finally {
-          btn.disabled = false;
-        }
-      });
-    }
-    // Star rating
-    const starsEl = $("feedbackStars");
-    if (starsEl) {
-      starsEl.addEventListener("click", (e) => {
-        const btn = e.target.closest(".star-btn");
-        if (!btn) return;
-        const rating = parseInt(btn.dataset.value, 10);
-        starsEl.dataset.rating = String(rating);
-        starsEl.querySelectorAll(".star-btn").forEach((b) => {
-          const v = parseInt(b.dataset.value, 10);
-          b.classList.toggle("filled", v <= rating);
-          b.setAttribute("aria-checked", v <= rating ? "true" : "false");
-        });
-      });
-      starsEl.addEventListener("keydown", (e) => {
-        if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
-          const current = parseInt(starsEl.dataset.rating || "0", 10);
-          let next = current + (e.key === "ArrowRight" ? 1 : -1);
-          next = Math.max(1, Math.min(5, next));
-          starsEl.dataset.rating = String(next);
-          starsEl.querySelectorAll(".star-btn").forEach((b) => {
-            const v = parseInt(b.dataset.value, 10);
-            b.classList.toggle("filled", v <= next);
-            b.setAttribute("aria-checked", v <= next ? "true" : "false");
-          });
-          e.preventDefault();
-        }
-      });
-    }
-  }
-
-  function closeFeedback() {
-    const modal = $("feedbackModal");
-    if (!modal || modal.hidden) return;
-    modal.hidden = true;
-    if ($("authModal") && $("authModal").hidden) document.body.classList.remove("modal-open");
-    if (ui.lastFocus && typeof ui.lastFocus.focus === "function") ui.lastFocus.focus();
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);

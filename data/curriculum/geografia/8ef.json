@@ -97,6 +97,99 @@
           "explanation": "Conurbação ocorre quando cidades vizinhas crescem até se unir fisicamente, como na Grande São Paulo. Embora formem uma mancha urbana contínua, cada município continua com seu próprio governo."
         }
       ]
+    },
+    {
+      "id": "geo-8ef-03",
+      "title": "África: diversidade cultural, recursos naturais e desafios do desenvolvimento",
+      "summary": "A África é o segundo maior continente do mundo, com cerca de 30 milhões de km², 54 países e mais de 1,3 bilhão de habitantes. É um continente de enorme diversidade: abriga milhares de grupos étnicos e línguas e é considerado o berço da humanidade, onde surgiram os primeiros seres humanos. O norte, marcado pelo deserto do Saara, tem forte presença de povos árabes e berberes e do Islã; a África Subsaariana, ao sul do Saara, reúne grande variedade de culturas, religiões e paisagens, das savanas às florestas tropicais.\n\nA partir do século XV, o continente foi atingido pelo tráfico de escravizados e, no século XIX, pela partilha europeia decidida na **Conferência de Berlim (1884–1885)**, que criou fronteiras artificiais. As independências vieram em grande parte nos anos 1960 e 1970, mas deixaram economias dependentes da exportação de recursos como petróleo, ouro, diamantes e cobalto. Hoje há contraste entre países mais industrializados, como África do Sul, e regiões com graves problemas de pobreza e conflitos, enquanto a **União Africana** e o **AfCFTA** buscam integrar o continente.",
+      "formulas": [
+        "~30 milhões de km², 54 países e mais de 1,3 bilhão de habitantes: grande diversidade étnica, linguística e religiosa",
+        "Norte: Saara, povos árabes e berberes, predomínio do Islã; África Subsaariana: savanas, florestas tropicais e grande variedade cultural",
+        "Conferência de Berlim (1884–1885): partilha europeia com fronteiras artificiais",
+        "Independências nos anos 1960–1970; fim do apartheid na África do Sul em 1994",
+        "Economias dependentes de commodities; União Africana e AfCFTA buscam integração regional"
+      ],
+      "examples": [
+        "A República Democrática do Congo é responsável por cerca de 70% da produção mundial de cobalto, mineral essencial para baterias de veículos elétricos e celulares. A exploração, muitas vezes precária, mostra como recursos estratégicos atraem interesse internacional.",
+        "A África do Sul viveu o apartheid, regime de segregação racial que durou até 1994. Hoje é a economia mais industrializada do continente, com forte setor de mineração, mas ainda convive com grandes desigualdades sociais."
+      ],
+      "keyPoints": [
+        "A África é um continente vasto e diverso, com 54 países e milhares de línguas e grupos étnicos.",
+        "O Saara separa o norte árabe-berbere da África Subsaariana.",
+        "A Conferência de Berlim (1884–1885) dividiu o continente com fronteiras artificiais que ainda geram conflitos.",
+        "As independências ocorreram principalmente nos anos 1960–1970, e o apartheid terminou em 1994.",
+        "O continente é rico em recursos minerais, mas muitos países enfrentam dependência econômica e desigualdades."
+      ],
+      "exercises": [
+        {
+          "id": "geo-8ef-03-ex1",
+          "prompt": "A Conferência de Berlim (1884–1885) é frequentemente criticada porque:",
+          "options": [
+            "Criou uma federação democrática entre todos os países africanos",
+            "Dividiu o continente africano entre potências europeias com fronteiras artificiais, sem respeitar povos e territórios históricos",
+            "Determinou o fim imediato da escravidão em todo o mundo",
+            "Incentivou a industrialização autônoma da África no século XIX"
+          ],
+          "answer": 1,
+          "explanation": "Na Conferência de Berlim, as potências europeias estabeleceram regras para a partilha da África, definindo fronteiras que separavam povos e juntavam grupos rivais. Essas divisões artificiais ajudam a explicar muitos conflitos e tensões atuais no continente."
+        },
+        {
+          "id": "geo-8ef-03-ex2",
+          "prompt": "Qual recurso mineral, essencial para baterias de veículos elétricos, tem na República Democrática do Congo seu maior produtor mundial?",
+          "options": ["Minério de ferro", "Bauxita", "Manganês", "Cobalto"],
+          "answer": 3,
+          "explanation": "A República Democrática do Congo domina a produção mundial de cobalto, usado em baterias de lítio. O minério de ferro é abundante no Brasil e na Austrália, e a bauxita (alumínio) destaca-se em países como Austrália, China e Guiné."
+        }
+      ]
+    },
+    {
+      "id": "geo-8ef-04",
+      "title": "América Latina: formação histórica, diversidade e desigualdades regionais",
+      "summary": "A América Latina e o Caribe reúnem o México, os países da América Central, as ilhas do Caribe e os países da América do Sul. A região foi colonizada sobretudo por Espanha e Portugal entre os séculos XVI e XIX, o que explica o predomínio das línguas espanhola e portuguesa (além do francês em alguns territórios), todas derivadas do latim. A população formou-se da mistura de povos indígenas, europeus e africanos, além de imigrantes vindos sobretudo da Europa e da Ásia. A economia colonial baseou-se na exportação de metais preciosos, açúcar, café e outras matérias-primas.\n\nHoje a América Latina é uma das regiões mais urbanizadas do mundo e abriga megacidades como São Paulo, Cidade do México e Buenos Aires. Ao mesmo tempo, concentra algumas das maiores desigualdades sociais do planeta, resultado de séculos de concentração de terras e renda, da informalidade e de economias muito dependentes da exportação de commodities, como o cobre chileno, o petróleo venezuelano e a soja brasileira. Blocos como o **Mercosul** e a **Aliança do Pacífico** buscam ampliar o comércio regional, enquanto a migração para os Estados Unidos e os desastres ambientais seguem como grandes desafios.",
+      "formulas": [
+        "América Latina = México + América Central + Caribe + América do Sul; línguas oficiais derivadas do latim (espanhol, português e francês)",
+        "Colonização ibérica (séc. XVI–XIX): exploração de prata, ouro, açúcar e café e grandes propriedades",
+        "Urbanização acelerada: São Paulo, Cidade do México e Buenos Aires estão entre as maiores metrópoles do mundo",
+        "Desigualdade: concentração fundiária e de renda, informalidade e Gini entre os mais altos do mundo",
+        "Economia: commodities (cobre no Chile, petróleo na Venezuela, soja no Brasil) e maquiladoras no México (USMCA)"
+      ],
+      "examples": [
+        "O Chile é um dos maiores produtores mundiais de cobre, usado em fios elétricos, veículos e equipamentos eletrônicos. A exportação do metal tem grande peso na economia chilena, mas o país também busca diversificar sua produção.",
+        "O México instalou milhares de maquiladoras, fábricas montadoras próximas à fronteira com os Estados Unidos. Elas aproveitam a proximidade do mercado norte-americano para montar produtos com peças importadas e exportar com custos menores."
+      ],
+      "keyPoints": [
+        "A América Latina reúne México, América Central, Caribe e América do Sul e foi colonizada por Espanha e Portugal.",
+        "As línguas predominantes derivam do latim: espanhol, português e francês.",
+        "A região é muito urbanizada e tem megacidades como São Paulo, Cidade do México e Buenos Aires.",
+        "A concentração de terras e renda e a dependência de commodities explicam parte das desigualdades.",
+        "Mercosul e Aliança do Pacífico são blocos que buscam maior integração econômica regional."
+      ],
+      "exercises": [
+        {
+          "id": "geo-8ef-04-ex1",
+          "prompt": "Qual característica histórica contribuiu para a elevada concentração de terras na América Latina?",
+          "options": [
+            "A divisão das colônias em pequenas propriedades familiares",
+            "A proibição do trabalho escravo desde o século XVI",
+            "A distribuição de grandes sesmarias e encomiendas no período colonial, voltadas à exportação",
+            "A reforma agrária realizada por todos os países no século XIX"
+          ],
+          "answer": 2,
+          "explanation": "No período colonial, a Coroa distribuiu grandes extensões de terra (sesmarias) e mão de obra indígena (encomiendas) para produzir para exportação. Essa estrutura concentradora deixou marcas na distribuição de terras e renda de muitos países latino-americanos."
+        },
+        {
+          "id": "geo-8ef-04-ex2",
+          "prompt": "A América Latina recebe esse nome porque:",
+          "options": [
+            "Foi descoberta por um navegador chamado Lattin",
+            "A maioria de suas línguas oficiais (espanhol, português e francês) deriva do latim",
+            "Todos os seus países falam apenas o latim até hoje",
+            "Fica localizada inteiramente na zona temperada do planeta"
+          ],
+          "answer": 1,
+          "explanation": "O nome América Latina refere-se às línguas de origem latina faladas na região, principalmente espanhol e português, além do francês em alguns territórios. Não tem relação com a latitude nem com um navegador de mesmo nome."
+        }
+      ]
     }
   ]
 }

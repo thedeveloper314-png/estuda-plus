@@ -97,6 +97,102 @@
           "explanation": "A fórmula J = C × i × t mostra que os juros dependem do capital inicial (C), da taxa (i) e do tempo (t). Quanto maiores forem esses fatores, mantidos os demais, maior será o rendimento. Sorte e tipo de consumo não fazem parte do cálculo."
         }
       ]
+    },
+    {
+      "id": "fin-7ef-03",
+      "title": "Barato que sai caro: custo por uso, qualidade e manutenção",
+      "summary": "Quando o assunto é economizar, o menor preço nem sempre é a melhor escolha. Para comparar dois produtos de forma justa, existe o **custo por uso**: divide-se o preço de compra pelo número de vezes (ou de meses) que o produto será usado. Um tênis de R$ 160,00 que dura 8 meses custa R$ 20,00 por mês; outro de R$ 100,00 que dura só 4 meses custa R$ 25,00 por mês. O segundo parece mais barato na loja, mas sai mais caro a cada mês de uso.\n\nAlém do preço de compra, entram no cálculo a **qualidade** dos materiais, a garantia, a facilidade de conserto, o custo de manutenção (como pilhas, peças ou reparos) e o tempo de vida útil. Reparar ou cuidar bem do que já temos também costuma ser mais barato do que comprar de novo. Por outro lado, pagar mais por um produto nem sempre garante mais qualidade: é preciso pesquisar, ler a descrição, comparar versões e desconfiar de ofertas vagas. Antes de qualquer compra maior, converse com seus pais ou responsáveis e avalie se o produto resolve mesmo o problema que você tem.",
+      "formulas": [
+        "Custo por uso = preço de compra ÷ número de usos.",
+        "Custo mensal = preço de compra ÷ tempo de vida útil em meses.",
+        "Custo total = preço de compra + manutenção e reparos ao longo do uso.",
+        "Economia real = custo total da opção mais cara − custo total da opção mais barata."
+      ],
+      "examples": [
+        "Uma mochila de R$ 180,00 dura 3 anos (36 meses) e custa 180 ÷ 36 = R$ 5,00 por mês. Outra, de R$ 90,00, dura 1 ano (12 meses) e custa R$ 7,50 por mês. A mais cara na loja é a mais econômica no uso.",
+        "Um fone de R$ 100,00 precisa de um reparo de R$ 30,00 depois de um ano. O custo total no período é R$ 130,00. Se um fone novo equivalente custar R$ 150,00, reparar o atual ainda é mais vantajoso, desde que ele continue funcionando bem."
+      ],
+      "keyPoints": [
+        "Menor preço de loja não significa menor custo ao longo do tempo.",
+        "Custo por uso = preço de compra ÷ número de usos ou de meses de duração.",
+        "Qualidade, garantia, manutenção e durabilidade entram na comparação.",
+        "Consertar e cuidar do que já se tem pode ser mais econômico do que trocar.",
+        "Preço maior não é garantia automática de mais qualidade."
+      ],
+      "exercises": [
+        {
+          "id": "fin-7ef-03-ex1",
+          "prompt": "Um guarda-chuva de R$ 40,00 dura 5 meses. Outro, de R$ 60,00, dura um ano (12 meses). Qual tem o menor custo mensal?",
+          "options": [
+            "O de R$ 40,00, porque o preço de compra é menor.",
+            "O de R$ 60,00, porque o custo mensal é R$ 5,00 contra R$ 8,00 do outro.",
+            "Os dois têm o mesmo custo mensal.",
+            "Não é possível comparar durações diferentes."
+          ],
+          "answer": 1,
+          "explanation": "O custo mensal do primeiro é 40 ÷ 5 = R$ 8,00; o do segundo é 60 ÷ 12 = R$ 5,00. Mesmo custando mais na loja, o segundo fica mais barato a cada mês de uso. Comparar durações diferentes é justamente o objetivo do custo por uso."
+        },
+        {
+          "id": "fin-7ef-03-ex2",
+          "prompt": "Um estudante quer comprar um videogame usado. Qual atitude demonstra comparação do custo real antes de decidir?",
+          "options": [
+            "Calcular preço, custos extras e tempo de uso esperado, pesquisar a garantia e conversar com os responsáveis.",
+            "Comprar o mais barato que aparecer, sem verificar se funciona.",
+            "Escolher o mais caro, pois preço alto sempre significa qualidade.",
+            "Parcelar em muitas vezes sem calcular o total pago."
+          ],
+          "answer": 0,
+          "explanation": "O custo real inclui o preço, gastos com jogos, acessórios e eventuais reparos, além do tempo de uso esperado. Pesquisar a garantia e conversar com os responsáveis reduz o risco de arrependimento. Preço baixo sem procedência, preço alto como única garantia ou parcelamento sem cálculo podem sair caro."
+        }
+      ]
+    },
+    {
+      "id": "fin-7ef-04",
+      "title": "Desperdício tem preço: consumo sustentável, comida e energia",
+      "summary": "Tudo o que compramos precisa de recursos para ser produzido, transportado e embalado. Quando um alimento estraga na geladeira, a luz fica acesa sem necessidade ou um aparelho quebrado é jogado fora sem tentar conserto, além do prejuízo ao bolso há um **impacto ambiental**. Esse desperdício aparece nas contas de água, energia e mercado e também no lixo produzido todos os dias.\n\nPraticar o **consumo sustentável** não exige grandes mudanças: fazer uma lista antes de ir ao mercado, comprar apenas o que será consumido, aproveitar alimentos em receitas, apagar luzes e desligar aparelhos parados, tomar banhos mais curtos, reutilizar materiais e separar o lixo para coleta seletiva já reduzem gastos e resíduos. Também é possível consertar roupas, doar objetos em bom estado e preferir produtos com embalagens menores. Outra ideia importante é a **redução na origem**: antes de comprar algo novo, perguntar se realmente precisa e se pode emprestar, alugar ou reaproveitar. Pequenos hábitos somados ao longo do mês fazem diferença na economia da família e no cuidado com o planeta, e devem ser combinados com os responsáveis.",
+      "formulas": [
+        "Desperdício de alimento = quantidade comprada − quantidade consumida.",
+        "Valor desperdiçado = preço por unidade × quantidade descartada.",
+        "Economia mensal = soma das reduções de consumo de energia, água e alimentos no mês.",
+        "Consumo sustentável: repensar → reduzir → reutilizar → reparar → reciclar."
+      ],
+      "examples": [
+        "Uma família compra 4 kg de frutas por semana e descarta 0,5 kg por estar estragada. O desperdício é 0,5 ÷ 4 = 12,5% do que foi comprado. Se o quilo custa R$ 8,00, o prejuízo é 0,5 × 8 = R$ 4,00 por semana, ou cerca de R$ 16,00 no mês.",
+        "Um estudante troca o banho de 15 minutos por banhos de 8 minutos e desliga o computador quando termina as tarefas. Com a ajuda dos pais, compara as contas de água e energia e percebe que o esforço coletivo da casa pode reduzir o valor mensal."
+      ],
+      "keyPoints": [
+        "Desperdiçar alimentos, água e energia prejudica o orçamento e o meio ambiente.",
+        "Lista de compras e planejamento das refeições reduzem o desperdício de comida.",
+        "Apagar luzes, desligar aparelhos e reduzir o banho diminuem o consumo em casa.",
+        "Reparar, reutilizar e doar objetos prolongam a vida útil dos produtos.",
+        "Antes de comprar, pergunte se precisa e se há alternativa de empréstimo ou reaproveitamento."
+      ],
+      "exercises": [
+        {
+          "id": "fin-7ef-04-ex1",
+          "prompt": "Uma família compra 5 kg de batatas por R$ 4,00 o quilo e descarta 1 kg porque estragou. Quanto dinheiro foi desperdiçado?",
+          "options": [
+            "R$ 1,00",
+            "R$ 4,00",
+            "R$ 5,00",
+            "R$ 20,00"
+          ],
+          "answer": 1,
+          "explanation": "O prejuízo corresponde apenas ao que foi descartado: 1 kg × R$ 4,00 = R$ 4,00. O valor de R$ 20,00 é o total gasto na compra dos 5 kg, que não foi todo desperdiçado. R$ 1,00 e R$ 5,00 não correspondem ao cálculo."
+        },
+        {
+          "id": "fin-7ef-04-ex2",
+          "prompt": "Qual atitude é ao mesmo tempo econômica e sustentável?",
+          "options": [
+            "Comprar alimentos em grande quantidade sem conferir a validade.",
+            "Trocar o celular todos os anos, mesmo funcionando bem.",
+            "Fazer lista de compras, reaproveitar alimentos e consertar roupas quando possível.",
+            "Descartar objetos em bom estado que poderiam ser doados."
+          ],
+          "answer": 2,
+          "explanation": "Planejar compras, evitar desperdício e reparar o que já existe reduz gastos e a produção de lixo. Comprar sem conferir validade, trocar aparelhos que funcionam ou descartar objetos úteis aumentam o desperdício e os gastos da família."
+        }
+      ]
     }
   ]
 }

@@ -95,6 +95,104 @@
           "explanation": "A ferrugem é um óxido de ferro hidratado. O ferro incorpora oxigênio (e água) do ambiente, então a massa do sólido aumenta em recipiente aberto. A conservação da massa continua válida para o sistema completo, incluindo o gás oxigênio consumido."
         }
       ]
+    },
+    {
+      "id": "qui-9ef-03",
+      "title": "Número de oxidação e reações de oxirredução",
+      "summary": "O número de oxidação (Nox) é a carga elétrica atribuída a um átomo em uma substância, indicando quantos elétrons ele ganhou, perdeu ou compartilhou. As regras são: em substâncias simples, como O₂ ou Fe, o Nox é 0; em íons monoatômicos, como Na⁺ ou Cl⁻, é igual à carga do íon; o hidrogênio tem Nox +1 na maioria dos compostos, exceto nos hidretos metálicos, em que é −1; o oxigênio tem Nox −2, exceto nos peróxidos, como H₂O₂, em que é −1. A soma dos Nox é 0 em um composto neutro e igual à carga em um íon.\n\nNas reações de oxirredução, um elemento perde elétrons e aumenta o Nox (oxidação), enquanto outro ganha elétrons e diminui o Nox (redução). A espécie que perde elétrons é o agente redutor e sofre oxidação; a que ganha elétrons é o agente oxidante e sofre redução. Como os elétrons perdidos igualam os ganhos, é possível balancear essas reações pela variação do Nox: multiplica-se a variação pela quantidade de átomos e igualam-se os elétrons transferidos. Exemplo: Fe₂O₃ + 3 CO → 2 Fe + 3 CO₂. O ferro passa de +3 para 0 e o carbono, de +2 para +4.",
+      "formulas": [
+        "Nox de substância simples = 0; em íon monoatômico = carga do íon",
+        "H: +1 (exceto hidretos metálicos, −1); O: −2 (peróxidos: −1)",
+        "Soma dos Nox: 0 em composto neutro; igual à carga em íon",
+        "Oxidação: aumento do Nox; redução: diminuição do Nox",
+        "Agente oxidante sofre redução; agente redutor sofre oxidação"
+      ],
+      "examples": [
+        "Para calcular o Nox do enxofre no H₂SO₄, somamos as cargas conhecidas: 2 × (+1) do hidrogênio + x do enxofre + 4 × (−2) do oxigênio = 0. Assim, 2 + x − 8 = 0, e x = +6. Já no SO₂, x + 2 × (−2) = 0, então x = +4. Se o enxofre passa de +4 para +6, ele sofre oxidação e perde elétrons.",
+        "Na reação Fe₂O₃ + 3 CO → 2 Fe + 3 CO₂, o ferro passa de +3 no Fe₂O₃ para 0 no ferro metálico: cada átomo ganha 3 elétrons. Como são 2 átomos de ferro, são 6 elétrons recebidos. O carbono passa de +2 no CO para +4 no CO₂: cada átomo perde 2 elétrons e, com 3 átomos de carbono, são 6 elétrons perdidos. Perdas e ganhos se igualam, e a equação está balanceada."
+      ],
+      "keyPoints": [
+        "Nox é a carga atribuída ao átomo e segue regras fixas para H, O e substâncias simples.",
+        "A soma dos Nox é 0 em compostos neutros e igual à carga em íons.",
+        "Oxidação é aumento de Nox; redução é diminuição de Nox.",
+        "O agente redutor perde elétrons e sofre oxidação; o oxidante ganha elétrons e sofre redução.",
+        "No balanceamento redox, igualam-se os elétrons perdidos e ganhos."
+      ],
+      "exercises": [
+        {
+          "id": "qui-9ef-03-ex1",
+          "prompt": "Qual é o número de oxidação do enxofre no ácido sulfúrico, H₂SO₄?",
+          "options": [
+            "+2",
+            "+4",
+            "+6",
+            "−2"
+          ],
+          "answer": 2,
+          "explanation": "No H₂SO₄, cada H tem Nox +1 e cada O tem Nox −2. Como a molécula é neutra: 2 × (+1) + Nox(S) + 4 × (−2) = 0, ou seja, 2 + Nox(S) − 8 = 0, logo Nox(S) = +6. O valor +4 aparece no SO₂ e −2 apareceria se o enxofre estivesse formando um sulfeto, o que não é o caso."
+        },
+        {
+          "id": "qui-9ef-03-ex2",
+          "prompt": "Na reação Fe₂O₃ + 3 CO → 2 Fe + 3 CO₂, o que ocorre com o ferro e com o carbono?",
+          "options": [
+            "O ferro se oxida (de 0 para +3) e o carbono se reduz (de +4 para +2).",
+            "O ferro se reduz (de +3 para 0) e o carbono se oxida (de +2 para +4).",
+            "Ambos os elementos se oxidam.",
+            "Não há variação no número de oxidação dos elementos."
+          ],
+          "answer": 1,
+          "explanation": "No Fe₂O₃, o ferro tem Nox +3 e, no produto Fe, tem Nox 0: o Nox diminuiu, então o ferro ganhou elétrons e sofreu redução. No CO, o carbono tem Nox +2; no CO₂, tem Nox +4: o Nox aumentou, então o carbono perdeu elétrons e sofreu oxidação. A opção A inverte os dois processos, e as demais negam a transferência de elétrons que caracteriza a reação."
+        }
+      ]
+    },
+    {
+      "id": "qui-9ef-04",
+      "title": "Reações em solução aquosa: precipitados, gases e equações iônicas",
+      "summary": "Muitas reações químicas acontecem em água. Compostos iônicos solúveis dissociam-se em íons, e as reações entre soluções são geralmente de dupla troca. Elas só ocorrem de fato quando formam um produto insolúvel (precipitado), um gás ou água. As regras de solubilidade ajudam a prever: nitratos e sais de metais alcalinos são solúveis; cloretos são solúveis, exceto AgCl e PbCl₂; sulfatos são solúveis, exceto BaSO₄ e PbSO₄; carbonatos e fosfatos são em geral insolúveis, exceto os de metais alcalinos e de amônio. Exemplo: AgNO₃ + NaCl → AgCl↓ + NaNO₃.\n\nNa equação iônica, escrevemos separados os íons que estão livres em solução. Os íons que aparecem iguais nos dois lados são chamados espectadores e são cancelados. Em AgNO₃ + NaCl, Na⁺ e NO₃⁻ são espectadores, e a equação iônica simplificada é Ag⁺ + Cl⁻ → AgCl↓. O símbolo ↓ indica um precipitado; ↑ indica um gás que escapa. Com carbonatos e ácidos, ocorre efervescência: Na₂CO₃ + 2 HCl → 2 NaCl + H₂O + CO₂↑, cuja equação iônica é CO₃²⁻ + 2 H⁺ → H₂O + CO₂. Essas reações são usadas para identificar íons em laboratório, tratar água e remover metais pesados de efluentes por precipitação.",
+      "formulas": [
+        "AgNO₃ + NaCl → AgCl↓ + NaNO₃",
+        "Equação iônica: Ag⁺ + Cl⁻ → AgCl↓",
+        "Na₂CO₃ + 2 HCl → 2 NaCl + H₂O + CO₂↑",
+        "Equação iônica: CO₃²⁻ + 2 H⁺ → H₂O + CO₂",
+        "Nitratos e sais de metais alcalinos são solúveis em água"
+      ],
+      "examples": [
+        "Ao misturar duas soluções incolores, de nitrato de prata (AgNO₃) e de cloreto de sódio (NaCl), surge um sólido branco que se deposita no fundo: o cloreto de prata (AgCl). Os íons Na⁺ e NO₃⁻ continuam dissolvidos e não participam da reação. Por isso o teste com AgNO₃ é usado para identificar a presença de íons cloreto em uma amostra.",
+        "Quando se adiciona vinagre (ácido acético) a bicarbonato de sódio (NaHCO₃), há efervescência: as bolhas são gás carbônico (CO₂) que escapa. A reação completa é NaHCO₃ + CH₃COOH → CH₃COONa + H₂O + CO₂↑. Em equação iônica simplificada, pode-se representar HCO₃⁻ + H⁺ → H₂O + CO₂. É o mesmo gás que faz o bolo crescer nas receitas com fermento químico."
+      ],
+      "keyPoints": [
+        "Em solução aquosa, reações de dupla troca ocorrem com formação de precipitado, gás ou água.",
+        "Nitratos e sais de metais alcalinos são solúveis; AgCl e BaSO₄ são pouco solúveis.",
+        "Íons espectadores não mudam e são cancelados na equação iônica simplificada.",
+        "↓ representa precipitado; ↑ representa gás que escapa da solução.",
+        "A precipitação é usada em testes de íons, tratamento de água e remoção de metais pesados."
+      ],
+      "exercises": [
+        {
+          "id": "qui-9ef-04-ex1",
+          "prompt": "Ao misturar soluções de nitrato de prata (AgNO₃) e de cloreto de sódio (NaCl), forma-se um sólido branco de cloreto de prata (AgCl). Qual é a equação iônica simplificada dessa reação?",
+          "options": [
+            "Na⁺ + NO₃⁻ → NaNO₃",
+            "Ag⁺ + Cl⁻ → AgCl↓",
+            "Ag⁺ + Na⁺ → AgNa",
+            "Cl⁻ + NO₃⁻ → ClNO₃"
+          ],
+          "answer": 1,
+          "explanation": "Os íons Ag⁺ e Cl⁻ saem da solução e formam o precipitado AgCl, então eles aparecem na equação iônica simplificada. Os íons Na⁺ e NO₃⁻ permanecem dissolvidos antes e depois da reação, são espectadores e por isso são cancelados. As demais alternativas apresentam combinações de íons que não formam produtos estáveis nessas condições."
+        },
+        {
+          "id": "qui-9ef-04-ex2",
+          "prompt": "Qual das misturas abaixo deve liberar gás carbônico (CO₂) de forma perceptível ao ser preparada em água?",
+          "options": [
+            "NaCl + KNO₃",
+            "BaCl₂ + Na₂SO₄",
+            "Na₂CO₃ + HCl",
+            "NaOH + HCl"
+          ],
+          "answer": 2,
+          "explanation": "O carbonato de sódio (Na₂CO₃) reage com o ácido clorídrico (HCl) e forma ácido carbônico, que se decompõe em água e CO₂, o gás que borbulha. NaCl e KNO₃ são solúveis e não reagem; BaCl₂ e Na₂SO₄ formam o precipitado BaSO₄; NaOH e HCl formam apenas água e sal solúvel."
+        }
+      ]
     }
   ]
 }

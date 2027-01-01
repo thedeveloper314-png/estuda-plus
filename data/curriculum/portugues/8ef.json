@@ -95,6 +95,104 @@
           "explanation": "Usar o autor pelo livro (ou a obra pelo autor) é uma metonímia, pois há uma relação de proximidade entre os dois termos, não de semelhança. Metáfora seria uma comparação implícita ('o livro era um tesouro'); hipérbole seria um exagero; personificação daria traços humanos a um ser não humano."
         }
       ]
+    },
+    {
+      "id": "por-8ef-03",
+      "title": "Concordância nominal: artigo, adjetivo, numeral e pronome junto ao substantivo",
+      "summary": "A concordância nominal ocorre quando as palavras que acompanham o substantivo — artigo, adjetivo, numeral e pronome adjetivo — flexionam-se para combinar com ele em gênero e número: 'As duas meninas estudiosas chegaram'. Se o adjetivo se refere a substantivos de gêneros diferentes e vem depois deles, vai para o masculino plural: 'O menino e a menina estudiosos'. Quando o adjetivo vem antes dos substantivos, concorda com o mais próximo: 'Estudioso menino e menina'.\n\nAlguns casos pedem atenção especial. As expressões 'é bom', 'é preciso' e 'é proibido' ficam invariáveis quando o substantivo não vem com artigo ('Água é bom para a saúde'), mas concordam quando há artigo ('A água é boa para a saúde'). O adjetivo 'anexo' concorda normalmente ('Seguem anexas as fotos'), e 'obrigado' acompanha o gênero de quem fala ('Obrigada', disse ela). Já 'meio' e 'bastante' são advérbios e ficam invariáveis quando modificam adjetivo ou verbo: 'ela está meio cansada', 'estudamos bastante'. São variáveis quando acompanham substantivo com valor de numeral ou pronome: 'meia hora', 'bastantes alunos'. Na dúvida, pergunte ao substantivo: qual é o seu gênero e o seu número?",
+      "formulas": [
+        "Artigo, adjetivo, numeral e pronome adjetivo concordam com o substantivo em gênero e número.",
+        "Adjetivo depois de substantivos de gêneros diferentes → masculino plural: 'irmão e irmã atentos'.",
+        "Adjetivo antes de substantivos de gêneros diferentes → concorda com o mais próximo: 'atento irmão e irmã'.",
+        "'É bom/preciso/proibido' + substantivo sem artigo → invariável; com artigo → concorda: 'Água é bom' x 'A água é boa'.",
+        "'Meio' e 'bastante' são advérbios invariáveis ('meio cansada', 'estudou bastante'); variam com substantivo ('meia hora', 'bastantes livros')."
+      ],
+      "examples": [
+        "'Seguem anexas ao e-mail as duas planilhas.' 'Anexas' concorda em gênero e número com 'planilhas'; 'as duas' também se flexiona junto ao substantivo.",
+        "'Ela estava meio nervosa antes da apresentação.' 'Meio' modifica o adjetivo 'nervosa' e é advérbio, por isso fica invariável; se indicasse metade, diríamos 'meia hora', com flexão."
+      ],
+      "keyPoints": [
+        "Artigo, adjetivo, numeral e pronome adjetivo concordam com o substantivo em gênero e número.",
+        "Com substantivos de gêneros diferentes, o adjetivo posposto vai para o masculino plural.",
+        "'É bom/preciso/proibido' concorda com o substantivo quando há artigo ('A entrada é proibida').",
+        "'Meio' e 'bastante' são invariáveis como advérbios ('meio cansada', 'estudou bastante').",
+        "'Anexo' e 'obrigado' concordam normalmente: 'seguem anexas', 'obrigada'."
+      ],
+      "exercises": [
+        {
+          "id": "por-8ef-03-ex1",
+          "prompt": "Assinale a alternativa em que a concordância nominal está de acordo com a norma culta.",
+          "options": [
+            "Seguem anexo as fotos do evento.",
+            "Segue anexas as fotos do evento.",
+            "As fotos segue anexo ao relatório.",
+            "Seguem anexas as fotos do evento."
+          ],
+          "answer": 3,
+          "explanation": "'Anexas' é adjetivo e deve concordar com 'as fotos' em gênero e número; o verbo 'seguem' também concorda com o sujeito 'as fotos'. As outras alternativas erram ao deixar 'anexo' invariável (A), misturar singular e plural (B) ou flexionar o verbo de forma errada (C)."
+        },
+        {
+          "id": "por-8ef-03-ex2",
+          "prompt": "Leia: 'A entrada do show é proibida para menores de 16 anos.' Se a frase fosse reescrita sem o artigo que determina 'entrada', qual forma estaria correta?",
+          "options": [
+            "É proibida entrada para menores de 16 anos.",
+            "É proibido entrada para menores de 16 anos.",
+            "É proibidos entrada para menores de 16 anos.",
+            "É proibidas entrada para menores de 16 anos."
+          ],
+          "answer": 1,
+          "explanation": "Sem o artigo, o substantivo 'entrada' não vem determinado, e a expressão 'é proibido' fica invariável: 'É proibido entrada'. Com o artigo ('A entrada é proibida'), o adjetivo concorda normalmente com o substantivo feminino. Por isso, as demais alternativas estão erradas."
+        }
+      ]
+    },
+    {
+      "id": "por-8ef-04",
+      "title": "Vozes verbais: ativa, passiva e reflexiva e o foco da ação",
+      "summary": "A voz verbal indica a relação entre o sujeito e a ação expressa pelo verbo. Na voz ativa, o sujeito pratica a ação: 'Os alunos organizaram a feira'. Na voz passiva, o sujeito sofre a ação: 'A feira foi organizada pelos alunos'. Na voz reflexiva, o sujeito pratica e recebe a mesma ação: 'O menino cortou-se' ou 'O menino cortou a si mesmo'.\n\nA voz passiva pode ser analítica ou sintética. A analítica é formada por verbo ser, estar ou ficar + particípio (+ agente da passiva): 'A ponte foi construída pelos operários'. A sintética usa verbo transitivo direto (ou direto e indireto) na 3ª pessoa com o pronome 'se': 'Vendem-se casas' (= casas são vendidas); 'Construiu-se a ponte' (= a ponte foi construída). A transformação de ativa para passiva exige verbo transitivo direto: o objeto direto vira sujeito paciente e o sujeito ativo vira agente da passiva. Escolher a voz não é neutro: a ativa destaca quem age, a passiva destaca o fato ou esconde o responsável ('Cometeu-se um erro') e a reflexiva mostra a ação voltada para o próprio sujeito. Por isso, jornais e discursos políticos muitas vezes usam a passiva para tirar o foco do agente.",
+      "formulas": [
+        "Ativa: sujeito pratica a ação ('Os alunos organizaram a feira').",
+        "Passiva: sujeito sofre a ação ('A feira foi organizada pelos alunos').",
+        "Reflexiva: sujeito pratica e recebe a ação ('Ela se olhou no espelho').",
+        "Passiva analítica: ser/estar/ficar + particípio (+ agente da passiva); sintética: VTD/VTDI + se + sujeito paciente ('Vendem-se casas').",
+        "Ativa → passiva: objeto direto vira sujeito paciente; sujeito vira agente da passiva."
+      ],
+      "examples": [
+        "'O cachorro mordeu o carteiro' (ativa) → 'O carteiro foi mordido pelo cachorro' (passiva analítica). O objeto direto 'o carteiro' passou a sujeito paciente, e o sujeito 'o cachorro' virou agente da passiva.",
+        "'Vendem-se bicicletas usadas' equivale a 'bicicletas usadas são vendidas': é voz passiva sintética, formada pelo verbo transitivo direto 'vender' + pronome 'se' + sujeito paciente 'bicicletas usadas'."
+      ],
+      "keyPoints": [
+        "Na ativa, o sujeito age; na passiva, sofre a ação; na reflexiva, age e recebe sobre si.",
+        "Passiva analítica = ser/estar/ficar + particípio + agente da passiva.",
+        "Passiva sintética = verbo transitivo direto + se + sujeito paciente.",
+        "Na conversão, objeto direto vira sujeito paciente e sujeito vira agente da passiva.",
+        "A escolha da voz altera o foco: quem age ou o fato sofrido."
+      ],
+      "exercises": [
+        {
+          "id": "por-8ef-04-ex1",
+          "prompt": "Transponha 'A prefeitura reformou a praça' para a voz passiva analítica e assinale a forma correta.",
+          "options": [
+            "A praça foi reformada pela prefeitura.",
+            "A praça reformou-se com a prefeitura.",
+            "A prefeitura foi reformada pela praça.",
+            "Reformou-se a prefeitura na praça."
+          ],
+          "answer": 0,
+          "explanation": "Na passiva analítica, o objeto direto 'a praça' vira sujeito paciente e o sujeito 'a prefeitura' vira agente da passiva; o verbo passa a 'ser' + particípio ('foi reformada'). A alternativa C inverte os papéis, e B e D não reproduzem a passiva analítica."
+        },
+        {
+          "id": "por-8ef-04-ex2",
+          "prompt": "Leia a manchete: 'Vendem-se ingressos para o festival.' Nela, o verbo está na voz passiva sintética. Qual é o sujeito e por que o verbo fica no plural?",
+          "options": [
+            "O sujeito é 'festival'; o verbo concorda com 'festival'.",
+            "O sujeito é o pronome 'se'; por isso o verbo não tem sujeito e fica no plural.",
+            "O sujeito é 'ingressos'; o verbo concorda com o sujeito paciente, que está no plural.",
+            "O sujeito é indeterminado; por isso o verbo fica sempre no plural."
+          ],
+          "answer": 2,
+          "explanation": "Em 'Vendem-se ingressos', 'ingressos' é o sujeito paciente (os ingressos são vendidos), e o verbo concorda com ele no plural. O 'se' é pronome apassivador, não sujeito. Se o 'se' fosse índice de indeterminação do sujeito, o verbo ficaria na 3ª pessoa do singular."
+        }
+      ]
     }
   ]
 }

@@ -95,6 +95,103 @@
           "explanation": "A charge é um gênero visual e argumentativo: por meio do desenho, do humor, do exagero e da ironia, critica um fato social ou político. Costuma depender do contexto noticioso e pode trazer palavras curtas. Não é um texto meramente objetivo (A), nem narrativo longo (C), nem instrucional (D)."
         }
       ]
+    },
+    {
+      "id": "por-9ef-03",
+      "title": "Colocação pronominal: próclise, ênclise e mesóclise",
+      "summary": "Os pronomes pessoais do caso oblíquo átonos (me, te, se, lhe, o, a, nos, vos) ficam junto ao verbo, mas a posição muda conforme a norma culta. Há três posições: a próclise, antes do verbo ('Não me avisaram'); a ênclise, depois do verbo ('Avisaram-me'); e a mesóclise, no meio do verbo ('Avisar-me-iam').\n\nA próclise é obrigatória quando antes do verbo aparece uma palavra que atrai o pronome: palavras negativas (não, nunca, jamais), advérbios (sempre, hoje, também), pronomes relativos e indefinidos (que, quem, todos), conjunções subordinativas (quando, se, porque) e frases exclamativas ou iniciadas por 'que' e 'quando'. A ênclise é a posição padrão quando nada atrai o pronome e o verbo inicia a frase, além de ser exigida no imperativo afirmativo ('Ajudem-me!') e no gerúndio ('Saiu dizendo-me adeus'). A mesóclise só ocorre com verbos no futuro do presente e no futuro do pretérito: 'Entregar-lhe-ei o trabalho', 'Dir-me-iam a verdade'. Na norma culta, nunca se inicia frase com pronome átono: escreve-se 'Diga-me', e não 'Me diga'.",
+      "formulas": [
+        "Próclise = antes do verbo; ênclise = depois; mesóclise = no meio (só futuro do presente/pretérito).",
+        "Atraem o pronome para antes do verbo: palavra negativa, advérbio, pronome relativo/indefinido, conjunção subordinativa.",
+        "Ênclise: verbo no início da frase, imperativo afirmativo e gerúndio ('Levante-se', 'Afastou-se').",
+        "Mesóclise: 'amar-te-ei' (futuro do presente), 'amar-te-ia' (futuro do pretérito).",
+        "Norma culta não inicia frase com pronome átono: 'Diga-me', não 'Me diga'."
+      ],
+      "examples": [
+        "'Nunca me disseram a verdade.' A palavra negativa 'nunca' atrai o pronome 'me' para antes do verbo, por isso a próclise é obrigatória; 'Nunca disseram-me' contraria a norma culta.",
+        "'Contar-lhe-ei o que aconteceu.' O verbo 'contar' está no futuro do presente ('contarei') e recebe o pronome 'lhe' no meio: isso é mesóclise, exigida nesse tempo verbal quando não há palavra atrativa."
+      ],
+      "keyPoints": [
+        "Próclise (antes), ênclise (depois) e mesóclise (no meio).",
+        "Palavras negativas, advérbios, pronomes relativos/indefinidos e conjunções subordinativas atraem o pronome (próclise).",
+        "Ênclise é usada no início da frase, no imperativo afirmativo e no gerúndio.",
+        "Mesóclise só acontece no futuro do presente e no futuro do pretérito.",
+        "Na norma culta, não se começa frase com pronome átono."
+      ],
+      "exercises": [
+        {
+          "id": "por-9ef-03-ex1",
+          "prompt": "Assinale a alternativa em que a colocação do pronome átono está de acordo com a norma culta.",
+          "options": [
+            "Me empresta o livro, por favor.",
+            "Nunca emprestaram-me o livro.",
+            "Nunca me emprestaram o livro.",
+            "Emprestaria-me o livro se pudesse."
+          ],
+          "answer": 2,
+          "explanation": "Em 'Nunca me emprestaram o livro', a palavra negativa 'nunca' atrai o pronome para antes do verbo: próclise obrigatória. A está errada porque inicia frase com pronome átono; B coloca o pronome depois do verbo mesmo com 'nunca'; D erra ao usar ênclise no futuro do pretérito, em que se exige mesóclise ('Emprestar-me-ia')."
+        },
+        {
+          "id": "por-9ef-03-ex2",
+          "prompt": "Na frase 'Entregar-lhe-ei o relatório amanhã', o pronome 'lhe' está em que posição, e por que razão?",
+          "options": [
+            "Mesóclise, porque o verbo está no futuro do presente e não há palavra atrativa.",
+            "Próclise, porque a palavra 'amanhã' atrai o pronome.",
+            "Ênclise, porque o pronome aparece depois do verbo.",
+            "Mesóclise, porque o verbo está no imperativo afirmativo."
+          ],
+          "answer": 0,
+          "explanation": "'Entregar-lhe-ei' corresponde a 'entregarei' (futuro do presente) com o pronome 'lhe' encaixado no meio do verbo: mesóclise. Ela é exigida nos futuros do presente e do pretérito quando não há palavra atrativa que justifique a próclise. Não é ênclise nem próclise, e o verbo não está no imperativo."
+        }
+      ]
+    },
+    {
+      "id": "por-9ef-04",
+      "title": "Texto teatral: diálogo, rubricas e encenação",
+      "summary": "Diferente do conto e do romance, que são feitos para serem lidos, o texto teatral é escrito para ser encenado. Sua história não é contada por um narrador: ela acontece por meio do diálogo e da ação das personagens, diante do público. Por isso, o autor não descreve tudo — ele indica o cenário, o figurino, os gestos e o tom de voz em rubricas, instruções que normalmente aparecem entre parênteses e não são faladas pelos atores.\n\nA estrutura costuma se dividir em atos, cenas e quadros. Os atos marcam grandes blocos da ação, separados por mudanças de cenário ou tempo; as cenas começam ou terminam quando uma personagem entra ou sai. O texto pode trazer o nome das personagens antes de cada fala, o que ajuda o leitor a imaginar a cena. Os gêneros dramáticos tradicionais são a tragédia, com heróis nobres, destino inevitável, desfecho infeliz e catarse, e a comédia, com personagens comuns, situações ridículas e crítica aos costumes. No Brasil, Martins Pena, no século XIX, e Nelson Rodrigues, no século XX, marcaram a dramaturgia. Na leitura, imagine a cena: quem está no palco? O que as rubricas pedem? O que cada fala revela?",
+      "formulas": [
+        "Texto teatral = escrito para encenar; a história se constrói por diálogo e ação, sem narrador.",
+        "Rubrica = instrução do autor sobre cenário, gestos, figurino e entonação (geralmente entre parênteses).",
+        "Ato = grande divisão da peça; cena = trecho que muda quando uma personagem entra ou sai.",
+        "Tragédia: heróis nobres, destino inevitável, desfecho infeliz; comédia: crítica social por meio do riso."
+      ],
+      "examples": [
+        "No trecho 'JOÃO (nervoso, olhando o relógio): — Ela não vai vir. MARIA (entrando apressada): — Desculpe, o ônibus atrasou.', os nomes indicam quem fala; as rubricas '(nervoso, olhando o relógio)' e '(entrando apressada)' orientam a encenação e não são faladas.",
+        "Em uma tragédia, o protagonista costuma ser um herói de origem nobre que enfrenta um destino maior que sua vontade e termina em sofrimento ou morte; o público acompanha a queda com compaixão e temor, o que os estudiosos chamam de catarse."
+      ],
+      "keyPoints": [
+        "O texto teatral é feito para a cena e se organiza por diálogo e ação das personagens.",
+        "Rubricas são instruções do autor e não são faladas.",
+        "Atos, cenas e quadros dividem a ação; a cena muda quando alguém entra ou sai.",
+        "Tragédia e comédia são os gêneros dramáticos tradicionais.",
+        "Ao ler teatro, imagine o palco, as falas e os gestos indicados."
+      ],
+      "exercises": [
+        {
+          "id": "por-9ef-04-ex1",
+          "prompt": "Leia o trecho: 'ANA (gritando da cozinha): — O café está pronto! PEDRO (entrando com o jornal): — Já vou.' Sobre os trechos entre parênteses, é correto afirmar:",
+          "options": [
+            "São falas das personagens que devem ser ditas em voz alta.",
+            "São rubricas: instruções do autor sobre ação e entonação, que não são faladas.",
+            "São narrações de um narrador onisciente que conta a cena.",
+            "São apenas marcas de capítulos da peça."
+          ],
+          "answer": 1,
+          "explanation": "Os parênteses trazem orientações para a encenação — 'gritando da cozinha', 'entrando com o jornal' —, ou seja, rubricas. Elas não são faladas pelos atores nem constituem narrador; o texto teatral não costuma ter narrador onisciente."
+        },
+        {
+          "id": "por-9ef-04-ex2",
+          "prompt": "Qual característica é típica da tragédia, um dos gêneros dramáticos tradicionais?",
+          "options": [
+            "Personagens do povo em situações cotidianas e engraçadas, com crítica aos costumes.",
+            "Ausência de diálogos e uso exclusivo de rubricas.",
+            "Narração em primeira pessoa feita por um narrador-personagem.",
+            "Protagonista nobre diante de um destino inevitável, com desfecho infeliz e efeito de catarse."
+          ],
+          "answer": 3,
+          "explanation": "A tragédia apresenta heróis de origem elevada, conflitos com o destino e desfecho trágico, provocando compaixão e temor no público (catarse). A alternativa A descreve a comédia; B e C contrariam características do texto teatral, que se constrói por diálogos e ação."
+        }
+      ]
     }
   ]
 }

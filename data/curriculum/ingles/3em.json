@@ -85,6 +85,102 @@
           "explanation": "Como se trata de algo proibido por lei, usamos 'mustn't' (é proibido). 'Don't have to' significa que não é obrigatório, mas é permitido; 'shouldn't' é apenas um conselho e 'might not' indica possibilidade de não acontecer."
         }
       ]
-    }
+    },
+      {
+        "id": "ing-3em-03",
+        "title": "I wish e if only: desejos, arrependimentos e reclamações",
+        "summary": "Usamos **I wish** (queria que / gostaria que) para expressar **desejos** sobre situações presentes, **arrependimentos** sobre o passado e **reclamações**. Para desejo no presente, usamos **I wish + Past Simple**: *I wish I had more free time* (Queria ter mais tempo livre — mas não tenho); *I wish I lived near the beach* (Queria morar perto da praia); com o verbo to be, usamos *were*: *I wish I were taller* (Queria ser mais alto).\n\nPara **arrependimento** sobre o passado, usamos **I wish + Past Perfect**: *I wish I had studied for the test* (Queria ter estudado para a prova — mas não estudei); *She wishes she hadn't said that* (Ela queria não ter dito aquilo). Para **reclamação** sobre um hábito ou barulho irritante, usamos **I wish + would**: *I wish my brother would stop playing loud music* (Queria que meu irmão parasse de tocar música alta); *I wish it would rain* (Queria que chovesse). **If only** tem o mesmo sentido de *I wish*, mas é mais enfático: *If only I had more time!* (Se eu tivesse mais tempo!) e *If only I had listened to you!* (Se eu tivesse te ouvido!). Nunca se usa *will* depois de *I wish*.",
+        "formulas": [
+          "Desejo no presente: I wish + Past Simple (I wish I had a car.)",
+          "Arrependimento no passado: I wish + Past Perfect (I wish I had gone.)",
+          "Reclamação: I wish + would + verbo base (I wish he would stop shouting.)",
+          "If only = I wish, mais enfático (If only I had known!)",
+          "Com to be no presente: I wish I were / he were"
+        ],
+        "examples": [
+          "'I wish I spoke French fluently. If only I had practiced more when I was younger!' — Queria falar francês fluente. Se eu tivesse praticado mais quando era mais novo!",
+          "\"I wish my neighbors would turn the music down. I can't study like this.\" — Queria que meus vizinhos abaixassem a música. Não consigo estudar assim."
+        ],
+        "keyPoints": [
+          "I wish + Past Simple: desejo sobre o presente.",
+          "I wish + Past Perfect: arrependimento sobre o passado.",
+          "I wish + would: reclamação sobre algo que incomoda.",
+          "If only reforça o desejo ou o arrependimento; depois de wish não se usa will."
+        ],
+        "exercises": [
+          {
+            "id": "ing-3em-03-ex1",
+            "prompt": "Complete: \"I wish I ___ more attention in class yesterday.\"",
+            "options": [
+              "paid",
+              "have paid",
+              "had paid",
+              "would pay"
+            ],
+            "answer": 2,
+            "explanation": "Como o arrependimento se refere a ontem (passado), usamos 'I wish + Past Perfect': 'had paid'. 'Paid' seria um desejo sobre o presente, 'have paid' não aparece nessa estrutura e 'would pay' serve para reclamações sobre hábitos."
+          },
+          {
+            "id": "ing-3em-03-ex2",
+            "prompt": "Qual frase expressa uma reclamação sobre algo que incomoda?",
+            "options": [
+              "I wish I had a bike.",
+              "I wish I had studied more.",
+              "If only I were taller.",
+              "I wish it would stop raining."
+            ],
+            "answer": 3,
+            "explanation": "'I wish it would stop raining' reclama de algo que incomoda agora e pede uma mudança com 'would'. As outras frases expressam desejo sobre o presente ('had a bike', 'were taller') ou arrependimento sobre o passado ('had studied')."
+          }
+        ]
+      },
+      {
+        "id": "ing-3em-04",
+        "title": "Phrasal verbs essenciais: look for, find out, give up e outros",
+        "summary": "**Phrasal verbs** são combinações de verbo + preposição ou advérbio (*look for, give up, turn on*) que têm um significado próprio, muitas vezes diferente do verbo original. Eles são muito comuns na fala, em séries e em provas. Alguns dos mais frequentes: *look for* (procurar), *find out* (descobrir), *give up* (desistir), *turn on/off* (ligar/desligar), *turn up/down* (aumentar/diminuir o volume), *put on* (vestir), *take off* (tirar ou decolar), *get up* (levantar), *wake up* (acordar), *grow up* (crescer), *look after* (cuidar de), *look forward to* (estar ansioso por), *run out of* (ficar sem) e *carry on* (continuar).\n\nAlguns phrasal verbs são **separáveis**: o objeto pode ficar no meio (*turn the TV on* ou *turn it on*; *pick up the kids* ou *pick them up*). Com pronomes, a separação é obrigatória: *turn it off*, nunca *turn off it*. Outros são **inseparáveis**: *look after her* (cuidar dela), *look forward to it* (esperar por isso). Note que em *look forward to* o *to* é preposição, então o verbo seguinte vai em *-ing*: *I'm looking forward to seeing you* (Estou ansioso para ver você).",
+        "formulas": [
+          "look for (procurar), find out (descobrir), give up (desistir), put on (vestir), take off (tirar/decolar)",
+          "turn on/off (ligar/desligar), turn up/down (volume), wake up (acordar), get up (levantar)",
+          "Separáveis: turn it on / pick them up (pronome sempre no meio)",
+          "Inseparáveis: look after her / look forward to it",
+          "look forward to + -ing: I'm looking forward to traveling."
+        ],
+        "examples": [
+          "\"I'm looking for my keys. Can you help me look for them?\" — Estou procurando minhas chaves. Você pode me ajudar a procurá-las?",
+          "\"Don't give up! If you carry on studying, you will find out how much you can learn.\" — Não desista! Se continuar estudando, vai descobrir o quanto pode aprender."
+        ],
+        "keyPoints": [
+          "O sentido de um phrasal verb não é a soma das partes: give up = desistir.",
+          "Com pronome, verbos separáveis exigem o pronome no meio: turn it off.",
+          "look after e look forward to são inseparáveis.",
+          "Depois de look forward to, use verbo com -ing."
+        ],
+        "exercises": [
+          {
+            "id": "ing-3em-04-ex1",
+            "prompt": "Complete: \"The music is too loud. Could you ___?\"",
+            "options": [
+              "turn down it",
+              "turn it down",
+              "turn off it",
+              "down it turn"
+            ],
+            "answer": 1,
+            "explanation": "O phrasal verb 'turn down' (abaixar o volume) é separável e, com pronome, ele deve ficar no meio: 'turn it down'. 'Turn down it' e 'turn off it' não seguem essa regra, e 'down it turn' tem ordem impossível."
+          },
+          {
+            "id": "ing-3em-04-ex2",
+            "prompt": "O que significa \"I ran out of milk\"?",
+            "options": [
+              "Eu derramei o leite.",
+              "Eu comprei leite.",
+              "Eu procurei leite.",
+              "Eu fiquei sem leite."
+            ],
+            "answer": 3,
+            "explanation": "'Run out of' significa ficar sem alguma coisa: 'I ran out of milk' = 'Fiquei sem leite'. 'Procurar' seria 'look for', e as outras opções não correspondem ao sentido do phrasal verb."
+          }
+        ]
+      }
   ]
 }

@@ -80,6 +80,104 @@
           "explanation": "'Por lo tanto' significa 'portanto' e introduz uma consequência: o fato de ser muito tarde levou à decisão de voltar para casa. Oposição seria 'sin embargo/pero'; explicação, 'es decir/o sea'; exemplo, 'por ejemplo'."
         }
       ]
+    },
+    {
+      "id": "esp-prevest-03",
+      "title": "Variação linguística do espanhol: seseo, yeísmo, voseo e léxico hispano-americano",
+      "summary": "O espanhol é falado por mais de 500 milhões de pessoas em mais de 20 países, e **não existe uma única forma de falar**: há variação de pronúncia, gramática e vocabulário. No **seseo**, muito comum na América Latina e em partes da Andaluzia, *casa*, *zapato* e *cena* são pronunciados com o som de /s/ (*casa, sapato, sena*); na Espanha central, *z* e *c* antes de *e/i* soam como o 'th' inglês. No **yeísmo**, *ll* e *y* têm o mesmo som de 'i'/*y* (*llave* e *yate*; em muitas regiões, *cayo* e *callo* soam iguais). Já o **voseo** substitui *tú* por *vos* em boa parte da Argentina, Uruguai, Paraguai e América Central: *vos hablás, vos tenés, vos sos*.\n\nOutra diferença importante está no uso de **ustedes** em vez de **vosotros** na América Latina (*¿Ustedes tienen...?* em vez de *¿Vosotros tenéis...?*). O **léxico** também muda: *carro, coche* ou *auto* (carro); *computadora* ou *ordenador* (computador); *papas* ou *patatas* (batatas); *jugo* ou *zumo* (suco); *plátano, banana* ou *guineo* (banana); *palomitas, crispetas* ou *pochoclo* (pipoca); *frijoles, habichuelas* ou *judías* (feijão); *alberca, piscina* ou *pileta* (piscina). Na prova, essas variedades aparecem em tirinhas, charges, receitas e relatos. A alternativa correta reconhece a variedade sem tratá-la como erro: todas são formas legítimas de espanhol.",
+      "formulas": [
+        "Seseo: casa, zapato, cena com som de /s/ (América Latina e Andaluzia)",
+        "Yeísmo: ll e y com o mesmo som (llave/yate; callo/cayo)",
+        "Voseo: vos hablás, vos tenés, vos sos (Argentina, Uruguai, Paraguai, América Central)",
+        "América Latina: ustedes em vez de vosotros",
+        "Léxico variado: carro/coche/auto; computadora/ordenador; papas/patatas; jugo/zumo"
+      ],
+      "examples": [
+        "'¿Vos tenés hora? — Sí, tengo a las tres.' — Você tem hora? — Sim, tenho às três. Essa forma é típica do voseo rio-platense, em vez de '¿Tú tienes hora?'.",
+        "'¿Vosotros tenéis examen hoy? — ¿Ustedes tienen examen hoy?' — Vocês têm prova hoje? A primeira forma é usada na Espanha; a segunda, na América Latina."
+      ],
+      "keyPoints": [
+        "Não há espanhol único: pronúncia, gramática e léxico variam por região.",
+        "Seseo: z, c (e/i) e s com o mesmo som em boa parte da América Latina.",
+        "Yeísmo: ll e y com o mesmo som em muitas regiões.",
+        "Voseo: vos + verbos próprios (vos sos, vos tenés, vos hablás).",
+        "Todas as variedades são legítimas; evite alternativas que tratem uma variação como erro."
+      ],
+      "exercises": [
+        {
+          "id": "esp-prevest-03-ex1",
+          "prompt": "Em uma tirinha argentina aparece a fala «Vos sabés que te quiero». Esse uso é exemplo de:",
+          "options": [
+            "seseo, pois a letra s tem som de z.",
+            "yeísmo, pois ll e y se confundem.",
+            "voseo, com o pronome vos substituindo tú.",
+            "voz passiva, com o verbo na passiva."
+          ],
+          "answer": 2,
+          "explanation": "O 'voseo' é o uso de 'vos' em lugar de 'tú', com formas verbais próprias: 'vos sabés, vos tenés, vos sos'. Seseo é a pronúncia de z/c como /s/; yeísmo é a fusão de ll e y; voz passiva é uma estrutura diferente."
+        },
+        {
+          "id": "esp-prevest-03-ex2",
+          "prompt": "Qual alternativa apresenta um exemplo de seseo? (Considere a pronúncia da América Latina.)",
+          "options": [
+            "A palavra 'zapato' é pronunciada com som inicial de /s/.",
+            "A letra 'h' de 'hola' é aspirada como no inglês.",
+            "A palavra 'llave' perde o som de 'v'.",
+            "A letra 'ñ' é pronunciada como 'n'."
+          ],
+          "answer": 0,
+          "explanation": "No seseo, *z* e *c* antes de *e/i* são pronunciados como /s/: *zapato* soa 'sapato' e *cena* soa 'sena'. A letra *h* é muda em espanhol, *llave* não tem 'v' e a *ñ* representa um som nasal próprio, como em *español*."
+        }
+      ]
+    },
+    {
+      "id": "esp-prevest-04",
+      "title": "Voz pasiva y pasiva refleja: se habla, se venden, fue escrito",
+      "summary": "Há três formas principais de expressar **passividade** em espanhol. A **voz passiva perifrástica** usa *ser* + particípio (+ *por* + agente): *La novela fue escrita por García Márquez* (O romance foi escrito por García Márquez); *Las cartas fueron enviadas ayer*. O particípio concorda em gênero e número com o sujeito: *El libro fue publicado / Las revistas fueron publicadas*. Já a **passiva reflexa** usa *se* + verbo na terceira pessoa, concordando com o sujeito: *Se venden libros* (Vendem-se livros); *Se habla español* (Fala-se espanhol); *Se alquilan apartamentos* (Alugam-se apartamentos).\n\nQuando não há sujeito explícito, usamos a **impessoal reflexa** com *se* + verbo na terceira pessoa do singular: *Se vive bien aquí* (Vive-se bem aqui); *En este restaurante se come muy bien*; *Aquí se trabaja mucho*. A diferença entre passiva reflexa e impessoal está na concordância: se o substantivo é sujeito, o verbo vai com ele (*Se venden casas*); sem sujeito, fica sempre singular (*Se busca a los responsables* — com *a* de pessoa, verbo no singular). Na prova, compare com o português: *Vendem-se casas* → *Se venden casas*; *Fala-se espanhol* → *Se habla español*. Erros comuns: *Se vende casas* (falta de concordância) e *Se hablan español* (o certo é *Se habla español*).",
+      "formulas": [
+        "Passiva perifrástica: ser + participio (+ por + agente): Fue escrito por... / Fueron enviadas ayer",
+        "Passiva reflexa: se + verbo 3ª pessoa concordando com o sujeito: Se venden libros / Se habla español",
+        "Impessoal reflexa: se + verbo 3ª singular sem sujeito: Se vive bien aquí / Se come muy bien",
+        "Participio concorda: El libro fue publicado / Las revistas fueron publicadas",
+        "Cuidado: Se venden casas (correto) / Se vende casas (erro de concordância)"
+      ],
+      "examples": [
+        "'Se venden entradas para el concierto en la página oficial.' — Vendem-se ingressos para o show na página oficial. 'Se venden' concorda com 'entradas', que é o sujeito.",
+        "'El Quijote fue escrito por Miguel de Cervantes en el siglo XVII.' — Dom Quixote foi escrito por Miguel de Cervantes no século XVII. Na passiva perifrástica, o particípio concorda com o sujeito e o agente vem com 'por'."
+      ],
+      "keyPoints": [
+        "Passiva perifrástica: ser + particípio (+ por): La novela fue escrita por...",
+        "Passiva reflexa: se + verbo 3ª pessoa concorda com o sujeito: Se venden libros.",
+        "Impessoal reflexa: se + verbo 3ª singular: Se vive bien aquí.",
+        "O particípio concorda em gênero e número: Las cartas fueron enviadas.",
+        "Em espanhol não se diz 'se vende casas' nem 'se hablan español'."
+      ],
+      "exercises": [
+        {
+          "id": "esp-prevest-04-ex1",
+          "prompt": "Qual frase está correta em espanhol?",
+          "options": [
+            "Se vende casas en el centro.",
+            "Se vendes casas en el centro.",
+            "Se venden casas en el centro.",
+            "Se venden casa en el centro."
+          ],
+          "answer": 2,
+          "explanation": "Na passiva reflexa, o verbo concorda com o sujeito 'casas' (plural): 'Se venden casas en el centro'. 'Se vende' é singular, 'casa' deveria estar no plural e 'se vendes' usa a forma de 'tú', que não cabe nessa estrutura."
+        },
+        {
+          "id": "esp-prevest-04-ex2",
+          "prompt": "Complete corretamente: 'El libro ___ ___ por un escritor colombiano.'",
+          "options": [
+            "fue escritos",
+            "fue escrito",
+            "fueron escrito",
+            "fue escribido"
+          ],
+          "answer": 1,
+          "explanation": "Na voz passiva perifrástica, o particípio concorda com o sujeito singular 'El libro' e 'escribir' tem o particípio irregular 'escrito': 'fue escrito'. 'Fue escritos' e 'fueron escrito' erram a concordância, e 'escribido' não existe."
+        }
+      ]
     }
   ]
 }

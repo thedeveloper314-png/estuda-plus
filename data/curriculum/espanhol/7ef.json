@@ -80,6 +80,103 @@
           "explanation": "'Abuelos' é masculino plural, então o possessivo correto é 'nuestros' (terminação -os), e o verbo 'tener' com 'ellos' é 'tienen'. As outras opções erram a concordância do possessivo ou a forma do verbo."
         }
       ]
+    },
+    {
+      "id": "esp-7ef-03",
+      "title": "La casa y la ciudad: partes, muebles y preposiciones de lugar",
+      "summary": "Para descrever onde moramos, aprendemos as **partes de la casa**: *la sala de estar* ou *el salón* (a sala), *la cocina* (a cozinha), *el dormitorio* (o quarto; também *la alcoba*), *el comedor* (a sala de jantar), *el baño* (o banheiro), *el pasillo* (o corredor), *la terraza* (o terraço), *el jardín* (o jardim) e *el garaje* (a garagem). Alguns **muebles y objetos**: *la cama* (a cama), *el sofá* (o sofá), *la mesa* (a mesa), *la silla* (a cadeira), *el armario* (o armário), *la nevera* ou *el frigorífico* (a geladeira), *la ventana* (a janela) e *la puerta* (a porta).\n\nNa **ciudad** encontramos *la calle* (a rua), *la plaza* (a praça), *el parque* (o parque), *el supermercado*, *la tienda* (a loja), *el banco*, *la farmacia*, *el hospital*, *la estación* (a estação) e *el centro*. As **preposiciones de lugar** localizam tudo: *en* (em), *sobre / encima de* (sobre/em cima de), *debajo de* (embaixo de), *al lado de* (ao lado de), *entre* (entre), *detrás de* (atrás de), *delante de* (na frente de), *cerca de* (perto de) e *lejos de* (longe de). Usamos *hay* para existência (*Hay un sofá en la sala*) e *estar* para localização (*El gato está debajo de la mesa*). Exemplo: *Mi casa está cerca del parque y mi dormitorio está al lado del baño*.",
+      "formulas": [
+        "Casa: la sala, la cocina, el dormitorio, el comedor, el baño, el pasillo, el jardín",
+        "Muebles: la cama, el sofá, el armario, la nevera, la mesa, la silla",
+        "Preposiciones: en, sobre, debajo de, al lado de, entre, detrás de, delante de, cerca de, lejos de",
+        "hay = existe; estar = localiza: Hay un sofá. / El sofá está al lado de la ventana."
+      ],
+      "examples": [
+        "'¿Dónde está el gato? — Está debajo de la cama.' — Onde está o gato? — Está debaixo da cama. 'Estar' localiza um elemento conhecido; 'hay' apresentaria algo novo.",
+        "'En mi barrio hay un parque y una farmacia cerca de mi casa.' — No meu bairro há um parque e uma farmácia perto da minha casa. 'Hay' indica existência e serve para singular e plural."
+      ],
+      "keyPoints": [
+        "Partes da casa: el salón, la cocina, el dormitorio, el baño, el pasillo, el jardín.",
+        "Muebles: la cama, el sofá, el armario, la nevera, la mesa, la silla.",
+        "'hay' indica existência; 'estar' indica localização: El libro está sobre la mesa.",
+        "Preposições: debajo de, al lado de, entre, detrás de, delante de, cerca de, lejos de.",
+        "'en' = em; 'de' aparece em quase todas: cerca de, al lado de, debajo de."
+      ],
+      "exercises": [
+        {
+          "id": "esp-7ef-03-ex1",
+          "prompt": "Complete: '___ una cama y un armario en mi dormitorio; la cama ___ al lado de la ventana.'",
+          "options": [
+            "Está / hay",
+            "Están / está",
+            "Hay / hay",
+            "Hay / está"
+          ],
+          "answer": 3,
+          "explanation": "'Hay' apresenta o que existe no quarto ('una cama y un armario'), enquanto 'está' localiza a cama em relação à janela. 'Está' não combina com a ideia de existência e 'están' está no plural."
+        },
+        {
+          "id": "esp-7ef-03-ex2",
+          "prompt": "Na frase 'El libro está entre la lámpara y el ordenador', onde está o livro?",
+          "options": [
+            "Debaixo do computador.",
+            "Entre a lâmpada e o computador.",
+            "Ao lado da janela.",
+            "Em cima da lâmpada."
+          ],
+          "answer": 1,
+          "explanation": "'Entre' significa 'entre': o livro está entre a lâmpada e o computador. 'Debajo de' seria embaixo e 'encima de', em cima; 'al lado de' não indica a posição entre dois objetos."
+        }
+      ]
+    },
+    {
+      "id": "esp-7ef-04",
+      "title": "Verbos irregulares en presente: cambios de raíz y formas con -go",
+      "summary": "Muitos verbos em espanhol mudam a **vogal da raiz** no presente do indicativo, mas só nas pessoas com sílaba tônica na raiz (*yo, tú, él/ella/usted, ellos/ellas/ustedes*). Os principais grupos são: **e → ie** (*querer → quiero, quieres, quiere, queremos, queréis, quieren*; *poder → puedo*; *empezar → empiezo*; *pensar → pienso*; *preferir → prefiero*), **o → ue** (*jugar → juego, juegas... jugamos, jugáis, juegan*; *dormir → duermo*; *volver → vuelvo*; *contar → cuento*) e **e → i** (*pedir → pido, pides, pide, pedimos, pedís, piden*; *seguir → sigo*).\n\nOutros verbos são irregulares apenas na **primeira pessoa do singular** (*yo*): *hacer → hago*, *salir → salgo*, *poner → pongo*, *traer → traigo*, *conocer → conozco*, *conducir → conduzco*. Há ainda formas totalmente irregulares no presente: *ser → soy*, *ir → voy*, *estar → estoy*, *saber → sé*, *dar → doy*, *ver → veo*. Exemplos na rotina: *Los sábados juego al fútbol con mis amigos* (Aos sábados jogo futebol com meus amigos); *Quiero un helado, pero no puedo comer mucho dulce* (Quero um sorvete, mas não posso comer muito doce); *Salgo de casa a las siete y hago la tarea a las ocho* (Saio de casa às sete e faço a lição às oito). Observe que, em *nosotros* e *vosotros*, a mudança de vogal costuma desaparecer.",
+      "formulas": [
+        "e → ie: querer (quiero), poder (puedo), empezar (empiezo), preferir (prefiero)",
+        "o → ue: jugar (juego, jugamos), dormir (duermo), volver (vuelvo), contar (cuento)",
+        "e → i: pedir (pido, pedimos), seguir (sigo, seguimos)",
+        "Só em yo: hago, salgo, pongo, traigo, conozco; ser → soy, ir → voy, estar → estoy, saber → sé, dar → doy, ver → veo",
+        "tener → tengo, tienes; venir → vengo, vienes"
+      ],
+      "examples": [
+        "'¿Qué quieres comer? — Quiero arroz, pero mi hermano prefiere pasta.' — O que você quer comer? — Quero arroz, mas meu irmão prefere massa. 'Querer' e 'preferir' mudam e → ie em todas as pessoas, menos em 'nosotros/vosotros'.",
+        "'Los domingos juego al fútbol con mis primos y después vuelvo a casa.' — Aos domingos jogo futebol com meus primos e depois volto para casa. 'Jugar' e 'volver' mudam o → ue em 'yo, tú, él, ellos'."
+      ],
+      "keyPoints": [
+        "Verbos e → ie: quiero, puedes, empiezo, preferimos; o → ue: juego, duermo, volvemos.",
+        "Verbos e → i: pido, pides, pedimos; 'nosotros/vosotros' não mudam a raiz.",
+        "Só na pessoa 'yo': hago, salgo, pongo, traigo, conozco.",
+        "Muito irregulares: soy, voy, estoy, sé, doy, veo, tengo, vengo.",
+        "A mudança de raiz acontece nas formas tônicas: quiero, pero queremos."
+      ],
+      "exercises": [
+        {
+          "id": "esp-7ef-04-ex1",
+          "prompt": "Complete: 'Yo ___ (jugar) al fútbol, pero mis hermanos ___ (preferir) el baloncesto.'",
+          "options": [
+            "juego / prefieren",
+            "jugo / prefieren",
+            "juego / preferan",
+            "jugo / prefieran"
+          ],
+          "answer": 0,
+          "explanation": "'Jugar' muda o → ue em 'yo' ('juego'), e 'preferir' muda e → ie também em 'ellos' ('prefieren'). 'Jugo' existe, mas é substantivo (suco); 'preferan' não é forma do presente do indicativo."
+        },
+        {
+          "id": "esp-7ef-04-ex2",
+          "prompt": "Qual frase está correta no presente do indicativo?",
+          "options": [
+            "Yo salo de casa a las siete y haco la tarea.",
+            "Yo salgo de casa a las siete y haco la tarea.",
+            "Yo salgo de casa a las siete y hago la tarea.",
+            "Yo salo de casa a las siete y hago la tarea."
+          ],
+          "answer": 2,
+          "explanation": "'Salir' é irregular só em 'yo' ('salgo') e 'hacer' também ('hago'). As outras opções usam formas inexistentes ('salo', 'haco') ou misturam uma forma errada com a certa."
+        }
+      ]
     }
   ]
 }

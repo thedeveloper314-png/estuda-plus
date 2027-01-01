@@ -95,6 +95,102 @@
           "explanation": "Calculamos separadamente: 40 g de carboidratos × 4 = 160 kcal; 10 g de proteínas × 4 = 40 kcal; 10 g de lipídios × 9 = 90 kcal. Total: 160 + 40 + 90 = 290 kcal. A alternativa 390 kcal surgiria se os lipídios fossem contados como 4 kcal/g."
         }
       ]
+    },
+    {
+      "id": "bio-8ef-03",
+      "title": "Da fecundação ao nascimento: embriologia e gestação",
+      "summary": "Após a fecundação na tuba uterina, o zigoto caminha para o útero enquanto se divide por mitose. Forma-se um conjunto de células chamado mórula e depois o blastocisto, que se implanta no endométrio cerca de uma semana após a fecundação: é a nidação. O embrião origina-se de três folhetos germinativos. O ectoderma forma o sistema nervoso e a pele; o mesoderma, músculos, ossos, sangue e sistema circulatório; o endoderma, o revestimento do tubo digestório, o fígado e o pâncreas.\n\nPara se desenvolver, o embrião conta com estruturas extraembrionárias. O âmnio é uma bolsa com líquido que protege contra choques e evita o ressecamento. O saco vitelínico contribui para a formação das primeiras células sanguíneas. O alantoide está associado à formação do cordão umbilical e da placenta, e o cório participa da placenta. A placenta permite trocas entre o sangue materno e o fetal: chegam oxigênio e nutrientes e saem gás carbônico e excretas, sem mistura direta dos dois sangues. O cordão umbilical leva vasos entre o feto e a placenta. O parto ocorre, em média, entre 38 e 40 semanas após a última menstruação, e a amamentação nutre e fornece anticorpos ao bebê.",
+      "formulas": [
+        "Zigoto → mórula → blastocisto → nidação no endométrio",
+        "Ectoderma: pele e sistema nervoso; mesoderma: músculos, ossos e sangue; endoderma: revestimento digestório e glândulas",
+        "Anexos embrionários: âmnio, saco vitelínico, alantoide e cório; a placenta inclui parte fetal (cório) e parte materna",
+        "Placenta: trocas entre sangue fetal e materno sem mistura direta dos sangues"
+      ],
+      "examples": [
+        "Um embrião em desenvolvimento forma, a partir do ectoderma, o tubo neural, que originará o encéfalo e a medula espinal. Se esse fechamento falhar no início da gestação, pode ocorrer um defeito como a espinha bífida. O ácido fólico consumido antes e no início da gravidez ajuda a reduzir esse risco.",
+        "Como a placenta recebe sangue da mãe, substâncias ingeridas por ela, como álcool, alguns medicamentos e certos vírus, podem atravessá-la e atingir o feto. Por isso o pré-natal orienta sobre alimentação, vacinas, exames e uso seguro de medicamentos."
+      ],
+      "keyPoints": [
+        "Nidação é a implantação do blastocisto no endométrio.",
+        "Os três folhetos germinativos originam todos os tecidos e órgãos do embrião.",
+        "A placenta faz trocas de gases, nutrientes e excretas entre a mãe e o feto.",
+        "Âmnio, saco vitelínico, alantoide e cório são anexos embrionários.",
+        "Pré-natal e hábitos saudáveis previnem problemas no desenvolvimento do feto."
+      ],
+      "exercises": [
+        {
+          "id": "bio-8ef-03-ex1",
+          "prompt": "Qual anexo embrionário forma uma bolsa cheia de líquido que protege o embrião contra choques mecânicos e evita seu ressecamento?",
+          "options": [
+            "Placenta",
+            "Saco vitelínico",
+            "Âmnio",
+            "Cório"
+          ],
+          "answer": 2,
+          "explanation": "O âmnio é a membrana que envolve o embrião e contém o líquido amniótico, que amortece impactos e mantém o ambiente úmido. A placenta faz trocas com a mãe, o cório participa da formação da placenta e o saco vitelínico tem papel reduzido no ser humano."
+        },
+        {
+          "id": "bio-8ef-03-ex2",
+          "prompt": "O sistema nervoso e a pele têm origem, principalmente, em qual folheto germinativo?",
+          "options": [
+            "Endoderma",
+            "Mesoderma",
+            "Ectoderma",
+            "Notocorda"
+          ],
+          "answer": 2,
+          "explanation": "O ectoderma, folheto mais externo, origina o sistema nervoso e a epiderme e seus anexos. O mesoderma forma músculos, ossos, sangue e sistema circulatório; o endoderma forma o revestimento do tubo digestório e glândulas como fígado e pâncreas. A notocorda é uma estrutura de apoio do embrião, não um folheto germinativo."
+        }
+      ]
+    },
+    {
+      "id": "bio-8ef-04",
+      "title": "Tabaco, álcool e outras drogas: efeitos no corpo e prevenção",
+      "summary": "Drogas psicoativas são substâncias que alteram o funcionamento do sistema nervoso, mudando percepção, humor, consciência ou comportamento. Elas agem principalmente nas sinapses, reforçando ou bloqueando a ação de neurotransmissores como a dopamina, ligada à sensação de recompensa. O uso repetido pode levar à dependência química: o cérebro se adapta à substância e passa a precisar dela para funcionar normalmente, e a interrupção gera sintomas de abstinência.\n\nO tabaco contém nicotina, que causa dependência, e outras substâncias que inflamam as vias respiratórias e aumentam o risco de bronquite, enfisema e câncer de pulmão. O cigarro eletrônico também pode conter nicotina e outras substâncias tóxicas, portanto não é inofensivo. O álcool é uma droga depressora do sistema nervoso: reduz reflexos e autocontrole e, em excesso, prejudica o fígado, o coração e o cérebro; na adolescência, o cérebro ainda está em amadurecimento, o que aumenta os riscos. Outras drogas ilícitas trazem riscos como overdose, transtornos mentais e dependência. A prevenção inclui informação de qualidade, vínculos familiares e escolares saudáveis, esporte, cultura, tratamento para quem precisa e políticas públicas de controle do tabaco e do álcool.",
+      "formulas": [
+        "Droga psicoativa: altera percepção, humor, consciência ou comportamento",
+        "Dependência: uso compulsivo, tolerância, abstinência e prejuízos à vida",
+        "Nicotina: age no sistema de recompensa e causa forte dependência",
+        "Álcool: droga depressora do sistema nervoso central"
+      ],
+      "examples": [
+        "Uma pessoa que fuma há anos precisa de mais cigarros para sentir o mesmo efeito: isso é tolerância. Se tenta parar de repente, sente irritação, ansiedade e forte desejo de fumar, sintomas de abstinência. O tratamento inclui apoio psicológico, grupos de ajuda e, em alguns casos, reposição de nicotina com orientação de profissionais de saúde.",
+        "Em uma festa, quem bebe álcool tem reflexos mais lentos e maior dificuldade de avaliar riscos. Se essa pessoa dirige, a chance de acidente aumenta muito. Entre adolescentes, o consumo precoce de álcool está associado a problemas escolares, acidentes e maior risco de dependência no futuro."
+      ],
+      "keyPoints": [
+        "Drogas psicoativas atuam no sistema nervoso, sobretudo nas sinapses.",
+        "Tolerância e abstinência são sinais de dependência.",
+        "A nicotina causa forte dependência, e o cigarro aumenta o risco de doenças respiratórias e câncer.",
+        "O álcool deprime o sistema nervoso e reduz reflexos, elevando o risco de acidentes.",
+        "Informação, apoio social e tratamento adequado são a base da prevenção."
+      ],
+      "exercises": [
+        {
+          "id": "bio-8ef-04-ex1",
+          "prompt": "Uma pessoa precisa aumentar cada vez mais a quantidade de uma substância para obter o efeito que antes conseguia com uma dose menor. Essa situação é chamada de:",
+          "options": [
+            "Tolerância",
+            "Abstinência",
+            "Alucinação",
+            "Overdose"
+          ],
+          "answer": 0,
+          "explanation": "A tolerância é a necessidade de doses maiores para manter o efeito, porque o organismo se adapta à substância. A abstinência são os sintomas que surgem quando o uso é interrompido; overdose é o efeito tóxico agudo por dose excessiva; alucinação é uma alteração da percepção."
+        },
+        {
+          "id": "bio-8ef-04-ex2",
+          "prompt": "Por que o cigarro eletrônico não é uma alternativa segura ao cigarro comum?",
+          "options": [
+            "Porque contém apenas água e vitaminas.",
+            "Porque não possui nicotina em nenhuma versão.",
+            "Porque impede a dependência por funcionar com eletricidade.",
+            "Porque a maioria contém nicotina e outras substâncias tóxicas que prejudicam o organismo."
+          ],
+          "answer": 3,
+          "explanation": "A maioria dos cigarros eletrônicos contém nicotina, que causa dependência, além de aromatizantes e outros compostos potencialmente tóxicos. Eles não são inofensivos nem substituem com segurança o cigarro comum. A opção mais segura é não usar nenhum produto com tabaco ou nicotina."
+        }
+      ]
     }
   ]
 }

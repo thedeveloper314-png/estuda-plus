@@ -95,6 +95,104 @@
           "explanation": "A frase agradece e elogia algo que na verdade incomodou (o atraso). Ao dizer o contrário do que se pretende, com tom crítico e bem-humorado, o falante usa ironia. Não há suavização de informação desagradável (eufemismo), exagero numérico (hipérbole) nem referência a outro texto (intertextualidade)."
         }
       ]
+    },
+    {
+      "id": "por-3em-03",
+      "title": "Coesão e coerência textual: como as ideias se encadeiam e o texto faz sentido",
+      "summary": "Um texto não é um amontoado de frases: para fazer sentido, precisa de coesão e coerência. A coesão é a amarração feita por recursos linguísticos, como pronomes, conectivos, sinônimos, repetições e elipses. Em 'Maria chegou cansada. Ela trabalhou o dia inteiro', o pronome 'ela' retoma 'Maria' e mantém o texto ligado: é um exemplo de coesão referencial. Já os conectivos 'mas', 'portanto' e 'além disso' estabelecem coesão sequencial, ligando ideias e indicando oposição, conclusão e acréscimo.\n\nA coerência, por sua vez, é a unidade de sentido do texto: diz respeito à lógica entre as ideias, ao tema e ao conhecimento de mundo compartilhado. Um texto pode ter frases bem formadas e, ainda assim, ser incoerente, como em 'Estudei muito para a prova; portanto tirei zero', em que o conectivo contraria a lógica esperada. Ela depende também do contexto e da intenção. Contradição, fuga do tema, ambiguidade não intencional e uso inadequado de conectivos prejudicam a leitura. Na redação, verifique se cada pronome tem um referente claro, se os conectivos expressam a relação certa e se as paráfrases mantêm o sentido. Coesão e coerência caminham juntas: a primeira é a 'costura'; a segunda, o sentido do todo.",
+      "formulas": [
+        "Coesão = amarração linguística (referenciação, substituição, elipse, conectivos).",
+        "Coerência = unidade e lógica de sentido que envolve contexto, tema e conhecimento de mundo.",
+        "Coesão referencial: pronomes, sinônimos e repetições que retomam termos (anáfora).",
+        "Coesão sequencial: conectivos que indicam adição, oposição, conclusão, causa etc.",
+        "Um texto pode ser coeso e incoerente; coesão não garante sentido por si só."
+      ],
+      "examples": [
+        "'João avisou ao irmão que ele tinha sido aprovado.' O pronome 'ele' pode retomar João ou o irmão: a ambiguidade do referente prejudica a clareza, mesmo que o conectivo 'que' esteja adequado.",
+        "'A cidade investiu em ciclovias; além disso, ampliou o transporte público.' O conectivo 'além disso' indica acréscimo e organiza o segundo argumento em relação ao primeiro, estabelecendo coesão sequencial e coerência na defesa da ideia."
+      ],
+      "keyPoints": [
+        "Coesão é a costura linguística do texto; coerência, a unidade de sentido.",
+        "Recursos de coesão: pronomes, sinônimos, elipses, repetições e conectivos.",
+        "Coesão referencial retoma termos; sequencial encadeia partes do texto.",
+        "Coerência exige lógica, respeito ao tema e adequação ao contexto.",
+        "Conectivo errado ou referente ambíguo comprometem a compreensão."
+      ],
+      "exercises": [
+        {
+          "id": "por-3em-03-ex1",
+          "prompt": "Leia o trecho: 'A prefeitura construiu uma biblioteca no bairro. O espaço foi recebido com festa pelos moradores.' O termo 'O espaço' contribui para a coesão do texto porque:",
+          "options": [
+            "introduz uma ideia nova, sem qualquer ligação com a frase anterior.",
+            "retoma, por substituição lexical, o termo 'uma biblioteca', evitando a repetição da palavra.",
+            "marca uma relação de oposição entre as duas frases.",
+            "funciona como conectivo que indica conclusão."
+          ],
+          "answer": 1,
+          "explanation": "'O espaço' retoma 'uma biblioteca' por meio de uma expressão equivalente, o que caracteriza a coesão referencial por substituição lexical e evita a repetição. Não há ideia desconectada, oposição nem valor conclusivo."
+        },
+        {
+          "id": "por-3em-03-ex2",
+          "prompt": "Qual conectivo completa adequadamente a frase, mantendo a coerência: 'O trânsito estava caótico; ______, cheguei atrasado à reunião.'?",
+          "options": [
+            "porém",
+            "embora",
+            "porque",
+            "portanto"
+          ],
+          "answer": 3,
+          "explanation": "A chegada atrasada é consequência do trânsito caótico, e 'portanto' é um conectivo conclusivo que liga essa relação. 'Porém' marcaria oposição; 'embora', concessão; 'porque' indicaria causa, o que inverteria a lógica entre as duas orações."
+        }
+      ]
+    },
+    {
+      "id": "por-3em-04",
+      "title": "Depois de 1945: Guimarães Rosa, Clarice Lispector, o Concretismo e a poesia marginal",
+      "summary": "A Semana de 1922 abriu caminho para o Modernismo, que chegou à maturidade na década de 1930 com o romance regionalista de Jorge Amado, Rachel de Queiroz, Graciliano Ramos e Érico Veríssimo — 'Vidas Secas' é o retrato seco da seca e da desigualdade. A partir de 1945, porém, a literatura brasileira se diversifica em várias direções.\n\nNa prosa, dois autores se destacam. Guimarães Rosa renova a linguagem em 'Grande Sertão: Veredas', misturando a fala do sertão, neologismos e invenções poéticas para contar a travessia do jagunço Riobaldo. Clarice Lispector, em 'A Hora da Estrela' e nos contos de 'Laços de Família', mergulha na consciência das personagens e nos pequenos momentos em que algo parece se revelar. Na poesia, o Concretismo, com Augusto e Haroldo de Campos e Décio Pignatari, aproxima poema e artes visuais, explorando o espaço da página. Depois dele vêm a Poesia-Práxis e a Poesia Marginal dos anos 1970, de linguagem coloquial e circulação independente, que também aparece em letras de música popular. Após 1945, não há um único caminho: convivem ruptura formal, introspecção psicológica e experimentalismo.",
+      "formulas": [
+        "Romance de 30: regionalismo e crítica social (Graciliano Ramos, Rachel de Queiroz, Jorge Amado, Érico Veríssimo).",
+        "Guimarães Rosa: linguagem inventiva e sertão; 'Grande Sertão: Veredas' (Riobaldo).",
+        "Clarice Lispector: introspecção e revelações do cotidiano; 'A Hora da Estrela' (Macabéa), 'Laços de Família'.",
+        "Concretismo (anos 1950): poema visual, palavra e espaço; Augusto e Haroldo de Campos, Décio Pignatari.",
+        "Poesia marginal (anos 1970): linguagem coloquial, publicação independente e crítica ao autoritarismo."
+      ],
+      "examples": [
+        "A abertura de 'Grande Sertão: Veredas' — 'Nonada. Tiros que o senhor ouviu foram de briga de homem não, Deus esteja' — já mostra a inovação da linguagem de Guimarães Rosa, que mistura oralidade sertaneja, erudição e palavras inventadas.",
+        "Os poemas concretos organizam as palavras no espaço da página como imagens, decompondo sons e formas; nesse movimento, o poema deixa de ser só leitura e passa a ser também algo para ver."
+      ],
+      "keyPoints": [
+        "O romance de 30 retrata o Brasil regional e seus problemas sociais.",
+        "Guimarães Rosa inova a linguagem e transforma o sertão em espaço universal.",
+        "Clarice Lispector explora a consciência, o cotidiano e as revelações internas.",
+        "O Concretismo aproxima poesia e artes visuais, valorizando o espaço da página.",
+        "A poesia marginal dos anos 1970 é coloquial e circula em publicações independentes."
+      ],
+      "exercises": [
+        {
+          "id": "por-3em-04-ex1",
+          "prompt": "Qual característica da prosa de Clarice Lispector aparece com força em obras como 'A Hora da Estrela'?",
+          "options": [
+            "A descrição detalhada de paisagens rurais e o elogio do tipo regional.",
+            "A narração de aventuras de jagunços no sertão com linguagem inventiva.",
+            "A introspecção das personagens e o foco nos pequenos instantes em que algo parece se revelar.",
+            "A defesa da forma fixa e do soneto rigoroso em versos parnasianos."
+          ],
+          "answer": 2,
+          "explanation": "Clarice Lispector é conhecida por narrar de dentro das personagens, acompanhando seus pensamentos e as pequenas revelações do cotidiano, como acontece com Macabéa em 'A Hora da Estrela'. A e B descrevem, respectivamente, o regionalismo e a prosa de Guimarães Rosa; D corresponde ao Parnasianismo."
+        },
+        {
+          "id": "por-3em-04-ex2",
+          "prompt": "O Concretismo brasileiro, surgido nos anos 1950, caracterizou-se por:",
+          "options": [
+            "retomar o soneto parnasiano e a rima rica como formas perfeitas.",
+            "explorar a dimensão visual e sonora das palavras no espaço da página, aproximando poesia e artes visuais.",
+            "narrar a vida nos grandes centros urbanos em romances de costumes.",
+            "recusar qualquer inovação e defender a métrica tradicional."
+          ],
+          "answer": 1,
+          "explanation": "O Concretismo, com Augusto e Haroldo de Campos e Décio Pignatari, organiza a palavra no espaço como imagem e som, ligando poesia às artes visuais. As demais alternativas descrevem o Parnasianismo, o romance urbano e a poesia tradicional."
+        }
+      ]
     }
   ]
 }

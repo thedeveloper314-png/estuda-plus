@@ -97,6 +97,102 @@
           "explanation": "Liquidez é a facilidade de transformar um investimento em dinheiro disponível. Uma aplicação com resgate diário tem alta liquidez; um imóvel ou um título com vencimento distante tem baixa liquidez. Liquidez não é garantia de rentabilidade nem se confunde com imposto."
         }
       ]
+    },
+    {
+      "id": "fin-2em-03",
+      "title": "Câmbio e economia aberta: como o dólar afeta preços, viagens e investimentos",
+      "summary": "O **câmbio** é o preço de uma moeda em relação a outra. No Brasil, o dólar americano é a moeda estrangeira mais usada como referência. Quando o dólar sobe em relação ao real, produtos importados, componentes eletrônicos e viagens internacionais tendem a ficar mais caros; quando cai, essas compras podem ficar mais baratas. Isso acontece porque muitos produtos usam peças ou matérias-primas compradas do exterior.\n\nO valor do dólar depende de vários fatores, como exportações e importações, fluxos de investimento estrangeiro, expectativas dos investidores, juros e incertezas políticas. Ele não é controlado por uma pessoa e pode oscilar todos os dias. Para uma família, entender câmbio ajuda a planejar viagens, evitar compras por impulso de produtos importados e compreender por que a inflação pode subir quando a moeda nacional se desvaloriza. Para quem investe, aplicar em moeda estrangeira pode diversificar, mas envolve riscos de variação do câmbio e de mercado. Adolescentes devem tomar qualquer decisão financeira com os responsáveis e desconfiar de promessas de ganho fácil com dólar.",
+      "formulas": [
+        "Câmbio: valor em reais = valor em dólar × taxa de câmbio (R$/US$).",
+        "Valorização do real: o dólar fica mais barato em reais; desvalorização: o dólar fica mais caro.",
+        "Produto importado: o preço em reais depende do preço em moeda estrangeira, do câmbio, do frete e dos tributos.",
+        "Variação cambial = (cotação final − cotação inicial) ÷ cotação inicial × 100%."
+      ],
+      "examples": [
+        "Um jogo digital custa US$ 20,00. Se o dólar está a R$ 5,00, o preço sem tributos e taxas é 20 × 5 = R$ 100,00. Se o dólar subir para R$ 5,50, o mesmo jogo passa a custar R$ 110,00, aumento de 10% causado só pela variação cambial.",
+        "Uma família planeja uma viagem e reserva US$ 1.000,00. Com o dólar a R$ 5,00, gasta R$ 5.000,00. Se esperar e o dólar subir para R$ 5,40, pagará R$ 5.400,00 pelos mesmos US$ 1.000,00, R$ 400,00 a mais. Comprar moeda aos poucos, conforme o planejamento, reduz o impacto de comprar tudo em um único momento de alta."
+      ],
+      "keyPoints": [
+        "Câmbio é o preço de uma moeda em relação a outra.",
+        "Dólar mais alto encarece importados e viagens; mais baixo tende a baratear.",
+        "O câmbio varia por oferta e demanda, juros, comércio exterior e expectativas.",
+        "Valor em reais = valor em dólar × cotação do dólar.",
+        "Moeda estrangeira envolve riscos e decisões devem ser feitas com os responsáveis."
+      ],
+      "exercises": [
+        {
+          "id": "fin-2em-03-ex1",
+          "prompt": "Um produto importado custa US$ 40,00. Se a cotação do dólar passou de R$ 5,00 para R$ 5,25, qual foi o aumento no preço em reais, desconsiderando outros custos?",
+          "options": [
+            "R$ 5,00",
+            "R$ 10,00",
+            "R$ 25,00",
+            "R$ 210,00"
+          ],
+          "answer": 1,
+          "explanation": "Antes, o produto custava 40 × 5,00 = R$ 200,00; depois, 40 × 5,25 = R$ 210,00. A diferença é R$ 10,00, que corresponde a 5% de aumento. R$ 210,00 é o preço final, não o aumento, e R$ 25,00 viria de multiplicar 5,25 − 5,00 por 100."
+        },
+        {
+          "id": "fin-2em-03-ex2",
+          "prompt": "Se o real se desvaloriza em relação ao dólar, o que tende a acontecer no curto prazo?",
+          "options": [
+            "Produtos importados e viagens internacionais ficam mais baratos em reais.",
+            "O dólar passa a valer menos reais.",
+            "Produtos importados ficam mais caros em reais, pois é preciso pagar mais reais por cada dólar.",
+            "A inflação brasileira é automaticamente zerada."
+          ],
+          "answer": 2,
+          "explanation": "Desvalorizar o real significa que cada dólar passa a custar mais reais. Assim, importados e viagens internacionais ficam mais caros, o que pode pressionar a inflação. O dólar valer menos reais seria valorização do real, e a inflação não é zerada por isso."
+        }
+      ]
+    },
+    {
+      "id": "fin-2em-04",
+      "title": "Rentabilidade líquida: o que sobra depois de taxas, impostos e inflação",
+      "summary": "Quando uma aplicação anuncia que rende 10% ao ano, esse é o rendimento **bruto**. O ganho que realmente fica com o investidor é a **rentabilidade líquida**, depois de descontar taxas de administração, custódia ou corretagem, impostos e, para saber se houve ganho real, a inflação. Uma aplicação que rende 10% ao ano com 2% de taxa de administração e 15% de imposto sobre o rendimento não entrega 10% ao investidor.\n\nO **Imposto de Renda** em muitas aplicações de renda fixa segue uma tabela regressiva: quanto maior o prazo, menor a alíquota (22,5% para aplicações de até 180 dias, 20% de 181 a 360 dias, 17,5% de 361 a 720 dias e 15% acima de 720 dias). Já o IOF incide apenas em resgates muito curtos, nos primeiros 30 dias, com alíquotas decrescentes. A inflação também corrói o poder de compra: se o rendimento líquido é de 6% ao ano e a inflação foi de 5%, o ganho real é cerca de 0,95%, pois (1,06 ÷ 1,05) − 1 ≈ 0,0095. Por isso, comparar investimentos exige olhar taxa, custos, impostos, prazo e liquidez, não só o número da propaganda.",
+      "formulas": [
+        "Rendimento líquido = rendimento bruto − taxas − impostos.",
+        "Taxa real: (1 + i_real) = (1 + i_líquida) ÷ (1 + inflação).",
+        "Imposto sobre o rendimento = rendimento × alíquota.",
+        "Ganho real ≈ taxa líquida − inflação (aproximação); o cálculo exato usa divisão dos fatores."
+      ],
+      "examples": [
+        "Um investimento rendeu R$ 1.000,00 brutos em um ano. O investidor pagou R$ 100,00 de taxa de administração e 15% de imposto sobre o rendimento (R$ 150,00). O ganho líquido é 1.000 − 100 − 150 = R$ 750,00.",
+        "Uma aplicação rendeu 6% ao ano, já descontados taxas e impostos. Com inflação de 5% no período, a taxa real foi (1,06 ÷ 1,05) − 1 ≈ 0,0095, ou 0,95% ao ano. Subtrair 6% − 5% = 1% dá uma aproximação próxima, mas o cálculo exato é feito dividindo os fatores."
+      ],
+      "keyPoints": [
+        "Rendimento bruto é o anunciado; líquido é o que sobra após taxas e impostos.",
+        "Taxas de administração e impostos reduzem o ganho real do investidor.",
+        "Na renda fixa, o Imposto de Renda costuma cair com o prazo (tabela regressiva).",
+        "A inflação reduz o poder de compra e precisa ser descontada para medir o ganho real.",
+        "Compare taxa, custos, impostos, prazo e liquidez antes de decidir."
+      ],
+      "exercises": [
+        {
+          "id": "fin-2em-04-ex1",
+          "prompt": "Um investimento rendeu R$ 500,00 brutos em um ano. O investidor pagou R$ 40,00 de taxa de administração e 15% de imposto sobre os R$ 500,00 de rendimento. Qual foi o ganho líquido?",
+          "options": [
+            "R$ 385,00",
+            "R$ 425,00",
+            "R$ 460,00",
+            "R$ 500,00"
+          ],
+          "answer": 0,
+          "explanation": "O imposto é 15% de R$ 500,00 = R$ 75,00. Subtraindo taxa e imposto: 500 − 40 − 75 = R$ 385,00. R$ 460,00 esquece o imposto, R$ 425,00 desconta só o imposto e R$ 500,00 ignora todos os custos."
+        },
+        {
+          "id": "fin-2em-04-ex2",
+          "prompt": "Um investimento teve rendimento líquido de 8% ao ano e a inflação no mesmo período foi de 4% ao ano. Qual é a taxa real de ganho, aproximadamente?",
+          "options": [
+            "12% ao ano",
+            "4,00% ao ano",
+            "8,00% ao ano",
+            "Aproximadamente 3,85% ao ano"
+          ],
+          "answer": 3,
+          "explanation": "A taxa real é (1,08 ÷ 1,04) − 1 ≈ 0,0385, ou aproximadamente 3,85% ao ano. Subtrair 8% − 4% = 4% é apenas uma aproximação, que fica um pouco acima do valor exato. 8% é a taxa líquida sem descontar a inflação, e 12% viria de somar as taxas, o que não faz sentido."
+        }
+      ]
     }
   ]
 }

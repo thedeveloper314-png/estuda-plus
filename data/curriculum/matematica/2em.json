@@ -27,14 +27,24 @@
         {
           "id": "mat-2em-01-ex1",
           "prompt": "Qual é o valor da expressão log₂ 16 + log₃ 27?",
-          "options": ["4", "7", "9", "12"],
+          "options": [
+            "4",
+            "7",
+            "9",
+            "12"
+          ],
           "answer": 1,
           "explanation": "log₂ 16 = 4, pois 2⁴ = 16. log₃ 27 = 3, pois 3³ = 27. Somando: 4 + 3 = 7. As alternativas 4 e 3 são parcelas isoladas, não o resultado da soma."
         },
         {
           "id": "mat-2em-01-ex2",
           "prompt": "Se log 3 ≈ 0,477, qual é o valor aproximado de log 9?",
-          "options": ["0,954", "1,431", "0,238", "0,908"],
+          "options": [
+            "0,954",
+            "1,431",
+            "0,238",
+            "0,908"
+          ],
           "answer": 0,
           "explanation": "Como 9 = 3², log 9 = log(3²) = 2 · log 3 ≈ 2 · 0,477 = 0,954. O valor 1,431 viria de 3 · 0,477, que seria log 27."
         }
@@ -64,16 +74,124 @@
         {
           "id": "mat-2em-02-ex1",
           "prompt": "Uma piscina retangular tem 8 m de comprimento, 4 m de largura e 1,5 m de profundidade. Quantos litros de água cabem nela?",
-          "options": ["4 800 L", "480 L", "48 000 L", "480 000 L"],
+          "options": [
+            "4 800 L",
+            "480 L",
+            "48 000 L",
+            "480 000 L"
+          ],
           "answer": 2,
           "explanation": "V = 8 · 4 · 1,5 = 48 m³. Como 1 m³ = 1 000 L, o volume é 48 · 1 000 = 48 000 litros. As outras alternativas erram a conversão entre m³ e litros."
         },
         {
           "id": "mat-2em-02-ex2",
           "prompt": "Um cilindro tem raio de 3 cm e altura de 10 cm. Qual é o seu volume? (use π ≈ 3,14)",
-          "options": ["94,2 cm³", "282,6 cm³", "942 cm³", "28,26 cm³"],
+          "options": [
+            "94,2 cm³",
+            "282,6 cm³",
+            "942 cm³",
+            "28,26 cm³"
+          ],
           "answer": 1,
           "explanation": "V = π · r² · h = 3,14 · 3² · 10 = 3,14 · 9 · 10 = 282,6 cm³. O valor 94,2 cm³ aparece se dividirmos o volume por 3, como se fosse um cone de mesma base e altura; 28,26 cm³ esquece de multiplicar pela altura, e 942 cm³ erra a potência de 3."
+        }
+      ]
+    },
+    {
+      "id": "mat-2em-03",
+      "title": "Pirâmides, cones e esferas: área e volume",
+      "summary": "Além dos prismas e cilindros, a geometria espacial estuda sólidos que terminam em ponta. Uma pirâmide tem uma base poligonal e faces triangulares que se encontram no vértice; seu volume é um terço do prisma de mesma base e altura: V = (A_base · h)/3. Um cone é como uma pirâmide de base circular: V = (πr²h)/3, e sua geratriz g, que liga o vértice à borda da base, satisfaz g² = h² + r². A área lateral do cone é πrg, e a área lateral de uma pirâmide é a soma das áreas de suas faces triangulares.\n\nA esfera é o conjunto de pontos do espaço cuja distância ao centro é menor ou igual ao raio. Seu volume é V = (4/3)πr³ e sua área de superfície é A = 4πr², resultados que dependem de π e do cubo ou do quadrado do raio. É importante não confundir área, que mede a superfície, com volume, que mede a capacidade, e lembrar que, ao dobrar o raio, a área fica 4 vezes maior e o volume, 8 vezes maior. Esses sólidos aparecem em sorvetes, funis, copos, balões e reservatórios, e comparar volumes ajuda a escolher embalagens mais econômicas.",
+      "formulas": [
+        "Pirâmide: V = (A_base · h)/3",
+        "Cone: V = (πr²h)/3; g² = h² + r²; A_lateral = πrg",
+        "Esfera: V = (4/3)πr³ e A = 4πr²",
+        "Ao multiplicar o raio por k: área × k² e volume × k³",
+        "Volume da esfera em função do diâmetro d: V = πd³/6"
+      ],
+      "examples": [
+        "Um copo em forma de cone tem raio 3 cm e altura 8 cm. Seu volume é V = (π · 3² · 8)/3 = 24π ≈ 75,4 cm³, ou seja, cerca de 75,4 mL. A capacidade é menor que a de um copo cilíndrico de mesmo raio e altura, que teria 72π ≈ 226,2 cm³, exatamente o triplo.",
+        "Uma bola tem raio aproximado de 11 cm. A área de sua superfície é 4π · 11² = 484π ≈ 1 520 cm², e seu volume é (4/3)π · 11³ = (4/3)π · 1 331 ≈ 5 575 cm³."
+      ],
+      "keyPoints": [
+        "Pirâmide: V = A_base · h/3; cone: V = πr²h/3.",
+        "No cone, g² = h² + r² e a área lateral é πrg.",
+        "Esfera: V = (4/3)πr³ e A = 4πr².",
+        "Se as dimensões são multiplicadas por k, a área é × k² e o volume é × k³.",
+        "Não confunda área da superfície com volume (capacidade)."
+      ],
+      "exercises": [
+        {
+          "id": "mat-2em-03-ex1",
+          "prompt": "Uma embalagem de sorvete tem a forma de um cone com raio 4 cm e altura 9 cm. Qual é o seu volume? (use π ≈ 3,14)",
+          "options": [
+            "452,16 cm³",
+            "150,72 cm³",
+            "50,24 cm³",
+            "37,68 cm³"
+          ],
+          "answer": 1,
+          "explanation": "V = (πr²h)/3 = (3,14 · 16 · 9)/3 = 3,14 · 48 = 150,72 cm³. A alternativa 452,16 cm³ é o volume do cilindro de mesma base e altura, sem dividir por 3, e 50,24 corresponde a πr², a área da base, não a um volume."
+        },
+        {
+          "id": "mat-2em-03-ex2",
+          "prompt": "Se o raio de uma esfera for multiplicado por 3, o que acontece com sua área de superfície e seu volume?",
+          "options": [
+            "Área × 3 e volume × 3",
+            "Área × 6 e volume × 9",
+            "Área × 9 e volume × 27",
+            "Área × 27 e volume × 9"
+          ],
+          "answer": 2,
+          "explanation": "A área é proporcional a r² e o volume, a r³. Com r → 3r, a área fica (3)² = 9 vezes maior e o volume fica (3)³ = 27 vezes maior. Multiplicar área e volume por 3 trata as duas grandezas como lineares, o que só vale para o raio."
+        }
+      ]
+    },
+    {
+      "id": "mat-2em-04",
+      "title": "Trigonometria no ciclo: arcos, quadrantes e redução ao primeiro quadrante",
+      "summary": "O ciclo trigonométrico é uma circunferência de raio 1 centrada na origem do plano cartesiano. Cada arco, medido a partir do ponto (1, 0) no sentido anti-horário, tem uma medida em graus e outra em radianos: uma volta completa é 360° = 2π rad, meia volta é 180° = π rad e 90° = π/2 rad. Para converter, usamos a proporção 180° ↔ π rad. A cada arco associamos um ponto P do ciclo; sua abscissa é o cosseno, sua ordenada é o seno e a razão entre ordenada e abscissa é a tangente.\n\nOs sinais das razões variam conforme o quadrante: no 1º todas são positivas; no 2º, apenas o seno; no 3º, apenas a tangente; no 4º, apenas o cosseno. A redução ao primeiro quadrante compara um arco com seu ângulo simétrico, permitindo usar os valores notáveis de 30°, 45° e 60°. Assim, sen 150° = sen 30° = 1/2, sen 210° = −sen 30° = −1/2 e cos 300° = cos 60° = 1/2. As funções seno e cosseno se repetem a cada 360° e a tangente, a cada 180°, o que permite calcular valores de arcos muito grandes ou negativos.",
+      "formulas": [
+        "Volta completa: 360° = 2π rad; conversão: 180° = π rad",
+        "No ciclo de raio 1: cos θ = x_P, sen θ = y_P e tan θ = sen θ/cos θ (cos θ ≠ 0)",
+        "Sinais (sen, cos, tan): 1º Q (+, +, +); 2º Q (+, −, −); 3º Q (−, −, +); 4º Q (−, +, −)",
+        "Redução: sen(180° − θ) = sen θ e cos(180° − θ) = −cos θ",
+        "Periodicidade: sen(θ + 360°) = sen θ; cos(θ + 360°) = cos θ; tan(θ + 180°) = tan θ"
+      ],
+      "examples": [
+        "Converta 240° para radianos e calcule sen 240°. Por proporção, 240° = 240 · π/180 = 4π/3 rad. O arco está no 3º quadrante, com referência 240° − 180° = 60°, onde o seno é negativo. Logo, sen 240° = −sen 60° = −√3/2.",
+        "Calcule cos (−60°). Um arco negativo é percorrido no sentido horário e equivale a 360° − 60° = 300°, no 4º quadrante, onde o cosseno é positivo. Por simetria, cos(−60°) = cos 60° = 1/2, e sen(−60°) = −sen 60° = −√3/2."
+      ],
+      "keyPoints": [
+        "360° = 2π rad; para converter, use 180° = π rad.",
+        "No ciclo de raio 1, o cosseno é a abscissa e o seno é a ordenada.",
+        "Sinais por quadrante: 1º todas positivas; 2º seno; 3º tangente; 4º cosseno.",
+        "A redução ao 1º quadrante permite usar os valores de 30°, 45° e 60°.",
+        "Seno e cosseno têm período 360°; a tangente, 180°."
+      ],
+      "exercises": [
+        {
+          "id": "mat-2em-04-ex1",
+          "prompt": "Qual é o valor de sen 210° + cos 330°?",
+          "options": [
+            "(√3 − 1)/2",
+            "(−√3 − 1)/2",
+            "(1 − √3)/2",
+            "(√3 + 1)/2"
+          ],
+          "answer": 0,
+          "explanation": "210° está no 3º quadrante, com referência 30°, então sen 210° = −1/2. 330° está no 4º quadrante, também com referência 30°, e o cosseno é positivo: cos 330° = √3/2. Somando: −1/2 + √3/2 = (√3 − 1)/2 ≈ 0,37. O sinal do cosseno no 4º quadrante é positivo, por isso (1 − √3)/2 está errado."
+        },
+        {
+          "id": "mat-2em-04-ex2",
+          "prompt": "Quantos graus mede um arco de 5π/6 rad?",
+          "options": [
+            "120°",
+            "135°",
+            "150°",
+            "300°"
+          ],
+          "answer": 2,
+          "explanation": "Substituindo π por 180°: 5π/6 rad = 5 · 180°/6 = 900°/6 = 150°. Esse arco fica no 2º quadrante e tem seno igual a sen 30° = 1/2. O valor 300° apareceria dobrando a fração, não convertendo radianos em graus."
         }
       ]
     }

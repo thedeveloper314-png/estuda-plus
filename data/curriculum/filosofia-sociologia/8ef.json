@@ -95,6 +95,101 @@
           "explanation": "Na divisão do trabalho, cada trabalhador se especializa em uma etapa do processo, o que aumenta a produção e torna as pessoas interdependentes. Não se trata de todos fazerem tudo igualmente, nem de abolir hierarquias, muito menos de proibir máquinas."
         }
       ]
+    },
+    {
+      "id": "fil-8ef-03",
+      "title": "Poder, Estado e democracia: por que obedecemos às leis?",
+      "summary": "Poder é a capacidade de alguém ou de um grupo influenciar o comportamento dos outros. Ele está em toda parte: na família, na escola, no trabalho e no Estado. O Estado é uma organização política que exerce autoridade sobre um território e um povo, cobra impostos, faz leis e mantém tribunais e forças armadas. Nem todo Estado é democrático: há regimes autoritários, em que o poder se concentra e a oposição é reprimida, e regimes totalitários, que procuram controlar também a vida privada e as ideias.\n\nNa democracia, o poder é legitimado pelo voto e limitado por leis, como a Constituição. O poder é dividido em Legislativo, Executivo e Judiciário, que se fiscalizam entre si, e o Estado deve respeitar direitos humanos e liberdades fundamentais. A obediência às leis não é só medo de punição: quando as regras são feitas por representantes eleitos, valem igualmente para todos e podem ser questionadas, elas ganham legitimidade. Pensadores clássicos mostraram que a política não é sinônimo de maldade, mas ação coletiva para resolver problemas comuns; por isso, votar, protestar de forma pacífica e cobrar autoridades também é cuidar da democracia.",
+      "formulas": [
+        "Poder = capacidade de influenciar o comportamento dos outros",
+        "Estado = autoridade sobre um território e um povo, com leis, impostos e instituições",
+        "Democracia = poder legitimado pelo voto, limitado pela Constituição e dividido em três poderes",
+        "Legitimidade = obediência baseada na aceitação das regras, não apenas no medo da punição"
+      ],
+      "examples": [
+        "Um semáforo funciona porque os motoristas reconhecem a regra e aceitam a autoridade do Estado que a criou. Se ninguém acreditasse na legitimidade da lei, seria preciso vigiar cada esquina.",
+        "Em uma eleição, o candidato derrotado entrega o cargo ao vencedor porque reconhece as regras do jogo democrático. Em um regime autoritário, isso costuma não acontecer."
+      ],
+      "keyPoints": [
+        "O poder está presente nas relações cotidianas e no Estado.",
+        "O Estado moderno exige território, povo, leis e instituições.",
+        "A democracia limita o poder pela Constituição e pela separação dos poderes.",
+        "A legitimidade faz as pessoas obedecerem às leis por concordância, não só por medo."
+      ],
+      "exercises": [
+        {
+          "id": "fil-8ef-03-ex1",
+          "prompt": "Em um país, o governo decide os horários da TV, proíbe críticas e manda espionar cidadãos em suas casas. Esse regime é um exemplo de:",
+          "options": [
+            "democracia direta, pois o povo participa de tudo",
+            "autoritarismo e totalitarismo, pois há repressão da oposição e tentativa de controlar a vida privada",
+            "Estado mínimo, que não interfere em nada na sociedade",
+            "monarquia parlamentar democrática"
+          ],
+          "answer": 1,
+          "explanation": "Censura, repressão à oposição e invasão da vida privada são marcas de regimes autoritários e totalitários. Democracia e Estado mínimo seguem caminho oposto: respeitam liberdades e limitam o arbítrio do poder."
+        },
+        {
+          "id": "fil-8ef-03-ex2",
+          "prompt": "Na democracia, um dos mecanismos que impede a concentração de todo o poder em uma só pessoa ou instituição é:",
+          "options": [
+            "a separação dos poderes em Legislativo, Executivo e Judiciário, com fiscalização mútua",
+            "a censura prévia de qualquer crítica ao governo",
+            "a eleição de um presidente vitalício com poder ilimitado",
+            "a proibição de partidos políticos de oposição"
+          ],
+          "answer": 0,
+          "explanation": "A separação dos poderes distribui funções e cria freios e contrapesos: um poder fiscaliza o outro. Censura, mandato vitalício e proibição de oposição são características de regimes autoritários."
+        }
+      ]
+    },
+    {
+      "id": "fil-8ef-04",
+      "title": "Religião, diversidade religiosa e Estado laico no Brasil",
+      "summary": "A religião é uma forma de vida social: envolve crenças, rituais, comunidades e valores que orientam a vida de milhões de pessoas. O Brasil é um país religiosamente plural. Segundo o Censo do IBGE, a maioria da população se declara católica, os evangélicos formaram o grupo que mais cresceu nas últimas décadas, e há ainda espíritas, umbandistas, candomblecistas, judeus, muçulmanos, budistas, pessoas de religiosidade indígena e quem não tem religião. Essa diversidade nem sempre foi respeitada: durante a colonização, religiões africanas e indígenas foram perseguidas.\n\nPara garantir uma convivência respeitosa, a Constituição de 1988 define o Brasil como um Estado laico: o governo não tem religião oficial, não pode impor crenças nem favorecer uma igreja, e deve garantir liberdade de consciência e de culto a todos. Ser laico não significa ser ateu: significa que o Estado trata cidadãos de todas as crenças com igualdade. A intolerância religiosa, que ataca pessoas por causa da sua fé, é crime no Brasil. Conhecer as religiões do país e respeitar quem crê ou não crê é parte importante da educação para a cidadania.",
+      "formulas": [
+        "Religião = conjunto de crenças, rituais e valores que orientam a vida de uma comunidade",
+        "Brasil: país religiosamente plural, com matrizes católica, evangélica, africana, indígena e outras",
+        "Estado laico: governo sem religião oficial, que garante liberdade de crença a todos",
+        "Laicidade não é ateísmo: é igualdade do Estado diante de todas as religiões",
+        "Intolerância religiosa: discriminação e violência contra alguém por causa da sua fé — é crime no Brasil"
+      ],
+      "examples": [
+        "Um aluno é ridicularizado pelos colegas por usar um cordão de outra religião. Isso é intolerância religiosa, e a escola deve proteger a vítima e educar o grupo.",
+        "A lei proíbe que uma religião específica seja adotada como oficial nas escolas públicas. Isso protege tanto quem é católico, evangélico ou de matriz africana quanto quem não segue religião."
+      ],
+      "keyPoints": [
+        "A religião é um fenômeno social e cultural, não apenas uma escolha individual.",
+        "O Brasil é marcado por grande diversidade religiosa.",
+        "O Estado laico não tem religião oficial e garante liberdade de credo.",
+        "Intolerância religiosa é discriminação e é crime."
+      ],
+      "exercises": [
+        {
+          "id": "fil-8ef-04-ex1",
+          "prompt": "O que significa dizer que o Brasil é um Estado laico?",
+          "options": [
+            "Que o Estado escolheu uma religião oficial para todos os cidadãos.",
+            "Que a religião é proibida no Brasil.",
+            "Que o Estado não tem religião oficial e deve garantir a liberdade de crença para todos, sem favorecer uma religião.",
+            "Que todas as pessoas são obrigadas a se declarar ateias."
+          ],
+          "answer": 2,
+          "explanation": "Laicidade significa que o Estado é neutro em matéria religiosa: não adota um credo oficial e garante a liberdade de crença e de culto. Isso não proíbe a religião nem obriga ninguém a ser ateu."
+        },
+        {
+          "id": "fil-8ef-04-ex2",
+          "prompt": "Qual situação contraria a liberdade religiosa garantida pela Constituição?",
+          "options": [
+            "Um posto de saúde atender pessoas de qualquer religião sem exigir que mudem de fé.",
+            "Uma escola pública oferecer alimentação adaptada a alunos de diferentes tradições religiosas.",
+            "Uma pessoa escolher não seguir nenhuma religião.",
+            "Um servidor público se recusar a atender um cidadão por causa da religião dele."
+          ],
+          "answer": 3,
+          "explanation": "Recusar atendimento público por causa da religião da pessoa é discriminação e viola a liberdade religiosa e a igualdade. Atender a todos, respeitar restrições alimentares e garantir o direito de não ter religião são formas de proteger a liberdade de consciência."
+        }
+      ]
     }
   ]
 }

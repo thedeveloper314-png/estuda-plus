@@ -95,6 +95,104 @@
           "explanation": "O feedback útil descreve o comportamento observado, o efeito que ele teve e uma sugestão prática, preservando a dignidade do outro. Rotular, expor em público, fofocar ou reclamar pelas costas não ajuda a melhorar o trabalho nem a relação."
         }
       ]
+    },
+    {
+      "id": "soc-2em-03",
+      "title": "Quando um amigo precisa de ajuda: reconhecer sinais, escutar e buscar apoio",
+      "summary": "Amizade também é estar presente quando o outro passa por um momento difícil. Às vezes, quem está sofrendo não diz com palavras: fica mais isolado, muda de humor de repente, se desinteressa por coisas de que gostava, cai no rendimento escolar ou fala de si mesmo de forma muito dura. Esses sinais pedem atenção, mas não são motivo para rotular ninguém. Amigo não é terapeuta: seu papel é escutar, apoiar e ajudar a pessoa a procurar um adulto de confiança.\n\nUma escuta que ajuda é calma e sem julgamento: olhar, deixar a pessoa falar no ritmo dela, evitar frases como 'isso não é nada' e perguntar como ela quer ser ajudada. Se o assunto envolver perigo, como a pessoa falar em se machucar, não prometa guardar um segredo perigoso: fique por perto e avise imediatamente um adulto de confiança. Em emergência emocional no Brasil, o CVV atende no 188, de graça, 24 horas. E lembre-se de cuidar de você também: seus limites importam.",
+      "formulas": [
+        "Amigo não é terapeuta: escutar, apoiar e ajudar a procurar um adulto de confiança",
+        "Sinais de atenção: afastamento, queda brusca no estudo, tristeza ou irritabilidade prolongada, falas de desesperança",
+        "Escutar bem: olhar, não julgar, perguntar o que precisa, sem minimizar",
+        "Segurança em primeiro lugar: em risco imediato, chame um adulto e o CVV 188",
+        "Cuidar de quem cuida: você também tem limites e pessoas a quem pode pedir ajuda"
+      ],
+      "examples": [
+        "Um amigo que sempre gostou de jogar futebol para de participar, não responde às mensagens e vive dizendo que 'nada importa'. Outro estudante percebe, chama para conversar e, vendo que a situação se arrasta, avisa o orientador da escola.",
+        "Uma colega diz que 'não aguenta mais' e pede que você guarde segredo. Você fica por perto, leva o assunto a sério, explica que vai procurar um adulto porque se importa e lembra que o CVV atende no 188."
+      ],
+      "keyPoints": [
+        "Mudanças de comportamento podem indicar sofrimento.",
+        "Amigo escuta e apoia, mas não diagnostica nem faz terapia.",
+        "Minimizar a dor do outro não ajuda; ouvir sem julgamento, sim.",
+        "Em risco imediato, avise um adulto e acione o CVV 188.",
+        "Quem cuida de amigo também precisa de apoio e limites."
+      ],
+      "exercises": [
+        {
+          "id": "soc-2em-03-ex1",
+          "prompt": "Um amigo diz que 'não aguenta mais' e pede para você guardar segredo absoluto. Qual atitude é mais segura?",
+          "options": [
+            "Guardar o segredo, porque prometeram afinidade.",
+            "Levar o assunto a sério, ficar por perto e contar para um adulto de confiança, explicando que faz isso porque se importa.",
+            "Dizer que ele está exagerando e que isso passa logo.",
+            "Esperar várias semanas para ver se ele melhora sozinho."
+          ],
+          "answer": 1,
+          "explanation": "Falas de desesperança pedem atenção imediata, e avisar um adulto de confiança protege o amigo; a amizade não vale mais do que a segurança dele. Guardar o segredo, minimizar ou esperar demais pode deixar a pessoa sozinha em um momento de risco."
+        },
+        {
+          "id": "soc-2em-03-ex2",
+          "prompt": "Um colega está desanimado e isolado há algumas semanas. O que mais ajuda?",
+          "options": [
+            "Contar para a turma toda para que todos o ajudem.",
+            "Dizer que ele precisa reagir e parar de frescura.",
+            "Ouvir sem julgar, sem minimizar o que ele sente, e ajudá-lo a conversar com um adulto de confiança.",
+            "Fingir que não percebeu para não incomodar."
+          ],
+          "answer": 2,
+          "explanation": "Escutar sem julgamento e incentivar a busca de um adulto de confiança oferece apoio real sem invadir nem expor a pessoa. Contar para todos desrespeita a privacidade, minimizar aumenta o isolamento e ignorar deixa o colega sem apoio."
+        }
+      ]
+    },
+    {
+      "id": "soc-2em-04",
+      "title": "Protagonismo juvenil: do desejo à ação na escola e na comunidade",
+      "summary": "Protagonismo juvenil é agir para melhorar algo que importa, em vez de só reclamar ou esperar que os outros resolvam. Pode vir de uma ideia simples: organizar a biblioteca, criar um clube de leitura, montar uma campanha de doação de livros, cuidar de uma horta na escola ou fazer um mutirão de limpeza. Não é preciso ser líder de tudo nem esperar um projeto enorme. Perceber um problema real e querer fazer algo a respeito já é o começo.\n\nPara uma ideia virar ação, o caminho é ouvir quem vive o problema, definir um objetivo pequeno e possível, listar o que será feito, quem faz, até quando e com quais recursos, e combinar como avaliar o resultado. Também é bom comunicar o projeto à escola, pedir apoio a professores ou responsáveis e dividir tarefas de acordo com o tempo de cada um, porque estudar e descansar continuam sendo prioridades. Projetos que dão certo costumam começar pequenos e crescer com revisão e parceria.",
+      "formulas": [
+        "Protagonismo = perceber um problema real + agir com outros + avaliar o resultado",
+        "Projeto: objetivo claro + responsáveis + prazos + recursos + forma de avaliar",
+        "Ouvir quem vive o problema antes de propor a solução",
+        "Comece pequeno e possível: um projeto concluído vale mais que dez ideias paradas",
+        "Protagonismo também é descansar e cuidar dos estudos e da própria saúde"
+      ],
+      "examples": [
+        "Alunos percebem que a biblioteca está desorganizada e ninguém acha os livros. Eles conversam com a responsável, combinam um mutirão em três recreios e criam etiquetas por assunto; ao final, mais estudantes passam a pegar livros emprestados.",
+        "A turma reclama que o pátio fica sujo depois do recreio. Em vez de só reclamar, os estudantes fazem uma pesquisa rápida, apresentam uma proposta à direção e organizam uma campanha com cartazes e lixeiras identificadas."
+      ],
+      "keyPoints": [
+        "Protagonismo é agir para transformar um problema real.",
+        "Projetos começam por ouvir quem vive a situação.",
+        "Objetivo possível, tarefas divididas e prazos tornam a ideia viável.",
+        "Avaliar o resultado ajuda a corrigir o rumo.",
+        "Participar não deve virar sobrecarga nem prejudicar estudo e descanso."
+      ],
+      "exercises": [
+        {
+          "id": "soc-2em-04-ex1",
+          "prompt": "Um grupo reclama que o pátio é sujo, mas ninguém faz nada. Qual é o primeiro passo de um projeto de protagonismo?",
+          "options": [
+            "Criar um abaixo-assinado acusando a direção de descuido.",
+            "Postar reclamações nas redes sociais todos os dias.",
+            "Esperar que outra turma resolva o problema.",
+            "Ouvir colegas e funcionários, entender as causas e definir um objetivo pequeno e possível."
+          ],
+          "answer": 3,
+          "explanation": "Ouvir quem vive o problema e definir um objetivo possível dá base a um projeto que pode realmente funcionar. Acusar, reclamar nas redes ou esperar que outros resolvam mantém o grupo na passividade e não constrói solução."
+        },
+        {
+          "id": "soc-2em-04-ex2",
+          "prompt": "Qual atitude fortalece um projeto coletivo na escola?",
+          "options": [
+            "Deixar uma única pessoa responsável por todas as tarefas.",
+            "Fazer tudo de última hora, sem combinar prazos.",
+            "Combinar o que cada um faz, com prazos e revisão periódica do andamento.",
+            "Mudar de ideia toda semana sem avaliar o que já foi feito."
+          ],
+          "answer": 2,
+          "explanation": "Dividir tarefas com prazos claros e revisar o andamento mantém o grupo organizado e permite corrigir problemas a tempo. Concentrar tudo em uma pessoa sobrecarrega, e a falta de combinados ou mudanças sem avaliação costumam fazer o projeto parar."
+        }
+      ]
     }
   ]
 }

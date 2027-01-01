@@ -95,6 +95,101 @@
           "explanation": "Relativismo cultural é esforço de compreensão: analisar uma prática dentro do seu contexto histórico e social. Não obriga a concordar com tudo nem a abandonar valores, e também não afirma que todas as culturas são iguais; por isso violações de direitos humanos continuam sendo criticáveis."
         }
       ]
+    },
+    {
+      "id": "fil-7ef-03",
+      "title": "Fé e razão na Idade Média: Agostinho e Tomás de Aquino",
+      "summary": "Durante a Idade Média, entre os séculos V e XV, a Filosofia foi muito marcada pelo cristianismo. A Igreja Católica organizou a vida cultural em mosteiros e universidades, e os filósofos cristãos tentaram responder a uma pergunta central: como conciliar a fé, que se apoia na revelação religiosa, com a razão, que se apoia na investigação filosófica? Agostinho de Hipona (354-430), influenciado por Platão, defendia que a fé e a razão se ajudam: a razão ilumina a compreensão da fé, mas não substitui a graça divina.\n\nMais tarde, Tomás de Aquino (1225-1274) retomou Aristóteles e procurou mostrar que fé e razão não se contradizem. Para ele, a razão pode conhecer verdades naturais, enquanto a fé alcança mistérios que a razão sozinha não alcança. Seus métodos de perguntar, apresentar objeções e responder deram forma à escolástica, ensinada nas universidades. Muitos séculos depois, pensadores iluministas criticaram a forte união entre Igreja e poder, mas o debate entre fé e razão continua atual quando se discute religião, ciência e liberdade de pensamento.",
+      "formulas": [
+        "Agostinho (354-430): influência de Platão; fé e razão se complementam na busca de Deus",
+        "Tomás de Aquino (1225-1274): retoma Aristóteles e busca harmonia entre fé e razão",
+        "Escolástica = filosofia medieval ensinada nas universidades, com perguntas, objeções e respostas",
+        "Fé = adesão a verdades reveladas; razão = conhecimento por argumentos e investigação"
+      ],
+      "examples": [
+        "Tomás de Aquino escreveu grandes obras organizadas em questões: apresentava a pergunta, listava objeções, respondia a cada uma e chegava a uma conclusão. É um exemplo do método escolástico.",
+        "Quando alguém afirma que ciência e religião nunca podem dialogar, o exemplo de Tomás de Aquino mostra outra posição: para ele, a razão e a fé têm campos diferentes e podem chegar a conclusões compatíveis."
+      ],
+      "keyPoints": [
+        "Na Idade Média, a Filosofia foi profundamente marcada pelo cristianismo.",
+        "Agostinho, influenciado por Platão, uniu fé e razão na busca de Deus.",
+        "Tomás de Aquino retomou Aristóteles e defendeu que fé e razão não se contradizem.",
+        "A escolástica desenvolveu o método de perguntar, levantar objeções e responder."
+      ],
+      "exercises": [
+        {
+          "id": "fil-7ef-03-ex1",
+          "prompt": "A principal pergunta que moveu os filósofos cristãos medievais, como Agostinho e Tomás de Aquino, foi:",
+          "options": [
+            "Como provar que os sentidos sempre enganam?",
+            "Como organizar a produção industrial nas fábricas?",
+            "Como conciliar a fé religiosa com a razão filosófica?",
+            "Como criar um método para derrubar todos os governos?"
+          ],
+          "answer": 2,
+          "explanation": "A questão central da filosofia medieval cristã era aproximar a fé religiosa e a razão filosófica, mostrando como elas podem se complementar. Produção industrial e queda de governos são temas de outros contextos históricos."
+        },
+        {
+          "id": "fil-7ef-03-ex2",
+          "prompt": "Sobre Tomás de Aquino, é correto afirmar que:",
+          "options": [
+            "rejeitou Aristóteles e defendeu que a razão não serve para nada",
+            "retomou Aristóteles e procurou mostrar que fé e razão não se contradizem, pois cada uma alcança verdades a seu modo",
+            "criou o existencialismo e defendeu que a existência precede a essência",
+            "foi um filósofo da Grécia antiga, anterior a Sócrates"
+          ],
+          "answer": 1,
+          "explanation": "Tomás de Aquino viveu no século XIII e retomou Aristóteles para mostrar que razão e fé podem coexistir sem contradição. Existencialismo e a frase sobre existência e essência são de Sartre, séculos depois."
+        }
+      ]
+    },
+    {
+      "id": "fil-7ef-04",
+      "title": "Filosofia helenística: estoicismo, epicurismo e cinismo",
+      "summary": "Depois de Aristóteles, entre os séculos IV a.C. e II d.C., surgiu na Grécia e em Roma um conjunto de escolas chamado filosofia helenística. Elas mudaram o foco: em vez de perguntar sobretudo sobre a natureza, perguntavam como viver bem e alcançar a tranquilidade. Os cínicos, como Diógenes, criticavam as convenções sociais e defendiam uma vida simples, livre das riquezas e do poder. Os epicuristas, seguidores de Epicuro, ensinavam que o prazer digno de busca é a ausência de dor e de perturbação, vivida em amizades tranquilas, e não os excessos de consumo.\n\nOs estoicos, como Sêneca e Epicteto, defendiam viver conforme a natureza e a razão, distinguindo o que depende de nós, como nossas opiniões, do que não depende, como a fama e a saúde. O sofrimento vem menos dos fatos e mais das interpretações que fazemos deles. Os céticos, por sua vez, suspendiam o julgamento diante de opiniões incertas para não viver em angústia. Essas escolas influenciam até hoje: a ideia de focar no que está sob nosso controle aparece em textos de autoajuda, mas a filosofia helenística não prometia sucesso, e sim aprender a viver com serenidade.",
+      "formulas": [
+        "Filosofia helenística: foco na arte de viver e na busca da tranquilidade (séculos IV a.C. a II d.C.)",
+        "Cínicos (Diógenes): vida simples e crítica às convenções e ao luxo",
+        "Epicurismo: prazer moderado, amizade e ausência de dor e perturbação",
+        "Estoicismo (Sêneca, Epicteto): viver conforme a razão, distinguindo o que depende de nós do que não depende",
+        "Ceticismo: suspender o julgamento sobre opiniões incertas"
+      ],
+      "examples": [
+        "Um estudante que não passou em uma prova pode focar no que depende dele: estudar com mais método e pedir ajuda. O estoicismo chama a atenção para essa diferença entre o esforço próprio e os resultados fora do nosso controle.",
+        "Um jovem que recusa comprar o último celular da moda para não se endividar pratica uma ideia próxima do epicurismo e do cinismo: valorizar amizades e necessidades reais em vez de excessos."
+      ],
+      "keyPoints": [
+        "As escolas helenísticas perguntavam como viver bem, e não apenas o que é a natureza.",
+        "Cínicos criticavam convenções e buscavam uma vida simples.",
+        "Epicurismo valorizava prazeres moderados e amizade, sem excessos.",
+        "Estoicismo ensinava a distinguir o que depende de nós do que não depende."
+      ],
+      "exercises": [
+        {
+          "id": "fil-7ef-04-ex1",
+          "prompt": "Um estudante diz que sofre muito porque não pode controlar a opinião dos colegas sobre ele. Qual escola helenística oferece o conselho mais direto para essa situação?",
+          "options": [
+            "O estoicismo, ao distinguir o que depende de nós, como nossas ações e opiniões, do que não depende, como a opinião alheia",
+            "O epicurismo, ao recomendar buscar sempre o máximo de prazer imediato",
+            "O ceticismo, ao afirmar que a opinião dos colegas é sempre verdadeira",
+            "O cinismo, ao ensinar que devemos acumular riquezas para impressionar os outros"
+          ],
+          "answer": 0,
+          "explanation": "O estoicismo ensina a concentrar esforços no que está sob nosso controle e a não depender da aprovação alheia. O epicurismo busca prazer moderado, o ceticismo suspende o julgamento e o cinismo critica o luxo, em vez de estimulá-lo."
+        },
+        {
+          "id": "fil-7ef-04-ex2",
+          "prompt": "Sobre o epicurismo, é correto afirmar que:",
+          "options": [
+            "defendia que a felicidade depende de acumular o máximo de riquezas",
+            "negava a importância da amizade e da vida tranquila",
+            "foi fundado por Sêneca, na Roma imperial",
+            "buscava uma vida prazerosa de forma moderada, valorizando a amizade e a ausência de dor e perturbação"
+          ],
+          "answer": 3,
+          "explanation": "Para Epicuro, o prazer buscado com sabedoria é a ausência de dor no corpo e de perturbação na alma, vivida com amigos e necessidades simples. Sêneca foi um dos principais nomes do estoicismo, não do epicurismo."
+        }
+      ]
     }
   ]
 }

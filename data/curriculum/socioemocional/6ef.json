@@ -95,6 +95,102 @@
           "explanation": "Reconhecer o erro, pedir desculpas e dialogar sobre sentimentos e mudanças repara a confiança e evita que o conflito se repita. Fingir que nada aconteceu deixa a mágoa guardada, e revidar amplia o conflito."
         }
       ]
+    },
+    {
+      "id": "soc-6ef-03",
+      "title": "Crescer e mudar: corpo, puberdade e respeito às mudanças",
+      "summary": "Por volta dos 11 aos 13 anos, muitas coisas mudam ao mesmo tempo: o corpo cresce, a voz muda, aparecem pelos e espinhas, a altura varia e as emoções parecem maiores. Essa fase é a puberdade, e ela acontece em ritmos diferentes para cada pessoa. Um colega pode se desenvolver antes e outro depois, e isso não diz nada sobre ser melhor ou pior. Cuidar da higiene, do sono, da alimentação e do movimento ajuda o corpo a atravessar esse período com mais conforto.\n\nTambém mudam os interesses, a vontade de ter mais privacidade e o jeito de estar com os amigos. É comum se sentir diferente, comparar-se ou ter dúvidas sobre o próprio corpo. Nesses momentos, vale lembrar que não existe corpo 'certo' e que ninguém deve ser motivo de piada por causa da aparência. Se surgir uma preocupação que incomoda muito, converse com um adulto de confiança ou com um profissional de saúde. Respeitar o próprio ritmo e o ritmo dos outros é uma forma de cuidar de todos.",
+      "formulas": [
+        "Puberdade = fase de mudanças físicas e emocionais, com ritmo próprio para cada pessoa",
+        "Cuidados básicos nessa fase: higiene, sono, alimentação e movimento",
+        "Comparar seu corpo com o dos outros não diz quem você será",
+        "Dúvida sobre o corpo: perguntar a um adulto de confiança ou profissional de saúde",
+        "Respeito: não fazer piada nem comentário sobre o corpo alheio"
+      ],
+      "examples": [
+        "Um colega cresceu rápido e ficou bem mais alto que a turma. Em vez de fazer piadas, a atitude legal é lembrar que cada corpo tem seu tempo e que a altura não define o valor de ninguém.",
+        "Uma estudante começou a se sentir envergonhada com as espinhas e passou a evitar fotos. Conversar com um adulto de confiança e entender que essa é uma mudança comum da idade ajuda a lidar com o incômodo sem se isolar."
+      ],
+      "keyPoints": [
+        "A puberdade acontece em ritmos diferentes para cada pessoa.",
+        "Higiene, sono, alimentação e movimento ajudam nessa fase.",
+        "Não existe corpo certo, e aparência não é motivo de piada.",
+        "Dúvidas e preocupações podem ser conversadas com um adulto de confiança."
+      ],
+      "exercises": [
+        {
+          "id": "soc-6ef-03-ex1",
+          "prompt": "Durante o recreio, alguns colegas começam a rir porque um estudante está com a voz mais fina que os outros. Qual atitude é mais respeitosa?",
+          "options": [
+            "Rir junto para se enturmar com o grupo.",
+            "Lembrar que cada corpo muda no seu ritmo e pedir que parem com a brincadeira.",
+            "Imitar a voz do colega para mostrar que é só uma piada.",
+            "Afastar o colega para que ele não passe vergonha."
+          ],
+          "answer": 1,
+          "explanation": "Respeitar as mudanças é entender que cada corpo tem seu tempo e não usar a aparência de ninguém como piada. Rir junto ou imitar aumenta o constrangimento; afastar o colega também não resolve, porque o problema está na atitude de quem zomba."
+        },
+        {
+          "id": "soc-6ef-03-ex2",
+          "prompt": "Uma estudante de 12 anos está preocupada porque ainda não cresceu como as amigas. O que mais ajuda?",
+          "options": [
+            "Comparar o próprio corpo com o das amigas todos os dias.",
+            "Deixar de comer para crescer mais rápido.",
+            "Evitar falar sobre o assunto com qualquer pessoa.",
+            "Conversar com um adulto de confiança e lembrar que cada pessoa tem seu ritmo."
+          ],
+          "answer": 3,
+          "explanation": "Cada organismo segue seu próprio ritmo, e conversar com um adulto de confiança ajuda a tirar dúvidas e a distinguir preocupação real de comparação. Comparar-se diariamente aumenta a angústia, e mudar a alimentação por conta própria não é seguro."
+        }
+      ]
+    },
+    {
+      "id": "soc-6ef-04",
+      "title": "Errar faz parte: esforço, erro e mentalidade de crescimento",
+      "summary": "Errar faz parte de qualquer aprendizado. Quando uma conta não dá certo, uma palavra é escrita de forma diferente ou uma apresentação não sai como o planejado, o erro mostra exatamente onde o entendimento precisa melhorar. O cérebro aprende com prática e correção: cada tentativa nova fortalece as conexões que sustentam o que você está aprendendo. Por isso, a frase 'ainda não sei' é mais útil do que 'nunca vou saber'. Ela lembra que a habilidade não está pronta, mas pode crescer com esforço e boas estratégias.\n\nSentir vergonha ou vontade de desistir depois de um erro é normal. O que ajuda é transformar o erro em pista: anotar o que aconteceu, entender o motivo, pedir explicação ao professor ou a um colega e tentar de novo de outro jeito. Também vale reconhecer o progresso, mesmo pequeno, e não colar rótulos em si nem nos outros. Se algo parecer impossível, mude a estratégia e peça ajuda: aprender é um trabalho em equipe com o professor e com você mesmo.",
+      "formulas": [
+        "Erro = pista do que ainda precisa ser treinado, não veredito sobre quem você é",
+        "Mentalidade de crescimento: 'ainda não sei' em vez de 'nunca vou saber'",
+        "Aprender = prática + estratégia + pedir ajuda + tentar de novo",
+        "Diário de erros: anotar o que errei, por que errei e o que vou mudar"
+      ],
+      "examples": [
+        "Um aluno recebe uma nota baixa em matemática e pensa 'não levo jeito para isso'. Em vez de guardar a prova, ele revisa as questões erradas, pede uma explicação ao professor e refaz os exercícios dias depois.",
+        "Na apresentação oral, um estudante travou e esqueceu parte do conteúdo. Ele sente vergonha, mas treina em voz alta com um amigo e pede feedback. Na próxima vez, percebe que o ensaio fez diferença."
+      ],
+      "keyPoints": [
+        "Errar é parte normal de aprender.",
+        "Toda habilidade pode crescer com prática e boas estratégias.",
+        "Transformar o erro em pista ajuda mais do que se punir.",
+        "Disciplina e gentileza consigo funcionam melhor do que rótulos.",
+        "Pedir ajuda é uma ferramenta de aprendizagem."
+      ],
+      "exercises": [
+        {
+          "id": "soc-6ef-04-ex1",
+          "prompt": "Um aluno recebe nota baixa em uma prova. Qual atitude mostra mentalidade de crescimento?",
+          "options": [
+            "Concluir que não leva jeito para a matéria e desistir.",
+            "Esconder a prova para os outros não verem.",
+            "Revisar os erros, pedir ajuda e treinar o que errou.",
+            "Dizer que a prova foi injusta e não olhar mais para ela."
+          ],
+          "answer": 2,
+          "explanation": "Revisar os erros e treinar o que faltou usa o resultado como informação para melhorar. Desistir, esconder ou culpar a prova mantém o erro escondido e impede o aprendizado."
+        },
+        {
+          "id": "soc-6ef-04-ex2",
+          "prompt": "Ao terminar uma atividade e não conseguir resolver, qual frase mais ajuda a continuar aprendendo?",
+          "options": [
+            "'Ainda não consegui; qual é o próximo passo que posso tentar?'",
+            "'Eu sou burro mesmo.'",
+            "'Isso é impossível para qualquer pessoa.'",
+            "'Não vou mais fazer nada parecido.'"
+          ],
+          "answer": 0,
+          "explanation": "A frase 'ainda não consegui' reconhece a dificuldade sem transformá-la em rótulo e abre espaço para buscar estratégia ou ajuda. Rotular a si mesmo ou desistir interrompe o aprendizado, mesmo que o esforço pareça difícil já."
+        }
+      ]
     }
   ]
 }

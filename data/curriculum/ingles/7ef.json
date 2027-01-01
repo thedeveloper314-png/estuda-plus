@@ -85,6 +85,102 @@
           "explanation": "O caso possessivo coloca 's depois do dono: 'My brother's bike is new.' Sem o apóstrofo, 'brothers' fica plural; 'the bike of my brother' é uma estrutura pouco natural em inglês; e 'mine' é pronome possessivo (meu), usado sozinho, nunca antes de substantivo."
         }
       ]
-    }
+    },
+      {
+        "id": "ing-7ef-03",
+        "title": "Present Continuous: ações acontecendo agora e o contraste com o Present Simple",
+        "summary": "O **Present Continuous** (presente contínuo) descreve ações que estão **acontecendo agora**, neste momento da fala, ou em torno do momento atual (um período temporário). Formamos com **to be** (*am, is, are*) + verbo principal com **-ing**: *I am watching TV now* (Estou assistindo à TV agora); *She is studying for the test* (Ela está estudando para a prova); *They are playing soccer in the park* (Eles estão jogando futebol no parque). Na negativa, acrescentamos *not* ao verbo to be: *He isn't listening to music* (Ele não está ouvindo música). Na pergunta, invertemos o verbo to be e o sujeito: *Are you doing your homework?* — *Yes, I am. / No, I'm not.*\n\nPalavras como *now* (agora), *right now* (agora mesmo), *at the moment* (no momento) e *Look!* / *Listen!* costumam indicar Present Continuous. Compare com o **Present Simple**, que fala de rotinas e fatos: *I play volleyball every Monday* (hábito) versus *I am playing volleyball now* (ação deste momento). Cuidado com a ortografia do *-ing*: verbos terminados em *-e* perdem o *e* (*write → writing, make → making*); alguns dobram a consoante final (*run → running, swim → swimming, get → getting*); e *lie → lying*.",
+        "formulas": [
+          "Afirmativa: am/is/are + verbo-ing (She is reading now.)",
+          "Negativa: am/is/are + not + verbo-ing (They aren't sleeping.)",
+          "Pergunta: Am/Is/Are + sujeito + verbo-ing? (Are you listening?)",
+          "Ortografia: -e sai (writing); consoante dobra em run → running, swim → swimming",
+          "Sinais: now, right now, at the moment, Look!, Listen!"
+        ],
+        "examples": [
+          "\"Look! It's raining outside. The children are playing in the living room.\" — Olhe! Está chovendo lá fora. As crianças estão brincando na sala.",
+          "'What are you doing at the moment?' — \"I'm studying English, but my brother is playing video games.\" — O que você está fazendo no momento? — Estou estudando inglês, mas meu irmão está jogando videogame."
+        ],
+        "keyPoints": [
+          "Present Continuous: am/is/are + verbo com -ing para ações em andamento.",
+          "Present Simple para rotinas; Present Continuous para o que acontece agora.",
+          "Palavras como now, at the moment e Look! pedem Present Continuous.",
+          "Na negativa e na pergunta, quem se flexiona é o verbo to be: Is she studying?"
+        ],
+        "exercises": [
+          {
+            "id": "ing-7ef-03-ex1",
+            "prompt": "Complete a frase: \"Look! The baby ___ . Please be quiet.\"",
+            "options": [
+              "sleeps",
+              "sleep",
+              "is sleeping",
+              "are sleeping"
+            ],
+            "answer": 2,
+            "explanation": "'Look!' e a situação de agora pedem Present Continuous. O sujeito 'the baby' é singular (it), então usamos 'is sleeping'. 'Sleeps' é Present Simple, 'are sleeping' não concorda com o sujeito singular e 'sleep' está na forma base."
+          },
+          {
+            "id": "ing-7ef-03-ex2",
+            "prompt": "Qual pergunta está correta no Present Continuous?",
+            "options": [
+              "What you are doing now?",
+              "What are you doing now?",
+              "What do you doing now?",
+              "What are you do now?"
+            ],
+            "answer": 1,
+            "explanation": "Na pergunta do Present Continuous, o verbo to be vem antes do sujeito e o verbo principal fica com -ing: 'What are you doing now?'. As outras opções mantêm a ordem de afirmação, usam 'do' com '-ing' ou deixam o verbo sem '-ing'."
+          }
+        ]
+      },
+      {
+        "id": "ing-7ef-04",
+        "title": "Comida e bebida: contáveis, incontáveis, some/any e how much/how many",
+        "summary": "Para falar de **comida e bebida**, precisamos distinguir substantivos **contáveis** de **incontáveis**. Os contáveis têm plural e aceitam *a/an*: *an apple, two apples, three sandwiches, some eggs*. Os incontáveis não têm plural e não usam *a/an*: *water, milk, rice, bread, cheese, juice, coffee, sugar*. Para contar um incontável, usamos medidas: *a glass of water* (um copo de água), *a bottle of juice* (uma garrafa de suco), *a slice of bread* (uma fatia de pão), *a bowl of rice* (uma tigela de arroz) e *a cup of coffee* (uma xícara de café).\n\nUsamos **some** em frases afirmativas e em ofertas ou pedidos (*I have some apples*; *Would you like some tea?*) e **any** em negativas e perguntas (*I don't have any milk*; *Are there any eggs?*). Para perguntar a quantidade, usamos **how many** + contável no plural (*How many oranges do we need?*) e **how much** + incontável (*How much sugar is there?*). Também usamos *much* com incontáveis em negativas (*There isn't much juice*), *many* com contáveis (*There aren't many tomatoes*) e *a lot of* com ambos em frases afirmativas (*a lot of rice, a lot of students*). Verbos úteis na cozinha: *eat, drink, cook, buy, cut, mix*.",
+        "formulas": [
+          "Contável: a/an + singular e plural com -s (two apples); incontável: sem plural e sem a/an (milk)",
+          "Medidas: a glass of water / a cup of coffee / a slice of bread / a bowl of rice",
+          "some (afirmativas, ofertas e pedidos) / any (negativas e perguntas)",
+          "How many + contável no plural / How much + incontável",
+          "much + incontável, many + contável, a lot of + ambos"
+        ],
+        "examples": [
+          "'Is there any milk in the fridge?' — \"Yes, there is, but there isn't much. We need to buy some.\" — Tem leite na geladeira? — Tem, sim, mas não muito. Precisamos comprar.",
+          "'How many tomatoes do we need for the salad?' — 'Three, and we also need a slice of cheese.' — De quantos tomates precisamos para a salada? — Três, e também precisamos de uma fatia de queijo."
+        ],
+        "keyPoints": [
+          "Contáveis aceitam a/an e plural; incontáveis não (water, rice, bread).",
+          "some em afirmativas, ofertas e pedidos; any em negativas e perguntas.",
+          "How many pergunta por contáveis; how much, por incontáveis.",
+          "Para contar incontáveis, use medidas: a glass of water, a slice of bread."
+        ],
+        "exercises": [
+          {
+            "id": "ing-7ef-04-ex1",
+            "prompt": "Complete: \"How ___ sugar do we need?\" — \"Only a little.\"",
+            "options": [
+              "many",
+              "much",
+              "some",
+              "any"
+            ],
+            "answer": 1,
+            "explanation": "'Sugar' é incontável, então perguntamos a quantidade com 'how much'. 'How many' só é usado com substantivos contáveis no plural, e 'some'/'any' não completam a estrutura 'how ___' de quantidade."
+          },
+          {
+            "id": "ing-7ef-04-ex2",
+            "prompt": "Qual frase está correta?",
+            "options": [
+              "There are some milks in the fridge.",
+              "I don't have some water.",
+              "We need a bread and two cheese.",
+              "There isn't any bread in the house."
+            ],
+            "answer": 3,
+            "explanation": "'Bread' é incontável, então a negativa correta é \"There isn't any bread in the house.\" 'Milks' não existe como plural, em negativas usamos 'any' e os incontáveis 'bread' e 'cheese' não aceitam 'a' nem plural."
+          }
+        ]
+      }
   ]
 }

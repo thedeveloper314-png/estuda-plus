@@ -95,6 +95,102 @@
           "explanation": "A desinfecção, feita com cloro, ozônio ou radiação ultravioleta, elimina ou inativa micro-organismos. Coagulação, decantação e filtração retiram, sobretudo, partículas em suspensão e não garantem a eliminação de todos os patógenos."
         }
       ]
+    },
+    {
+      "id": "qui-7ef-03",
+      "title": "Combustão: fogo, combustível e produtos da queima",
+      "summary": "Combustão é a reação de um combustível com o gás oxigênio, o comburente, com liberação de energia na forma de calor e luz. Para o fogo existir, são necessários três elementos: combustível, comburente e calor, formando o triângulo do fogo. Madeira, carvão, etanol, gasolina e gás de cozinha são combustíveis porque contêm carbono e hidrogênio que podem ser oxidados. A reação é exotérmica: começa com uma pequena energia inicial e depois libera muito mais energia do que consome.\n\nQuando há oxigênio suficiente, ocorre combustão completa, que produz gás carbônico e água e libera o máximo de energia. Exemplo: CH₄ + 2 O₂ → CO₂ + 2 H₂O. Quando falta oxigênio, ocorre combustão incompleta, que forma monóxido de carbono (CO) e fuligem (carbono), além de liberar menos energia. O CO é incolor, inodoro e tóxico, pois se liga à hemoglobina do sangue e impede o transporte de oxigênio. Por isso nunca se deve queimar carvão, lenha ou usar gerador em ambiente fechado. Para apagar o fogo, basta retirar um dos três elementos: abafar com um extintor, resfriar com água ou afastar o combustível.",
+      "formulas": [
+        "Combustão completa do metano: CH₄ + 2 O₂ → CO₂ + 2 H₂O",
+        "Combustão completa do etanol: C₂H₆O + 3 O₂ → 2 CO₂ + 3 H₂O",
+        "Combustão incompleta: falta O₂ → CO (tóxico) e fuligem (C)",
+        "Triângulo do fogo: combustível + comburente (O₂) + calor"
+      ],
+      "examples": [
+        "Em um fogão, quando o queimador está limpo e a chama é azul, o gás queima de forma completa, formando CO₂ e água. Se os furinhos do queimador entupirem ou a panela abafar a chama, ela fica amarela e deixa fuligem no fundo da panela: sinal de combustão incompleta, com produção de CO. Nesse caso, é preciso ventilar o ambiente e limpar o queimador.",
+        "Uma churrasqueira acesa com carvão dentro de uma sala fechada é muito perigosa. A brasa consome o oxigênio do ar e, com a falta dele, produz monóxido de carbono. Como o CO não tem cheiro nem cor, a pessoa pode não perceber o vazamento antes de sentir tontura. Brasas e geradores só devem funcionar em locais abertos e ventilados."
+      ],
+      "keyPoints": [
+        "Combustão é uma reação exotérmica entre combustível e oxigênio.",
+        "O fogo precisa de combustível, comburente e calor.",
+        "Combustão completa produz CO₂ e H₂O; incompleta produz CO e fuligem.",
+        "O monóxido de carbono é tóxico, incolor e inodoro.",
+        "Retirar um dos elementos do triângulo do fogo apaga a chama."
+      ],
+      "exercises": [
+        {
+          "id": "qui-7ef-03-ex1",
+          "prompt": "Em um fogão, a chama amarela e o aparecimento de fuligem no fundo da panela indicam que a combustão está ocorrendo de forma incompleta. Por quê?",
+          "options": [
+            "Porque há excesso de oxigênio e falta de combustível.",
+            "Porque falta oxigênio, formando monóxido de carbono e carbono (fuligem).",
+            "Porque a água produzida na reação apaga a chama.",
+            "Porque o gás de cozinha não contém carbono."
+          ],
+          "answer": 1,
+          "explanation": "Quando o oxigênio disponível não é suficiente, parte do carbono do combustível não consegue ser totalmente oxidada e forma fuligem, além de CO. A chama azul e limpa é típica da combustão completa, com bastante oxigênio. Excesso de oxigênio não produziria fuligem, e o gás de cozinha é formado por hidrocarbonetos, que contêm carbono."
+        },
+        {
+          "id": "qui-7ef-03-ex2",
+          "prompt": "Qual alternativa representa corretamente a equação balanceada da combustão completa do metano?",
+          "options": [
+            "CH₄ + 2 O₂ → CO₂ + 2 H₂O",
+            "CH₄ + O₂ → CO + H₂O",
+            "CH₄ + 2 O₂ → CO₂ + H₂",
+            "CH₄ → C + 2 H₂"
+          ],
+          "answer": 0,
+          "explanation": "Na combustão completa, todo o carbono vira CO₂ e todo o hidrogênio vira H₂O. A equação CH₄ + 2 O₂ → CO₂ + 2 H₂O tem 1 C, 4 H e 4 O de cada lado. A segunda opção é incompleta e nem está balanceada; a terceira forma H₂ em vez de água; a última é uma decomposição sem participação do oxigênio."
+        }
+      ]
+    },
+    {
+      "id": "qui-7ef-04",
+      "title": "Ciclo do carbono e efeito estufa",
+      "summary": "O carbono passa constantemente entre a atmosfera, os seres vivos, o solo, os oceanos e as rochas. Na fotossíntese, plantas, algas e cianobactérias retiram CO₂ do ar e da água e usam a energia da luz para formar glicose, liberando oxigênio: 6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂. A respiração celular, a decomposição de restos de seres vivos e a combustão devolvem esse carbono ao ambiente na forma de CO₂. Assim, o carbono circula e é constantemente reaproveitado na biosfera.\n\nO efeito estufa natural acontece porque gases como vapor de água, CO₂, metano (CH₄) e óxido nitroso (N₂O) absorvem parte da radiação infravermelha emitida pela superfície e a reemitem de volta. Sem ele, a Terra seria muito mais fria e a vida como conhecemos não existiria. O problema é a intensificação desse efeito: queimar combustíveis fósseis devolve à atmosfera carbono armazenado há milhões de anos, e o desmatamento reduz a retirada de CO₂. Os oceanos também absorvem CO₂, formando ácido carbônico (CO₂ + H₂O → H₂CO₃), o que aumenta a acidez da água e prejudica corais e conchas. Reduzir emissões, usar energias renováveis e preservar florestas são formas de enfrentar o problema.",
+      "formulas": [
+        "Fotossíntese: 6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂",
+        "Respiração celular: C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O",
+        "Acidificação dos oceanos: CO₂ + H₂O → H₂CO₃",
+        "Principais gases do efeito estufa: CO₂, CH₄, N₂O e vapor de água"
+      ],
+      "examples": [
+        "Uma floresta em crescimento retira CO₂ da atmosfera pela fotossíntese e guarda parte desse carbono na madeira e no solo. Quando a floresta é cortada e queimada, esse carbono volta rapidamente para o ar. Por isso, preservar e recuperar florestas ajuda a frear o aumento do CO₂ atmosférico.",
+        "Cerca de um quarto do CO₂ emitido pela queima de combustíveis é absorvido pelos oceanos. Ao se dissolver, ele forma ácido carbônico e libera íons H⁺, deixando a água um pouco mais ácida. Essa mudança dificulta a formação de conchas e esqueletos de corais e de organismos marinhos, afetando a cadeia alimentar do oceano."
+      ],
+      "keyPoints": [
+        "A fotossíntese retira CO₂ do ambiente; respiração, decomposição e combustão o devolvem.",
+        "O efeito estufa natural é essencial para manter a Terra aquecida.",
+        "Queimar combustíveis fósseis libera carbono armazenado há milhões de anos.",
+        "Os oceanos absorvem CO₂, mas ficam mais ácidos com o excesso.",
+        "Energias renováveis, reflorestamento e consumo consciente reduzem as emissões."
+      ],
+      "exercises": [
+        {
+          "id": "qui-7ef-04-ex1",
+          "prompt": "Qual processo retira gás carbônico da atmosfera e incorpora o carbono em moléculas orgânicas?",
+          "options": [
+            "Respiração celular.",
+            "Combustão completa de combustíveis fósseis.",
+            "Fotossíntese.",
+            "Decomposição de restos de plantas por fungos."
+          ],
+          "answer": 2,
+          "explanation": "Na fotossíntese, seres clorofilados usam a energia da luz para transformar CO₂ e água em glicose, retendo o carbono na matéria orgânica. Respiração, combustão e decomposição fazem o caminho oposto: liberam CO₂ para o ambiente. Por isso a fotossíntese é o principal processo de retirada de carbono da atmosfera."
+        },
+        {
+          "id": "qui-7ef-04-ex2",
+          "prompt": "Por que a queima de carvão mineral, petróleo e gás natural intensifica o efeito estufa?",
+          "options": [
+            "Porque cria carbono novo, que não existia antes no planeta.",
+            "Porque devolve à atmosfera, em pouco tempo, carbono que ficou armazenado no subsolo por milhões de anos.",
+            "Porque destrói toda a camada de ozônio e aquece a superfície.",
+            "Porque consome o CO₂ já presente no ar."
+          ],
+          "answer": 1,
+          "explanation": "Os combustíveis fósseis guardam carbono que foi retirado do ciclo durante longos períodos geológicos. Ao queimá-los, liberamos esse carbono como CO₂ em poucas décadas, mais rápido do que a fotossíntese e os oceanos conseguem absorvê-lo. Não se cria carbono novo, e a queima de combustíveis fósseis não destrói a camada de ozônio nem consome CO₂."
+        }
+      ]
     }
   ]
 }

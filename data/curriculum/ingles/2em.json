@@ -85,6 +85,102 @@
           "explanation": "No passado, usamos 'was' (school é singular) + o particípio 'built': 'The school was built in 2015.' A primeira não tem o verbo to be, a segunda está no presente ('is built') e a terceira usa 'build' em vez do particípio."
         }
       ]
-    }
+    },
+      {
+        "id": "ing-2em-03",
+        "title": "Third Conditional: hipóteses e arrependimentos sobre o passado",
+        "summary": "O **Third Conditional** (terceira condicional) fala de situações **imaginárias no passado** — coisas que não aconteceram — e de seus resultados também hipotéticos. A estrutura é: *If* + **Past Perfect** (*had* + particípio), *would have* + **particípio passado**: *If I had studied harder, I would have passed the exam* (Se eu tivesse estudado mais, teria passado na prova — mas não estudei). Também usamos *could have* e *might have*: *If we had left earlier, we could have caught the bus* (Se tivéssemos saído mais cedo, poderíamos ter pegado o ônibus); *If she had known, she might have helped* (Se ela soubesse, talvez tivesse ajudado).\n\nNa negativa, usamos *hadn't* e *wouldn't have*: *If you hadn't told me, I wouldn't have known* (Se você não tivesse me contado, eu não saberia). Como nas outras condicionais, não se usa *would* na oração com *if*: *If I had seen him...*, e não *If I would have seen him...*. A ordem pode ser invertida, sem vírgula: *I would have called you if I had had your number* (Eu teria ligado se tivesse seu número). O Third Conditional é muito usado para expressar **arrependimento** ou criticar algo que já passou.",
+        "formulas": [
+          "If + had + particípio, would have + particípio (If I had known, I would have told you.)",
+          "wouldn't have / could have / might have + particípio na oração principal",
+          "Negativa com if: If you hadn't reminded me, I would have forgotten.",
+          "Ordem invertida: I would have gone if I had had time.",
+          "Nunca use would depois de if: 'If I would have...' está errado."
+        ],
+        "examples": [
+          "'If I had saved more money, I would have bought a new bicycle.' — Se eu tivesse guardado mais dinheiro, teria comprado uma bicicleta nova.",
+          "'If you had asked me, I could have helped you with the project.' — Se você tivesse me pedido, eu poderia ter ajudado você com o projeto."
+        ],
+        "keyPoints": [
+          "Third Conditional descreve situações irreais no passado e seus resultados.",
+          "Oração com if: had + particípio; oração principal: would have + particípio.",
+          "Use para arrependimentos: If I had..., I would have...",
+          "would/could/might have são possíveis na principal, nunca depois de if."
+        ],
+        "exercises": [
+          {
+            "id": "ing-2em-03-ex1",
+            "prompt": "Complete: \"If I ___ my umbrella, I ___ wet.\" (mas eu não levei e me molhei)",
+            "options": [
+              "had brought / wouldn't have got",
+              "brought / wouldn't get",
+              "would have brought / hadn't got",
+              "had brought / wouldn't get"
+            ],
+            "answer": 0,
+            "explanation": "Como a situação é irreal no passado, usamos 'had brought' na oração com if e \"wouldn't have got\" (would not have + particípio) na principal. As outras opções misturam o Second Conditional com o passado ou colocam would depois de if."
+          },
+          {
+            "id": "ing-2em-03-ex2",
+            "prompt": "Qual frase está correta?",
+            "options": [
+              "If she would have studied, she would have passed.",
+              "If she had studied, she would have passed.",
+              "If she had studied, she would passed.",
+              "If she studied, she would have passed."
+            ],
+            "answer": 1,
+            "explanation": "A estrutura correta é 'If + had + particípio' e 'would have + particípio': 'If she had studied, she would have passed.' A primeira usa 'would' depois de 'if', a terceira esquece o 'have' e a última mistura Past Simple com 'would have'."
+          }
+        ]
+      },
+      {
+        "id": "ing-2em-04",
+        "title": "Orações relativas: who, which, that, whose e where",
+        "summary": "Usamos **orações relativas** (*relative clauses*) para dar mais informação sobre uma pessoa, coisa ou lugar e evitar repetir o substantivo. São introduzidas por *who* (pessoas), *which* (coisas e animais), *that* (pessoas ou coisas, em orações restritivas) e *whose* (cujo/cuja, posse): *The girl who lives next door is my classmate* (A menina que mora ao lado é minha colega); *This is the book which/that changed my life* (Este é o livro que mudou minha vida); *That's the boy whose father is a doctor* (Aquele é o garoto cujo pai é médico).\n\nTambém usamos *where* para lugares (*The city where I was born is small* — A cidade onde nasci é pequena) e *when* para tempo (*I remember the day when we met* — Lembro o dia em que nos conhecemos). Quando o pronome relativo é o **objeto** do verbo, podemos omiti-lo: *The movie (that) we watched yesterday was amazing* (O filme que assistimos ontem foi incrível). Já quando é **sujeito**, não se omite: *The woman who called you is my aunt* (A mulher que ligou para você é minha tia). Orações **explicativas** vêm entre vírgulas: *My father, who is an engineer, loves math* (Meu pai, que é engenheiro, adora matemática).",
+        "formulas": [
+          "who = pessoas; which = coisas; that = pessoas ou coisas (restritivas)",
+          "whose + substantivo = cujo/cuja (the boy whose dog is black)",
+          "where = lugar; when = tempo (the city where I live / the day when we met)",
+          "Pronome objeto pode ser omitido (the film [that] we saw); o sujeito não (the girl who called)",
+          "Informação extra entre vírgulas: My teacher, who is from Canada, speaks four languages."
+        ],
+        "examples": [
+          "'The smartphone that I bought last month is already broken.' — O celular que comprei no mês passado já está quebrado.",
+          "'Brasília, which is the capital of Brazil, was founded in 1960.' — Brasília, que é a capital do Brasil, foi fundada em 1960."
+        ],
+        "keyPoints": [
+          "who para pessoas, which para coisas, that para ambos em orações restritivas.",
+          "whose indica posse e vem sempre antes de um substantivo.",
+          "O pronome relativo como objeto pode sumir: the book (that) I read.",
+          "Não use 'that' em orações explicativas entre vírgulas: use who ou which."
+        ],
+        "exercises": [
+          {
+            "id": "ing-2em-04-ex1",
+            "prompt": "Complete: \"That is the writer ___ books became famous all over the world.\"",
+            "options": [
+              "who",
+              "which",
+              "whose",
+              "where"
+            ],
+            "answer": 2,
+            "explanation": "A lacuna indica posse: os livros do escritor, então usamos 'whose'. 'Who' é sujeito para pessoas, 'which' retoma coisas e 'where' indica lugar."
+          },
+          {
+            "id": "ing-2em-04-ex2",
+            "prompt": "Escolha a frase correta:",
+            "options": [
+              "This is the house where I grew up.",
+              "This is the house which I grew up.",
+              "This is the house who I grew up.",
+              "This is the house whose I grew up."
+            ],
+            "answer": 0,
+            "explanation": "Para indicar lugar usamos 'where': 'the house where I grew up'. 'Which' e 'whose' não podem ser usados sozinhos como complemento de lugar, e 'who' é reservado a pessoas."
+          }
+        ]
+      }
   ]
 }

@@ -91,6 +91,99 @@
           "explanation": "A longitude indica a posição leste ou oeste em relação ao Meridiano de Greenwich, adotado como 0°. A latitude, por sua vez, é medida em relação ao Equador, entre 0° e 90° para norte ou sul."
         }
       ]
+    },
+    {
+      "id": "geo-6ef-03",
+      "title": "Movimentos da Terra, estações do ano e fusos horários",
+      "summary": "A Terra realiza dois movimentos principais que organizam a vida no planeta. Na **rotação**, gira em torno do próprio eixo de oeste para leste em cerca de 24 horas, o que provoca a alternância entre dia e noite e faz o Sol parecer nascer no leste e se pôr no oeste. Na **translação**, percorre uma órbita ao redor do Sol em aproximadamente 365 dias e 6 horas, período que origina o ano e, com os anos bissextos, ajusta o calendário. Como o eixo terrestre é inclinado cerca de 23°27', a luz solar incide de forma desigual ao longo do ano.\n\nEssa inclinação, combinada ao movimento de translação, produz as **estações do ano**: quando o Hemisfério Sul recebe mais luz solar, é verão no Sul e inverno no Norte, e vice-versa. Os **solstícios** marcam os dias mais longos ou mais curtos do ano; os **equinócios**, dias e noites de duração semelhante. Já os **fusos horários** dividem a Terra em 24 faixas de 15° (360° ÷ 24 h), tomando Greenwich como referência. O Brasil possui quatro fusos oficiais, de UTC-2 (Fernando de Noronha) a UTC-5 (Acre).",
+      "formulas": [
+        "Rotação: ~24 h, de oeste para leste → alternância entre dia e noite",
+        "Translação: ~365 dias e 6 h ao redor do Sol; inclinação do eixo (23°27') → estações do ano",
+        "Solstícios: dias mais longos ou mais curtos; equinócios: dias e noites de duração semelhante",
+        "Fusos horários: 360° ÷ 24 h = 15° por hora, com Greenwich (UTC) como referência",
+        "Brasil: 4 fusos oficiais — UTC-2 (Fernando de Noronha), UTC-3 (Brasília), UTC-4 (Amazonas) e UTC-5 (Acre)"
+      ],
+      "examples": [
+        "Quando é verão no Hemisfério Sul, entre dezembro e março, o Hemisfério Norte vive o inverno. Isso ocorre porque a inclinação do eixo faz o Sul receber raios solares mais diretos durante essa época, e não porque a Terra esteja mais próxima do Sol.",
+        "Se em Brasília (UTC-3) são 10 horas, em Fernando de Noronha (UTC-2), que fica a leste, são 11 horas. Já em Manaus (UTC-4), a oeste, são 9 horas: cada fuso vizinho altera uma hora no relógio."
+      ],
+      "keyPoints": [
+        "A rotação dura cerca de 24 horas e explica os dias e as noites.",
+        "A translação dura cerca de 365 dias e 6 horas e, junto com a inclinação do eixo, explica as estações.",
+        "Os solstícios marcam maior diferença de duração entre dia e noite; os equinócios, igualdade.",
+        "Os fusos horários têm 15° cada e são contados a partir de Greenwich.",
+        "O Brasil adota quatro fusos oficiais, de UTC-2 a UTC-5."
+      ],
+      "exercises": [
+        {
+          "id": "geo-6ef-03-ex1",
+          "prompt": "Qual é a consequência principal da inclinação do eixo terrestre (23°27') combinada ao movimento de translação?",
+          "options": [
+            "A alternância entre dia e noite",
+            "A diferença de gravidade entre o Equador e os polos",
+            "A existência das estações do ano, com dias e noites de duração variável",
+            "A mudança da direção dos ventos alísios"
+          ],
+          "answer": 2,
+          "explanation": "A translação com o eixo inclinado faz a luz solar atingir os hemisférios de forma desigual ao longo do ano, criando as estações e variando a duração dos dias. A alternância entre dia e noite decorre da rotação, não da translação."
+        },
+        {
+          "id": "geo-6ef-03-ex2",
+          "prompt": "Enquanto em Brasília (UTC-3) são 10 horas, que horas são em Fernando de Noronha (UTC-2)?",
+          "options": ["11 horas", "9 horas", "10 horas", "13 horas"],
+          "answer": 0,
+          "explanation": "Fernando de Noronha está a leste de Brasília e tem um fuso adiantado: UTC-2 contra UTC-3. Por isso, quando são 10 horas em Brasília, já são 11 horas no arquipélago. Fuso a oeste teria uma hora a menos."
+        }
+      ]
+    },
+    {
+      "id": "geo-6ef-04",
+      "title": "Água na Terra: ciclo hidrológico, oceanos e uso consciente",
+      "summary": "A água cobre cerca de 71% da superfície terrestre, mas quase toda é salgada: apenas cerca de 2,5% a 3% é doce, e boa parte está congelada em geleiras ou guardada em aquíferos subterrâneos. A água circula continuamente pelo **ciclo hidrológico**, movido pela energia do Sol e pela gravidade. Ela evapora dos oceanos, rios e solo, e é liberada pelas plantas na **transpiração**; o vapor se condensa em nuvens e volta à superfície como **precipitação** (chuva ou neve). Parte infiltra no solo e recarrega os aquíferos, e parte escorre pela superfície até rios, lagos e mares.\n\nOs oceanos regulam o clima, absorvem calor e abrigam enorme biodiversidade. Já os rios organizam-se em **bacias hidrográficas**, formadas por um rio principal, seus afluentes e a área que drena para eles. A água doce disponível é pouca e mal distribuída, e seu uso é intenso: no mundo, a agricultura irrigada consome cerca de 70% do total. Poluição por esgoto e agrotóxicos, desperdício e ocupação de nascentes e matas ciliares agravam a escassez e exigem uso consciente e saneamento.",
+      "formulas": [
+        "~71% da superfície terrestre é água; apenas ~2,5% a 3% é doce (maior parte em geleiras e aquíferos)",
+        "Ciclo hidrológico: evaporação e transpiração → condensação → precipitação → infiltração → escoamento → oceano",
+        "Bacia hidrográfica = rio principal + afluentes + área de drenagem",
+        "Usos da água no mundo: agricultura irrigada (~70%) > indústria > abastecimento urbano",
+        "Água doce é limitada e mal distribuída; poluição e desperdício agravam a escassez"
+      ],
+      "examples": [
+        "Quando uma cidade pavimenta quase todo o solo, a água da chuva não consegue infiltrar e escorre rapidamente para os rios e galerias, favorecendo enchentes. Praças permeáveis, parques e jardins de chuva ajudam a água a infiltrar e a recarregar o lençol freático.",
+        "As matas ciliares, que acompanham as margens dos rios, protegem o solo e filtram a água que chega ao leito. Retirá-las aumenta a erosão, o assoreamento do rio e a poluição da água usada por quem vive rio abaixo."
+      ],
+      "keyPoints": [
+        "Quase toda a água do planeta é salgada; a água doce representa apenas cerca de 2,5% a 3% do total.",
+        "O ciclo hidrológico integra evaporação, transpiração, condensação, precipitação, infiltração e escoamento.",
+        "Bacias hidrográficas conectam o uso da terra em uma região à qualidade e à quantidade de água dos rios.",
+        "A agricultura irrigada é o maior uso de água doce no mundo.",
+        "Preservar nascentes e matas ciliares e reduzir a poluição são formas de cuidar da água disponível."
+      ],
+      "exercises": [
+        {
+          "id": "geo-6ef-04-ex1",
+          "prompt": "No ciclo da água, a passagem da água líquida para o estado gasoso, que ocorre no solo, nos rios e nos oceanos e também pelas plantas, é chamada de:",
+          "options": [
+            "Precipitação",
+            "Evaporação e transpiração",
+            "Infiltração",
+            "Escoamento superficial"
+          ],
+          "answer": 1,
+          "explanation": "Evaporação é a passagem da água líquida para vapor; nas plantas, esse processo recebe o nome de transpiração. A precipitação é a volta da água à superfície como chuva ou neve, a infiltração é a entrada da água no solo e o escoamento é o movimento pela superfície."
+        },
+        {
+          "id": "geo-6ef-04-ex2",
+          "prompt": "Cerca de 70% da água doce consumida no mundo é utilizada na:",
+          "options": [
+            "Geração de energia hidrelétrica",
+            "Indústria automobilística",
+            "Dessedentação de animais domésticos",
+            "Agricultura irrigada"
+          ],
+          "answer": 3,
+          "explanation": "A irrigação de lavouras responde por cerca de 70% do consumo mundial de água doce, seguida pela indústria e pelo abastecimento urbano. A geração hidrelétrica não consome a água, apenas a utiliza e devolve ao rio."
+        }
+      ]
     }
   ]
 }

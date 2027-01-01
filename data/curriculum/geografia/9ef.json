@@ -99,6 +99,99 @@
           "explanation": "APPs protegem topos de morro, encostas, margens de rios, nascentes e restingas. A Reserva Legal é a porcentagem da propriedade (20% a 80% conforme o bioma) que deve ser mantida com vegetação nativa. Parques e terras indígenas são categorias distintas, não definidas no imóvel rural pelo Código Florestal."
         }
       ]
+    },
+    {
+      "id": "geo-9ef-03",
+      "title": "Energia: matriz mundial e brasileira, fontes renováveis e transição energética",
+      "summary": "A **matriz energética** mostra de onde vem toda a energia que uma sociedade consome — para transporte, indústria, eletricidade e uso doméstico. Já a **matriz elétrica** considera apenas a geração de eletricidade. No mundo, os combustíveis fósseis (petróleo, gás natural e carvão mineral) ainda respondem por cerca de 80% da matriz energética, e o carvão lidera a geração elétrica. As fontes **renováveis** — solar, eólica, hidrelétrica, biomassa e geotérmica — crescem rápido, mas enfrentam desafios como a intermitência e a necessidade de armazenamento.\n\nO Brasil tem uma matriz elétrica muito mais limpa que a média mundial: cerca de 85% da eletricidade vem de renováveis, sobretudo das hidrelétricas, com avanço de eólicas e solares, especialmente no Nordeste. Na matriz energética total, porém, a participação renovável é menor, perto de 45%, porque o transporte ainda depende de diesel e gasolina. A **transição energética** busca reduzir emissões com eficiência, energias limpas, baterias, hidrogênio verde e biocombustíveis, mas depende de minerais críticos como lítio, cobre, cobalto e terras raras e precisa considerar os impactos socioambientais das novas instalações.",
+      "formulas": [
+        "Matriz energética = toda a energia consumida (transporte, indústria, calor, eletricidade); matriz elétrica = apenas eletricidade",
+        "Mundo: fósseis ainda respondem por ~80% da matriz energética; carvão lidera a geração elétrica",
+        "Brasil: matriz energética ~45% renovável; matriz elétrica ~85% renovável, liderada pela hidrelétrica",
+        "Renováveis: solar, eólica, hidrelétrica, biomassa, geotérmica; não renováveis: petróleo, gás, carvão e nuclear (urânio)",
+        "Transição energética: eficiência, solar e eólica + armazenamento, hidrogênio verde, biocombustíveis, minerais críticos"
+      ],
+      "examples": [
+        "O Nordeste brasileiro combina ventos fortes e constante incidência solar, por isso concentra grande parte dos parques eólicos e das usinas solares do país. Essas fontes complementam as hidrelétricas, que perdem força em períodos de seca.",
+        "O etanol de cana-de-açúcar permite abastecer carros flex no Brasil com um combustível renovável. Já a gasolina e o diesel, usados na maior parte do transporte de cargas, continuam sendo as principais fontes de emissões do setor energético brasileiro."
+      ],
+      "keyPoints": [
+        "Matriz energética inclui todos os usos de energia; matriz elétrica trata só da eletricidade.",
+        "No mundo, os fósseis ainda dominam a matriz energética e a geração elétrica.",
+        "O Brasil tem uma matriz elétrica muito renovável, puxada pelas hidrelétricas e reforçada por eólicas e solares.",
+        "A matriz energética brasileira total é menos renovável porque o transporte usa muitos derivados de petróleo.",
+        "A transição energética exige armazenamento, redes, minerais críticos e atenção aos impactos socioambientais."
+      ],
+      "exercises": [
+        {
+          "id": "geo-9ef-03-ex1",
+          "prompt": "Qual é a diferença entre matriz energética e matriz elétrica?",
+          "options": [
+            "A matriz energética trata apenas da eletricidade, e a elétrica inclui todos os combustíveis",
+            "A matriz energética inclui todos os usos finais de energia, e a matriz elétrica considera apenas a geração de eletricidade",
+            "As duas expressões são sinônimas e podem ser usadas livremente",
+            "A matriz elétrica mede apenas o consumo de petróleo, e a energética apenas o de carvão"
+          ],
+          "answer": 1,
+          "explanation": "A matriz energética abrange transporte, indústria, aquecimento, eletricidade e outros usos. A matriz elétrica é um recorte: mostra apenas as fontes usadas para gerar eletricidade. Por isso o Brasil pode ter matriz elétrica muito renovável e matriz energética bem menos renovável."
+        },
+        {
+          "id": "geo-9ef-03-ex2",
+          "prompt": "Qual característica explica a elevada participação de fontes renováveis na matriz elétrica brasileira?",
+          "options": [
+            "O país não possui reservas de petróleo, gás ou carvão mineral",
+            "A energia nuclear responde por cerca de 80% da geração elétrica no Brasil",
+            "O grande potencial hidrelétrico, complementado por eólicas, solares e biomassa",
+            "O Brasil não consome eletricidade no setor industrial"
+          ],
+          "answer": 2,
+          "explanation": "O relevo planáltico e a grande rede de rios garantem forte potencial hidrelétrico ao Brasil, que vem sendo complementado por eólicas, solares e biomassa. O país também possui reservas de petróleo e gás (inclusive no pré-sal) e usina nuclear em Angra dos Reis, mas a nuclear tem participação pequena."
+        }
+      ]
+    },
+    {
+      "id": "geo-9ef-04",
+      "title": "Transportes, logística e redes de circulação no mundo globalizado",
+      "summary": "Os **transportes** são a espinha dorsal da globalização: sem eles, mercadorias, matérias-primas e pessoas não circulariam entre países e regiões. Cada modal tem vantagens e limitações. O **rodoviário** é flexível e porta a porta, mas caro e poluente em longas distâncias; o **ferroviário** é eficiente para grandes volumes, como minério e grãos; o **hidroviário** e a navegação marítima têm o menor custo por tonelada; o **aeroviário** serve cargas urgentes e de alto valor; o **dutoviário** transporta líquidos e gases.\n\nNo comércio mundial, cerca de 80% a 90% do volume das mercadorias viaja por navios porta-contêineres, passando por portos e estreitos estratégicos como Malaca, Ormuz, Suez e Panamá. Gargalos nessas passagens — como o bloqueio do Canal de Suez em 2021 — paralisam cadeias produtivas no mundo inteiro. No Brasil, a matriz de transporte é fortemente rodoviarista, o que encarece os produtos; ferrovias como a Norte-Sul, a FIOL, hidrovias e a cabotagem são alternativas para reduzir custos e emissões. A logística integrada, com modais conectados, é um dos grandes desafios da competitividade brasileira.",
+      "formulas": [
+        "Modais: rodoviário (flexível, caro a longas distâncias), ferroviário (cargas pesadas), hidroviário (menor custo por tonelada), aeroviário (urgência e alto valor), dutoviário (líquidos e gases)",
+        "Brasil: matriz de transporte fortemente rodoviarista; ferrovias e hidrovias ganham espaço para grãos e minério",
+        "Passagens estratégicas: estreitos de Malaca e Ormuz e canais de Suez e Panamá",
+        "Contêineres e portos concentradores (hubs) sustentam o comércio marítimo, que representa ~80% a 90% do volume mundial",
+        "Riscos: dependência de poucas rotas, gargalos portuários, assoreamento e emissões do transporte"
+      ],
+      "examples": [
+        "Em 2021, o navio porta-contêineres Ever Given ficou preso no Canal de Suez por vários dias, bloqueando uma das rotas mais movimentadas do mundo. Fábricas e lojas em vários países sentiram o atraso de produtos e o aumento do frete.",
+        "Boa parte da soja produzida no Centro-Oeste brasileiro percorre longas distâncias por rodovias até os portos de Santos (SP) e Paranaguá (PR). Ampliar ferrovias e hidrovias reduziria o custo do frete e as emissões de gases do efeito estufa."
+      ],
+      "keyPoints": [
+        "Cada modal tem um uso mais adequado: rodovia para flexibilidade, ferrovia e hidrovia para grandes volumes, avião para urgências.",
+        "O transporte marítimo responde pela maior parte do volume do comércio internacional.",
+        "Estreitos e canais como Malaca, Ormuz, Suez e Panamá são pontos estratégicos e vulneráveis.",
+        "O Brasil depende excessivamente do transporte rodoviário, o que encarece o escoamento da produção.",
+        "Ferrovias, hidrovias, cabotagem e integração multimodal são caminhos para uma logística mais eficiente e limpa."
+      ],
+      "exercises": [
+        {
+          "id": "geo-9ef-04-ex1",
+          "prompt": "Qual modal de transporte é mais adequado para deslocar grandes volumes de minério de ferro e grãos a longas distâncias com menor custo por tonelada?",
+          "options": ["Aeroviário", "Dutoviário", "Rodoviário", "Ferroviário"],
+          "answer": 3,
+          "explanation": "O ferroviário é indicado para cargas pesadas e de grande volume em longas distâncias, com custo por tonelada menor que o rodoviário. O aeroviário é caro e usado para cargas urgentes ou de alto valor; o dutoviário serve líquidos e gases; o rodoviário é flexível, mas menos eficiente em longas distâncias."
+        },
+        {
+          "id": "geo-9ef-04-ex2",
+          "prompt": "Os estreitos de Malaca e Ormuz são exemplos de:",
+          "options": [
+            "Passagens marítimas estratégicas por onde circula grande parte do comércio e do petróleo mundial",
+            "Canais artificiais construídos no século XXI para ligar oceanos",
+            "Rotas ferroviárias que ligam a Europa à Ásia",
+            "Áreas de proteção ambiental proibidas à navegação"
+          ],
+          "answer": 0,
+          "explanation": "Malaca, entre a Malásia e a Indonésia, e Ormuz, na entrada do Golfo Pérsico, são estreitos naturais por onde passam enormes volumes de mercadorias e petróleo. Por isso, qualquer tensão ou bloqueio nessas áreas afeta a economia mundial."
+        }
+      ]
     }
   ]
 }

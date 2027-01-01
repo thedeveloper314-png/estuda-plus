@@ -101,6 +101,104 @@
           "explanation": "Megalópole (ex.: BosWash EUA, Tóquio-Nagoya-Osaka, Rio-São Paulo) é a integração de várias metrópoles/regiões metropolitanas em um corredor urbano contínuo. Cidade de 10 mi+ é megacidade; centro financeiro é função, não forma."
         }
       ]
+    },
+    {
+      "id": "geo-2em-03",
+      "title": "Migrações internacionais e refugiados no século XXI",
+      "summary": "A **migração** é o deslocamento de pessoas de um lugar para outro com intenção de se estabelecer. Os fluxos migratórios resultam da combinação de **fatores de repulsão** — guerras, perseguições, desastres ambientais, pobreza e desemprego — e **fatores de atração** — empregos, estudos, segurança e melhores condições de vida. A migração pode ser interna ou internacional, voluntária ou forçada, pendular, sazonal ou de retorno. A **Convenção de 1951** define refugiado como quem deixa o país por temor de perseguição por raça, religião, nacionalidade, grupo social ou opinião política; deslocados internos, solicitantes de asilo e apátridas são categorias diferentes.\n\nNo século XXI, as migrações cresceram com a globalização e as crises. Venezuelanos se espalham pela América do Sul, centro-americanos rumam aos Estados Unidos, africanos e sírios cruzam o Mediterrâneo em busca de proteção na Europa, e conflitos no Sudão e na Ucrânia geram milhões de deslocados. As migrações podem trazer remessas, diversidade cultural e trabalho, mas também provocam tensões, xenofobia e políticas de fechamento de fronteiras. No Brasil, a **Lei de Migração (13.445/2017)** substituiu o antigo Estatuto do Estrangeiro e adotou a acolhida humanitária, como na Operação Acolhida, que recebe venezuelanos em Roraima.",
+      "formulas": [
+        "Migração = fatores de repulsão (guerra, perseguição, desastre, pobreza) + fatores de atração (emprego, estudo, segurança)",
+        "Tipos: interna ou internacional; voluntária ou forçada; pendular, sazonal e de retorno",
+        "Refugiado (Convenção de 1951): perseguição por raça, religião, nacionalidade, grupo social ou opinião política",
+        "Categorias distintas: refugiado, solicitante de asilo, deslocado interno e apátrida",
+        "Brasil: Lei de Migração 13.445/2017; Operação Acolhida (venezuelanos em Roraima); remessas e diásporas"
+      ],
+      "examples": [
+        "Desde 2015, a crise econômica e política na Venezuela levou milhões de pessoas a deixar o país, sobretudo com destino à Colômbia, ao Peru e ao Brasil. Em Roraima, a Operação Acolhida organiza abrigos, documentação e interiorização dos migrantes para outras regiões brasileiras.",
+        "Muitos migrantes enviam parte do que ganham para familiares em seus países de origem. Essas remessas ajudam a sustentar famílias e movimentam a economia de países inteiros, ao mesmo tempo que o migrante enfrenta desafios de adaptação e, às vezes, discriminação."
+      ],
+      "keyPoints": [
+        "Migrações resultam de fatores de repulsão e de atração e podem ser voluntárias ou forçadas.",
+        "Refugiado é quem foge de perseguição; migrantes econômicos e deslocados internos são categorias diferentes.",
+        "As crises no Oriente Médio, na África e na América Latina alimentam fluxos migratórios importantes no século XXI.",
+        "A xenofobia e o fechamento de fronteiras são respostas políticas que contrariam o direito de asilo.",
+        "A Lei de Migração brasileira (2017) adota a acolhida humanitária e trata o migrante como sujeito de direitos."
+      ],
+      "exercises": [
+        {
+          "id": "geo-2em-03-ex1",
+          "prompt": "De acordo com a Convenção de 1951 da ONU, é considerado refugiado quem:",
+          "options": [
+            "Muda de país apenas em busca de salários mais altos",
+            "Viaja a turismo e decide permanecer por mais tempo",
+            "Deixa seu país por temor fundamentado de perseguição por raça, religião, nacionalidade, grupo social ou opinião política",
+            "Se desloca dentro do próprio país em busca de moradia"
+          ],
+          "answer": 2,
+          "explanation": "A definição de refugiado exige fundado temor de perseguição por motivos específicos (raça, religião, nacionalidade, grupo social ou opinião política). Migrante econômico e turista não se enquadram nessa definição; quem se desloca dentro do próprio país é deslocado interno."
+        },
+        {
+          "id": "geo-2em-03-ex2",
+          "prompt": "A Lei de Migração brasileira (Lei 13.445/2017) representou uma mudança de abordagem porque:",
+          "options": [
+            "Criminalizou a entrada de qualquer estrangeiro sem visto de trabalho",
+            "Passou a tratar o migrante como sujeito de direitos, com acolhida humanitária e repúdio à xenofobia",
+            "Extinguiu o direito de asilo no Brasil",
+            "Proibiu o envio de remessas para outros países"
+          ],
+          "answer": 1,
+          "explanation": "A Lei de Migração substituiu o Estatuto do Estrangeiro (1980), que tratava o imigrante como questão de segurança nacional. A nova lei reforça direitos, acolhida humanitária, reunificação familiar e combate à xenofobia e ao tráfico de pessoas."
+        }
+      ]
+    },
+    {
+      "id": "geo-2em-04",
+      "title": "Questão agrária e conflitos por terra no Brasil",
+      "summary": "A **questão agrária** no Brasil diz respeito à forma como a terra é distribuída, usada e disputada. Desde a colônia, com as sesmarias, e depois com a **Lei de Terras de 1850**, que passou a exigir a compra da terra, a estrutura fundiária se concentrou: poucos proprietários controlam grandes extensões, enquanto muitos trabalhadores rurais têm acesso precário à terra. A Constituição de 1988 determina que a propriedade cumpra sua **função social**, ou seja, tenha aproveitamento adequado, respeite o meio ambiente e as leis trabalhistas; quando isso não ocorre, a União pode desapropriar a área para reforma agrária.\n\nOs conflitos por terra envolvem grileiros, fazendeiros, empresas, povos indígenas, quilombolas, ribeirinhos e movimentos sociais como as Ligas Camponesas (anos 1950), o **MST** (1984) e a **CPT**. Há violência, ameaças e trabalho escravo contemporâneo, sobretudo na fronteira agrícola da Amazônia e do Matopiba. Ao mesmo tempo, o agronegócio é decisivo para a economia e para as exportações. O debate atual envolve regularização fundiária, titulação de territórios tradicionais, reforma agrária, agroecologia e produção sustentável, mostrando que a terra é, ao mesmo tempo, recurso econômico, território de vida e questão política.",
+      "formulas": [
+        "Sesmarias (colônia) → Lei de Terras (1850): o acesso à terra passa a exigir compra",
+        "Estrutura fundiária concentrada: poucos estabelecimentos grandes controlam a maior parte da área",
+        "Constituição de 1988: a propriedade deve cumprir função social (arts. 184 e 185); reforma agrária",
+        "Movimentos e sujeitos: Ligas Camponesas (anos 1950), MST (1984), CPT, indígenas, quilombolas e ribeirinhos",
+        "Conflitos: grilagem, trabalho escravo contemporâneo, violência, desmatamento; demandas por titulação e agroecologia"
+      ],
+      "examples": [
+        "A Lei de Terras de 1850 surgiu pouco antes do fim do tráfico negreiro e do fim da escravidão. Ao exigir compra para regularizar terras, dificultou o acesso de pobres e de futuros libertos, consolidando grandes propriedades.",
+        "O Movimento dos Trabalhadores Rurais Sem Terra (MST), criado em 1984, organiza ocupações e acampamentos para pressionar pela reforma agrária. Suas ações geram debate na sociedade entre o direito à terra e o direito de propriedade, ambos previstos na Constituição."
+      ],
+      "keyPoints": [
+        "A concentração de terras no Brasil tem raízes coloniais e foi reforçada pela Lei de Terras de 1850.",
+        "A Constituição de 1988 exige que a propriedade cumpra sua função social.",
+        "Movimentos sociais, indígenas, quilombolas e ribeirinhos protagonizam conflitos por terra e território.",
+        "Grilagem, violência e trabalho escravo contemporâneo são problemas graves na fronteira agrícola.",
+        "O agronegócio é importante para a economia, mas o debate envolve regularização fundiária, agroecologia e justiça social."
+      ],
+      "exercises": [
+        {
+          "id": "geo-2em-04-ex1",
+          "prompt": "A Lei de Terras de 1850 é considerada um marco da concentração fundiária no Brasil porque:",
+          "options": [
+            "Passou a exigir a compra da terra, num momento em que a maioria da população pobre e recém-liberta não tinha recursos",
+            "Distribuiu terras igualitariamente entre indígenas e africanos libertos",
+            "Proibiu a formação de latifúndios em todo o território nacional",
+            "Criou o primeiro programa de reforma agrária do país"
+          ],
+          "answer": 0,
+          "explanation": "A Lei de Terras determinou que as terras devolutas só poderiam ser adquiridas por compra, invalidando a posse simples. Como a população pobre e os escravizados recém-libertos não tinham dinheiro, o acesso à terra ficou restrito aos grandes proprietários, reforçando a concentração fundiária."
+        },
+        {
+          "id": "geo-2em-04-ex2",
+          "prompt": "A Constituição Federal de 1988 condiciona o direito de propriedade rural ao cumprimento de sua:",
+          "options": [
+            "Produção exclusiva para exportação",
+            "Localização próxima aos grandes centros urbanos",
+            "Função social, que inclui aproveitamento adequado, respeito ao meio ambiente e às relações de trabalho",
+            "Vinculação obrigatória a um movimento social"
+          ],
+          "answer": 2,
+          "explanation": "Os artigos 184 e 185 da Constituição tratam da função social da propriedade: ela deve ser aproveitada de forma adequada, preservar o meio ambiente, respeitar as leis trabalhistas e contribuir para o bem-estar dos trabalhadores e proprietários. O descumprimento pode levar à desapropriação para reforma agrária."
+        }
+      ]
     }
   ]
 }

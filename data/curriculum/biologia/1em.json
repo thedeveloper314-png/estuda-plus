@@ -95,6 +95,104 @@
           "explanation": "A lactose é formada por uma molécula de glicose e uma de galactose. Glicose + frutose forma sacarose; glicose + glicose forma maltose; ribose e desoxirribose são pentoses dos ácidos nucleicos."
         }
       ]
+    },
+    {
+      "id": "bio-1em-03",
+      "title": "Fotossíntese e quimiossíntese",
+      "summary": "Fotossíntese é o processo em que seres fotossintetizantes, como plantas, algas e cianobactérias, usam energia luminosa para transformar CO₂ e água em glicose e gás oxigênio. A equação geral é 6 CO₂ + 6 H₂O + luz → C₆H₁₂O₆ + 6 O₂. O processo ocorre nos cloroplastos, em duas etapas. Na fase clara, que acontece nos tilacoides, a energia da luz é usada para quebrar a água na fotólise, liberando O₂, e para produzir ATP e NADPH.\n\nNa fase escura, também chamada de ciclo de Calvin, que ocorre no estroma, o ATP e o NADPH são usados para fixar o CO₂ em moléculas orgânicas, com participação da enzima RuBisCO. Essa fase não precisa de luz diretamente, mas depende desses produtos da fase clara. Já a quimiossíntese produz matéria orgânica a partir de CO₂ usando a energia liberada pela oxidação de compostos inorgânicos, como amônia, sulfeto ou ferro, sem luz. Bactérias quimiossintetizantes são importantes em locais sem luz, como o fundo do mar e o interior do solo. Plantas, algas e cianobactérias são a base de muitas cadeias alimentares e, ao longo da história da Terra, enriqueceram a atmosfera com oxigênio.",
+      "formulas": [
+        "6 CO₂ + 6 H₂O + energia luminosa → C₆H₁₂O₆ + 6 O₂",
+        "Fase clara (tilacoides): fotólise da água → O₂ + ATP + NADPH",
+        "Fase escura / ciclo de Calvin (estroma): fixação do CO₂ usando ATP e NADPH",
+        "Fotólise da água: 2 H₂O → 4 H⁺ + 4 e⁻ + O₂",
+        "Quimiossíntese: energia de compostos inorgânicos + CO₂ → matéria orgânica"
+      ],
+      "examples": [
+        "Em uma estufa, aumenta-se a concentração de CO₂ e mantém-se boa iluminação. Com mais CO₂ disponível, o ciclo de Calvin pode produzir mais açúcares, até o limite em que outros fatores, como luz, água e temperatura, se tornam limitantes. A produção de O₂, porém, depende principalmente da fotólise da água na fase clara.",
+        "Em experimentos com plantas expostas a CO₂ marcado com carbono-14, o carbono radioativo aparece rapidamente em compostos de três carbonos do ciclo de Calvin. Já o oxigênio liberado na fotossíntese vem da água, como mostraram experimentos com isótopos de oxigênio."
+      ],
+      "keyPoints": [
+        "A fotossíntese transforma energia luminosa em energia química e libera O₂.",
+        "O oxigênio liberado vem da água, e o carbono da glicose vem do CO₂.",
+        "A fase clara ocorre nos tilacoides e produz ATP e NADPH; o ciclo de Calvin ocorre no estroma.",
+        "A quimiossíntese usa energia de compostos inorgânicos, sem luz.",
+        "O ciclo de Calvin não funciona à noite porque depende do ATP e do NADPH da fase clara."
+      ],
+      "exercises": [
+        {
+          "id": "bio-1em-03-ex1",
+          "prompt": "Em um experimento, plantas foram cultivadas com água marcada com oxigênio-18, em ambiente com CO₂ comum. O oxigênio marcado deve aparecer principalmente em qual produto?",
+          "options": [
+            "Na glicose produzida",
+            "No gás oxigênio liberado",
+            "No CO₂ eliminado pela respiração",
+            "Na celulose da parede celular"
+          ],
+          "answer": 1,
+          "explanation": "O gás oxigênio da fotossíntese vem da fotólise da água, que ocorre na fase clara. O carbono da glicose vem do CO₂, e o oxigênio desse CO₂ só seria liberado na respiração. Por isso a marcação da água aparece no O₂ liberado."
+        },
+        {
+          "id": "bio-1em-03-ex2",
+          "prompt": "Qual afirmação sobre a quimiossíntese está correta?",
+          "options": [
+            "Realiza fotólise da água e libera O₂ como subproduto.",
+            "Ocorre apenas em plantas, durante a noite.",
+            "Usa energia de compostos inorgânicos para fixar CO₂ em matéria orgânica, sem luz.",
+            "Produz ATP exclusivamente a partir da energia luminosa."
+          ],
+          "answer": 2,
+          "explanation": "Na quimiossíntese, bactérias obtêm energia oxidando substâncias inorgânicas como amônia, sulfeto ou ferro e usam essa energia para fixar CO₂. O processo não depende de luz nem realiza fotólise da água, por isso pode ocorrer em ambientes subterrâneos e no fundo do mar."
+        }
+      ]
+    },
+    {
+      "id": "bio-1em-04",
+      "title": "Respiração celular e fermentação",
+      "summary": "A respiração celular é o conjunto de reações que extraem energia da matéria orgânica, geralmente a glicose, para produzir ATP. A equação geral da respiração aeróbica é C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O + energia. Ela ocorre em três etapas. A glicólise acontece no citoplasma, quebra a glicose em piruvato e produz um pequeno saldo de ATP e NADH. Na mitocôndria, o piruvato entra no ciclo de Krebs, que libera CO₂ e produz NADH e FADH₂. Na cadeia respiratória, esses transportadores doam elétrons que passam por proteínas da membrana interna, bombeando H⁺ para o espaço intermembrana. Na fosforilação oxidativa, a ATP sintase usa o gradiente de H⁺ para produzir a maior parte do ATP, e o oxigênio é o aceptor final de elétrons, formando água.\n\nSem oxigênio suficiente, algumas células realizam fermentação, que não depende de mitocôndria nem de O₂ e rende bem menos ATP. Na fermentação alcoólica, leveduras transformam piruvato em etanol e CO₂, processo usado no pão e em bebidas fermentadas. Na fermentação lática, células musculares em esforço intenso transformam piruvato em lactato, e bactérias lácteas produzem iogurte e queijo. Boa parte da energia liberada na respiração é dissipada como calor.",
+      "formulas": [
+        "Respiração aeróbica: C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O + energia (cerca de 30 a 32 ATP; até 38 no cálculo teórico clássico)",
+        "Glicólise (citoplasma) → ciclo de Krebs (matriz) → cadeia respiratória e fosforilação oxidativa (membrana interna)",
+        "Fermentação alcoólica: glicose → 2 etanol + 2 CO₂ + 2 ATP",
+        "Fermentação lática: glicose → 2 lactato + 2 ATP",
+        "O₂ é o aceptor final de elétrons na respiração aeróbica"
+      ],
+      "examples": [
+        "Um padeiro mistura fermento biológico à massa de pão. As leveduras usam os açúcares da farinha e fazem fermentação alcoólica, liberando CO₂, que forma bolhas e faz a massa crescer. O etanol produzido evapora durante o fornecimento.",
+        "Durante uma corrida intensa, o músculo precisa de ATP rapidamente. Quando o oxigênio não atende à demanda, a glicólise continua e o piruvato vira lactato, mantendo a produção de ATP. O acúmulo de lactato e de íons H⁺ acompanha a fadiga muscular; depois, no fígado, o lactato pode ser convertido novamente em glicose."
+      ],
+      "keyPoints": [
+        "A respiração aeróbica rende cerca de 30 a 32 ATP por glicose; a fermentação rende apenas 2 ATP.",
+        "A glicólise ocorre no citoplasma; o ciclo de Krebs e a fosforilação oxidativa, na mitocôndria.",
+        "O oxigênio é o aceptor final de elétrons e forma água na cadeia respiratória.",
+        "Na fermentação alcoólica, leveduras produzem etanol e CO₂.",
+        "Na fermentação lática, o piruvato vira lactato e o ATP é produzido sem oxigênio."
+      ],
+      "exercises": [
+        {
+          "id": "bio-1em-04-ex1",
+          "prompt": "Em que parte da mitocôndria ocorrem a cadeia respiratória e a fosforilação oxidativa, com a participação dos complexos proteicos e da ATP sintase?",
+          "options": [
+            "Na matriz mitocondrial",
+            "No citoplasma",
+            "Na membrana mitocondrial interna, que forma as cristas",
+            "Nos ribossomos da mitocôndria"
+          ],
+          "answer": 2,
+          "explanation": "A cadeia respiratória e a ATP sintase ficam na membrana interna da mitocôndria, cujas dobras são as cristas, que ampliam essa superfície. Na matriz ocorre o ciclo de Krebs, e a glicólise acontece no citoplasma."
+        },
+        {
+          "id": "bio-1em-04-ex2",
+          "prompt": "Na fabricação de pão, a massa cresce porque o fermento biológico libera qual gás durante a fermentação alcoólica?",
+          "options": [
+            "Gás oxigênio (O₂)",
+            "Gás carbônico (CO₂)",
+            "Gás nitrogênio (N₂)",
+            "Monóxido de carbono (CO)"
+          ],
+          "answer": 1,
+          "explanation": "Na fermentação alcoólica, leveduras transformam açúcares em etanol e CO₂. O CO₂ fica preso na massa e forma as bolhas que a fazem crescer. A fermentação não libera oxigênio, nitrogênio nem monóxido de carbono."
+        }
+      ]
     }
   ]
 }

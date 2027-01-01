@@ -85,6 +85,104 @@
           "explanation": "'Falda' é feminino singular, então o demonstrativo é 'aquella' e a cor concorda: 'roja'. Além disso, em espanhol o adjetivo costuma vir depois do substantivo, como em 'aquella falda roja'."
         }
       ]
+    },
+    {
+      "id": "esp-9ef-03",
+      "title": "La salud y el cuerpo: síntomas, dolores y consejos con deber",
+      "summary": "Para falar de **saúde** em espanhol, começamos pelo **corpo**: *la cabeza* (a cabeça), *el ojo* (o olho), *la oreja* (a orelha), *la nariz* (o nariz), *la boca* (a boca), *el diente* (o dente), *el cuello* (o pescoço), *el brazo* (o braço), *la mano* (a mão), *el dedo* (o dedo), *la espalda* (as costas), *el estómago* (o estômago), *la pierna* (a perna), *la rodilla* (o joelho) e *el pie* (o pé).\n\nPara dizer o que sentimos, usamos expressões como *tener fiebre* (ter febre), *tener tos* (ter tosse), *tener un resfriado* (estar resfriado) e *estar mareado* (estar enjoado). O verbo **doler** funciona como *gustar* e concorda com a parte do corpo: *Me duele la cabeza* (Minha cabeça dói), *Me duelen los pies* (Meus pés doem), *¿Te duele algo?* / *¿Qué te pasa? — Me duele el estómago*. Para dar conselhos, usamos **deber + infinitivo**: *Debes descansar y beber mucha agua*; *No debes fumar*; *Debes ir al médico*. Na farmácia, podemos comprar *pastillas* ou *jarabe*.",
+      "formulas": [
+        "Cuerpo: la cabeza, el brazo, la mano, la espalda, el estómago, la pierna, la rodilla, el pie",
+        "doler: me duele + singular (la cabeza) / me duelen + plural (los pies)",
+        "Síntomas: tener fiebre, tener tos, tener un resfriado, estar mareado",
+        "Consejos: deber + infinitivo: Debes descansar. / No debes fumar.",
+        "¿Qué te pasa? / ¿Te duele algo? — Me duele la cabeza."
+      ],
+      "examples": [
+        "'¿Qué te pasa? — Me duele la garganta y tengo fiebre.' — O que você tem? — Minha garganta dói e tenho febre. 'Doler' concorda com 'la garganta' (singular), por isso 'duele'.",
+        "'Me duelen los pies. Debes descansar y no debes caminar tanto.' — Meus pés doem. Você deve descansar e não deve caminhar tanto. O verbo vai no plural porque 'los pies' é plural."
+      ],
+      "keyPoints": [
+        "Partes do corpo: la cabeza, el brazo, la mano, la espalda, la pierna, el pie.",
+        "'doler' funciona como 'gustar': Me duele la cabeza / Me duelen los pies.",
+        "Para aconselhar usamos 'deber + infinitivo': Debes descansar.",
+        "Sintomas: fiebre, tos, resfriado, dolor de cabeza, estar mareado.",
+        "'Estar' para estados: estoy enfermo; 'tener' para sintomas: tengo fiebre."
+      ],
+      "exercises": [
+        {
+          "id": "esp-9ef-03-ex1",
+          "prompt": "Complete: 'Hoy ___ la cabeza y también ___ los oídos.'",
+          "options": [
+            "me duele / me duelen",
+            "me duelen / me duele",
+            "me duele / me duele",
+            "te duele / me duelen"
+          ],
+          "answer": 0,
+          "explanation": "O verbo 'doler' concorda com a parte do corpo: 'la cabeza' é singular → 'me duele'; 'los oídos' é plural → 'me duelen'. O pronome é 'me' porque a pessoa que sente é 'yo'."
+        },
+        {
+          "id": "esp-9ef-03-ex2",
+          "prompt": "Para dar um conselho de saúde, qual frase está correta?",
+          "options": [
+            "Debes fumas menos.",
+            "Debe que descansar.",
+            "Tienes descansar.",
+            "Debes descansar y beber agua."
+          ],
+          "answer": 3,
+          "explanation": "O conselho se forma com 'deber + infinitivo': 'Debes descansar y beber agua'. As outras opções conjugam o verbo de forma errada ('debes fumas'), usam 'que' sem necessidade ou empregam 'tener' em vez de 'deber'."
+        }
+      ]
+    },
+    {
+      "id": "esp-9ef-04",
+      "title": "Pretérito perfecto: experiencias de vida y lo que ya pasó",
+      "summary": "O **pretérito perfecto** (composto) em espanhol é formado pelo verbo **haber** no presente + **participio**: *he, has, ha, hemos, habéis, han* + *hablado, comido, vivido*. Os verbos em *-ar* formam o particípio com *-ado* (*hablado*) e os em *-er/-ir* com *-ido* (*comido, vivido*). Alguns particípios são **irregulares**: *hecho* (hacer), *visto* (ver), *dicho* (decir), *puesto* (poner), *vuelto* (volver), *abierto* (abrir), *escrito* (escribir), *roto* (romper) e *muerto* (morir).\n\nUsamos esse tempo para ações do passado ligadas ao presente, experiências de vida sem tempo definido e fatos que ainda podem acontecer: *¿Has estado alguna vez en España? — No, nunca he ido*; *Este año he leído tres libros*; *Ya hemos terminado la tarea*. Marcadores típicos: *ya* (já), *todavía no* (ainda não), *alguna vez* (alguma vez), *nunca* (nunca), *este año/mes*, *hoy*, *esta semana*, *últimamente*. Na negativa, *nunca* costuma vir antes do verbo: *Nunca he viajado en avión*. Diferente do indefinido (*ayer fui*, tempo concluído), o perfecto aproxima o passado do momento em que falamos. Outra estrutura útil é *acabar de + infinitivo*: *Acabo de llegar* (Acabei de chegar).",
+      "formulas": [
+        "haber: he, has, ha, hemos, habéis, han + participio",
+        "Participio: -ar → -ado (hablado); -er/-ir → -ido (comido, vivido)",
+        "Irregulares: hecho, visto, dicho, puesto, vuelto, abierto, escrito, roto, muerto",
+        "Marcadores: ya, todavía no, alguna vez, nunca, este año, hoy, esta semana",
+        "Contraste: Ayer fui al cine (indefinido) / Hoy he ido al cine (perfecto)"
+      ],
+      "examples": [
+        "'¿Has estado alguna vez en México? — No, todavía no he ido.' — Você já esteve no México alguma vez? — Não, ainda não fui. 'Alguna vez' pede perfecto; 'todavía no' indica expectativa de que talvez aconteça.",
+        "'Esta semana he escrito dos correos y he hecho la tarea.' — Esta semana escrevi dois e-mails e fiz a lição. 'Esta semana' ainda está em curso, por isso usamos o pretérito perfecto; 'he escrito' e 'he hecho' são irregulares."
+      ],
+      "keyPoints": [
+        "O pretérito perfecto é haber no presente + particípio: he comido, hemos visto.",
+        "Particípios irregulares essenciais: hecho, visto, dicho, puesto, vuelto, abierto, escrito, roto.",
+        "Use com 'ya, todavía no, alguna vez, nunca, hoy, esta semana, este año'.",
+        "O particípio não muda de gênero nem número: Ellas han llegado.",
+        "Indefinido com tempo concluído (ayer fui); perfecto com passado ligado ao presente (hoy he ido)."
+      ],
+      "exercises": [
+        {
+          "id": "esp-9ef-04-ex1",
+          "prompt": "Complete: '¿___ (ver) tú alguna vez una película de Pedro Almodóvar? — Sí, ya ___ (ver) varias.'",
+          "options": [
+            "Has visto / he visto",
+            "Has visto / has visto",
+            "Has vido / he visto",
+            "Has veído / he visto"
+          ],
+          "answer": 0,
+          "explanation": "Com 'tú' usamos 'has' e, com 'yo', 'he': '¿Has visto...?' e 'ya he visto'. O particípio de 'ver' é irregular ('visto'), não 'vido' nem 'veído'."
+        },
+        {
+          "id": "esp-9ef-04-ex2",
+          "prompt": "Qual frase está correta no pretérito perfecto?",
+          "options": [
+            "Yo he escribido la carta.",
+            "Ella ha abrio la ventana.",
+            "Nosotros hemos hecho la tarea.",
+            "Ellos han vuelvo temprano."
+          ],
+          "answer": 2,
+          "explanation": "'Hemos hecho' está correto: 'hacer' tem o particípio irregular 'hecho'. As outras frases erram os particípios: 'escrito' (não 'escribido'), 'abierto' (não 'abrio') e 'vuelto' (não 'vuelvo')."
+        }
+      ]
     }
   ]
 }

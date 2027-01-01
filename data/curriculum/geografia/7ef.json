@@ -92,6 +92,104 @@
           "explanation": "Para Ab'Sáber, cada domínio é definido pela combinação de vários elementos naturais (relevo, clima, solo, vegetação e hidrografia), e não por um critério isolado. As cinco regiões oficiais são a divisão do IBGE, com critérios principalmente socioeconômicos e histórico-culturais."
         }
       ]
+    },
+    {
+      "id": "geo-7ef-03",
+      "title": "População brasileira: formação étnica, distribuição e migrações internas",
+      "summary": "A população brasileira formou-se do encontro, muitas vezes violento, entre povos indígenas, colonizadores portugueses, africanos escravizados e imigrantes de várias partes do mundo. Entre os séculos XIX e XX, chegaram ao país milhões de europeus — portugueses, italianos, alemães, espanhóis —, além de japoneses, sírios, libaneses e outros povos. A miscigenação marcou a sociedade, mas o racismo e as desigualdades entre brancos, pardos, pretos e indígenas persistem. O IBGE classifica a população em cinco categorias de cor ou raça: branca, parda, preta, amarela e indígena.\n\nA distribuição da população pelo território é muito desigual. A maior parte vive perto do litoral, sobretudo no Sudeste e no Nordeste, enquanto o interior da Amazônia apresenta baixíssima densidade demográfica, os chamados vazios demográficos. As migrações internas ajudaram a ocupar o interior: entre 1930 e 1980, milhões de nordestinos rumaram ao Sudeste em busca de trabalho na indústria e na construção civil; a construção de Brasília atraiu trabalhadores para o Centro-Oeste; e, nas últimas décadas, cresceram os fluxos para o Norte e o Centro-Oeste e a migração de retorno.",
+      "formulas": [
+        "Formação do povo brasileiro: povos indígenas + portugueses + africanos escravizados + imigrantes europeus, asiáticos e do Oriente Médio",
+        "Categorias de cor ou raça do IBGE: branca, parda, preta, amarela e indígena",
+        "Distribuição desigual: concentração no litoral e no Sudeste; vazios demográficos no interior da Amazônia",
+        "Migrações internas: Nordeste → Sudeste (1930–1980); Nordeste → Centro-Oeste e Norte; migração de retorno",
+        "Densidade demográfica = população ÷ área (habitantes por km²)"
+      ],
+      "examples": [
+        "A construção de Brasília, entre 1957 e 1960, atraiu milhares de trabalhadores, os candangos, vindos principalmente do Nordeste e de Minas Gerais. Eles ajudaram a aumentar a população do Centro-Oeste e a integrar a nova capital ao restante do país.",
+        "No Censo de 2022, o IBGE mostrou que a Região Sudeste continuava concentrando a maior parte dos habitantes, enquanto estados do Norte, como Roraima e Amazonas, tinham as menores densidades demográficas do país."
+      ],
+      "keyPoints": [
+        "A população brasileira resulta da mistura de povos indígenas, europeus, africanos e imigrantes de vários continentes.",
+        "O IBGE usa cinco categorias de cor ou raça: branca, parda, preta, amarela e indígena.",
+        "A população concentra-se no litoral e no Sudeste, com grandes vazios demográficos no interior da Amazônia.",
+        "As migrações internas do Nordeste para o Sudeste marcaram a urbanização e a industrialização brasileiras.",
+        "A construção de Brasília e a expansão da fronteira agrícola impulsionaram o povoamento do Centro-Oeste e do Norte."
+      ],
+      "exercises": [
+        {
+          "id": "geo-7ef-03-ex1",
+          "prompt": "A migração interna que mais marcou o Brasil entre 1930 e 1980 foi:",
+          "options": [
+            "Sul → Norte, em busca de terras para plantar café",
+            "Nordeste → Sudeste, impulsionada por secas, pobreza e oferta de empregos na indústria e na construção civil",
+            "Sudeste → Nordeste, provocada pela falta de empregos urbanos",
+            "Centro-Oeste → Sul, motivada pela mecanização das lavouras"
+          ],
+          "answer": 1,
+          "explanation": "Entre 1930 e 1980, a industrialização do Sudeste atraiu milhões de nordestinos, que fugiam da seca e da pobreza do sertão. Esse fluxo foi fundamental para a urbanização de São Paulo e do Rio de Janeiro. Os demais trajetos não correspondem ao principal movimento migratório do período."
+        },
+        {
+          "id": "geo-7ef-03-ex2",
+          "prompt": "Os chamados vazios demográficos brasileiros correspondem a:",
+          "options": [
+            "Cidades muito populosas do litoral",
+            "Áreas rurais do Sul, com pequenas propriedades",
+            "Áreas com baixa densidade populacional, principalmente no interior da Amazônia",
+            "Regiões metropolitanas do Sudeste"
+          ],
+          "answer": 2,
+          "explanation": "Vazios demográficos são áreas pouco povoadas, com poucos habitantes por quilômetro quadrado, típicas do interior da Amazônia. Cidades litorâneas e regiões metropolitanas concentram população, e o Sul é uma região densamente ocupada."
+        }
+      ]
+    },
+    {
+      "id": "geo-7ef-04",
+      "title": "Hidrografia brasileira: bacias, rios e aquíferos",
+      "summary": "O Brasil é um dos países mais ricos em água doce do mundo, com uma extensa rede de rios, lagos e aquíferos subterrâneos. As principais **bacias hidrográficas** do país são a do Amazonas, a maior do planeta em volume de água, a do Tocantins-Araguaia, a do São Francisco, a do Paraná, a do Paraguai, a do Uruguai, a do Parnaíba e as bacias costeiras. O rio Amazonas é o mais caudaloso do mundo, e seus afluentes nascem em diferentes regiões, com destaque para o Solimões, o Negro e o Madeira.\n\nO **rio São Francisco** é conhecido como \"rio da integração nacional\": nasce em Minas Gerais, atravessa o semiárido e deságua no Atlântico, entre Sergipe e Alagoas. Suas águas foram desviadas por obras de transposição para abastecer estados do Nordeste. No subsolo, destacam-se o **Aquífero Guarani**, compartilhado com Argentina, Paraguai e Uruguai, e o **Aquífero Alter do Chão**, na Amazônia. Os rios brasileiros fornecem água para cidades, agricultura, indústria e hidrelétricas, mas sofrem com poluição, assoreamento e desmatamento de nascentes e matas ciliares.",
+      "formulas": [
+        "Bacias principais: Amazonas, Tocantins-Araguaia, São Francisco, Paraná, Paraguai, Uruguai, Parnaíba e costeiras",
+        "Bacia do Amazonas: maior do mundo em volume de água; rio Amazonas é o mais caudaloso do planeta",
+        "Rio São Francisco: nasce em MG, atravessa o semiárido e deságua entre SE e AL; transposição para o Nordeste",
+        "Aquíferos: Guarani (Brasil, Argentina, Paraguai e Uruguai) e Alter do Chão (Amazônia)",
+        "Problemas: poluição, assoreamento, desmatamento de nascentes e matas ciliares, conflitos pelo uso da água"
+      ],
+      "examples": [
+        "A bacia do São Francisco atravessa Minas Gerais, Bahia, Pernambuco, Alagoas e Sergipe, além de parte do Distrito Federal, Goiás e Minas. A transposição do rio leva água para Pernambuco, Paraíba, Ceará e Rio Grande do Norte, regiões que sofrem com a seca.",
+        "A usina de Itaipu, no rio Paraná, na fronteira entre Brasil e Paraguai, é uma das maiores hidrelétricas do mundo em geração de energia. Ela mostra como os rios brasileiros são importantes também para a produção de eletricidade."
+      ],
+      "keyPoints": [
+        "O Brasil possui grandes bacias hidrográficas, lideradas pela bacia do Amazonas.",
+        "O rio Amazonas é o mais caudaloso do mundo; o São Francisco é o rio da integração nacional.",
+        "A transposição do São Francisco leva água do Nordeste para regiões do semiárido.",
+        "O Aquífero Guarani é compartilhado pelo Brasil com Argentina, Paraguai e Uruguai.",
+        "Poluição, assoreamento e desmatamento de matas ciliares ameaçam os rios brasileiros."
+      ],
+      "exercises": [
+        {
+          "id": "geo-7ef-04-ex1",
+          "prompt": "O rio São Francisco é conhecido como \"rio da integração nacional\" porque:",
+          "options": [
+            "É o rio mais caudaloso do mundo e navegável em todo o seu curso",
+            "Nasce na Amazônia e deságua no oceano Pacífico",
+            "Atravessa uma das regiões mais secas do país e suas águas foram transpostas para abastecer o semiárido nordestino",
+            "Forma a maior bacia hidrográfica do planeta"
+          ],
+          "answer": 2,
+          "explanation": "O São Francisco nasce em Minas Gerais, percorre o semiárido e recebeu obras de transposição para levar água a estados do Nordeste, o que lhe dá o apelido de rio da integração nacional. O rio mais caudaloso e a maior bacia são o Amazonas, não o São Francisco."
+        },
+        {
+          "id": "geo-7ef-04-ex2",
+          "prompt": "Qual bacia hidrográfica brasileira é considerada a maior do mundo em volume de água?",
+          "options": [
+            "Bacia do Amazonas",
+            "Bacia do Paraná",
+            "Bacia do São Francisco",
+            "Bacia do Tocantins-Araguaia"
+          ],
+          "answer": 0,
+          "explanation": "A bacia do Amazonas é a maior do mundo em volume de água, e o rio Amazonas é o mais caudaloso do planeta. A bacia do Paraná destaca-se pelo potencial hidrelétrico, e a do São Francisco, pela integração regional e pela transposição."
+        }
+      ]
     }
   ]
 }

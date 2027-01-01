@@ -97,6 +97,103 @@
           "explanation": "O HTTPS protege os dados em trânsito com TLS, dificultando que sejam lidos ou modificados no caminho. Ele não garante que o site seja honesto, nem impede vírus no aparelho, nem define a velocidade da conexão."
         }
       ]
+    },
+    {
+      "id": "tec-9ef-03",
+      "title": "Controle de fluxo em Python: decisões, repetições e validação de entradas",
+      "summary": "Em Python, o **controle de fluxo** permite que o programa tome decisões e repita tarefas. A estrutura `if` executa um bloco quando a condição é verdadeira; `elif` testa outra condição quando a primeira falha; e `else` cobre os demais casos. Os dois-pontos e o recuo de quatro espaços definem o que pertence a cada bloco. Os operadores relacionais (`==`, `!=`, `>`, `<`, `>=`, `<=`) e os lógicos (`and`, `or`, `not`) formam as condições. Um erro comum é usar um único sinal de igual para comparar: em Python, `=` atribui valor e `==` compara.\n\nAs repetições aparecem com `for` e `while`. O `for` percorre sequências ou o intervalo gerado por `range(início, fim, passo)`, em que o fim não é incluído. O `while` repete enquanto a condição for verdadeira e exige uma atualização dentro do laço, como somar um ao contador, para não criar um **laço infinito**. As instruções `break` e `continue` permitem interromper a repetição ou pular para a próxima volta. Um uso muito útil é validar entradas: `while idade < 0 or idade > 120:` insiste na leitura até receber um valor aceitável.",
+      "formulas": [
+        "if condição: ... elif outra_condição: ... else: ... — dois-pontos e recuo de 4 espaços delimitam cada bloco.",
+        "for i in range(início, fim, passo): repete com i do início até fim - 1.",
+        "while condição: repete enquanto a condição for verdadeira; atualize a variável de controle.",
+        "break encerra o laço; continue salta para a próxima repetição."
+      ],
+      "examples": [
+        "Classificação de média: `if media >= 7: print('Aprovado')`, `elif media >= 5: print('Recuperação')`, `else: print('Reprovado')`. Se a média for 6, a primeira condição falha, a segunda é verdadeira e o programa exibe Recuperação.",
+        "Soma dos números de 1 a 5: `soma = 0`, depois `for i in range(1, 6): soma += i` e `print(soma)`. O range gera 1, 2, 3, 4 e 5, e a saída é 15."
+      ],
+      "keyPoints": [
+        "if, elif e else escolhem caminhos conforme condições verdadeiras ou falsas.",
+        "Em Python, use == para comparar e = para atribuir; o recuo define os blocos.",
+        "range(início, fim, passo) inclui o início e exclui o fim.",
+        "while exige atualizar a variável de controle para evitar laço infinito.",
+        "break encerra o laço; continue pula para a próxima repetição."
+      ],
+      "exercises": [
+        {
+          "id": "tec-9ef-03-ex1",
+          "prompt": "Qual é a saída do código a seguir?\n\ntotal = 0\nfor n in range(1, 5):\n    total += n\nprint(total)",
+          "options": [
+            "4",
+            "5",
+            "10",
+            "15"
+          ],
+          "answer": 2,
+          "explanation": "range(1, 5) gera 1, 2, 3 e 4, pois o valor final não entra. A soma 1 + 2 + 3 + 4 resulta em 10; chegar a 15 seria somar também o 5, esquecendo a regra do range."
+        },
+        {
+          "id": "tec-9ef-03-ex2",
+          "prompt": "Um programa deve pedir uma senha repetidamente até que ela tenha pelo menos 8 caracteres. Qual estrutura é mais adequada?",
+          "options": [
+            "while len(senha) < 8:\n    senha = input('Senha: ')",
+            "if len(senha) < 8:\n    senha = input('Senha: ')",
+            "for i in range(8):\n    print(senha)",
+            "print(len(senha) < 8)"
+          ],
+          "answer": 0,
+          "explanation": "O while repete a leitura enquanto a condição continuar verdadeira, ou seja, enquanto a senha for curta demais. O if perguntaria apenas uma vez, e as outras opções apenas exibem valores sem validar a entrada."
+        }
+      ]
+    },
+    {
+      "id": "tec-9ef-04",
+      "title": "Bancos de dados e SQL: tabelas, chaves e consultas",
+      "summary": "Os dados de aplicativos, sites e escolas costumam ficar guardados em **bancos de dados**, sistemas organizados para armazenar e consultar grandes quantidades de informação com segurança. O modelo mais comum organiza os dados em **tabelas**, formadas por linhas (registros) e colunas (campos). Cada tabela possui uma **chave primária**, que identifica cada linha de forma única, como a matrícula de um aluno. Quando uma tabela precisa se relacionar com outra, usa-se uma **chave estrangeira**, por exemplo o código do aluno na tabela de empréstimos.\n\nPara consultar essas tabelas usamos a linguagem **SQL**. O comando `SELECT titulo FROM livros WHERE ano >= 2020 ORDER BY titulo;` escolhe colunas e tabela, filtra linhas com `WHERE` e ordena o resultado com `ORDER BY`. Também existem funções de agregação, como `COUNT`, `SUM` e `AVG`, e os comandos de modificação: `INSERT` para incluir, `UPDATE` para alterar e `DELETE` para excluir. Como mudanças são delicadas, convém fazer cópias de segurança e escrever `DELETE` sempre com uma condição; sem o `WHERE`, todas as linhas da tabela seriam apagadas. Bancos bem projetados ainda evitam dados duplicados e protegem informações pessoais.",
+      "formulas": [
+        "Tabela = linhas (registros) + colunas (campos); a chave primária identifica cada linha.",
+        "Chave estrangeira liga uma tabela a outra e evita registros órfãos.",
+        "SELECT colunas FROM tabela WHERE condição ORDER BY coluna;",
+        "CRUD: INSERT cria, SELECT lê, UPDATE altera e DELETE remove registros.",
+        "Agregação: COUNT, SUM, AVG, MAX e MIN resumem valores, muitas vezes com GROUP BY."
+      ],
+      "examples": [
+        "Para listar os livros da biblioteca publicados a partir de 2020, em ordem alfabética: `SELECT titulo FROM livros WHERE ano >= 2020 ORDER BY titulo;`. O SELECT escolhe a coluna, o WHERE filtra as linhas e o ORDER BY ordena o resultado.",
+        "Para contar os empréstimos ainda não devolvidos: `SELECT COUNT(*) FROM emprestimos WHERE devolvido = 0;`. A função COUNT conta apenas as linhas que atendem ao filtro."
+      ],
+      "keyPoints": [
+        "Tabelas têm linhas (registros) e colunas (campos); a chave primária identifica cada linha.",
+        "A chave estrangeira relaciona tabelas e mantém a integridade dos dados.",
+        "SELECT lê, INSERT cria, UPDATE altera e DELETE remove registros.",
+        "WHERE filtra linhas, ORDER BY ordena e COUNT, SUM e AVG resumem valores.",
+        "Comandos DELETE e UPDATE exigem WHERE e cópias de segurança."
+      ],
+      "exercises": [
+        {
+          "id": "tec-9ef-04-ex1",
+          "prompt": "Qual comando SQL lista apenas os alunos com nota maior ou igual a 7, em ordem alfabética de nome?",
+          "options": [
+            "SELECT nome FROM alunos ORDER BY nota;",
+            "DELETE FROM alunos WHERE nota >= 7;",
+            "INSERT INTO alunos VALUES (7, 'nome');",
+            "SELECT nome FROM alunos WHERE nota >= 7 ORDER BY nome;"
+          ],
+          "answer": 3,
+          "explanation": "WHERE nota >= 7 faz o filtro pedido, ORDER BY nome ordena pelo nome e SELECT nome escolhe a coluna certa. A primeira opção não filtra, e DELETE e INSERT modificam a tabela em vez de consultá-la."
+        },
+        {
+          "id": "tec-9ef-04-ex2",
+          "prompt": "Em uma tabela de empréstimos de livros, qual campo deve ser a CHAVE ESTRANGEIRA que liga cada empréstimo a um aluno?",
+          "options": [
+            "O título do livro.",
+            "A data do empréstimo.",
+            "O código de matrícula do aluno.",
+            "O número de páginas do livro."
+          ],
+          "answer": 2,
+          "explanation": "A chave estrangeira precisa ser a chave primária da outra tabela: a matrícula identifica o aluno de forma única. Título, data e número de páginas não identificam um aluno e poderiam se repetir ou não existir como chave."
+        }
+      ]
     }
   ]
 }

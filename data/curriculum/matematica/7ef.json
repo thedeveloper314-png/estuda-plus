@@ -27,14 +27,24 @@
         {
           "id": "mat-7ef-01-ex1",
           "prompt": "O saldo de uma conta bancária era −R$ 120,00. Foram depositados R$ 75,00 e, em seguida, foi debitado um pagamento de R$ 40,00. Qual é o saldo final?",
-          "options": ["−R$ 85,00", "−R$ 35,00", "R$ 85,00", "−R$ 185,00"],
+          "options": [
+            "−R$ 85,00",
+            "−R$ 35,00",
+            "R$ 85,00",
+            "−R$ 185,00"
+          ],
           "answer": 0,
           "explanation": "Depósito é adição: −120 + 75 = −45. Pagamento é subtração: −45 − 40 = −85. O saldo final é −R$ 85,00, ou seja, a conta continua negativa em 85 reais."
         },
         {
           "id": "mat-7ef-01-ex2",
           "prompt": "Qual é o resultado da expressão (−3)² − 4 × (−2) + (−10) ÷ (−5)?",
-          "options": ["−1", "5", "19", "27"],
+          "options": [
+            "−1",
+            "5",
+            "19",
+            "27"
+          ],
           "answer": 2,
           "explanation": "Primeiro potências e multiplicações/divisões: (−3)² = 9; 4 × (−2) = −8, e subtrair −8 equivale a +8; (−10) ÷ (−5) = +2. Somando: 9 + 8 + 2 = 19."
         }
@@ -64,16 +74,124 @@
         {
           "id": "mat-7ef-02-ex1",
           "prompt": "Resolva a equação 5x + 12 = 2x − 3.",
-          "options": ["x = −5", "x = 5", "x = −3", "x = 3"],
+          "options": [
+            "x = −5",
+            "x = 5",
+            "x = −3",
+            "x = 3"
+          ],
           "answer": 0,
           "explanation": "Passando os termos com x para a esquerda e os números para a direita: 5x − 2x = −3 − 12 → 3x = −15 → x = −5. Conferindo: 5 · (−5) + 12 = −13 e 2 · (−5) − 3 = −13."
         },
         {
           "id": "mat-7ef-02-ex2",
           "prompt": "O perímetro de um retângulo é 46 cm e o comprimento tem 5 cm a mais que a largura. Qual é a medida da largura?",
-          "options": ["7 cm", "9 cm", "14 cm", "18 cm"],
+          "options": [
+            "7 cm",
+            "9 cm",
+            "14 cm",
+            "18 cm"
+          ],
           "answer": 1,
           "explanation": "Se a largura é l, o comprimento é l + 5. O perímetro é 2 · (l + l + 5) = 46 → 2(2l + 5) = 46 → 4l + 10 = 46 → 4l = 36 → l = 9 cm. Então o comprimento é 14 cm, e 2 · (9 + 14) = 46 cm."
+        }
+      ]
+    },
+    {
+      "id": "mat-7ef-03",
+      "title": "Razão, proporção e regra de três: grandezas direta e inversamente proporcionais",
+      "summary": "Uma razão compara duas grandezas pela divisão: se numa turma há 12 meninas e 16 meninos, a razão entre meninas e meninos é 12/16 = 3/4, lida como 3 para 4. Quando duas razões são iguais temos uma proporção, como 3/4 = 15/20, e a propriedade fundamental diz que o produto dos extremos é igual ao produto dos meios: 3 · 20 = 4 · 15. A regra de três usa essa ideia para descobrir um valor desconhecido a partir de três valores conhecidos.\n\nAntes de montar a regra de três, é preciso verificar se as grandezas são diretamente ou inversamente proporcionais. Se uma dobra e a outra também dobra, são diretamente proporcionais, como mais litros de tinta para pintar mais área; nesse caso multiplicamos em cruz. Se uma dobra e a outra cai pela metade, são inversamente proporcionais, como mais trabalhadores para terminar em menos tempo; nesse caso multiplicamos na mesma linha. Escalas, velocidades médias, densidade demográfica e receitas culinárias são aplicações comuns. Sempre confira se a resposta faz sentido: mais operários devem terminar a obra em menos dias, não em mais.",
+      "formulas": [
+        "Razão: a/b; proporção: a/b = c/d ⇔ a · d = b · c",
+        "Grandezas diretamente proporcionais: a/b = c/d (multiplicação em cruz)",
+        "Grandezas inversamente proporcionais: a · b = c · d (multiplicação na mesma linha)",
+        "Escala = medida no desenho ÷ medida real",
+        "Velocidade média: v = d/t; densidade demográfica = habitantes ÷ área"
+      ],
+      "examples": [
+        "Se 4 cadernos custam R$ 32,00, quanto custam 7 cadernos? Preço e quantidade são diretamente proporcionais: 4/7 = 32/x → 4 · x = 7 · 32 = 224 → x = 56. Ou seja, R$ 56,00; o preço de cada caderno é R$ 8,00.",
+        "Se 6 máquinas produzem um lote em 10 dias, em quantos dias 15 máquinas iguais produzem o mesmo lote? Máquinas e dias são inversamente proporcionais: 6 · 10 = 15 · x → x = 60/15 = 4 dias. Mais máquinas reduzem o tempo, como esperado."
+      ],
+      "keyPoints": [
+        "Razão é o quociente entre duas grandezas; proporção é a igualdade entre razões.",
+        "Na proporção, o produto dos extremos é igual ao produto dos meios.",
+        "Grandezas diretamente proporcionais: multiplica-se em cruz.",
+        "Grandezas inversamente proporcionais: multiplica-se na mesma linha.",
+        "Escala, velocidade média e densidade são razões do cotidiano."
+      ],
+      "exercises": [
+        {
+          "id": "mat-7ef-03-ex1",
+          "prompt": "Um mapa foi feito na escala 1:50 000. Se a distância entre duas cidades no mapa é de 4 cm, qual é a distância real em quilômetros?",
+          "options": [
+            "2 km",
+            "5 km",
+            "20 km",
+            "200 km"
+          ],
+          "answer": 0,
+          "explanation": "Cada 1 cm no mapa representa 50 000 cm reais: 4 · 50 000 = 200 000 cm. Como 1 km = 100 000 cm, isso dá 2 km. O valor 20 km aparece quando se erra a conversão e se usa 1 km = 10 000 cm."
+        },
+        {
+          "id": "mat-7ef-03-ex2",
+          "prompt": "Numa prova de 50 questões, Pedro acertou 35. Qual é a razão entre acertos e total de questões, na forma irredutível, e a porcentagem de acertos?",
+          "options": [
+            "3/10, ou 30%",
+            "7/10, ou 70%",
+            "7/5, ou 140%",
+            "35/100, ou 35%"
+          ],
+          "answer": 1,
+          "explanation": "A razão é 35/50; dividindo numerador e denominador por 5, obtemos 7/10, que equivale a 70%. A alternativa 3/10 corresponde aos 15 erros, e 35/100 não é irredutível nem representa a porcentagem correta de acertos."
+        }
+      ]
+    },
+    {
+      "id": "mat-7ef-04",
+      "title": "Expressões algébricas: monômios, polinômios e valor numérico",
+      "summary": "Na Álgebra, usamos letras para representar números que variam ou que ainda não conhecemos. Uma expressão algébrica combina letras, números e operações; por exemplo, 3x + 5 representa o custo de 3 cadernos de preço x mais um item de R$ 5. Para calcular o valor numérico, substituímos a letra por um número: se x = 4, então 3 · 4 + 5 = 17. Um monômio é o produto de um número, chamado coeficiente, por potências de letras, chamadas de parte literal, como −5x²y. Dois monômios só podem ser somados ou subtraídos quando têm exatamente a mesma parte literal.\n\nReduzir termos semelhantes é somar ou subtrair os coeficientes e repetir a parte literal: 7x² − 3x² + 2x = 4x² + 2x, e não podemos juntar x² com x. Na multiplicação, multiplicam-se os coeficientes e somam-se os expoentes de letras iguais: 2x³ · 5x² = 10x⁵. Na divisão, dividem-se os coeficientes e subtraem-se os expoentes. Expressões algébricas são usadas para generalizar padrões e traduzir problemas: a área de um retângulo de lados x e x + 3 é x(x + 3) = x² + 3x. Escrever a expressão correta é o primeiro passo para montar equações e resolver problemas.",
+      "formulas": [
+        "Valor numérico: substitua cada letra pelo número indicado e calcule",
+        "Termos semelhantes: 5x² + 3x² = 8x² (mesma parte literal)",
+        "Multiplicação de monômios: (a · xᵐ) · (b · xⁿ) = (a · b) · xᵐ⁺ⁿ",
+        "Divisão de monômios: (a · xᵐ) ÷ (b · xⁿ) = (a/b) · xᵐ⁻ⁿ, com b ≠ 0",
+        "Grau de um polinômio: maior expoente da variável com coeficiente não nulo"
+      ],
+      "examples": [
+        "Reduza 4a + 3b − a + 5b. Juntando os termos com a: 4a − a = 3a; com b: 3b + 5b = 8b. A expressão simplificada é 3a + 8b, que não pode virar um único termo porque a e b são letras diferentes.",
+        "Um retângulo tem comprimento x + 4 e largura x. Seu perímetro é 2(x + 4) + 2x = 2x + 8 + 2x = 4x + 8, e sua área é x(x + 4) = x² + 4x. Para x = 3, a área é 3² + 4 · 3 = 21."
+      ],
+      "keyPoints": [
+        "Letras em expressões algébricas representam números.",
+        "Só se somam ou subtraem termos com a mesma parte literal.",
+        "Na multiplicação de potências de mesma base, somam-se os expoentes.",
+        "Valor numérico: substitua as letras respeitando sinais e a ordem das operações.",
+        "Traduzir o enunciado em expressão é o primeiro passo para resolver problemas."
+      ],
+      "exercises": [
+        {
+          "id": "mat-7ef-04-ex1",
+          "prompt": "Qual é o valor numérico da expressão 2x² − 3xy + y para x = 2 e y = −1?",
+          "options": [
+            "1",
+            "11",
+            "13",
+            "15"
+          ],
+          "answer": 2,
+          "explanation": "Substituindo: 2 · 2² − 3 · 2 · (−1) + (−1) = 8 + 6 − 1 = 13. O sinal negativo de y inverte o sinal do termo −3xy, que vira +6; esquecer esse detalhe leva a 1. O resultado 11 surgiria de 8 + 3, errando a multiplicação 3 · 2."
+        },
+        {
+          "id": "mat-7ef-04-ex2",
+          "prompt": "Qual é o resultado da multiplicação 3x²y · (−2xy³)?",
+          "options": [
+            "−6x²y³",
+            "−6x³y⁴",
+            "6x³y⁴",
+            "−5x³y³"
+          ],
+          "answer": 1,
+          "explanation": "Multiplicamos os coeficientes: 3 · (−2) = −6, e somamos os expoentes das letras iguais: x² · x = x³ e y · y³ = y⁴, dando −6x³y⁴. A alternativa 6x³y⁴ ignora o sinal negativo, e −6x²y³ erra os expoentes, que devem ser somados e não conservados."
         }
       ]
     }

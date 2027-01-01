@@ -95,6 +95,101 @@
           "explanation": "Nas sociedades tradicionais, as pessoas se parecem e compartilham costumes (solidariedade mecânica). Nas modernas, a divisão do trabalho faz cada um depender dos outros (solidariedade orgânica). Luta de classes é tema de Marx, e burocracia e racionalização são temas de Weber."
         }
       ]
+    },
+    {
+      "id": "fil-1em-03",
+      "title": "Os sofistas e a arte da persuasão: verdade ou opinião?",
+      "summary": "Na Atenas do século V a.C., com a democracia e os tribunais, saber falar em público virou uma habilidade valiosa. Foi nesse contexto que atuaram os sofistas, professores itinerantes que ensinavam retórica, a arte de persuadir por meio do discurso, mediante pagamento. Protágoras (c. 490-420 a.C.) ficou conhecido pela ideia de que 'o homem é a medida de todas as coisas', isto é, que as verdades são relativas ao ponto de vista humano; Górgias (c. 483-375 a.C.) questionava se o conhecimento pode ser comunicado com certeza e valorizava o poder da palavra.\n\nOs sofistas ajudaram a discutir a diferença entre physis, as leis da natureza, e nomos, as leis e convenções criadas pelos humanos. Por ensinarem a defender qualquer tese, foram acusados por Platão e Aristóteles de serem mercadores da aparência, mais interessados em vencer a discussão do que em encontrar a verdade. A crítica de Sócrates aos sofistas dá origem à ética do diálogo: quem argumenta deve buscar razões melhores, não apenas vencer. A retórica, porém, não é inimiga da verdade: a mesma habilidade de argumentar pode esclarecer, enganar ou manipular, e reconhecer essas técnicas é fundamental hoje, quando a persuasão circula em propaganda e redes sociais.",
+      "formulas": [
+        "Sofistas: professores itinerantes de retórica na Atenas democrática do século V a.C.",
+        "Retórica = arte de persuadir pelo discurso",
+        "Protágoras: 'o homem é a medida de todas as coisas' — verdade relativa ao ponto de vista",
+        "Physis (natureza) x nomos (lei ou convenção humana)",
+        "Debate Sócrates x sofistas: buscar a verdade x vencer a discussão"
+      ],
+      "examples": [
+        "Em um tribunal ateniense, o cidadão precisava defender a própria causa diante de centenas de jurados. Por isso aprender a organizar argumentos e falar bem era tão importante, e os sofistas cobravam por esse ensino.",
+        "Um anúncio publicitário diz que certo produto é bom só porque todo mundo usa. Identificar esse apelo é usar a crítica à retórica para não ser manipulado."
+      ],
+      "keyPoints": [
+        "Os sofistas ensinavam retórica na Atenas democrática.",
+        "Protágoras relativizava a verdade ao ponto de vista humano.",
+        "Eles discutiram a diferença entre natureza (physis) e convenção (nomos).",
+        "Platão e Sócrates criticavam a retórica que busca vencer sem buscar a verdade."
+      ],
+      "exercises": [
+        {
+          "id": "fil-1em-03-ex1",
+          "prompt": "Um debate político em que o candidato convence a plateia com frases emocionantes, mas sem apresentar dados nem responder às objeções, ilustra uma crítica feita aos sofistas por Sócrates e Platão. Qual é essa crítica?",
+          "options": [
+            "Que a democracia deveria ser substituída por uma monarquia.",
+            "Que a persuasão não deveria ser ensinada a ninguém.",
+            "Que a retórica pode virar manipulação quando se preocupa em vencer a discussão, e não em buscar a verdade.",
+            "Que os sofistas eram pobres e não podiam cobrar pelas aulas."
+          ],
+          "answer": 2,
+          "explanation": "Sócrates e Platão temiam que a habilidade de persuadir servisse apenas para vencer, sem compromisso com a verdade e com o bem comum. A crítica não é à democracia em si nem ao ensino da fala, mas ao uso manipulador da retórica."
+        },
+        {
+          "id": "fil-1em-03-ex2",
+          "prompt": "A frase de Protágoras 'o homem é a medida de todas as coisas' é interpretada tradicionalmente como:",
+          "options": [
+            "uma defesa de que existe uma verdade única e igual para todos os povos",
+            "a ideia de que a verdade depende do ponto de vista humano, o que aproxima Protágoras do relativismo",
+            "a afirmação de que os deuses criaram o mundo e as leis",
+            "a prova de que a retórica não tem nenhuma importância na democracia"
+          ],
+          "answer": 1,
+          "explanation": "A frase é lida como relativismo: aquilo que parece verdadeiro depende de quem julga, do ponto de vista humano. Ela não afirma uma verdade única universal nem nega a importância da retórica, que os sofistas justamente ensinavam."
+        }
+      ]
+    },
+    {
+      "id": "fil-1em-04",
+      "title": "Cidade e vida urbana: êxodo rural, periferias e direito à cidade",
+      "summary": "A Sociologia também estuda o espaço em que vivemos. No Brasil, o processo de urbanização acelerou-se a partir da década de 1930 e se intensificou entre 1950 e 1980, quando milhões de pessoas deixaram o campo rumo às cidades em busca de emprego na indústria e nos serviços. Esse movimento é chamado êxodo rural. As cidades cresceram mais rápido do que a oferta de moradia e transporte, e muitas famílias passaram a ocupar as periferias, longe do centro e com serviços públicos mais precários.\n\nPara o geógrafo Milton Santos, o espaço é resultado da ação humana ao longo do tempo: é uma construção social, e não um simples cenário. Ele chamava de cidadão mutilado o morador que tem direitos no papel, mas não consegue usufruí-los porque faltam transporte, escola, saneamento ou segurança no seu bairro. O urbanista Henri Lefebvre propôs a ideia de direito à cidade: todos devem poder participar das decisões sobre o espaço urbano e usufruir de seus bens, não apenas morar nele. Pensar a cidade é, portanto, discutir cidadania, mobilidade, moradia e desigualdade.",
+      "formulas": [
+        "Urbanização: crescimento das cidades, acelerado no Brasil entre 1950 e 1980",
+        "Êxodo rural: migração do campo para a cidade em busca de trabalho e serviços",
+        "Milton Santos: espaço como construção social; cidadão mutilado = tem direitos, mas não acessa serviços",
+        "Direito à cidade (Henri Lefebvre): participar das decisões e usufruir dos bens da cidade"
+      ],
+      "examples": [
+        "Uma família mora há anos em um bairro afastado do centro: o pai leva duas horas para ir ao trabalho, não há posto de saúde próximo e a escola só atende até certa série. Essa é uma desigualdade urbana, vivida como privação de direitos.",
+        "Em um orçamento participativo, os moradores decidem quais ruas serão pavimentadas ou onde será construída uma praça. É uma forma de aplicar o direito à cidade: a população participa das decisões sobre o seu território."
+      ],
+      "keyPoints": [
+        "A urbanização brasileira foi acelerada, e o êxodo rural levou milhões de pessoas do campo para as cidades.",
+        "Milton Santos mostrou que o espaço é uma construção social.",
+        "O cidadão mutilado tem direitos garantidos, mas não consegue exercê-los no território onde vive.",
+        "Direito à cidade é participar das decisões e usufruir dos bens urbanos."
+      ],
+      "exercises": [
+        {
+          "id": "fil-1em-04-ex1",
+          "prompt": "O conceito de cidadão mutilado, de Milton Santos, refere-se a:",
+          "options": [
+            "pessoas que perderam o direito de votar por não pagar impostos",
+            "pessoas que possuem direitos garantidos em lei, mas não conseguem usufruí-los porque os serviços públicos não chegam ao lugar onde vivem",
+            "cidadãos que decidiram morar no campo para fugir da cidade",
+            "turistas que visitam uma cidade sem conhecer suas leis"
+          ],
+          "answer": 1,
+          "explanation": "Para Milton Santos, o cidadão mutilado é aquele que tem direitos formalmente, mas vive em um território sem os serviços que permitiriam exercê-los. A expressão não tem relação com votos ou impostos, e sim com a desigualdade de acesso na cidade."
+        },
+        {
+          "id": "fil-1em-04-ex2",
+          "prompt": "A ideia de direito à cidade, proposta por Henri Lefebvre, defende que:",
+          "options": [
+            "as cidades devem ser controladas apenas por engenheiros e empresários",
+            "o crescimento urbano deve ser proibido por lei",
+            "moradores devem ter apenas o direito de morar, sem opinar sobre o espaço",
+            "todos os moradores devem poder participar das decisões sobre o espaço urbano e usufruir dos bens e serviços da cidade"
+          ],
+          "answer": 3,
+          "explanation": "Para Lefebvre, a cidade não é apenas um lugar de moradia, mas um espaço coletivo que deve ser vivido e decidido por seus habitantes. Por isso o direito à cidade une acesso a bens e serviços com participação nas decisões urbanas."
+        }
+      ]
     }
   ]
 }

@@ -26,14 +26,24 @@
         {
           "id": "mat-3em-01-ex1",
           "prompt": "Qual é a distância entre os pontos A(−1, 2) e B(2, 6)?",
-          "options": ["3", "4", "5", "7"],
+          "options": [
+            "3",
+            "4",
+            "5",
+            "7"
+          ],
           "answer": 2,
           "explanation": "d = √((2 − (−1))² + (6 − 2)²) = √(3² + 4²) = √(9 + 16) = √25 = 5. As alternativas 3 e 4 são as diferenças das coordenadas, não a distância."
         },
         {
           "id": "mat-3em-01-ex2",
           "prompt": "Qual é a equação da reta que passa pelo ponto (2, 5) e tem coeficiente angular m = −2?",
-          "options": ["y = −2x + 1", "y = −2x + 5", "y = 2x + 1", "y = −2x + 9"],
+          "options": [
+            "y = −2x + 1",
+            "y = −2x + 5",
+            "y = 2x + 1",
+            "y = −2x + 9"
+          ],
           "answer": 3,
           "explanation": "Usando y − y₀ = m(x − x₀): y − 5 = −2(x − 2) → y − 5 = −2x + 4 → y = −2x + 9. Conferindo: para x = 2, y = −4 + 9 = 5. A opção y = −2x + 1 também tem m = −2, mas não passa por (2, 5)."
         }
@@ -64,16 +74,124 @@
         {
           "id": "mat-3em-02-ex1",
           "prompt": "Um aluno tirou 6, 7 e 8 nas três primeiras provas. Qual nota ele precisa na quarta prova para que a média das quatro seja 7,5?",
-          "options": ["7,5", "8,0", "8,5", "9,0"],
+          "options": [
+            "7,5",
+            "8,0",
+            "8,5",
+            "9,0"
+          ],
           "answer": 3,
           "explanation": "A soma das quatro notas deve ser 4 × 7,5 = 30. As três primeiras somam 6 + 7 + 8 = 21, então a quarta nota deve ser 30 − 21 = 9,0. Conferindo: (6 + 7 + 8 + 9) ÷ 4 = 30 ÷ 4 = 7,5."
         },
         {
           "id": "mat-3em-02-ex2",
           "prompt": "Os dados 2, 3, 3, 4 e 8 têm média 4. Quais são a mediana e a moda desse conjunto?",
-          "options": ["3 e 3", "4 e 3", "3 e 4", "4 e 4"],
+          "options": [
+            "3 e 3",
+            "4 e 3",
+            "3 e 4",
+            "4 e 4"
+          ],
           "answer": 0,
           "explanation": "Os dados já estão em ordem e o valor central (3º de 5) é 3, logo a mediana é 3. O valor que mais aparece é 3 (duas vezes), então a moda é 3. A média 4 é puxada para cima pelo valor extremo 8, mas não interfere na mediana nem na moda."
+        }
+      ]
+    },
+    {
+      "id": "mat-3em-03",
+      "title": "Números complexos: forma algébrica, operações e plano complexo",
+      "summary": "A equação x² + 1 = 0 não tem solução real, pois nenhum número real elevado ao quadrado é igual a −1. Para resolver esse problema, os matemáticos criaram a unidade imaginária i, definida por i² = −1. Um número complexo é da forma z = a + bi, com a e b reais: a é a parte real e b, a parte imaginária. Se b = 0, o complexo é real; se a = 0 e b ≠ 0, é imaginário puro. Os complexos ampliam os reais e permitem que toda equação polinomial de grau n tenha n raízes, contando repetições, no conjunto dos números complexos.\n\nAs operações seguem as regras comuns da Álgebra, lembrando que i² = −1. Na adição, somam-se as partes reais e as imaginárias; na multiplicação, aplica-se a distributiva e reduzem-se as potências de i. O conjugado de z = a + bi é z̄ = a − bi, e o produto z · z̄ = a² + b² é sempre real, usado para simplificar divisões. O módulo é |z| = √(a² + b²). No plano de Argand-Gauss, z é representado pelo ponto (a, b), e |z| é a distância até a origem. As potências de i repetem um ciclo de quatro valores: i, −1, −i, 1.",
+      "formulas": [
+        "Unidade imaginária: i² = −1; potências: i¹ = i, i² = −1, i³ = −i, i⁴ = 1",
+        "z = a + bi; conjugado z̄ = a − bi; módulo |z| = √(a² + b²)",
+        "(a + bi) + (c + di) = (a + c) + (b + d)i",
+        "(a + bi)(c + di) = (ac − bd) + (ad + bc)i",
+        "Divisão: z/w = (z · w̄)/(w · w̄) = (z · w̄)/|w|², com w ≠ 0"
+      ],
+      "examples": [
+        "Calcule (2 + 3i) · (1 − 4i). Pela distributiva: 2 · 1 − 8i + 3i − 12i². Como i² = −1, o termo −12i² vira +12. Juntando as partes: (2 + 12) + (−8 + 3)i = 14 − 5i.",
+        "Calcule o módulo e o conjugado de z = 3 − 4i. O conjugado é 3 + 4i, e o módulo é |z| = √(3² + (−4)²) = √(9 + 16) = √25 = 5. No plano complexo, z corresponde ao ponto (3, −4), a 5 unidades da origem."
+      ],
+      "keyPoints": [
+        "i² = −1 e as potências de i se repetem em ciclo de 4.",
+        "z = a + bi: a é a parte real e b é a parte imaginária.",
+        "Somam-se partes reais e imaginárias separadamente.",
+        "Na multiplicação, use a distributiva e troque i² por −1.",
+        "Conjugado z̄ = a − bi; z · z̄ = a² + b²; módulo |z| = √(a² + b²)."
+      ],
+      "exercises": [
+        {
+          "id": "mat-3em-03-ex1",
+          "prompt": "Qual é o valor da potência i²⁰²⁷?",
+          "options": [
+            "1",
+            "i",
+            "−1",
+            "−i"
+          ],
+          "answer": 3,
+          "explanation": "As potências de i se repetem a cada 4: i¹ = i, i² = −1, i³ = −i, i⁴ = 1. Como 2027 = 4 · 506 + 3, o resto é 3, então i²⁰²⁷ = i³ = −i. Quem não divide o expoente por 4 ou erra o resto chega a outra potência do ciclo."
+        },
+        {
+          "id": "mat-3em-03-ex2",
+          "prompt": "Qual é o valor de (1 + 2i)²?",
+          "options": [
+            "−3 + 4i",
+            "5 + 4i",
+            "1 + 4i",
+            "3 + 4i"
+          ],
+          "answer": 0,
+          "explanation": "Usando (a + b)²: 1² + 2 · 1 · 2i + (2i)² = 1 + 4i + 4i². Como i² = −1, 4i² = −4, e o resultado é −3 + 4i. A alternativa 5 + 4i esquece que 4i² = −4 e somaria 4 no lugar de subtrair."
+        }
+      ]
+    },
+    {
+      "id": "mat-3em-04",
+      "title": "Polinômios: raízes, divisão e relações de Girard",
+      "summary": "Um polinômio de grau n na variável x é uma expressão P(x) = aₙxⁿ + ... + a₁x + a₀, com aₙ ≠ 0 e coeficientes reais ou complexos. O valor numérico P(k) é o que se obtém substituindo x por k; pelo Teorema do Resto, o resto da divisão de P(x) por (x − k) é exatamente P(k). Se P(k) = 0, então k é raiz do polinômio e (x − k) é um de seus fatores. O Teorema Fundamental da Álgebra garante que todo polinômio de grau n tem n raízes complexas, contando multiplicidades.\n\nPara dividir polinômios, usamos o método da chave, semelhante à divisão de números, ou o dispositivo prático de Briot-Ruffini quando o divisor é do tipo (x − k). As relações de Girard ligam as raízes aos coeficientes: na equação do 2º grau ax² + bx + c = 0, a soma das raízes é −b/a e o produto é c/a; no 3º grau ax³ + bx² + cx + d = 0, a soma é −b/a, a soma dos produtos dois a dois é c/a e o produto é −d/a. Essas relações ajudam a fatorar, a descobrir raízes e a resolver equações de grau maior sem cálculos excessivos.",
+      "formulas": [
+        "P(x) = aₙxⁿ + aₙ₋₁xⁿ⁻¹ + ... + a₁x + a₀, com aₙ ≠ 0",
+        "Teorema do Resto: o resto da divisão por (x − k) é P(k)",
+        "Girard no 2º grau: x₁ + x₂ = −b/a e x₁ · x₂ = c/a",
+        "Girard no 3º grau: x₁ + x₂ + x₃ = −b/a; x₁x₂ + x₁x₃ + x₂x₃ = c/a; x₁x₂x₃ = −d/a",
+        "Fatoração: P(x) = aₙ(x − x₁)(x − x₂)...(x − xₙ)"
+      ],
+      "examples": [
+        "Verifique se 2 é raiz de P(x) = x³ − 4x² + x + 6. Calculando P(2) = 8 − 16 + 2 + 6 = 0, então 2 é raiz e (x − 2) divide P(x). Dividindo por Briot-Ruffini com os coeficientes 1, −4, 1 e 6, obtemos o quociente x² − 2x − 3, cujas raízes são 3 e −1. As três raízes são 2, 3 e −1.",
+        "As raízes de x³ − 6x² + 11x − 6 = 0 são 1, 2 e 3. Conferindo por Girard: soma = 6 = −(−6)/1; produtos dois a dois: 1·2 + 1·3 + 2·3 = 11 = 11/1; produto = 6 = −(−6)/1."
+      ],
+      "keyPoints": [
+        "P(k) é o valor do polinômio em x = k e é o resto da divisão por (x − k).",
+        "Se P(k) = 0, então k é raiz e (x − k) é fator de P(x).",
+        "Um polinômio de grau n tem n raízes complexas, contando multiplicidade.",
+        "Briot-Ruffini agiliza a divisão por (x − k).",
+        "Girard: soma = −b/a e produto = c/a no 2º grau; no 3º grau, produto = −d/a."
+      ],
+      "exercises": [
+        {
+          "id": "mat-3em-04-ex1",
+          "prompt": "Qual é o resto da divisão de P(x) = x³ − 2x² + 5x − 3 por (x − 2)?",
+          "options": [
+            "3",
+            "7",
+            "11",
+            "0"
+          ],
+          "answer": 1,
+          "explanation": "Pelo Teorema do Resto, o resto é P(2) = 2³ − 2 · 2² + 5 · 2 − 3 = 8 − 8 + 10 − 3 = 7. O valor 0 apareceria se 2 fosse raiz, o que não é verdade, e 11 viria de 8 + 10 − 3, esquecendo de subtrair 2 · 2²."
+        },
+        {
+          "id": "mat-3em-04-ex2",
+          "prompt": "A equação x³ − 5x² + 8x − 6 = 0 tem uma raiz igual a 1. Qual é o produto das outras duas raízes?",
+          "options": [
+            "3",
+            "5",
+            "6",
+            "8"
+          ],
+          "answer": 2,
+          "explanation": "Pelas relações de Girard, o produto das três raízes é −d/a = −(−6)/1 = 6. Como uma raiz é 1, o produto das outras duas é 6 ÷ 1 = 6. O valor 5 corresponde à soma das raízes, e 8 à soma dos produtos dois a dois."
         }
       ]
     }

@@ -95,6 +95,103 @@
           "explanation": "'Porque' liga a afirmação à razão que a justifica: a falta de locais seguros para as crianças é o motivo de o bairro precisar de áreas de lazer. Por isso, expressa causa. Oposição seria 'mas'; adição, 'além disso'; conclusão, 'portanto'."
         }
       ]
+    },
+    {
+      "id": "red-8ef-03",
+      "title": "Notícia e reportagem: lead, fonte e objetividade",
+      "summary": "Notícia e reportagem pertencem ao campo jornalístico e têm a mesma missão: informar com objetividade, depois de apurar os fatos. Uma notícia costuma ser curta e responder logo no primeiro parágrafo, chamado de lead (ou lide), às perguntas essenciais: o quê, quem, quando, onde, como e por quê. As demais informações entram em ordem de importância, formando a chamada pirâmide invertida: se o leitor parar no meio, já terá aprendido o essencial.\n\nUma notícia precisa de fontes confiáveis: pessoas envolvidas, especialistas, documentos e órgãos oficiais. Elas aparecem no texto ('segundo a Secretaria de Saúde...') para que o leitor saiba de onde vem cada informação. Já a reportagem é mais ampla: tem um tema, e não apenas um fato, ouve diferentes vozes e oferece contexto. Em ambas, opinião não se mistura com informação: o fato de um incêndio é notícia; dizer que foi 'uma tragédia terrível' é comentário. Por isso a notícia evita 'eu acho' e adjetivos carregados, exceto quando atribuídos a uma fonte, entre aspas.",
+      "formulas": [
+        "Lead (lide) = o quê + quem + quando + onde + como + por quê, no primeiro parágrafo.",
+        "Pirâmide invertida: informação mais importante primeiro; detalhes depois.",
+        "Notícia = fato recente e objetivo; reportagem = tema ampliado, com contexto e vozes.",
+        "Fonte identificada: 'segundo...', 'de acordo com...'.",
+        "Notícia não tem 'eu acho' nem adjetivos carregados sem atribuição."
+      ],
+      "examples": [
+        "'Ontem (quando), no centro da cidade (onde), cerca de 200 estudantes (quem) participaram de uma feira de ciências (o quê), organizada pela escola estadual (como/por quê).' O lead responde às perguntas essenciais e permite entender o fato sem ler o resto.",
+        "'A prefeitura anunciou ontem que as aulas da rede municipal serão retomadas na próxima segunda-feira, segundo o secretário de Educação. A decisão foi tomada após a conclusão de uma reforma em três escolas.' Notícia objetiva: fato, data, fonte identificada e ausência de opinião do autor."
+      ],
+      "keyPoints": [
+        "A notícia informa fatos apurados com objetividade e vai direto ao ponto no lead.",
+        "A pirâmide invertida organiza as informações da mais para a menos importante.",
+        "Fontes confiáveis e identificadas dão credibilidade ao texto jornalístico.",
+        "Reportagem aprofunda um tema com contexto e várias vozes; notícia parte de um fato.",
+        "Opinião não se mistura com informação na notícia."
+      ],
+      "exercises": [
+        {
+          "id": "red-8ef-03-ex1",
+          "prompt": "Leia o início de uma notícia: 'Na manhã desta terça-feira, um vazamento de água atingiu três ruas do bairro Jardim das Flores, na zona leste. A falha foi causada pelo rompimento de uma tubulação antiga, segundo a companhia de saneamento.' Qual pergunta do lead NÃO é respondida nesse trecho?",
+          "options": [
+            "O que aconteceu?",
+            "Onde aconteceu?",
+            "Quando aconteceu?",
+            "Quem será o responsável pela indenização dos moradores?"
+          ],
+          "answer": 3,
+          "explanation": "O trecho informa o fato (vazamento), o lugar (três ruas do bairro), o tempo (terça-feira, pela manhã) e, parcialmente, a causa. A questão da indenização não aparece: é uma informação que pode vir depois, em ordem de importância menor."
+        },
+        {
+          "id": "red-8ef-03-ex2",
+          "prompt": "Qual trecho é adequado para o corpo de uma notícia?",
+          "options": [
+            "Na minha opinião, esse vazamento é um absurdo e a prefeitura não faz nada.",
+            "Segundo a companhia de saneamento, a tubulação tinha mais de trinta anos e será substituída em duas semanas.",
+            "O bairro Jardim das Flores é lindo, com suas ruas arborizadas e casas coloridas.",
+            "Era uma vez uma cidade onde a água desaparecia misteriosamente em todas as manhãs."
+          ],
+          "answer": 1,
+          "explanation": "A alternativa B informa um dado apurado, atribuindo-o a uma fonte identificada, com linguagem objetiva. A mistura opinião ('absurdo'); C faz uma descrição elogiosa sem função informativa; D narra uma história de ficção."
+        }
+      ]
+    },
+    {
+      "id": "red-8ef-04",
+      "title": "Resenha crítica: resumir e avaliar um livro, filme ou série",
+      "summary": "A resenha crítica é um texto muito comum na internet, embora poucos conheçam seus critérios. Ela parte de uma obra — um livro, um filme, uma série, um disco — e termina com uma avaliação que precisa ser justificada. É diferente do simples resumo: opinar sem critérios vira gosto pessoal solto ('eu achei chato'), que não convence ninguém.\n\nUma resenha costuma ter três partes. Primeiro, a apresentação da obra e do que ela trata, com um breve resumo que situe o leitor sem contar o final (cuidado com os spoilers). Depois, a análise: recursos usados, como a história é narrada, o ritmo, a construção dos personagens, a linguagem, a comparação com obras parecidas. Por fim, a avaliação final, dizendo para quem a obra é indicada e por quê. Para sustentar os juízos, use critérios e exemplos concretos: em vez de 'é engraçado', mostre uma situação em que o humor aparece. Seja claro e justo, sem atacar o autor: uma crítica pode ser dura com a obra e respeitosa com as pessoas.",
+      "formulas": [
+        "Resenha = apresentação + breve resumo sem spoilers + análise com critérios + avaliação final.",
+        "Cada opinião precisa de um exemplo ou critério concreto da obra.",
+        "Critérios possíveis: história, personagens, ritmo, linguagem, recursos técnicos.",
+        "Diga para quem a obra é indicada e por quê.",
+        "Evite 'eu achei' vazio, spoilers e ataques pessoais."
+      ],
+      "examples": [
+        "'O livro acompanha uma adolescente que se muda para uma cidade do interior e precisa reconstruir suas amizades. Em vez de explicar os sentimentos, a autora os mostra nos diálogos e nos silêncios.' O trecho apresenta a obra e destaca um recurso da escrita, preparando a análise.",
+        "'O ritmo do filme é irregular: as cenas de ação são vibrantes, mas as transições entre elas são lentas e repetitivas. Por isso, a obra funciona para quem gosta de suspense com longas sequências de silêncio, mas pode cansar quem espera uma narrativa mais direta.' A avaliação é sustentada por exemplos e indica um público."
+      ],
+      "keyPoints": [
+        "Resenha crítica reúne resumo e avaliação justificada de uma obra.",
+        "O resumo de uma resenha não deve revelar o final (evite spoilers).",
+        "Toda opinião precisa de critério e exemplo concreto da obra.",
+        "Apresente a obra, analise recursos e conclua indicando o público."
+      ],
+      "exercises": [
+        {
+          "id": "red-8ef-04-ex1",
+          "prompt": "Leia: 'A peça é ótima porque eu gostei muito e me diverti bastante.' Qual é o principal problema dessa avaliação em uma resenha?",
+          "options": [
+            "Ela conta o final da peça e estraga a surpresa.",
+            "Ela usa palavras formais demais e fica difícil de entender.",
+            "Ela apresenta a opinião sem explicar quais critérios ou exemplos da peça a sustentam.",
+            "Ela é longa demais para uma resenha."
+          ],
+          "answer": 2,
+          "explanation": "A frase apenas registra o gosto pessoal do resenhista, sem mostrar o que na peça justifica o elogio. Não há spoiler (A), nem excesso de formalidade (B), nem extensão (D): falta argumento com critério e exemplo."
+        },
+        {
+          "id": "red-8ef-04-ex2",
+          "prompt": "Um estudante vai escrever uma resenha sobre um livro que leu. Qual planejamento segue a estrutura mais adequada?",
+          "options": [
+            "Contar o final para convencer o leitor a não ler o livro.",
+            "Resumir cada capítulo e não dizer o que achou da obra.",
+            "Falar sobre sua vida pessoal e usar o nome do autor em ataques.",
+            "Apresentar a obra, resumi-la sem contar o final, analisar recursos com exemplos e avaliar, indicando o público."
+          ],
+          "answer": 3,
+          "explanation": "A alternativa D percorre as partes da resenha: apresentação, resumo sem spoilers, análise com critérios e avaliação final voltada a um público. Revelar o final (A) estraga a leitura; resumir sem avaliar (B) não é resenha; ataques ao autor (C) são inadequados."
+        }
+      ]
     }
   ]
 }

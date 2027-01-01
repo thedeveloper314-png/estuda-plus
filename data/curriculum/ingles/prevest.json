@@ -85,6 +85,102 @@
           "explanation": "'However' (contudo, entretanto) introduz uma ideia contrária à anterior: o aplicativo é gratuito, mas, em contrapartida, mostra muitos anúncios. Não indica soma, causa ou exemplo."
         }
       ]
-    }
+    },
+      {
+        "id": "ing-prevest-03",
+        "title": "Prefixos e sufixos: construindo palavras para ampliar o vocabulário",
+        "summary": "Em vez de decorar cada palavra nova, podemos reconhecer **prefixos** e **sufixos** e deduzir o sentido e a classe gramatical. Os prefixos mudam o significado e ficam no início: *un-* e *dis-* indicam negação ou oposição (*unhappy, unfair, disagree, disappear*); *re-* indica repetição (*rewrite, replay*); *pre-* = antes (*preview, prehistoric*); *mis-* = errado (*misunderstand, mislead*); *over-* = excesso (*overwork, overpopulation*); *under-* = falta ou abaixo (*underestimate*).\n\nOs sufixos mudam a classe da palavra. Para formar **substantivos**: *-tion/-sion* (*education, decision*), *-ment* (*development, improvement*), *-ness* (*happiness, darkness*), *-er/-or* (*teacher, inventor*) e *-ity* (*creativity*). Para **adjetivos**: *-ful* (*useful, careful*), *-less* (*useless, careless*), *-able/-ible* (*reliable, possible*), *-ive* (*creative*) e *-ous* (*famous, dangerous*). Para **advérbios**: *-ly* (*quickly, easily*). Para **verbos**: *-ize/-ise* (*organize, realize*) e *-en* (*strengthen*). Comparar famílias de palavras ajuda na leitura: *succeed → success → successful → successfully*; *care → careful → carefully → careless*. Mesmo sem conhecer o termo exato, o radical e o sufixo revelam se é substantivo, adjetivo ou advérbio — pista valiosa nas questões de vocabulário do ENEM.",
+        "formulas": [
+          "Prefixos de negação: un- (unhappy), dis- (disagree), in-/im- (impossible)",
+          "Outros prefixos: re- (fazer de novo), pre- (antes), mis- (errado), over- (excesso), under- (falta)",
+          "Sufixos de substantivo: -tion, -ment, -ness, -er/-or, -ity",
+          "Sufixos de adjetivo: -ful, -less, -able/-ible, -ive, -ous; advérbio: -ly",
+          "Família: succeed → success → successful → successfully"
+        ],
+        "examples": [
+          "'Her explanation was clear, but the instructions were completely useless.' — A explicação dela foi clara, mas as instruções eram completamente inúteis.",
+          "'With more investment, the city could develop a safer and more reliable transport system.' — Com mais investimento, a cidade poderia desenvolver um sistema de transporte mais seguro e confiável."
+        ],
+        "keyPoints": [
+          "Prefixos mudam o sentido; sufixos mudam a classe gramatical.",
+          "un-/dis-/im- indicam negação; re- indica repetição.",
+          "-ful e -less formam adjetivos opostos: useful / useless.",
+          "-tion, -ment e -ness formam substantivos; -ly forma advérbios."
+        ],
+        "exercises": [
+          {
+            "id": "ing-prevest-03-ex1",
+            "prompt": "Na frase \"The instructions were completely useless\", a palavra \"useless\" significa:",
+            "options": [
+              "útil",
+              "de uso obrigatório",
+              "inútil",
+              "mal utilizada"
+            ],
+            "answer": 2,
+            "explanation": "O sufixo '-less' indica ausência, então 'useless' = 'inútil'. 'Útil' seria 'useful'; 'mal utilizada' seria uma leitura equivocada do verbo 'use', que não corresponde ao sufixo '-less'."
+          },
+          {
+            "id": "ing-prevest-03-ex2",
+            "prompt": "Qual conjunto reúne apenas substantivos formados por sufixos?",
+            "options": [
+              "development, happiness, decision",
+              "useful, careless, reliable",
+              "quickly, easily, carefully",
+              "rewrite, preview, disagree"
+            ],
+            "answer": 0,
+            "explanation": "Os sufixos '-ment', '-ness' e '-sion/-tion' formam substantivos: 'development', 'happiness', 'decision'. As outras opções trazem adjetivos ('-ful', '-less', '-able'), advérbios ('-ly') e verbos com prefixos ('re-', 'pre-', 'dis-')."
+          }
+        ]
+      },
+      {
+        "id": "ing-prevest-04",
+        "title": "Humor, ironia e sentido figurado em tirinhas, charges e memes",
+        "summary": "Muitas questões de inglês do ENEM usam **tirinhas, charges, memes e anúncios** porque exigem ler **além do texto literal**. Nesses gêneros, o sentido está na combinação entre **imagem, fala, contexto** e conhecimento de mundo. Uma **charge** costuma criticar a política ou a sociedade pelas escolhas do cartunista; uma **tirinha** cria humor pela quebra de expectativa no último quadrinho; um **meme** se apoia em referências culturais compartilhadas.\n\nPara interpretar bem, pergunte-se: **quem** fala, **com quem**, **em que situação** e **qual é a intenção** (informar, criticar, ironizar, divertir, convencer)? A **ironia** ocorre quando o falante diz o contrário do que quer transmitir, muitas vezes apoiado no tom ou na imagem: *Great! Another Monday morning!* (em geral, não é entusiasmo de verdade). **Puns** (trocadilhos) exploram palavras com dois sentidos ou sons parecidos: *Why did the scarecrow win an award? Because he was outstanding in his field* — \"outstanding in his field\" significa tanto \"excelente em sua área\" quanto \"destacado no meio do campo\". Entender o humor exige reconhecer ambiguidades, expressões idiomáticas e referências culturais, não apenas traduzir palavra por palavra.",
+        "formulas": [
+          "Perguntas-chave: Who speaks? To whom? Where? What is the intention?",
+          "Gêneros: comic strip (tirinha), cartoon (charge), meme, advertisement, headline",
+          "Ironia: dizer o contrário para criticar ou divertir (Great! Another Monday!)",
+          "Pun = trocadilho com duplo sentido (outstanding in his field = 'excelente' / 'no meio do campo')",
+          "Intenções frequentes: to criticize, to inform, to entertain, to persuade"
+        ],
+        "examples": [
+          "'Great! Another Monday morning meeting!' — A frase costuma ser irônica: o falante reclama da reunião, e não comemora. O 'Great!' carrega o sentido oposto ao literal. — Ótimo! Outra reunião de segunda-feira de manhã!",
+          "'Why did the scarecrow win an award? Because he was outstanding in his field.' — O trocadilho está em 'outstanding in his field': pode significar 'excelente em sua área' ou 'destacado no meio de um campo'. É esse duplo sentido que faz a piada funcionar. — Por que o espantalho ganhou um prêmio? Porque era excelente em sua área / estava destacado no campo."
+        ],
+        "keyPoints": [
+          "Em tirinhas, charges e memes, imagem e texto se completam para criar sentido.",
+          "Identifique quem fala, a situação e a intenção do autor antes de escolher a resposta.",
+          "A ironia diz o contrário do que quer transmitir, apoiada no contexto.",
+          "Puns e expressões idiomáticas dependem do duplo sentido e da cultura."
+        ],
+        "exercises": [
+          {
+            "id": "ing-prevest-04-ex1",
+            "prompt": "Em uma tirinha, o personagem diz \"Perfect! My computer just crashed again\" com expressão de raiva. O tom da fala é:",
+            "options": [
+              "entusiasmado",
+              "irônico",
+              "formal",
+              "científico"
+            ],
+            "answer": 1,
+            "explanation": "Embora 'Perfect!' seja positivo, a situação (o computador travou de novo) e a expressão de raiva mostram que o personagem quer dizer o contrário: o tom é irônico. Não há entusiasmo real, formalidade nem linguagem científica no trecho."
+          },
+          {
+            "id": "ing-prevest-04-ex2",
+            "prompt": "Qual característica é típica de uma charge?",
+            "options": [
+              "Apresentar apenas dados estatísticos sem opinião.",
+              "Traduzir instruções de uso de um produto.",
+              "Listar palavras em ordem alfabética com definições.",
+              "Criticar um fato político ou social por meio de exagero e humor."
+            ],
+            "answer": 3,
+            "explanation": "A charge é um desenho de opinião que usa humor, exagero e elementos visuais para criticar fatos políticos ou sociais. Dados estatísticos, instruções de uso e definições não são a função desse gênero."
+          }
+        ]
+      }
   ]
 }

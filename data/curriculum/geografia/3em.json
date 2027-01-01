@@ -100,6 +100,104 @@
           "explanation": "Estudos mostram que as TIs são as áreas mais preservadas do Brasil, com taxas de desmatamento muito inferiores às de UCs e áreas privadas. A gestão é dos povos indígenas com apoio da FUNAI; não são UCs (geridas pelo ICMBio) nem áreas para mineração/agronegócio (atividades vedadas sem consentimento livre, prévio e informado)."
         }
       ]
+    },
+    {
+      "id": "geo-3em-03",
+      "title": "Riscos naturais, eventos extremos e desastres no Brasil",
+      "summary": "Um **risco natural** é a possibilidade de um fenômeno da natureza — chuva intensa, deslizamento, terremoto, seca — causar danos. O **desastre**, porém, só acontece quando esse fenômeno atinge pessoas, moradias e infraestruturas vulneráveis. Por isso, muitos especialistas preferem falar em desastre socioambiental: não existe desastre puramente natural, pois a ocupação de encostas, a impermeabilização do solo, a falta de drenagem e a pobreza transformam eventos extremos em tragédias.\n\nNo Brasil, os deslizamentos em encostas íngremes são comuns no litoral e nas metrópoles; as enchentes e alagamentos atingem cidades com drenagem insuficiente; as secas castigam o semiárido e a Amazônia; e as queimadas se espalham pelo Cerrado, pela Amazônia e pelo Pantanal. As **mudanças climáticas** tendem a tornar esses eventos mais frequentes e intensos. A prevenção envolve mapeamento de áreas de risco (CPRM), sistemas de alerta (CEMADEN), defesa civil (Lei 12.608/2012), planejamento urbano, drenagem, reflorestamento e educação da população, em vez de apenas reagir depois que a tragédia ocorre.",
+      "formulas": [
+        "Risco natural ≠ desastre: o desastre ocorre quando o evento atinge pessoas e estruturas vulneráveis",
+        "Tipos: geológicos (deslizamentos), hidrológicos (enchentes, secas), meteorológicos (tempestades, ondas de calor), biológicos",
+        "Brasil: deslizamentos em encostas urbanas, enchentes por impermeabilização, secas e queimadas",
+        "Mudanças climáticas aumentam a frequência e a intensidade de eventos extremos",
+        "Gestão de riscos: mapeamento (CPRM), alertas (CEMADEN), Defesa Civil, PNPDEC (Lei 12.608/2012) e planejamento urbano"
+      ],
+      "examples": [
+        "Chuvas de verão no litoral de São Paulo e na Região Serrana do Rio de Janeiro já provocaram centenas de mortes em deslizamentos. Muitas vítimas moravam em encostas íngremes ocupadas de forma irregular, sem drenagem adequada e sem vegetação que segurasse o solo.",
+        "Em vez de apenas reconstruir pontes e casas depois de uma enchente, uma cidade pode adotar alertas de chuva, parques lineares que absorvem água, drenagem eficiente e impedir novas construções em várzeas. Essas medidas de prevenção reduzem perdas humanas e econômicas."
+      ],
+      "keyPoints": [
+        "Desastre é a combinação entre evento natural extremo e vulnerabilidade social.",
+        "O Brasil sofre principalmente com deslizamentos, enchentes, secas e queimadas.",
+        "A ocupação desordenada de encostas e várzeas aumenta o risco de tragédias.",
+        "As mudanças climáticas intensificam chuvas extremas, ondas de calor e secas.",
+        "Prevenção combina mapeamento, alertas, planejamento urbano, infraestrutura verde e educação."
+      ],
+      "exercises": [
+        {
+          "id": "geo-3em-03-ex1",
+          "prompt": "Por que muitos especialistas preferem falar em \"desastre socioambiental\" em vez de \"desastre natural\"?",
+          "options": [
+            "Porque os fenômenos naturais não existem de verdade",
+            "Porque o impacto depende da vulnerabilidade das populações, da ocupação de áreas de risco e da falta de prevenção, e não apenas do fenômeno natural",
+            "Porque todos os desastres são causados exclusivamente pela ação humana",
+            "Porque a ciência ainda não consegue explicar chuvas e deslizamentos"
+          ],
+          "answer": 1,
+          "explanation": "O fenômeno natural (chuva forte, seca, terremoto) é apenas uma parte do risco. O desastre resulta da combinação entre o evento e a vulnerabilidade das pessoas expostas, que envolve moradia, renda, planejamento e infraestrutura. Por isso o termo socioambiental é mais preciso."
+        },
+        {
+          "id": "geo-3em-03-ex2",
+          "prompt": "Qual conjunto de medidas é típico da prevenção de deslizamentos em áreas urbanas de encosta?",
+          "options": [
+            "Estimular a ocupação das vertentes e retirar a vegetação para evitar quedas de árvores",
+            "Construir casas até a beira dos barrancos para economizar espaço",
+            "Aumentar a pavimentação das encostas para que a água escoe mais rápido",
+            "Mapear áreas de risco, impedir novas ocupações, drenar águas, reflorestar vertentes e remover moradias quando necessário"
+          ],
+          "answer": 3,
+          "explanation": "A prevenção combina mapeamento, fiscalização, drenagem, reflorestamento e remoção de famílias em áreas de alto risco para moradias seguras. Retirar a vegetação, pavimentar encostas e permitir ocupações nas bordas aumenta a instabilidade do solo e o risco de deslizamentos."
+        }
+      ]
+    },
+    {
+      "id": "geo-3em-04",
+      "title": "Solos: formação, degradação e conservação no Brasil",
+      "summary": "O **solo** é a camada superficial da crosta terrestre formada pela ação do intemperismo sobre as rochas, misturando minerais, matéria orgânica, água, ar e organismos vivos. Sua formação depende do clima, do relevo, dos organismos, do material de origem e do tempo, e se organiza em **horizontes**: O (matéria orgânica), A (húmus), B (acúmulo de minerais e argila), C (rocha alterada) e R (rocha mãe). A textura — proporção de areia, silte e argila — influencia a retenção de água e de nutrientes. No Brasil, predominam os **latossolos**, muito intemperizados, ácidos e ricos em ferro e alumínio, enquanto a **terra roxa**, derivada do basalto, é fértil.\n\nA erosão é um processo natural, mas é muito acelerada pelo uso inadequado: desmatamento, cultivo morro abaixo, sobrepastoreio e queimadas removem a proteção do solo e abrem caminho para a erosão laminar, os sulcos e as **voçorocas**, que podem atingir o lençol freático. No semiárido, a retirada da caatinga favorece a **desertificação**; no Sudoeste do Rio Grande do Sul, ocorre a **arenização**. Práticas como curvas de nível, terraceamento, plantio direto, rotação de culturas, adubação verde e integração lavoura-pecuária-floresta ajudam a conservar os solos, essenciais para a produção de alimentos e para a regulação do clima.",
+      "formulas": [
+        "Solo = intemperismo da rocha + matéria orgânica + água + ar + organismos, organizado em horizontes O, A, B, C e R",
+        "Fatores de formação: clima, relevo, organismos, material de origem e tempo",
+        "Latossolos: muito intemperizados, ácidos, ricos em ferro e alumínio; terra roxa (basalto) é fértil",
+        "Erosão: laminar → sulcos → voçorocas; desertificação no semiárido; arenização no Sudoeste do RS",
+        "Conservação: curvas de nível, terraceamento, plantio direto, rotação de culturas, ILPF e recuperação de pastagens"
+      ],
+      "examples": [
+        "A terra roxa formou-se da decomposição do basalto, rocha vulcânica comum no sul do Brasil. No norte do Paraná e no oeste de São Paulo, esses solos férteis favoreceram a expansão do café e, mais tarde, da soja.",
+        "Em uma lavoura de relevo ondulado, plantar seguindo as curvas de nível e manter terraços reduz a velocidade da enxurrada. Assim a água infiltra mais no solo, a erosão diminui e os nutrientes não são levados para os rios, protegendo também a qualidade da água."
+      ],
+      "keyPoints": [
+        "O solo resulta do intemperismo das rochas misturado à matéria orgânica e aos organismos, organizado em horizontes.",
+        "Clima, relevo, organismos, material de origem e tempo são os fatores de formação do solo.",
+        "Latossolos são comuns no Brasil, e a terra roxa destaca-se pela fertilidade.",
+        "Desmatamento e cultivo inadequado aceleram a erosão, a desertificação e a arenização.",
+        "Terraceamento, plantio direto, rotação de culturas e ILPF são práticas de conservação do solo."
+      ],
+      "exercises": [
+        {
+          "id": "geo-3em-04-ex1",
+          "prompt": "A voçoroca é um estágio avançado de:",
+          "options": [
+            "Acúmulo de matéria orgânica na superfície do solo",
+            "Compactação do solo por excesso de pastoreio",
+            "Erosão hídrica concentrada, com grandes sulcos profundos que podem atingir o lençol freático",
+            "Salinização de solos irrigados em regiões úmidas"
+          ],
+          "answer": 2,
+          "explanation": "As voçorocas são ravinas muito grandes escavadas pela água da enxurrada, que podem atingir o lençol freático e avançar sobre estradas e casas. Resultam da concentração do escoamento superficial, geralmente ligada ao desmatamento e ao uso inadequado do solo."
+        },
+        {
+          "id": "geo-3em-04-ex2",
+          "prompt": "Qual conjunto de práticas reduz a erosão em áreas agrícolas de relevo ondulado?",
+          "options": [
+            "Plantio morro abaixo e remoção da vegetação nativa das encostas",
+            "Terraceamento, curvas de nível, plantio direto e rotação de culturas",
+            "Aração intensiva no sentido da encosta e queima dos restos culturais",
+            "Irrigação por inundação contínua e monocultura sem cobertura do solo"
+          ],
+          "answer": 1,
+          "explanation": "Terraceamento e curvas de nível diminuem a velocidade da enxurrada; plantio direto mantém palha e cobertura; rotação de culturas melhora a estrutura e a fertilidade do solo. Plantio morro abaixo, queimadas e solo exposto aceleram a erosão."
+        }
+      ]
     }
   ]
 }

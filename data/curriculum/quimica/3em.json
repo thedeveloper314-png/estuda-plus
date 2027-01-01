@@ -95,6 +95,104 @@
           "explanation": "Pela diluição, M₁V₁ = M₂V₂: 0,2 × 100 = M₂ × 400, logo M₂ = 20/400 = 0,05 mol/L. O volume quadruplicou, então a concentração caiu para um quarto (0,05 mol/L)."
         }
       ]
+    },
+    {
+      "id": "qui-3em-03",
+      "title": "Gases: leis dos gases e equação de Clapeyron",
+      "summary": "Um gás é formado por partículas muito afastadas, em movimento constante e desordenado. No modelo de gás ideal, as partículas têm volume desprezível e não exercem forças de atração umas sobre as outras; esse modelo funciona bem a baixas pressões e temperaturas não muito baixas. As variáveis de estado são pressão (P), volume (V) e temperatura absoluta (T), sempre em kelvin: T(K) = T(°C) + 273.\n\nAs leis dos gases descrevem transformações em que uma grandeza permanece constante. Pela lei de Boyle, a temperatura constante, P₁V₁ = P₂V₂. Pela lei de Charles, a pressão constante, V₁/T₁ = V₂/T₂. Pela lei de Gay-Lussac, a volume constante, P₁/T₁ = P₂/T₂. Reunindo as três, temos a lei combinada P₁V₁/T₁ = P₂V₂/T₂. A equação de estado de Clapeyron, PV = nRT, relaciona as três variáveis com a quantidade de gás (n, em mols), usando R = 0,082 atm·L/(mol·K). Nas CNTP (273 K e 1 atm), 1 mol de gás ideal ocupa cerca de 22,4 L. Em misturas gasosas, a lei de Dalton diz que a pressão total é a soma das pressões parciais: P(total) = P₁ + P₂ + ... .",
+      "formulas": [
+        "T(K) = T(°C) + 273; 1 atm = 760 mmHg = 101.325 Pa",
+        "Lei combinada: P₁V₁/T₁ = P₂V₂/T₂",
+        "PV = nRT, com R = 0,082 atm·L/(mol·K)",
+        "Nas CNTP (273 K e 1 atm), 1 mol de gás ideal ocupa 22,4 L",
+        "Lei de Dalton: P(total) = P₁ + P₂ + ... (soma das pressões parciais)"
+      ],
+      "examples": [
+        "Um gás ocupa 2,0 L a 27 °C e 1 atm. Se for aquecido a 127 °C mantendo a pressão constante, qual será o novo volume? Primeiro convertemos as temperaturas: T₁ = 27 + 273 = 300 K e T₂ = 127 + 273 = 400 K. Pela lei de Charles: V₁/T₁ = V₂/T₂, então 2,0/300 = V₂/400, o que dá V₂ ≈ 2,67 L. O volume aumenta porque a temperatura absoluta também aumentou.",
+        "Qual é a pressão exercida por 2 mols de gás ideal em um recipiente de 10 L a 300 K? Usando PV = nRT com R = 0,082 atm·L/(mol·K): P = nRT/V = (2 × 0,082 × 300)/10 = 4,92 atm. Se o mesmo recipiente tivesse apenas 1 mol, a pressão seria a metade, 2,46 atm, pois pressão e quantidade de gás são diretamente proporcionais a volume e temperatura constantes."
+      ],
+      "keyPoints": [
+        "Nas leis dos gases, a temperatura deve ser usada em kelvin.",
+        "Lei combinada: P₁V₁/T₁ = P₂V₂/T₂ para uma transformação de gás ideal.",
+        "PV = nRT relaciona pressão, volume, quantidade de matéria e temperatura absoluta.",
+        "Nas CNTP, 1 mol de gás ideal ocupa aproximadamente 22,4 L.",
+        "Em misturas gasosas, a pressão total é a soma das pressões parciais (lei de Dalton)."
+      ],
+      "exercises": [
+        {
+          "id": "qui-3em-03-ex1",
+          "prompt": "Um gás ocupa 3,0 L a 300 K e 1 atm. Sob pressão constante, ele é aquecido até 600 K. Qual é o novo volume?",
+          "options": [
+            "1,5 L",
+            "3,0 L",
+            "6,0 L",
+            "9,0 L"
+          ],
+          "answer": 2,
+          "explanation": "A pressão constante, vale a lei de Charles: V₁/T₁ = V₂/T₂. Assim, 3,0/300 = V₂/600, e V₂ = 3,0 × 600/300 = 6,0 L. Como a temperatura absoluta dobrou, o volume também dobrou. O valor 1,5 L seria o resultado de inverter a relação, e 9,0 L de multiplicar por 3."
+        },
+        {
+          "id": "qui-3em-03-ex2",
+          "prompt": "Um recipiente de 10 L contém 2 mols de gás ideal a 300 K. Qual é a pressão aproximada do gás? (R = 0,082 atm·L/(mol·K))",
+          "options": [
+            "2,46 atm",
+            "4,92 atm",
+            "9,84 atm",
+            "0,49 atm"
+          ],
+          "answer": 1,
+          "explanation": "Pela equação PV = nRT, temos P = nRT/V. Substituindo: P = (2 × 0,082 × 300)/10 = 49,2/10 = 4,92 atm. O valor 2,46 atm corresponde a 1 mol, e 9,84 atm corresponderia ao dobro da quantidade de gás. O valor 0,49 atm surgiria de um erro de potência de dez."
+        }
+      ]
+    },
+    {
+      "id": "qui-3em-04",
+      "title": "Propriedades coligativas: por que o sal derrete o gelo?",
+      "summary": "As propriedades coligativas são alterações do solvente causadas por partículas de soluto não volátil. Elas dependem apenas da quantidade de partículas de soluto em relação ao solvente, e não da natureza da substância dissolvida. O soluto dificulta a passagem das moléculas do solvente para o vapor e para a rede cristalina, o que diminui a pressão de vapor (tonoscopia), eleva a ebulição (ebulioscopia), abaixa o congelamento (crioscopia) e provoca a pressão osmótica (osmoscopia).\n\nSolutos iônicos se dissociam e geram mais partículas. O fator de van't Hoff (i) indica essa multiplicação: i = 1 para solutos moleculares, i ≈ 2 para NaCl e i ≈ 3 para CaCl₂. Para a água, Δθe = Ke × W × i, com Ke ≈ 0,52 °C·kg/mol, e Δθc = Kc × W × i, com Kc ≈ 1,86 °C·kg/mol, em que W é a molalidade (mol de soluto por kg de solvente). A osmose é a passagem espontânea do solvente, através de uma membrana semipermeável, do meio menos concentrado em partículas para o mais concentrado; a pressão osmótica é π = M × R × T × i. Esses efeitos explicam o sal no gelo, o soro fisiológico e a conservação em salmoura.",
+      "formulas": [
+        "Ebulioscopia: Δθe = Ke × W × i (Ke da água ≈ 0,52 °C·kg/mol)",
+        "Crioscopia: Δθc = Kc × W × i (Kc da água ≈ 1,86 °C·kg/mol)",
+        "Molalidade: W = n(soluto) / massa(solvente em kg)",
+        "Fator de van't Hoff: NaCl → i ≈ 2; CaCl₂ → i ≈ 3",
+        "Pressão osmótica: π = M × R × T × i"
+      ],
+      "examples": [
+        "Ao espalhar sal grosso (NaCl) em uma calçada com gelo, a água derretida forma uma solução salgada. Se houver 1 mol de NaCl (58,5 g) em 1 kg de água, W = 1 mol/kg e i ≈ 2: Δθc = 1,86 × 1 × 2 = 3,72 °C. Assim, a solução congela a aproximadamente −3,72 °C. Em temperaturas não muito abaixo de zero, o gelo derrete; em frio muito intenso, o sal deixa de ser eficaz.",
+        "Ao cozinhar macarrão, muita gente acredita que salgar a água faz ferver mais rápido. O efeito existe, mas é pequeno: 5 g de NaCl (cerca de 0,086 mol) em 1 kg de água correspondem a W ≈ 0,086 mol/kg. Então Δθe = 0,52 × 0,086 × 2 ≈ 0,09 °C, ou seja, a água ferve perto de 100,09 °C. Isso não acelera de forma perceptível o cozimento; o sal é usado principalmente pelo sabor."
+      ],
+      "keyPoints": [
+        "Efeitos coligativos dependem do número de partículas de soluto, não do tipo de soluto.",
+        "Soluto não volátil reduz a pressão de vapor, eleva a ebulição e abaixa o congelamento.",
+        "Solutos iônicos se dissociam e geram mais partículas, o que aumenta o efeito (fator i).",
+        "Osmose é a passagem de solvente do meio menos concentrado para o mais concentrado.",
+        "Aplicações: salgar gelo, soro fisiológico, conservas em salmoura e aditivos em radiadores."
+      ],
+      "exercises": [
+        {
+          "id": "qui-3em-04-ex1",
+          "prompt": "Entre as soluções aquosas abaixo, todas na mesma molalidade, qual deve apresentar o menor ponto de congelamento?",
+          "options": [
+            "Sacarose (C₁₂H₂₂O₁₁)",
+            "Glicose (C₆H₁₂O₆)",
+            "NaCl",
+            "CaCl₂"
+          ],
+          "answer": 3,
+          "explanation": "O abaixamento do ponto de congelamento depende do número de partículas dissolvidas. Sacarose e glicose são moleculares e formam i ≈ 1 partícula; o NaCl se dissocia em 2 íons (i ≈ 2); o CaCl₂ se dissocia em 1 Ca²⁺ e 2 Cl⁻, formando 3 partículas (i ≈ 3). Por isso o CaCl₂ provoca o maior abaixamento e o menor ponto de congelamento."
+        },
+        {
+          "id": "qui-3em-04-ex2",
+          "prompt": "Por que o soro fisiológico aplicado na veia deve ter concentração de partículas próxima à do sangue?",
+          "options": [
+            "Para que a osmose não faça as hemácias perderem ou ganharem água em excesso.",
+            "Para aumentar o pH do sangue e facilitar a circulação.",
+            "Para que a solução congele mais facilmente dentro das veias.",
+            "Porque o sal funciona como catalisador das reações do sangue."
+          ],
+          "answer": 0,
+          "explanation": "Se o soro tivesse menos partículas que o interior das hemácias (meio hipotônico), a água entraria nas células e elas poderiam inchar e romper. Se tivesse mais partículas (meio hipertônico), a água sairia e as hemácias murchariam. Por isso o soro fisiológico (NaCl a 0,9%) é aproximadamente isotônico em relação ao sangue."
+        }
+      ]
     }
   ]
 }

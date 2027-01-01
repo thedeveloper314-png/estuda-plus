@@ -97,6 +97,103 @@
           "explanation": "A média aritmética soma todos os valores e divide pela quantidade, por isso um valor muito alto puxa o resultado para cima. A mediana depende apenas da posição central após a ordenação e sofre menos com extremos; a moda é o valor mais frequente e a frequência absoluta é uma contagem."
         }
       ]
+    },
+    {
+      "id": "fin-prevest-03",
+      "title": "Parcelamento, atraso e financiamento em questões do ENEM: analisando propostas de pagamento",
+      "summary": "Questões do ENEM sobre finanças raramente pedem só aplicar a fórmula: elas apresentam uma situação de compra ou contrato e pedem para comparar propostas. O primeiro passo é organizar os dados em uma tabela: valor à vista, valor da parcela, número de parcelas, entrada, taxa de juros, multa e prazo. Muitas vezes, o total pago no parcelamento é a parcela multiplicada pelo número de parcelas, e a diferença em relação ao preço à vista mostra o custo do crédito.\n\nEm situações de atraso, podem aparecer juros de mora e multa, que incidem sobre o valor em atraso e devem ser calculados separadamente do preço original. Em financiamentos, compare o valor total pago e o comprometimento da renda antes de decidir. Também vale desconfiar de alternativas com parcelas pequenas e prazos muito longos: a redução do valor mensal pode esconder juros maiores no total. Ao final, confira se a resposta tem unidade, período e arredondamento compatíveis com a pergunta, e se as contas fazem sentido com uma estimativa rápida.",
+      "formulas": [
+        "Total parcelado = valor da entrada + valor da parcela × número de parcelas.",
+        "Custo do crédito = total parcelado − preço à vista.",
+        "Custo do crédito (%) = custo do crédito ÷ preço à vista × 100%.",
+        "Juros de atraso (simples) = valor em atraso × taxa mensal × número de meses de atraso.",
+        "Comprometimento da renda = parcela ÷ renda mensal × 100%."
+      ],
+      "examples": [
+        "Um produto custa R$ 1.000,00 à vista ou em 5 parcelas de R$ 220,00, com entrada de R$ 100,00. O total parcelado é 100 + 5 × 220 = R$ 1.200,00. O custo do crédito é R$ 200,00, ou 20% sobre o preço à vista.",
+        "Uma conta de R$ 300,00 atrasou 2 meses, com juros de 2% ao mês sobre o valor em atraso. Os juros são 300 × 0,02 × 2 = R$ 12,00, e o valor final fica R$ 312,00, sem considerar multa e outros encargos."
+      ],
+      "keyPoints": [
+        "Organize os dados da proposta: entrada, parcela, número de parcelas e preço à vista.",
+        "Total parcelado = entrada + parcela × número de parcelas.",
+        "Custo do crédito é a diferença entre o total parcelado e o preço à vista.",
+        "Juros de atraso incidem sobre o valor em atraso, geralmente em regime simples.",
+        "Desconfie de parcelas pequenas com prazos longos e confira o total pago."
+      ],
+      "exercises": [
+        {
+          "id": "fin-prevest-03-ex1",
+          "prompt": "Uma loja anuncia uma televisão por R$ 1.500,00 à vista ou em 10 parcelas de R$ 180,00, sem entrada. Qual é o custo do crédito em porcentagem sobre o preço à vista?",
+          "options": [
+            "18%",
+            "20%",
+            "30%",
+            "180%"
+          ],
+          "answer": 1,
+          "explanation": "O total parcelado é 10 × 180 = R$ 1.800,00. O custo do crédito é 1.800 − 1.500 = R$ 300,00. Em porcentagem sobre o preço à vista: 300 ÷ 1.500 = 0,20 = 20%. A alternativa 18% confunde o valor da parcela com a taxa, e 180% viria de dividir 1.800 por 1.000."
+        },
+        {
+          "id": "fin-prevest-03-ex2",
+          "prompt": "Uma pessoa atrasou uma parcela de R$ 400,00 por 3 meses. Os juros de mora são de 1% ao mês sobre o valor em atraso, em regime simples. Qual é o valor total dos juros?",
+          "options": [
+            "R$ 4,00",
+            "R$ 8,00",
+            "R$ 12,00",
+            "R$ 412,00"
+          ],
+          "answer": 2,
+          "explanation": "Em juros simples, J = C × i × t = 400 × 0,01 × 3 = R$ 12,00. R$ 4,00 seria o juro de apenas um mês, e R$ 8,00, de dois meses. R$ 412,00 seria o valor total pago incluindo o principal, não apenas os juros."
+        }
+      ]
+    },
+    {
+      "id": "fin-prevest-04",
+      "title": "Crescimento linear e exponencial em gráficos de finanças: leitura e modelagem no ENEM",
+      "summary": "Muitas questões do ENEM apresentam gráficos e tabelas com valores que crescem ao longo do tempo e pedem para identificar o tipo de crescimento ou fazer previsões. No **crescimento linear**, uma mesma quantidade é somada a cada período, como nos juros simples ou em uma poupança mensal fixa sem rendimento: a função é do tipo y = a + bx. No **crescimento exponencial**, o valor é multiplicado por um fator constante a cada período, como nos juros compostos: a função é do tipo y = a × (1 + i)^t.\n\nPara interpretar esses gráficos, observe se os pontos formam uma reta ou uma curva que fica cada vez mais inclinada. Calcule a diferença entre valores consecutivos (se for constante, o crescimento é linear) e a razão entre eles (se for constante, é exponencial). Cuidado com gráficos que começam no zero e com escalas diferentes nos eixos: uma curva pode parecer explosiva só por causa da escala. Em questões de previsão, use os dados fornecidos e desconfie de extrapolações para prazos muito longos, pois modelos são simplificações da realidade.",
+      "formulas": [
+        "Função afim (crescimento linear): y = a + bx, em que a é o valor inicial e b é a variação constante por período.",
+        "Crescimento exponencial: y = a × (1 + i)^t, em que i é a taxa por período e t o número de períodos.",
+        "Diferença constante entre valores consecutivos → crescimento linear; razão constante → crescimento exponencial.",
+        "Juros simples são lineares no tempo; juros compostos são exponenciais no tempo."
+      ],
+      "examples": [
+        "Uma aplicação de R$ 1.000,00 a 10% ao mês: em juros simples, os saldos nos meses 0, 1, 2 e 3 são 1.000, 1.100, 1.200 e 1.300 (diferença constante de R$ 100,00, reta). Em juros compostos, são 1.000, 1.100, 1.210 e 1.331 (razão constante de 1,10, curva exponencial).",
+        "Um gráfico mostra o valor de uma dívida nos meses 0, 1, 2 e 3: 500, 550, 605 e 665,50. As razões são 550 ÷ 500 = 1,10; 605 ÷ 550 = 1,10; 665,50 ÷ 605 = 1,10. Há crescimento exponencial de 10% ao mês, e não linear."
+      ],
+      "keyPoints": [
+        "Crescimento linear soma uma variação constante por período (reta; juros simples).",
+        "Crescimento exponencial multiplica por um fator constante por período (curva; juros compostos).",
+        "Diferenças constantes indicam linearidade; razões constantes indicam exponencialidade.",
+        "Leia atentamente a escala dos eixos e a origem dos gráficos.",
+        "Previsões são estimativas baseadas em modelos e nos dados disponíveis."
+      ],
+      "exercises": [
+        {
+          "id": "fin-prevest-04-ex1",
+          "prompt": "Uma sequência de valores nos meses 0, 1, 2 e 3 é: 200, 220, 242 e 266,20. Qual é o tipo de crescimento e a taxa por período?",
+          "options": [
+            "Linear, com aumento de R$ 20,00 por mês.",
+            "Linear, com aumento de 10% ao mês.",
+            "Exponencial, com crescimento de 10% ao mês.",
+            "Exponencial, com crescimento de 20% ao mês."
+          ],
+          "answer": 2,
+          "explanation": "As razões entre valores consecutivos são constantes: 220 ÷ 200 = 1,10; 242 ÷ 220 = 1,10; 266,20 ÷ 242 = 1,10. Isso indica crescimento exponencial de 10% ao mês. As diferenças (20, 22 e 24,20) aumentam, então não é linear; o primeiro aumento de R$ 20,00 não se repete."
+        },
+        {
+          "id": "fin-prevest-04-ex2",
+          "prompt": "Em um gráfico, o saldo de uma aplicação em juros simples de R$ 500,00 a 4% ao mês é mostrado ao longo do tempo. Que forma o gráfico deve ter?",
+          "options": [
+            "Uma curva exponencial, pois todo juro cresce exponencialmente.",
+            "Uma reta crescente, pois a cada mês o saldo aumenta R$ 20,00.",
+            "Uma reta decrescente, pois o saldo diminui todo mês.",
+            "Uma curva que sobe e depois desce, pois os juros param de incidir."
+          ],
+          "answer": 1,
+          "explanation": "Em juros simples, o juro mensal é constante: 4% de R$ 500,00 = R$ 20,00 por mês. O saldo é M = 500 + 20t, uma função afim, cujo gráfico é uma reta crescente. A curva exponencial aparece nos juros compostos, em que o juro incide sobre o saldo acumulado."
+        }
+      ]
     }
   ]
 }

@@ -95,6 +95,102 @@
           "explanation": "Ao definir um termo da própria língua, o dicionário usa a linguagem para falar de si mesma, o que caracteriza a função metalinguística. A função referencial informaria fatos do mundo; a poética destacaria a forma; a fática, o contato."
         }
       ]
+    },
+    {
+      "id": "por-1em-03",
+      "title": "Preposições e conjunções: os conectivos que ligam ideias e sentidos",
+      "summary": "As preposições são palavras invariáveis que ligam dois termos de uma oração, estabelecendo entre eles uma relação de sentido: 'Livro de histórias' (conteúdo), 'Foi a Recife' (lugar), 'Falou com calma' (modo). As principais são a, ante, após, até, com, contra, de, desde, em, entre, para, per, perante, por, sem, sob, sobre, trás. Elas se combinam com artigos e pronomes, formando contrações (do, da, no, na, ao, à, pelo, pela) e combinações (ao, aos).\n\nAs conjunções, também invariáveis, ligam palavras ou orações. As coordenadas unem orações independentes: aditivas (e, nem), adversativas (mas, porém, todavia), alternativas (ou, ora... ora), conclusivas (logo, portanto) e explicativas (pois, porque). As subordinativas ligam uma oração dependente à principal, indicando causa (porque, já que), condição (se, caso), concessão (embora, ainda que), tempo (quando, assim que), finalidade (para que), consequência (tão... que), comparação (como) e conformidade (conforme). Trocar um conectivo muda o sentido: 'Estudei, mas passei' (oposição) é diferente de 'Estudei, portanto passei' (conclusão). Em textos e provas, reconhecer o valor do conectivo é decisivo para a coesão e para a interpretação.",
+      "formulas": [
+        "Preposição = palavra invariável que liga termos e estabelece relações de sentido (lugar, posse, modo, finalidade).",
+        "Contração = preposição + artigo ou pronome: de + a = da; em + o = no; a + a = à.",
+        "Coordenadas: aditivas (e), adversativas (mas), alternativas (ou), conclusivas (logo), explicativas (pois).",
+        "Subordinativas: causa (porque), condição (se), concessão (embora), tempo (quando), finalidade (para que), consequência (tão... que), comparação (como), conformidade (conforme)."
+      ],
+      "examples": [
+        "'Estudou muito, porém não foi aprovado.' A conjunção 'porém' é coordenada adversativa e marca oposição entre as duas orações; se fosse 'portanto', a relação passaria a ser de conclusão.",
+        "'Embora estivesse chovendo, o jogo continuou.' A conjunção 'embora' introduz uma oração subordinativa concessiva: admite um fato contrário ao que se esperaria, mas não impede que a ação principal ocorra."
+      ],
+      "keyPoints": [
+        "Preposições ligam termos e expressam relações de sentido; são invariáveis.",
+        "Contrações e combinações unem preposição a artigo ou pronome (do, no, ao, pelo).",
+        "Conjunções coordenativas ligam orações independentes: adição, oposição, alternância, conclusão e explicação.",
+        "Conjunções subordinativas marcam causa, condição, concessão, tempo, finalidade, consequência, comparação e conformidade.",
+        "Trocar o conectivo altera o sentido do texto."
+      ],
+      "exercises": [
+        {
+          "id": "por-1em-03-ex1",
+          "prompt": "Em 'Ele saiu cedo, embora estivesse chovendo muito', a palavra 'embora' é uma conjunção:",
+          "options": [
+            "coordenada aditiva, pois soma duas ideias.",
+            "coordenada conclusiva, pois conclui o raciocínio.",
+            "subordinativa concessiva, pois introduz um fato contrário que não impede a ação principal.",
+            "subordinativa condicional, pois expressa uma hipótese."
+          ],
+          "answer": 2,
+          "explanation": "'Embora' introduz uma oração subordinativa adverbial concessiva: a chuva forte seria um obstáculo, mas não impediu a saída. Não soma nem conclui ideias (coordenadas) e não indica condição, como 'se'."
+        },
+        {
+          "id": "por-1em-03-ex2",
+          "prompt": "Em qual alternativa a preposição 'de' estabelece uma relação de matéria (do que é feito), e não de posse ou assunto?",
+          "options": [
+            "O caderno de Maria ficou na sala.",
+            "Comprei um anel de prata na feira.",
+            "A história do menino emocionou a todos.",
+            "Falei de você para os colegas."
+          ],
+          "answer": 1,
+          "explanation": "Em 'anel de prata', a preposição 'de' indica a matéria que compõe o anel. Em A e C, 'de' indica posse ('de Maria', 'do menino'); em D, indica assunto (falar sobre alguém). A preposição muda de valor conforme o termo que liga."
+        }
+      ]
+    },
+    {
+      "id": "por-1em-04",
+      "title": "Quinhentismo, Barroco e Arcadismo: das crônicas de viagem ao bucolismo",
+      "summary": "Antes do Romantismo, a literatura em língua portuguesa no Brasil passou por três grandes momentos. No Quinhentismo (século XVI), os textos foram escritos por portugueses que aqui chegavam: são os relatos de viagem, as cartas e as crônicas sobre a terra e os povos originários, como a Carta de Pero Vaz de Caminha, além da poesia de catequese de José de Anchieta. Esses escritos tinham objetivo informativo e religioso, não literário no sentido atual.\n\nNo Barroco (séculos XVII e XVIII), a arte expressa o conflito entre fé e razão, espírito e matéria, próprio da Contrarreforma católica. O maior nome é Gregório de Matos, o 'Boca do Inferno', que escreveu poesia religiosa, lírica, erótica e satírica, ao lado do padre Antônio Vieira, mestre dos sermões. O Barroco usa o cultismo (jogo de imagens e metáforas rebuscadas) e o conceptismo (raciocínio lógico e jogo de ideias). Já o Arcadismo, ou Neoclassicismo (segunda metade do século XVIII), valoriza a simplicidade, a razão e a vida no campo: os árcades adotam pseudônimos poéticos, como 'Glauceste Satúrnio' (Cláudio Manuel da Costa), e celebram pastores e ninfas. Tomás Antônio Gonzaga ('Dirceu') escreveu 'Marília de Dirceu' e 'Cartas chilenas'; Basílio da Gama, 'O Uraguai'.",
+      "formulas": [
+        "Quinhentismo (séc. XVI): cartas, crônicas de viagem e catequese; objetivo informativo e religioso.",
+        "Barroco (séc. XVII–XVIII): conflito fé x razão; cultismo (imagens) e conceptismo (lógica); Gregório de Matos e Padre Antônio Vieira.",
+        "Arcadismo (2ª metade do séc. XVIII): simplicidade, razão, bucolismo e pseudônimos poéticos.",
+        "Arcadismo: Cláudio Manuel da Costa (Glauceste Satúrnio), Tomás Antônio Gonzaga (Dirceu), Basílio da Gama."
+      ],
+      "examples": [
+        "Na Carta de Pero Vaz de Caminha, a descrição da nova terra e dos indígenas atende ao interesse de informar o rei de Portugal sobre a colônia: é literatura de informação, típica do Quinhentismo.",
+        "Nos sonetos de Gregório de Matos, as antíteses e o jogo de contrários (espírito/carne, pecado/salvação) revelam o conflito barroco entre o desejo terreno e a busca de salvação espiritual."
+      ],
+      "keyPoints": [
+        "Quinhentismo: crônicas de viagem, cartas e catequese, com objetivo informativo e religioso.",
+        "Barroco: conflito entre fé e razão, cultismo e conceptismo; Gregório de Matos e Antônio Vieira.",
+        "Arcadismo: simplicidade, razão, bucolismo e pseudônimos poéticos.",
+        "Principais árcades: Cláudio Manuel da Costa, Tomás Antônio Gonzaga e Basílio da Gama.",
+        "Cada escola reflete seu contexto histórico: expansão marítima, Contrarreforma e Iluminismo."
+      ],
+      "exercises": [
+        {
+          "id": "por-1em-04-ex1",
+          "prompt": "Qual característica pertence ao Arcadismo?",
+          "options": [
+            "Predomínio de imagens rebuscadas e do jogo de ideias, típico do cultismo e do conceptismo.",
+            "Uso de pseudônimos poéticos e valorização da vida simples no campo, com pastores e ninfas.",
+            "Crônicas de viagem sobre a terra recém-descoberta com objetivo de informar Portugal.",
+            "Exaltação do nacionalismo e da identidade brasileira por meio do indianismo romântico."
+          ],
+          "answer": 1,
+          "explanation": "O Arcadismo recuperou ideais clássicos de simplicidade e equilíbrio, cantou a vida no campo e adotou pseudônimos, como Dirceu (Gonzaga). A é barroca; C é do Quinhentismo; D é uma característica do Romantismo."
+        },
+        {
+          "id": "por-1em-04-ex2",
+          "prompt": "Os sonetos de Gregório de Matos que opõem o desejo terreno à salvação da alma expressam qual conflito típico do Barroco?",
+          "options": [
+            "O conflito entre o idealismo romântico e a realidade burguesa.",
+            "O conflito entre o culto à forma perfeita e o cientificismo do século XIX.",
+            "O conflito entre o desejo terreno e a busca de salvação espiritual, marcado pela tensão entre corpo e alma.",
+            "O conflito entre o nacionalismo ufanista e a crítica à escravidão."
+          ],
+          "answer": 2,
+          "explanation": "A poesia religiosa de Gregório de Matos mostra o eu dividido entre o pecado e a salvação, entre o corpo e a alma, característica do homem barroco marcado pela Contrarreforma. As demais alternativas descrevem Romantismo, Parnasianismo e Realismo."
+        }
+      ]
     }
   ]
 }

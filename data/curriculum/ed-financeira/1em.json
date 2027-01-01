@@ -97,6 +97,102 @@
           "explanation": "J = C × i × t = 500 × 0,02 × 5 = R$ 50,00. O montante seria R$ 550,00, mas a pergunta pede apenas os juros. R$ 25,00 corresponderia a 5 meses com taxa de 1% ao mês."
         }
       ]
+    },
+    {
+      "id": "fin-1em-03",
+      "title": "Golpes financeiros e promessas fáceis: apostas, pirâmides e falsos investimentos",
+      "summary": "Na internet, promessas de dinheiro fácil aparecem de várias formas: perfis que mostram carros e viagens, **pirâmides financeiras**, falsos investimentos com retorno garantido, jogos de azar e apostas online apresentadas como fonte de renda. A pirâmide financeira funciona quando os primeiros participantes são pagos com o dinheiro de novos entrantes, e não com lucro real de um negócio. Quando faltam novos participantes, o esquema desmorona e a maioria perde tudo. Já as apostas são jogos de azar com resultado incerto e regras que favorecem a casa no longo prazo.\n\nAlguns sinais de alerta são comuns: promessa de lucro alto e garantido, urgência para decidir, segredo, necessidade de recrutar pessoas, ausência de registro em órgãos oficiais e pedido de pagamento por Pix para contas pessoais. Educação financeira não é aprender a ficar rico rápido, mas entender risco, causa e consequência das decisões. Antes de investir ou gastar em qualquer serviço, pesquise a instituição, converse com seus pais ou responsáveis e desconfie de influenciadores que exibem resultados sem mostrar os riscos e os custos. Nenhuma aplicação séria garante rendimentos.",
+      "formulas": [
+        "Pirâmide financeira: quem entra depois sustenta o pagamento de quem entrou antes.",
+        "Sinal de alerta: retorno garantido + urgência + indicação de amigos = risco alto de golpe.",
+        "Jogo de azar: resultado incerto; a casa tem vantagem matemática no longo prazo.",
+        "Antes de investir: verificar registro em órgãos oficiais e conversar com os responsáveis."
+      ],
+      "examples": [
+        "Um esquema promete dobrar o valor investido em 30 dias se a pessoa indicar duas amigas. Como não há produção de bens ou serviços que gere lucro, os pagamentos só funcionam enquanto novas pessoas entram. Quando as indicações param, o esquema quebra e quem entrou por último perde o dinheiro.",
+        "Um perfil nas redes sociais mostra alguém ganhando R$ 1.000,00 por dia em apostas e pede uma taxa de acesso de R$ 50,00. O ganho mostrado é publicidade, não um resultado típico. Apostar não é investir: o valor colocado em jogo pode ser perdido por completo, e adolescentes não podem apostar nem devem ver isso como plano de renda."
+      ],
+      "keyPoints": [
+        "Promessas de lucro alto e garantido são o principal sinal de golpe financeiro.",
+        "Pirâmides financeiras pagam antigos participantes com o dinheiro de novos.",
+        "Apostas são jogos de azar, não investimentos, e envolvem risco de perda total.",
+        "Verifique se a instituição é autorizada e desconfie de urgência e pressão.",
+        "Envolva pai, mãe ou responsável antes de aplicar ou gastar dinheiro em qualquer oferta."
+      ],
+      "exercises": [
+        {
+          "id": "fin-1em-03-ex1",
+          "prompt": "Qual característica indica que uma proposta tem risco de ser uma pirâmide financeira?",
+          "options": [
+            "Exigir o pagamento de uma taxa para entrar e prometer lucro alto e garantido pela indicação de novas pessoas.",
+            "Oferecer informações claras sobre taxas e riscos.",
+            "Ser regulada e fiscalizada por órgão oficial.",
+            "Ter regras escritas e recomendar a diversificação."
+          ],
+          "answer": 0,
+          "explanation": "Pirâmides financeiras dependem da entrada constante de novas pessoas para pagar as anteriores, por isso estimulam indicações e prometem ganhos garantidos. Transparência sobre taxas e riscos, fiscalização oficial e diversificação são características de investimentos legítimos, não de golpes."
+        },
+        {
+          "id": "fin-1em-03-ex2",
+          "prompt": "Um influenciador promete que um investimento rende 15% por semana, sem risco. Qual é a atitude mais adequada?",
+          "options": [
+            "Investir todo o dinheiro da mesada imediatamente.",
+            "Pedir empréstimo aos amigos para investir mais.",
+            "Desconfiar da promessa, pesquisar a instituição em canais oficiais e conversar com os pais ou responsáveis.",
+            "Acreditar, porque ele mostra prints de ganhos nas redes sociais."
+          ],
+          "answer": 2,
+          "explanation": "Rendimento alto e garantido em pouco tempo é um forte sinal de golpe: investimentos sérios envolvem risco e não prometem lucro certo. Prints e vídeos podem ser falsificados ou mostrar apenas casos isolados. O correto é pesquisar a instituição em canais oficiais e envolver os responsáveis antes de qualquer decisão."
+        }
+      ]
+    },
+    {
+      "id": "fin-1em-04",
+      "title": "Poupar para uma meta com aportes mensais: juros compostos em ação",
+      "summary": "Quando guardamos dinheiro todos os meses para um objetivo, os **juros compostos** atuam sobre o valor acumulado, que já inclui os depósitos anteriores e os juros de cada período. Por isso, guardar R$ 100,00 por mês não resulta apenas em R$ 1.200,00 ao final de um ano: quando há rendimento, os juros de cada mês passam a render nos meses seguintes.\n\nPara simular sem fórmulas complicadas, use a regra do saldo mês a mês: **saldo novo = (saldo anterior + aporte) × (1 + i)**, considerando o aporte feito no início do mês e a taxa i em decimal. Exemplo: com R$ 100,00 por mês a 1% ao mês, após o primeiro mês há R$ 101,00; no segundo, (101 + 100) × 1,01 = R$ 203,01; no terceiro, (203,01 + 100) × 1,01 ≈ R$ 306,04. Quanto mais cedo começar e mais constante for o aporte, maior o efeito do tempo. Mas rendimentos não são garantidos: projeções são estimativas, não promessas. Combine metas e valores com seus pais ou responsáveis e prefira começar com quantias que caibam no orçamento.",
+      "formulas": [
+        "Saldo mês a mês: S_novo = (S_anterior + aporte) × (1 + i).",
+        "Total aportado = valor do aporte × número de meses.",
+        "Juros obtidos = saldo final − total aportado.",
+        "Taxa em decimal: 1% ao mês = 0,01; 0,5% ao mês = 0,005."
+      ],
+      "examples": [
+        "Depositando R$ 100,00 no início de cada mês a 1% ao mês: mês 1 = 100 × 1,01 = R$ 101,00; mês 2 = (101 + 100) × 1,01 = R$ 203,01; mês 3 = (203,01 + 100) × 1,01 ≈ R$ 306,04. O total depositado foi R$ 300,00 e os juros somam cerca de R$ 6,04.",
+        "Para juntar R$ 1.200,00 em 12 meses sem contar rendimentos, é preciso separar 1.200 ÷ 12 = R$ 100,00 por mês. Se o dinheiro render juros, o valor pode ser atingido antes ou com aportes um pouco menores, mas isso depende do rendimento efetivo e não é garantido."
+      ],
+      "keyPoints": [
+        "Nos aportes mensais, os juros incidem sobre o saldo acumulado, não só sobre o último depósito.",
+        "Saldo novo = (saldo anterior + aporte) × (1 + i).",
+        "Juros = saldo final − total depositado.",
+        "Começar cedo e manter constância aumenta o efeito do tempo.",
+        "Simulações são estimativas; rendimentos não são garantidos."
+      ],
+      "exercises": [
+        {
+          "id": "fin-1em-04-ex1",
+          "prompt": "Uma estudante deposita R$ 100,00 no início de cada mês em uma aplicação que rende 1% ao mês. Qual é o saldo aproximado após 2 meses, seguindo a regra do saldo mês a mês?",
+          "options": [
+            "R$ 200,00",
+            "R$ 201,00",
+            "R$ 202,00",
+            "R$ 203,01"
+          ],
+          "answer": 3,
+          "explanation": "No mês 1: 100 × 1,01 = R$ 101,00. No mês 2: (101 + 100) × 1,01 = 201 × 1,01 = R$ 203,01. R$ 202,00 seria juro simples de 1% sobre R$ 200,00, sem considerar que os juros do primeiro mês também rendem."
+        },
+        {
+          "id": "fin-1em-04-ex2",
+          "prompt": "Depois de 3 meses depositando R$ 50,00 por mês e obtendo um saldo de R$ 151,51, quanto foi depositado e quanto corresponde a juros?",
+          "options": [
+            "R$ 150,00 depositados e R$ 1,51 de juros.",
+            "R$ 151,51 depositados e R$ 0,00 de juros.",
+            "R$ 100,00 depositados e R$ 51,51 de juros.",
+            "R$ 153,00 depositados e R$ 1,51 de juros."
+          ],
+          "answer": 0,
+          "explanation": "O total depositado é 3 × R$ 50,00 = R$ 150,00. Os juros são a diferença entre o saldo final e o total depositado: 151,51 − 150,00 = R$ 1,51. As outras alternativas confundem o saldo final com o total depositado ou somam valores sem lógica."
+        }
+      ]
     }
   ]
 }

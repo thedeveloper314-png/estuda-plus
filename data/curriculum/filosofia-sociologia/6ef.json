@@ -95,6 +95,100 @@
           "explanation": "A ideia de justiça ligada à cidadania é que a regra deve valer igualmente para todos, sem privilégios para quem manda. Isso não significa que alunos mandam no diretor, nem que regras servem somente para punir: elas organizam direitos e deveres de toda a comunidade."
         }
       ]
+    },
+    {
+      "id": "fil-6ef-03",
+      "title": "Do mito ao logos: como nasceu a Filosofia",
+      "summary": "Antes da Filosofia, os povos explicavam o mundo por meio de mitos. O mito é uma narrativa que conta a origem das coisas usando deuses, heróis e forças sobrenaturais. Na Grécia antiga, Homero e Hesíodo contavam como os deuses governavam o céu, o mar e a terra; quando faltava chuva, dizia-se que era vontade de Zeus. Os mitos não eram simples mentiras: organizavam a memória do grupo, ensinavam valores e davam sentido ao que parecia assustador.\n\nPor volta do século VI a.C., alguns pensadores gregos começaram a explicar o mundo de outro jeito: em vez de responder 'foi um deus que fez', perguntavam qual é a origem natural das coisas e procuravam responder com a razão, usando argumentos que podiam ser discutidos. Essa passagem do mito ao logos, isto é, à explicação racional, marca o nascimento da Filosofia. Nem por isso o mito desapareceu: ele continua vivo nas religiões, nas festas, nas lendas e nos filmes. A Filosofia aprendeu com o mito a perguntar pela origem das coisas, mas passou a exigir razões que todos possam examinar.",
+      "formulas": [
+        "Mito = narrativa que explica o mundo com deuses, heróis e forças sobrenaturais",
+        "Mito não é sinônimo de mentira: é uma forma de explicar e organizar o mundo",
+        "Logos = explicação racional, discutida com argumentos",
+        "Passagem do mito ao logos: século VI a.C., na Grécia antiga"
+      ],
+      "examples": [
+        "Para explicar uma tempestade, um mito antigo poderia dizer que Zeus estava furioso. Já um filósofo pré-socrático procurava entender o fenômeno pela própria natureza, pela mudança do ar e da água, e não pela vontade de um deus.",
+        "Quando alguém pergunta por que o céu é azul e ouve como resposta apenas que ele é azul, isso ainda não é uma explicação. Investigar como a luz se espalha na atmosfera é um exemplo de pensamento racional, parecido com o esforço dos primeiros filósofos."
+      ],
+      "keyPoints": [
+        "O mito explica o mundo por narrativas com deuses e forças sobrenaturais.",
+        "Mito não é apenas mentira: transmite valores e memória do grupo.",
+        "O logos é a explicação racional, que exige argumentos examináveis.",
+        "A Filosofia nasceu na Grécia antiga, por volta do século VI a.C., na passagem do mito ao logos."
+      ],
+      "exercises": [
+        {
+          "id": "fil-6ef-03-ex1",
+          "prompt": "Qual das afirmações descreve melhor o papel do mito nas sociedades antigas?",
+          "options": [
+            "Era uma forma de mentira usada para enganar as pessoas.",
+            "Era uma narrativa que explicava o mundo e transmitia valores e memória ao grupo.",
+            "Era um texto filosófico baseado em provas científicas.",
+            "Era um documento escrito pelo Estado para cobrar impostos."
+          ],
+          "answer": 1,
+          "explanation": "O mito é uma narrativa que dá sentido ao mundo por meio de deuses, heróis e forças sobrenaturais, transmitindo valores e memória. Ele não se reduz a uma mentira, nem era um texto científico ou um documento fiscal."
+        },
+        {
+          "id": "fil-6ef-03-ex2",
+          "prompt": "A passagem do mito ao logos, associada ao nascimento da Filosofia, significa:",
+          "options": [
+            "o fim das perguntas sobre a origem das coisas",
+            "a substituição da razão pela fé nos deuses",
+            "a proibição das lendas e festas populares",
+            "a busca de explicações naturais e racionais, discutidas por argumentos, em vez de respostas baseadas apenas na vontade dos deuses"
+          ],
+          "answer": 3,
+          "explanation": "Com o logos, os primeiros filósofos passaram a buscar causas naturais e a justificar suas respostas com argumentos que podiam ser discutidos. Não se trata de proibir mitos ou abandonar as perguntas, mas de mudar o tipo de explicação exigido."
+        }
+      ]
+    },
+    {
+      "id": "fil-6ef-04",
+      "title": "Eu, nós e os outros: grupos sociais e pertencimento",
+      "summary": "Ninguém vive sozinho: desde pequenos fazemos parte de grupos sociais, como a família, a turma da escola, o time, o grupo de amigos do bairro ou a comunidade religiosa. Grupo social é um conjunto de pessoas que convivem, reconhecem umas às outras como membros e compartilham regras, gostos e objetivos. Alguns grupos são pequenos e marcados pelo afeto, como a família e os amigos íntimos; outros são maiores e mais formais, como a escola, um clube ou um partido.\n\nPertencer a um grupo dá segurança e sensação de identidade: saber que existe gente parecida conosco ajuda a descobrir quem somos. Mas o grupo também impõe normas. Quem se veste, fala ou pensa diferente dos outros pode ser pressionado a mudar ou acabar excluído. A antipatia por causa do grupo do outro se chama preconceito, e quando vira humilhação, exclusão ou agressão, temos o bullying. Perceber que somos livres para escolher nossas companhias, sem discriminar quem pensa diferente, é um passo importante para conviver bem em uma sociedade plural.",
+      "formulas": [
+        "Grupo social = pessoas que convivem, se reconhecem como membros e compartilham regras e objetivos",
+        "Grupo primário: convivência próxima e afetiva (família, amigos)",
+        "Grupo secundário: relações mais formais e impessoais (escola, clube, partido)",
+        "Pertencimento = sensação de fazer parte e ser aceito pelo grupo"
+      ],
+      "examples": [
+        "Em uma turma nova, um estudante muda o jeito de falar e de se vestir para ser aceito pelo grupo mais popular. Isso mostra a força das normas do grupo sobre nossas escolhas.",
+        "Uma colega é sempre deixada de fora dos trabalhos e recebe apelidos ofensivos. Não é brincadeira isolada: é exclusão e bullying, que devem ser enfrentados com diálogo e apoio de adultos."
+      ],
+      "keyPoints": [
+        "Fazemos parte de vários grupos sociais ao longo da vida.",
+        "Grupos pequenos e afetivos são primários; grupos formais e maiores são secundários.",
+        "O pertencimento dá identidade, mas o grupo também pode pressionar e excluir.",
+        "Respeitar quem é diferente evita preconceito, bullying e exclusão."
+      ],
+      "exercises": [
+        {
+          "id": "fil-6ef-04-ex1",
+          "prompt": "Em uma turma, um grupo começa a rir de um colega que usa óculos e diz que ninguém deve ficar perto dele. Qual conceito explica melhor essa situação?",
+          "options": [
+            "Pertencimento saudável ao grupo escolar",
+            "Exclusão e bullying, em que o grupo pressiona e discrimina quem é diferente",
+            "Diversidade cultural entre regiões do Brasil",
+            "Formação de um grupo secundário, como um partido político"
+          ],
+          "answer": 1,
+          "explanation": "A cena mostra um grupo usando sua força para excluir e humilhar quem é diferente, o que caracteriza bullying e exclusão. Não é pertencimento saudável nem diversidade cultural, e a situação não descreve um grupo secundário."
+        },
+        {
+          "id": "fil-6ef-04-ex2",
+          "prompt": "Qual é a diferença entre grupo primário e grupo secundário?",
+          "options": [
+            "O primário existe apenas na escola; o secundário, apenas na família.",
+            "O primário reúne pessoas de países diferentes; o secundário, só conhecidos.",
+            "O primário é marcado por relações próximas e afetivas, como a família e os amigos; o secundário tem relações mais formais, como a escola e um clube.",
+            "Não há diferença: todo grupo social é igual."
+          ],
+          "answer": 2,
+          "explanation": "Grupos primários envolvem contato próximo, afeto e conhecimento pessoal, como a família e os amigos íntimos. Grupos secundários são maiores e mais formais, com relações orientadas por regras e objetivos, como a escola e um clube."
+        }
+      ]
     }
   ]
 }

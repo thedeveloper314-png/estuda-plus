@@ -90,6 +90,97 @@
           "explanation": "Atenas é lembrada pela democracia direta entre seus cidadãos, enquanto Esparta manteve um governo oligárquico, controlado por poucos, e uma sociedade voltada para a guerra. As duas eram cidades-Estado independentes e rivais."
         }
       ]
+    },
+    {
+      "id": "his-6ef-03",
+      "title": "Antigo Egito e Mesopotâmia: rios, escrita e Estados",
+      "summary": "Entre 4000 e 3000 a.C., às margens dos rios Nilo, no Egito, e Tigre e Eufrates, na Mesopotâmia, surgiram algumas das primeiras cidades e Estados da história. As cheias dos rios deixavam terras férteis para a agricultura e exigiam obras coletivas de irrigação e diques. No Egito, unificado por volta de 3200 a.C., o faraó era visto como um deus vivo e comandava uma sociedade hierarquizada, com escribas, sacerdotes, artesãos, camponeses e pessoas escravizadas. Na Mesopotâmia (atual Iraque), várias cidades-Estado, como Ur, Uruk e Babilônia, disputavam terras e rotas de comércio; o **Código de Hamurabi**, do século XVIII a.C., reuniu leis escritas para organizar a sociedade.\n\nEsses povos eram politeístas e construíram templos e palácios, além de desenvolverem a **escrita cuneiforme** e a **escrita hieroglífica**, usadas em registros de impostos, colheitas e crenças. Também avançaram em matemática, calendário, medicina e astronomia. Não eram sociedades isoladas: comerciantes e exércitos levavam técnicas, objetos e ideias de um lugar a outro. Para estudar esse período, historiadores usam tanto textos de reis quanto documentos de trabalhadores, ossos, sementes e escavações arqueológicas.",
+      "formulas": [
+        "Egito e Mesopotâmia: sociedades formadas junto a grandes rios (Nilo, Tigre e Eufrates)",
+        "Egito: faraó + sociedade hierarquizada + escrita hieroglífica",
+        "Mesopotâmia: cidades-Estado + Código de Hamurabi (séc. XVIII a.C.) + escrita cuneiforme",
+        "Fontes históricas: textos, documentos administrativos e achados arqueológicos"
+      ],
+      "examples": [
+        "Um escriba egípcio registrava a quantidade de grãos recolhidos como imposto: a escrita servia tanto à religião quanto ao controle do Estado.",
+        "As leis de Hamurabi previam penas conforme a condição social das pessoas, como acontece no princípio da Lei de Talião ('olho por olho'); isso mostra que a justiça não era igual para todos."
+      ],
+      "keyPoints": [
+        "Egito e Mesopotâmia surgiram entre 4000 e 3000 a.C., favorecidos pelas cheias dos rios.",
+        "O Egito foi unificado por volta de 3200 a.C., sob a autoridade do faraó.",
+        "A Mesopotâmia reunia cidades-Estado; o Código de Hamurabi é do século XVIII a.C.",
+        "As escritas cuneiforme e hieroglífica registravam impostos, leis e crenças.",
+        "As fontes históricas incluem textos, documentos administrativos e achados arqueológicos."
+      ],
+      "exercises": [
+        {
+          "id": "his-6ef-03-ex1",
+          "prompt": "O Código de Hamurabi, elaborado na Mesopotâmia por volta do século XVIII a.C., é importante porque:",
+          "options": [
+            "Foi o primeiro livro impresso da história",
+            "Reuniu leis escritas que organizavam a sociedade e previam punições conforme a condição social das pessoas",
+            "Criou a democracia direta na cidade de Atenas",
+            "Aboliu a escravidão em toda a Antiguidade"
+          ],
+          "answer": 1,
+          "explanation": "Hamurabi mandou escrever um conjunto de leis que regulava questões como dívidas, propriedade e punições, aplicadas de forma diferente conforme a posição social. A imprensa só surgiu no século XV, a democracia é de Atenas e a escravidão continuou existindo por muitos séculos."
+        },
+        {
+          "id": "his-6ef-03-ex2",
+          "prompt": "A agricultura no Egito Antigo dependia principalmente:",
+          "options": [
+            "Do plantio em terras altas e secas, longe dos rios",
+            "Da pesca em alto-mar e do comércio com a Europa",
+            "Da criação de gado em florestas tropicais",
+            "Das cheias do rio Nilo e de obras de irrigação e diques"
+          ],
+          "answer": 3,
+          "explanation": "As cheias anuais do Nilo depositavam húmus nas margens e permitiam cultivar cereais, desde que o Estado organizasse canais, diques e reservatórios. Por isso a agricultura egípcia raramente dependia de florestas ou do alto-mar."
+        }
+      ]
+    },
+    {
+      "id": "his-6ef-04",
+      "title": "Hebreus, fenícios e persas: religiões, comércio e império",
+      "summary": "Na Antiguidade, entre o Mediterrâneo Oriental e a Mesopotâmia, hebreus, fenícios e persas criaram formas próprias de religião, economia e política. Os **hebreus**, segundo a tradição, migraram sob a liderança de Abraão para Canaã e passaram a adorar um único Deus, **Iahweh**; essa crença monoteísta está na base do judaísmo e, mais tarde, do cristianismo e do islã. Formaram os reinos de Israel e Judá e, após invasões e deportações, viveram a **diáspora**, espalhando-se por vários territórios sem perder parte de suas tradições, registradas na Torá.\n\nOs **fenícios** habitavam cidades portuárias como Tiro, Biblos e Sidom e viveram do comércio marítimo, fundando colônias como Cartago. Criaram um **alfabeto** de cerca de 22 letras, que deu origem ao alfabeto grego e ao latino. Já os **persas** fundaram, com Ciro, no século VI a.C., um enorme império que ia da Ásia Menor até o rio Indo. Dario organizou-o em satrapias, construiu estradas e cobrava tributos; o culto de Zoroastro também marcou sua cultura. O império foi conquistado por Alexandre, em 330 a.C. As trocas entre esses povos foram intensas.",
+      "formulas": [
+        "Hebreus: monoteísmo (Iahweh) + Torá + reinos de Israel e Judá + diáspora",
+        "Fenícios: comércio marítimo + colônias (Cartago) + alfabeto de ~22 letras",
+        "Persas: Império Aquemênida (Ciro, séc. VI a.C.) + satrapias + Estrada Real",
+        "Trocas culturais: o alfabeto fenício influenciou o grego e o latim"
+      ],
+      "examples": [
+        "Das 22 letras fenícias derivaram o alfabeto grego e, depois, o latino que usamos hoje: cada símbolo passou a representar um som.",
+        "O Cilindro de Ciro, encontrado na Mesopotâmia, relata a conquista da Babilônia e a permissão para que povos deportados retornassem às suas terras; é uma fonte sobre o governo persa."
+      ],
+      "keyPoints": [
+        "Os hebreus adotaram o monoteísmo e formaram os reinos de Israel e Judá; depois houve a diáspora.",
+        "Os fenícios foram grandes comerciantes marítimos e criaram um alfabeto que influenciou o grego e o latim.",
+        "Ciro fundou o Império Persa no século VI a.C.; Dario o organizou em satrapias.",
+        "Os persas construíram estradas e cobravam tributos de muitos povos.",
+        "Esses povos trocaram mercadorias, técnicas e ideias entre si."
+      ],
+      "exercises": [
+        {
+          "id": "his-6ef-04-ex1",
+          "prompt": "Qual povo da Antiguidade criou um alfabeto de cerca de 22 letras que influenciou os alfabetos grego e latino?",
+          "options": ["Hebreus", "Persas", "Fenícios", "Egípcios"],
+          "answer": 2,
+          "explanation": "Os fenícios desenvolveram um alfabeto simples, com cerca de 22 consoantes, para facilitar seus registros comerciais. Os gregos o adaptaram e acrescentaram vogais, dando origem ao alfabeto latino. Os egípcios usavam hieróglifos, e os persas desenvolveram escrita cuneiforme adaptada."
+        },
+        {
+          "id": "his-6ef-04-ex2",
+          "prompt": "Sobre a religião dos antigos hebreus, é correto afirmar que:",
+          "options": [
+            "Era monoteísta, com a crença em um único Deus, Iahweh",
+            "Adorava vários deuses ligados apenas ao rio Nilo",
+            "Não possuía nenhum texto escrito sobre suas tradições",
+            "Foi criada somente após a conquista de Alexandre, em 330 a.C."
+          ],
+          "answer": 0,
+          "explanation": "Os hebreus foram um dos primeiros povos a adorar um único Deus, Iahweh, e registraram suas tradições na Torá. A relação com o Nilo é egípcia, e o judaísmo é anterior a Alexandre, que conquistou a região no século IV a.C."
+        }
+      ]
     }
   ]
 }

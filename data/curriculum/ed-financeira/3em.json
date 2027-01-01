@@ -97,6 +97,102 @@
           "explanation": "O CET reúne juros, tarifas, seguros e tributos, expressando o custo total do crédito em percentual. Assim, é possível comparar propostas que têm a mesma taxa anunciada, mas encargos diferentes. Câmbio e inflação não substituem esse cálculo específico."
         }
       ]
+    },
+    {
+      "id": "fin-3em-03",
+      "title": "Do primeiro emprego ao contracheque: salário bruto, descontos e renda líquida",
+      "summary": "Ao começar a trabalhar com carteira assinada (**CLT**), o jovem recebe um **salário bruto** combinado, mas não é esse valor inteiro que cai na conta. No **contracheque** (holerite) aparecem os vencimentos — salário, horas extras, adicionais — e os descontos, como a contribuição ao INSS, o Imposto de Renda Retido na Fonte (IRRF), quando aplicável, e a participação em benefícios, como vale-transporte e plano de saúde. A diferença entre vencimentos e descontos é o **salário líquido**.\n\nO INSS é a contribuição para a Previdência Social e dá direito a benefícios como aposentadoria, auxílio-doença e salário-maternidade. Já o FGTS não é descontado do salário: o empregador deposita 8% do salário bruto em uma conta vinculada ao trabalhador, que pode ser usada em situações previstas em lei, como demissão sem justa causa e compra da casa própria. O empregado também tem direito a férias remuneradas acrescidas de um terço e ao 13º salário, que corresponde a 1/12 do salário por mês trabalhado. Entender o contracheque ajuda a conferir se os valores estão corretos e a planejar o orçamento com a renda líquida, sem contar com dinheiro que ainda vai ser descontado.",
+      "formulas": [
+        "Salário líquido = vencimentos (salário bruto + adicionais) − descontos (INSS, IRRF e participação em benefícios).",
+        "FGTS = 8% do salário bruto, depositado pelo empregador (não descontado do salário).",
+        "13º salário proporcional = salário bruto ÷ 12 × meses trabalhados.",
+        "Férias = salário + 1/3 constitucional (para o período aquisitivo completo de 12 meses)."
+      ],
+      "examples": [
+        "Um trabalhador tem salário bruto de R$ 2.000,00, recebe R$ 100,00 de adicional e tem descontos de R$ 220,00 de INSS e R$ 60,00 de outros benefícios. O salário líquido é 2.000 + 100 − 220 − 60 = R$ 1.820,00.",
+        "Uma pessoa trabalhou 6 meses no ano ganhando R$ 2.400,00 por mês. O 13º proporcional será 2.400 ÷ 12 × 6 = R$ 1.200,00, sem contar os descontos que incidem no pagamento. O FGTS do período será 8% de 2.400 = R$ 192,00 por mês, depositado pelo empregador."
+      ],
+      "keyPoints": [
+        "Salário bruto é o valor combinado; líquido é o que chega após descontos legais e benefícios.",
+        "INSS e IRRF aparecem no contracheque como descontos.",
+        "O FGTS é depositado pelo empregador (8% do salário bruto) e não é descontado do empregado.",
+        "Férias com 1/3 e 13º proporcional são direitos trabalhistas.",
+        "Planeje o orçamento com o salário líquido, não com o bruto."
+      ],
+      "exercises": [
+        {
+          "id": "fin-3em-03-ex1",
+          "prompt": "Uma pessoa tem salário bruto de R$ 2.500,00. O total de descontos no contracheque é R$ 300,00. Qual é o salário líquido?",
+          "options": [
+            "R$ 2.200,00",
+            "R$ 2.300,00",
+            "R$ 2.500,00",
+            "R$ 2.800,00"
+          ],
+          "answer": 0,
+          "explanation": "O salário líquido é o bruto menos os descontos: 2.500 − 300 = R$ 2.200,00. R$ 2.800,00 viria de somar os descontos ao salário bruto, o que aumentaria indevidamente o valor. R$ 2.500,00 é o bruto, antes dos descontos."
+        },
+        {
+          "id": "fin-3em-03-ex2",
+          "prompt": "Sobre o FGTS, qual afirmação está correta?",
+          "options": [
+            "É um desconto de 8% retirado todos os meses do salário do empregado.",
+            "É um imposto que o trabalhador paga apenas no fim do ano.",
+            "É depositado pelo empregador em conta vinculada, no valor de 8% do salário bruto, sem desconto no salário do empregado.",
+            "Substitui o INSS no contracheque."
+          ],
+          "answer": 2,
+          "explanation": "O FGTS é depositado pelo empregador em uma conta vinculada ao trabalhador, correspondendo a 8% do salário bruto, e não sai do salário do empregado. O INSS é outra contribuição, essa sim descontada do trabalhador. O FGTS também não é imposto anual."
+        }
+      ]
+    },
+    {
+      "id": "fin-3em-04",
+      "title": "Depois do Ensino Médio: quanto custa estudar, morar e começar a vida adulta",
+      "summary": "Terminar o Ensino Médio traz decisões importantes: continuar os estudos, procurar trabalho, fazer um curso técnico ou empreender. Cada caminho tem custos diferentes, e planejá-los com antecedência evita dívidas. Universidades públicas são gratuitas e podem oferecer auxílios estudantis; instituições privadas têm mensalidades que variam bastante. Já um curso técnico costuma durar menos e ter custo menor, além de facilitar a entrada no mercado de trabalho.\n\nSair da casa dos pais também exige um **orçamento de vida adulta**: aluguel, condomínio, alimentação, transporte, contas de luz, água e internet, saúde e reserva para imprevistos. Pesquisar preços de aluguel, transporte e alimentação na região ajuda a montar esse orçamento com valores realistas. Muitas vezes, morar com a família por mais tempo e dividir despesas é uma escolha inteligente. Vale simular quanto custa cada opção, pesquisar bolsas e programas de financiamento estudantil em canais oficiais e evitar assumir dívidas de longo prazo sem calcular o total. A decisão não deve ser tomada sozinho: converse com seus pais ou responsáveis, com professores e procure orientação vocacional e informações oficiais.",
+      "formulas": [
+        "Custo mensal de vida = moradia + alimentação + transporte + contas + saúde + lazer.",
+        "Renda necessária = custo mensal de vida + reserva para imprevistos.",
+        "Saldo mensal = renda líquida − custos mensais.",
+        "Custo total do curso = mensalidade × número de meses + materiais e transporte."
+      ],
+      "examples": [
+        "Um estudante simula morar sozinho: aluguel e condomínio R$ 900,00, alimentação R$ 500,00, transporte R$ 200,00, contas R$ 250,00 e saúde R$ 150,00. O custo mensal é R$ 2.000,00. Com renda líquida de R$ 2.400,00, sobrariam R$ 400,00 para reserva e lazer, desde que não apareçam imprevistos.",
+        "Um curso técnico de 18 meses custa R$ 250,00 por mês. O custo total em mensalidades é 18 × 250 = R$ 4.500,00, sem contar transporte e materiais. Se o estudante conseguir uma bolsa de 50%, o valor cai para R$ 2.250,00."
+      ],
+      "keyPoints": [
+        "Existem vários caminhos depois do Ensino Médio: universidade, curso técnico, trabalho e empreendedorismo.",
+        "Cada caminho tem custos diretos e indiretos que devem ser comparados.",
+        "Simule o custo mensal de morar sozinho antes de tomar a decisão.",
+        "Pesquise bolsas e programas oficiais e desconfie de promessas fáceis.",
+        "Decisões de estudo, trabalho e moradia devem ser conversadas com os responsáveis."
+      ],
+      "exercises": [
+        {
+          "id": "fin-3em-04-ex1",
+          "prompt": "Um curso técnico de 12 meses custa R$ 300,00 por mês. Um estudante consegue uma bolsa de 40%. Quanto ele pagará no total pelas mensalidades?",
+          "options": [
+            "R$ 1.440,00",
+            "R$ 2.160,00",
+            "R$ 2.400,00",
+            "R$ 3.600,00"
+          ],
+          "answer": 1,
+          "explanation": "Com 40% de bolsa, o estudante paga 60% de R$ 300,00, ou seja, R$ 180,00 por mês. Em 12 meses: 180 × 12 = R$ 2.160,00. R$ 3.600,00 seria o total sem bolsa, e R$ 1.440,00 seria o valor da bolsa para um curso de 12 meses (120 × 12)."
+        },
+        {
+          "id": "fin-3em-04-ex2",
+          "prompt": "Um estudante planeja morar sozinho e calcula custos mensais de R$ 1.800,00. Qual atitude financeira é mais prudente antes de tomar a decisão?",
+          "options": [
+            "Mudar imediatamente, mesmo que a renda líquida seja de R$ 1.500,00.",
+            "Financiar móveis e eletrodomésticos no cartão de crédito sem calcular os juros.",
+            "Simular o orçamento com a renda líquida esperada, manter uma reserva para imprevistos e conversar com os responsáveis.",
+            "Contar com dinheiro de empréstimos emergenciais todos os meses."
+          ],
+          "answer": 2,
+          "explanation": "Morar sozinho só é sustentável se a renda líquida cobrir os custos mensais e ainda sobrar uma margem para imprevistos. Simular o orçamento e conversar com os responsáveis ajuda a evitar dívidas. Mudar com renda menor que os gastos, parcelar sem calcular juros ou depender de empréstimos todo mês são decisões de alto risco."
+        }
+      ]
     }
   ]
 }

@@ -39,7 +39,12 @@
         {
           "id": "mat-1em-01-ex2",
           "prompt": "A função afim f(x) = ax + b passa pelos pontos (1, 7) e (3, 13). Qual é o valor de f(5)?",
-          "options": ["16", "19", "21", "25"],
+          "options": [
+            "16",
+            "19",
+            "21",
+            "25"
+          ],
           "answer": 1,
           "explanation": "A taxa de variação é a = (13 − 7)/(3 − 1) = 6/2 = 3. Usando o ponto (1, 7): 7 = 3 · 1 + b → b = 4. Assim, f(x) = 3x + 4 e f(5) = 3 · 5 + 4 = 19. Como os pontos avançam 2 unidades em x e 6 em y, a cada 1 de x o y sobe 3."
         }
@@ -70,16 +75,124 @@
         {
           "id": "mat-1em-02-ex1",
           "prompt": "Uma rampa com inclinação de 30° tem 8 m de comprimento (medidos ao longo da rampa). Qual é a altura máxima que ela atinge?",
-          "options": ["2 m", "4 m", "4√3 m ≈ 6,93 m", "8 m"],
+          "options": [
+            "2 m",
+            "4 m",
+            "4√3 m ≈ 6,93 m",
+            "8 m"
+          ],
           "answer": 1,
           "explanation": "O comprimento da rampa é a hipotenusa (8 m) e a altura é o cateto oposto ao ângulo de 30°: h = 8 · sen 30° = 8 · 1/2 = 4 m. O valor 6,93 m corresponde ao cateto adjacente (8 · cos 30°), que é a distância horizontal."
         },
         {
           "id": "mat-1em-02-ex2",
           "prompt": "Um mastro vertical projeta uma sombra de 6 m quando os raios do sol formam 60° com o solo. Qual é a altura do mastro? (use √3 ≈ 1,73)",
-          "options": ["3,46 m", "6 m", "10,4 m", "12 m"],
+          "options": [
+            "3,46 m",
+            "6 m",
+            "10,4 m",
+            "12 m"
+          ],
           "answer": 2,
           "explanation": "A altura é o cateto oposto e a sombra é o cateto adjacente: tan 60° = h/6 → h = 6 · √3 ≈ 6 · 1,73 = 10,38 m ≈ 10,4 m. Usar sen 60° em vez de tangente trocaria a relação entre os catetos."
+        }
+      ]
+    },
+    {
+      "id": "mat-1em-03",
+      "title": "Função quadrática: parábola, vértice e máximo ou mínimo",
+      "summary": "Uma função quadrática tem a forma f(x) = ax² + bx + c, com a ≠ 0. Seu gráfico é uma parábola: se a > 0, ela abre para cima e tem um ponto de mínimo; se a < 0, abre para baixo e tem um ponto de máximo. O vértice é esse ponto extremo, e suas coordenadas são x_v = −b/(2a) e y_v = −Δ/(4a), em que Δ = b² − 4ac. A parábola corta o eixo y no ponto (0, c).\n\nAs raízes, ou zeros, são os valores de x em que f(x) = 0, encontrados pela fórmula de Bhaskara; no gráfico, são os pontos onde a parábola cruza o eixo x. Se Δ > 0, são duas raízes distintas; se Δ = 0, há uma raiz dupla e a parábola tangencia o eixo; se Δ < 0, não há raízes reais. Por causa da simetria da parábola, o vértice fica no ponto médio das raízes: x_v = (x₁ + x₂)/2. A função quadrática modela lançamentos de projéteis, lucros, áreas com perímetro fixo e situações de máximo ou mínimo, muito presentes no ENEM e nos vestibulares.",
+      "formulas": [
+        "f(x) = ax² + bx + c, com a ≠ 0",
+        "Δ = b² − 4ac e x = (−b ± √Δ)/(2a)",
+        "Vértice: x_v = −b/(2a) e y_v = −Δ/(4a)",
+        "x_v = (x₁ + x₂)/2 (ponto médio das raízes)",
+        "a > 0: concavidade para cima (mínimo); a < 0: para baixo (máximo)"
+      ],
+      "examples": [
+        "Para f(x) = x² − 6x + 5, temos a = 1, b = −6, c = 5 e Δ = 36 − 20 = 16. As raízes são x = (6 ± 4)/2, ou seja, x₁ = 1 e x₂ = 5. O vértice fica em x_v = −(−6)/(2 · 1) = 3 e y_v = −16/4 = −4, então o ponto de mínimo é (3, −4).",
+        "A receita de uma loja é R(x) = −2x² + 80x, em que x é o preço em reais. Como a = −2 < 0, há um máximo no vértice: x_v = −80/(2 · (−2)) = 20. A receita máxima é R(20) = −2 · 400 + 80 · 20 = −800 + 1 600 = R$ 800,00."
+      ],
+      "keyPoints": [
+        "f(x) = ax² + bx + c, a ≠ 0; o gráfico é uma parábola.",
+        "a > 0 abre para cima (mínimo); a < 0 abre para baixo (máximo).",
+        "Vértice: x_v = −b/(2a) e y_v = −Δ/(4a).",
+        "O discriminante indica as raízes: Δ > 0, duas; Δ = 0, uma; Δ < 0, nenhuma real.",
+        "O vértice está no ponto médio entre as raízes e define o máximo ou o mínimo."
+      ],
+      "exercises": [
+        {
+          "id": "mat-1em-03-ex1",
+          "prompt": "Uma bola é lançada e sua altura em função do tempo é h(t) = −5t² + 20t + 1, com h em metros e t em segundos. Qual é a altura máxima atingida?",
+          "options": [
+            "16 m",
+            "21 m",
+            "41 m",
+            "1 m"
+          ],
+          "answer": 1,
+          "explanation": "O tempo do ponto mais alto é t_v = −b/(2a) = −20/(−10) = 2 s. Substituindo: h(2) = −5 · 2² + 20 · 2 + 1 = −20 + 40 + 1 = 21 m. A alternativa 16 m esquece o termo independente 1, e 41 m ignora o sinal negativo de a."
+        },
+        {
+          "id": "mat-1em-03-ex2",
+          "prompt": "Para quais valores de x a função f(x) = x² − 4x + 3 é negativa?",
+          "options": [
+            "x < 1 ou x > 3",
+            "1 ≤ x ≤ 3",
+            "x < 0 ou x > 4",
+            "1 < x < 3"
+          ],
+          "answer": 3,
+          "explanation": "As raízes são x = (4 ± √(16 − 12))/2 = (4 ± 2)/2, ou seja, 1 e 3. Como a = 1 > 0, a parábola abre para cima e fica abaixo do eixo x (valores negativos) entre as raízes: 1 < x < 3. As alternativas com ≤ incluem as raízes, onde f(x) = 0, que não é negativo."
+        }
+      ]
+    },
+    {
+      "id": "mat-1em-04",
+      "title": "Progressões aritméticas e geométricas: termo geral e soma",
+      "summary": "Uma progressão aritmética (PA) é uma sequência em que cada termo se obtém somando ao anterior uma constante chamada razão r: por exemplo, 3, 7, 11, 15 tem r = 4. O termo geral é aₙ = a₁ + (n − 1)r, que permite achar qualquer termo sem escrever a sequência inteira. A soma dos n primeiros termos é Sₙ = n(a₁ + aₙ)/2, relação muito útil para somar termos consecutivos sem calcular um por um.\n\nNuma progressão geométrica (PG), cada termo é o anterior multiplicado por uma razão constante q: 2, 6, 18, 54 tem q = 3. O termo geral é aₙ = a₁ · qⁿ⁻¹, e a soma dos n primeiros termos é Sₙ = a₁(qⁿ − 1)/(q − 1), para q ≠ 1. Na PA o crescimento é linear; na PG, exponencial, e por isso as PGs aparecem em populações, juros compostos e crescimento de bactérias. Em uma PA, cada termo é a média aritmética dos vizinhos; em uma PG, é a média geométrica. Reconhecer o padrão de crescimento é o primeiro passo para escolher a fórmula certa.",
+      "formulas": [
+        "PA: aₙ = a₁ + (n − 1) · r e Sₙ = n(a₁ + aₙ)/2",
+        "PG: aₙ = a₁ · qⁿ⁻¹ e Sₙ = a₁(qⁿ − 1)/(q − 1), com q ≠ 1",
+        "PA: termo do meio = (termo anterior + termo seguinte)/2",
+        "PG: (termo do meio)² = anterior · seguinte (termos positivos)",
+        "Soma da PG infinita com |q| < 1: S∞ = a₁/(1 − q)"
+      ],
+      "examples": [
+        "Na PA 4, 9, 14, qual é o 20º termo e a soma dos 20 primeiros? a₁ = 4 e r = 5, logo a₂₀ = 4 + 19 · 5 = 99. A soma é S₂₀ = 20 · (4 + 99)/2 = 10 · 103 = 1 030.",
+        "Numa PG com a₁ = 3 e q = 2, o 8º termo é 3 · 2⁷ = 3 · 128 = 384. A soma dos 8 primeiros é S₈ = 3 · (2⁸ − 1)/(2 − 1) = 3 · 255 = 765."
+      ],
+      "keyPoints": [
+        "PA: soma-se r a cada termo; PG: multiplica-se por q.",
+        "Termo geral: aₙ = a₁ + (n − 1)r (PA) e aₙ = a₁ · qⁿ⁻¹ (PG).",
+        "Soma da PA: n(a₁ + aₙ)/2; soma da PG: a₁(qⁿ − 1)/(q − 1).",
+        "O crescimento da PA é linear; o da PG, exponencial.",
+        "Na PG infinita com |q| < 1, a soma é a₁/(1 − q)."
+      ],
+      "exercises": [
+        {
+          "id": "mat-1em-04-ex1",
+          "prompt": "Uma pessoa poupa R$ 50,00 no primeiro mês, R$ 75,00 no segundo, R$ 100,00 no terceiro e assim por diante, aumentando R$ 25,00 por mês. Quanto ela terá poupado ao final de 12 meses?",
+          "options": [
+            "R$ 2 250,00",
+            "R$ 1 950,00",
+            "R$ 2 400,00",
+            "R$ 1 250,00"
+          ],
+          "answer": 0,
+          "explanation": "É uma PA com a₁ = 50, r = 25 e n = 12. O 12º depósito é 50 + 11 · 25 = 325, e a soma é 12 · (50 + 325)/2 = 6 · 375 = R$ 2 250,00. A alternativa R$ 2 400,00 viria de 12 · 200, usando uma média errada entre os termos."
+        },
+        {
+          "id": "mat-1em-04-ex2",
+          "prompt": "Uma cultura de bactérias dobra a cada hora. Se no início havia 500 bactérias, quantas haverá depois de 6 horas?",
+          "options": [
+            "3 000",
+            "16 000",
+            "32 000",
+            "64 000"
+          ],
+          "answer": 2,
+          "explanation": "O número de bactérias forma uma PG com a₁ = 500 e q = 2. Após 6 horas: a₇ = 500 · 2⁶ = 500 · 64 = 32 000 (o índice é 7 porque a₁ é o instante inicial). Multiplicar 500 por 6 daria 3 000, um crescimento linear inadequado; 64 000 seria o dobro, como se fossem 7 horas de dobra."
         }
       ]
     }

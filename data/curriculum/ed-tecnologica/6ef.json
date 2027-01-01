@@ -97,6 +97,102 @@
           "explanation": "A repetição permite executar o mesmo bloco de comandos várias vezes, substituindo a cópia manual do trecho. A decomposição e a abstração ajudam a planejar, mas quem evita repetir a escrita é a estrutura de repetição."
         }
       ]
+    },
+    {
+      "id": "tec-6ef-03",
+      "title": "Cidadania digital: convivência respeitosa, cyberbullying e denúncia",
+      "summary": "Cidadania digital é usar as tecnologias de forma ética, respeitosa e responsável, lembrando que do outro lado de cada perfil existe uma pessoa real. A convivência online segue regras simples, chamadas de netiqueta: escrever com clareza, evitar mensagens em CAIXA ALTA, que costumam soar como grito, respeitar opiniões diferentes e não divulgar conversas ou fotos de colegas sem permissão. Como o texto não transmite tom de voz, expressões faciais nem pausas, uma brincadeira pode ser interpretada como ofensa; por isso vale reler antes de enviar e perguntar se a mensagem realmente precisa ser publicada.\n\nQuando alguém usa a internet para ofender, humilhar, excluir ou espalhar mentiras sobre outra pessoa de forma repetida, ocorre o **cyberbullying**. Isso não é brincadeira: causa medo, tristeza e isolamento, e pode ter consequências legais. Quem sofre ou presencia deve evitar responder no mesmo tom, guardar provas com capturas de tela, bloquear e denunciar o perfil na plataforma e contar para um adulto de confiança, como pais, professores ou coordenação da escola. Ser testemunha ativa — não curtir, não repassar e apoiar a vítima — também ajuda a interromper o problema.",
+      "formulas": [
+        "Cidadania digital: ética, respeito e responsabilidade em cada interação online.",
+        "Netiqueta: escreva com clareza, evite CAIXA ALTA e não divulgue conversas sem permissão.",
+        "Cyberbullying é intencional, repetitivo e causa dano; não é brincadeira.",
+        "Vítima ou testemunha: não revide, guarde provas, denuncie na plataforma e avise um adulto."
+      ],
+      "examples": [
+        "Em um grupo da turma, alguém compartilha uma montagem que ridiculariza um colega. Uma estudante não curte, não encaminha, avisa a professora e manda uma mensagem de apoio ao colega fora do grupo.",
+        "Ao responder a uma discussão, um aluno evita escrever tudo em maiúsculas e relê a frase antes de enviar. Ele percebe que a mensagem poderia soar agressiva e a reescreve de forma mais clara e respeitosa."
+      ],
+      "keyPoints": [
+        "Cidadania digital é agir com ética e respeito também no ambiente online.",
+        "Na netiqueta, evite CAIXA ALTA e não publique conversas ou fotos sem permissão.",
+        "Cyberbullying é repetitivo e intencional, causa dano e não é brincadeira.",
+        "Quem sofre deve guardar provas, bloquear, denunciar e pedir ajuda a um adulto.",
+        "Testemunhas ajudam quando não curtem, não repassam e apoiam a vítima."
+      ],
+      "exercises": [
+        {
+          "id": "tec-6ef-03-ex1",
+          "prompt": "Um colega começa a postar apelidos ofensivos e montagens com a foto de outro estudante para provocar reações. Qual é a atitude mais adequada de quem presencia a cena?",
+          "options": [
+            "Curtir as publicações para não parecer chato.",
+            "Encaminhar as montagens para outros grupos.",
+            "Guardar provas, não repassar o conteúdo e avisar um adulto de confiança.",
+            "Responder com apelidos piores para defender o colega."
+          ],
+          "answer": 2,
+          "explanation": "Guardar provas ajuda a escola e a plataforma a agirem, e avisar um adulto interrompe a violência sem espalhar o conteúdo ofensivo. Curtir, encaminhar ou revidar aumenta o alcance e o dano à vítima."
+        },
+        {
+          "id": "tec-6ef-03-ex2",
+          "prompt": "Durante um trabalho em grupo, um estudante escreve \"QUE IDEIA RUIM\" em resposta a uma colega. Qual orientação de netiqueta explica por que a mensagem pode ser mal interpretada?",
+          "options": [
+            "Letras maiúsculas costumam ser lidas como grito e podem soar agressivas, mesmo sem essa intenção.",
+            "Mensagens em grupo só podem ser escritas com letras minúsculas.",
+            "Na internet, ninguém pode discordar de uma ideia.",
+            "Quem escreve em maiúsculas está sempre certo."
+          ],
+          "answer": 0,
+          "explanation": "Na comunicação escrita não há tom de voz, e a caixa alta é tradicionalmente associada a grito ou ênfase agressiva. As outras alternativas inventam regras que não existem ou justificam a falta de respeito."
+        }
+      ]
+    },
+    {
+      "id": "tec-6ef-04",
+      "title": "Programação em blocos: eventos, cenários, variáveis e depuração",
+      "summary": "Depois de planejar algoritmos, o próximo passo é colocá-los em prática com a **programação em blocos**, em que cada bloco representa um comando e se encaixa nos demais. Nesse ambiente, os programas funcionam por **eventos**: um script só começa quando algo acontece, como clicar na bandeira verde, pressionar uma tecla ou encostar em outro personagem. Os atores se movem em um palco organizado por coordenadas: **x** indica a posição horizontal e **y**, a vertical. Assim, para levar um ator até um ponto, é preciso combinar comandos de movimento, direção e repetição em uma ordem correta.\n\nProjetos criativos costumam usar cenários, trajes, sons e **variáveis**, que são espaços com nome para guardar valores que mudam durante a execução, como pontos, vidas ou tempo. Para que o jogo ou a animação funcione bem, é normal testar várias vezes e **depurar**: executar passo a passo, observar o que cada bloco faz, acompanhar o valor das variáveis e corrigir blocos fora de ordem, desconectados ou repetições sem saída. Um bom projeto começa com um objetivo claro, é dividido em partes menores e só é compartilhado depois de testes com colegas.",
+      "formulas": [
+        "Evento = gatilho que inicia um script: bandeira verde clicada, tecla pressionada ou toque entre atores.",
+        "No palco, x cresce para a direita e y para cima; as coordenadas indicam a posição dos atores.",
+        "Variável é um espaço com nome que guarda um valor que pode mudar, como pontos ou vidas.",
+        "Depurar: testar passo a passo, observar as variáveis e corrigir o bloco ou a ordem errada."
+      ],
+      "examples": [
+        "Para criar um jogo de pegar frutas, o script da fruta pode ser: quando a bandeira verde for clicada, repita sempre, se tocar no ator jogador, mude a variável pontos para pontos + 1 e vá para uma posição aleatória do palco.",
+        "Um aluno percebe que o personagem não volta ao centro ao reiniciar o jogo. Ele lê os blocos, descobre que faltava o comando de posição inicial logo após o evento da bandeira verde e corrige o script."
+      ],
+      "keyPoints": [
+        "Blocos encaixados formam scripts, e eventos definem quando cada script começa.",
+        "Coordenadas x (horizontal) e y (vertical) localizam e movem atores no palco.",
+        "Variáveis guardam valores que mudam, como pontos, vidas e tempo.",
+        "Depurar é testar passo a passo, observar variáveis e corrigir blocos.",
+        "Projetos criativos combinam movimento, aparência, som, decisões e repetições."
+      ],
+      "exercises": [
+        {
+          "id": "tec-6ef-04-ex1",
+          "prompt": "Em um jogo no estilo Scratch, o ator deve começar a se mover somente quando o jogador pressionar a seta para a direita. Qual bloco de evento é o mais adequado?",
+          "options": [
+            "Quando a bandeira verde for clicada",
+            "Quando a tecla seta para a direita for pressionada",
+            "Espere 1 segundo",
+            "Mude x por 10"
+          ],
+          "answer": 1,
+          "explanation": "O bloco \"quando a tecla for pressionada\" dispara o script exatamente no momento em que o jogador aperta a seta. A bandeira verde dispara pelo clique no ícone, \"espere\" é um comando de tempo e \"mude x\" é um comando de movimento, não um evento."
+        },
+        {
+          "id": "tec-6ef-04-ex2",
+          "prompt": "Ao clicar na bandeira verde pela segunda vez, o placar de um jogo continua em 7 em vez de começar em 0. Qual correção resolve o problema?",
+          "options": [
+            "Trocar o evento da bandeira verde por um evento de tecla.",
+            "Aumentar o valor da variável pontos no início do jogo.",
+            "Apagar todos os atores do cenário.",
+            "Adicionar o bloco que define a variável pontos como 0 logo depois do evento de início."
+          ],
+          "answer": 3,
+          "explanation": "A variável mantém o último valor entre uma execução e outra, então precisa ser zerada no início. Aumentar o valor pioraria o problema, e trocar o evento ou apagar atores não redefine o placar."
+        }
+      ]
     }
   ]
 }

@@ -95,6 +95,104 @@
           "explanation": "Uma meta útil é específica, mensurável, possível e tem prazo: ela diz o que fazer, quanto e até quando. As outras opções são intenções vagas, difíceis de acompanhar e de avaliar."
         }
       ]
+    },
+    {
+      "id": "soc-1em-03",
+      "title": "Perfeccionismo e autocompaixão: cobrar-se sem se machucar",
+      "summary": "Querer fazer bem as coisas é positivo: combina cuidado, organização e compromisso. O problema aparece quando o padrão vira perfeccionismo, ou seja, quando só o resultado impecável parece valer. Aí vem o medo de errar, a crítica dura a si mesmo e, muitas vezes, a procrastinação: o trabalho não começa porque poderia não sair perfeito. No Ensino Médio, com mais avaliações e expectativas, essa cobrança pode criar ansiedade, cansaço e uma sensação constante de que nada está bom o suficiente.\n\nAutocompaixão é se tratar com a mesma gentileza que você ofereceria a um amigo, sem abandonar a responsabilidade. Envolve reconhecer que errar e se sentir inseguro faz parte de aprender, em vez de transformar um erro em rótulo sobre quem você é. Uma pergunta útil é: o que eu diria a um amigo na mesma situação? Trocar 'tenho que ser perfeito' por 'quero fazer bem, em etapas possíveis' ajuda a entregar, revisar e melhorar. Se a autocobrança virar sofrimento prolongado, procure apoio de um adulto e, se precisar, de um profissional; o CVV atende no 188.",
+      "formulas": [
+        "Padrão alto motiva; perfeccionismo paralisa quando só o impecável vale",
+        "Autocompaixão = reconhecer o erro sem transformar em rótulo e tratar a si como a um amigo",
+        "Pergunta útil: o que eu diria a um amigo na mesma situação?",
+        "Trocar 'tenho que ser perfeito' por 'quero fazer bem, em etapas possíveis'",
+        "Cansaço que não passa e medo constante de falhar pedem ajuda"
+      ],
+      "examples": [
+        "Um estudante passa horas reescrevendo o mesmo parágrafo do trabalho e não termina. Ele combina consigo mesmo entregar uma versão 'boa o suficiente' no prazo e revisar depois com o professor.",
+        "Depois de errar uma questão na prova, uma aluna pensa 'sou um fracasso'. Ela tenta reformular: 'errei esta questão; vou entender o que faltou e estudar de novo com calma'."
+      ],
+      "keyPoints": [
+        "Querer fazer bem é saudável; só aceitar o perfeito não é.",
+        "O medo de errar pode levar à procrastinação e ao cansaço.",
+        "Autocompaixão é gentileza com responsabilidade, não desculpa.",
+        "Metas possíveis e bom o suficiente ajudam a concluir tarefas.",
+        "Sofrimento prolongado com autocobrança pede apoio; CVV 188."
+      ],
+      "exercises": [
+        {
+          "id": "soc-1em-03-ex1",
+          "prompt": "Um estudante passa horas reescrevendo o mesmo parágrafo e não consegue terminar o trabalho. Qual leitura é mais adequada?",
+          "options": [
+            "Ele é muito dedicado, e esse ritmo garante sempre o melhor resultado.",
+            "Ele deveria desistir do trabalho, porque não nasceu para escrever.",
+            "Ele precisa de provas mais fáceis para não se cobrar tanto.",
+            "A busca por perfeição está atrapalhando a entrega; ajuda estabelecer um critério de 'bom o suficiente' e dividir o trabalho em etapas."
+          ],
+          "answer": 3,
+          "explanation": "Quando o padrão de perfeição impede de concluir, o problema não é falta de dedicação nem de capacidade, e sim excesso de cobrança. Definir um resultado bom o suficiente e trabalhar em etapas permite entregar e depois revisar com mais clareza."
+        },
+        {
+          "id": "soc-1em-03-ex2",
+          "prompt": "Qual frase expressa autocompaixão sem abandonar a responsabilidade?",
+          "options": [
+            "Não fiz nada de errado, a culpa é sempre dos outros.",
+            "Errei uma questão importante; vou entender o que faltou e estudar de novo com calma.",
+            "Eu nunca erro, então não preciso rever nada.",
+            "Como errei, não mereço descansar nem tentar de novo."
+          ],
+          "answer": 1,
+          "explanation": "Reconhecer o erro, investigar o que faltou e estudar com calma une gentileza consigo e responsabilidade. Negar o erro, culpar os outros ou se punir com castigos não ajuda a aprender e aumenta o sofrimento."
+        }
+      ]
+    },
+    {
+      "id": "soc-1em-04",
+      "title": "Informação, algoritmos e pensamento crítico: navegar sem ser enganado",
+      "summary": "Todos os dias recebemos uma quantidade enorme de informações. Redes sociais, aplicativos e sites decidem o que aparece na sua tela por meio de algoritmos, sistemas que aprendem com o que você curte, assiste e demora para ler. O resultado é uma bolha: você vê muito do que já pensa e pouco do que discorda. Conteúdos que provocam raiva, medo ou surpresa costumam render cliques e visualizações, por isso viralizam com facilidade, mesmo quando não são verdadeiros.\n\nPensamento crítico é parar antes de acreditar e antes de compartilhar. Pergunte: quem produziu isso? Com qual interesse? Há uma fonte e uma data? Outros veículos confiáveis confirmam? A diferença entre fato e opinião também importa: um fato pode ser verificado com evidências, enquanto uma opinião expressa um ponto de vista. Antes de passar a informação adiante, verifique em fontes diferentes e desconfie de promessas milagrosas, gritos e conclusões apressadas. Ser crítico não é desconfiar de tudo, é checar com cuidado. Checar antes de compartilhar também protege quem você gosta de um boato.",
+      "formulas": [
+        "Algoritmo = sistema que decide o que aparece para você com base no seu comportamento",
+        "Antes de compartilhar: quem fez? qual a fonte? qual o interesse? há outra confirmação?",
+        "Conteúdo que provoca raiva costuma ser desenhado para viralizar",
+        "Fato se verifica com evidências; opinião expressa um ponto de vista",
+        "Bolha de filtro: saia dela seguindo fontes diferentes e checando dados"
+      ],
+      "examples": [
+        "Uma mensagem de áudio 'urgente' chega no grupo da família dizendo que uma empresa vai cortar benefícios. Antes de repassar, a pessoa procura em veículos confiáveis e descobre que a informação é antiga e já foi desmentida.",
+        "Um vídeo polêmico aparece no feed e provoca raiva. Em vez de comentar na hora, o estudante checa a data, a fonte e se outros meios confirmam o fato; percebe que o trecho foi editado."
+      ],
+      "keyPoints": [
+        "Algoritmos escolhem o que aparece conforme o seu comportamento.",
+        "A bolha de filtro mostra muito do que já pensamos e pouco do resto.",
+        "Conteúdo que provoca emoção forte viraliza facilmente.",
+        "Fato se verifica com evidências; opinião é ponto de vista.",
+        "Checar antes de compartilhar é mais eficaz do que desconfiar de tudo."
+      ],
+      "exercises": [
+        {
+          "id": "soc-1em-04-ex1",
+          "prompt": "Um vídeo explosivo aparece no grupo dizendo que 'uma medida vai acabar com todas as escolas'. Qual é o primeiro passo mais cuidadoso?",
+          "options": [
+            "Compartilhar com todos para que as pessoas fiquem avisadas.",
+            "Comentar no vídeo acusando quem gravou.",
+            "Não compartilhar antes de checar quem publicou, a data e se veículos confiáveis confirmam a informação.",
+            "Acreditar, porque vídeos que causam raiva costumam ser verdadeiros."
+          ],
+          "answer": 2,
+          "explanation": "Checar autoria, data e confirmação em fontes confiáveis antes de compartilhar evita espalhar boatos. Compartilhar por impulso, atacar quem gravou ou confiar no tom emocional do vídeo aumenta o risco de acreditar em desinformação."
+        },
+        {
+          "id": "soc-1em-04-ex2",
+          "prompt": "Por que duas pessoas podem ver conteúdos tão diferentes na mesma rede social?",
+          "options": [
+            "Porque a internet é igual para todos e cada um escolhe o que bem entende.",
+            "Porque os algoritmos mostram conteúdos diferentes conforme o histórico e as interações de cada pessoa.",
+            "Porque uma delas necessariamente está recebendo informações falsas.",
+            "Porque as redes sociais só mostram notícias antigas."
+          ],
+          "answer": 1,
+          "explanation": "Os algoritmos usam o comportamento de cada usuário para selecionar o que exibir, o que cria bolhas de filtro diferentes para cada pessoa. Isso não significa que uma delas sempre receba informação falsa, mas que ambas podem ter uma visão parcial do assunto."
+        }
+      ]
     }
   ]
 }

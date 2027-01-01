@@ -95,6 +95,103 @@
           "explanation": "O monóxido de carbono se liga ao mesmo sítio da hemoglobina que o oxigênio, mas com afinidade muito maior, formando carboxiemoglobina. Assim, sobra menos hemoglobina disponível para transportar O₂ aos tecidos, o que pode causar asfixia celular e morte."
         }
       ]
+    },
+    {
+      "id": "bio-2em-03",
+      "title": "Sistema nervoso: neurônios, impulsos e sinapses",
+      "summary": "O sistema nervoso coordena respostas rápidas a estímulos internos e externos. Divide-se em sistema nervoso central (encéfalo e medula espinal) e periférico (nervos e gânglios). O encéfalo inclui cérebro, cerebelo e tronco encefálico. Sua unidade funcional é o neurônio, célula com corpo celular, dendritos, que recebem estímulos, e axônio, que conduz o impulso. Neurônios sensitivos levam informações ao sistema nervoso central, neurônios motores levam comandos a músculos e glândulas, e interneurônios ligam uns aos outros.\n\nEm repouso, a membrana do neurônio mantém o interior negativo em relação ao exterior, o potencial de repouso, sustentado pela bomba de sódio e potássio. Um estímulo suficientemente forte abre canais de Na⁺, que entram e despolarizam a membrana, gerando o potencial de ação, uma inversão rápida de cargas que se propaga pelo axônio. Na sinapse, o impulso chega aos terminais do axônio e provoca a liberação de neurotransmissores na fenda sináptica; eles se ligam a receptores no neurônio seguinte, no músculo ou na glândula. O arco reflexo permite respostas rápidas antes da percepção consciente. O sistema nervoso periférico voluntário comanda os músculos esqueléticos, e o autônomo, dividido em simpático e parassimpático, regula os órgãos internos de forma involuntária.",
+      "formulas": [
+        "Neurônio: dendritos (recepção) → corpo celular → axônio (condução) → terminais sinápticos",
+        "Potencial de ação: entrada de Na⁺ (despolarização) → saída de K⁺ (repolarização)",
+        "Sinapse química: impulso → liberação de neurotransmissor → ligação a receptor pós-sináptico",
+        "SNC = encéfalo + medula espinal; SNP = nervos + gânglios",
+        "Simpático e parassimpático têm ações geralmente antagônicas sobre os órgãos"
+      ],
+      "examples": [
+        "Ao tocar sem querer em uma panela quente, a pele envia o estímulo por um neurônio sensitivo até a medula espinal. Lá, um interneurônio liga-se a um neurônio motor que faz o braço recuar rapidamente. Só depois a informação chega ao cérebro e você sente a dor: é o arco reflexo, que protege o corpo antes do comando consciente.",
+        "Durante uma corrida, o sistema simpático acelera os batimentos cardíacos, aumenta a frequência respiratória e dilata as pupilas. Em repouso, o parassimpático desacelera o coração e estimula a digestão. Os dois agem de modo complementar, ajustando o organismo às necessidades."
+      ],
+      "keyPoints": [
+        "O SNC é formado pelo encéfalo e pela medula espinal; o SNP, por nervos e gânglios.",
+        "O potencial de ação é uma inversão rápida de cargas que se propaga pelo axônio.",
+        "A sinapse química depende de neurotransmissores e de receptores específicos.",
+        "No arco reflexo, a resposta ocorre na medula antes da percepção consciente.",
+        "O simpático prepara para a ação; o parassimpático favorece repouso e digestão."
+      ],
+      "exercises": [
+        {
+          "id": "bio-2em-03-ex1",
+          "prompt": "Durante um potencial de ação, qual evento provoca a fase de despolarização da membrana do neurônio?",
+          "options": [
+            "Saída de íons K⁺ da célula",
+            "Entrada de íons Na⁺ na célula",
+            "Entrada de íons Cl⁻ na célula",
+            "Liberação de neurotransmissores no axônio"
+          ],
+          "answer": 1,
+          "explanation": "A despolarização ocorre quando canais de sódio dependentes de voltagem se abrem e o Na⁺ entra rapidamente, deixando o interior temporariamente positivo. A saída de K⁺ provoca a repolarização; a entrada de Cl⁻ tende a inibir a célula; neurotransmissores agem na sinapse."
+        },
+        {
+          "id": "bio-2em-03-ex2",
+          "prompt": "Ao pisar em um prego e retirar o pé imediatamente, a resposta rápida acontece pela ação conjunta de qual via?",
+          "options": [
+            "Neurônio sensitivo, medula espinal e neurônio motor",
+            "Encéfalo, hipófise e tireoide",
+            "Nervo vago e coração",
+            "Cerebelo, pulmão e diafragma"
+          ],
+          "answer": 0,
+          "explanation": "O arco reflexo segue a via: receptor → neurônio sensitivo → medula espinal → neurônio motor → músculo. O cérebro é informado depois, o que permite o recuo imediato antes da sensação consciente de dor."
+        }
+      ]
+    },
+    {
+      "id": "bio-2em-04",
+      "title": "Sistema endócrino e homeostase",
+      "summary": "O sistema endócrino regula processos de longa duração, como crescimento, metabolismo, reprodução e equilíbrio de água e sais. Suas glândulas secretam hormônios, substâncias lançadas no sangue que agem sobre células-alvo com receptores específicos. Muitas vezes o controle ocorre por retroalimentação negativa: quando o nível de um hormônio sobe, ele inibe a própria produção. O hipotálamo integra o sistema nervoso e o endócrino e comanda a hipófise, que produz hormônios como o GH, ligado ao crescimento, o TSH, que estimula a tireoide, e o ACTH, que estimula as suprarrenais.\n\nA tireoide produz tiroxina (T3 e T4), que regula o metabolismo energético e depende de iodo; a paratireoide produz o paratormônio, que aumenta o cálcio no sangue. As suprarrenais liberam adrenalina, que prepara o corpo para situações de perigo, e cortisol, que atua no estresse e no metabolismo. No pâncreas, as células beta produzem insulina, que reduz a glicose no sangue ao favorecer sua entrada nas células, e as células alfa produzem glucagon, que aumenta a glicose ao estimular sua liberação pelo fígado. O equilíbrio entre esses hormônios mantém a glicemia estável e evita alterações como a diabetes, em que a produção ou a ação da insulina falha.",
+      "formulas": [
+        "Hormônio: mensageiro químico levado pelo sangue até células-alvo com receptores específicos",
+        "Retroalimentação negativa: o aumento do produto inibe sua própria produção",
+        "Insulina (células beta do pâncreas) ↓ glicose; glucagon (células alfa) ↑ glicose",
+        "Hipotálamo → hipófise → glândulas-alvo (tireoide, suprarrenais, gônadas)"
+      ],
+      "examples": [
+        "Depois de uma refeição rica em carboidratos, a glicose no sangue aumenta. O pâncreas responde liberando insulina, que estimula as células a captar glicose e o fígado a armazená-la como glicogênio. A glicemia volta ao normal e o estímulo à produção de insulina diminui. No jejum, o glucagon faz o caminho inverso.",
+        "Diante de uma situação de perigo, o hipotálamo ativa o sistema simpático e as suprarrenais liberam adrenalina. O coração acelera, as vias respiratórias se dilatam e o fígado libera glicose no sangue. Quando o perigo passa, o organismo retorna ao estado de equilíbrio."
+      ],
+      "keyPoints": [
+        "Hormônios agem em células-alvo específicas por meio de receptores.",
+        "A retroalimentação negativa mantém os níveis hormonais estáveis.",
+        "A insulina baixa a glicose e o glucagon a eleva, equilibrando a glicemia.",
+        "A tiroxina regula o metabolismo e depende de iodo; a paratireoide controla o cálcio.",
+        "A adrenalina prepara para a ação; o cortisol atua no estresse e no metabolismo."
+      ],
+      "exercises": [
+        {
+          "id": "bio-2em-04-ex1",
+          "prompt": "Após uma refeição rica em açúcares, qual resposta hormonal ajuda a manter a glicemia dentro dos níveis normais?",
+          "options": [
+            "Aumento da produção de glucagon pelo pâncreas",
+            "Aumento da produção de insulina, que estimula a entrada de glicose nas células e seu armazenamento",
+            "Aumento da produção de adrenalina pelas suprarrenais",
+            "Redução da produção de insulina, para poupar glicose"
+          ],
+          "answer": 1,
+          "explanation": "Com a alta de glicose no sangue, as células beta do pâncreas liberam insulina, que favorece a entrada de glicose nos tecidos e sua estocagem no fígado como glicogênio, reduzindo a glicemia. O glucagon e a adrenalina têm efeito oposto, o de elevar a glicose."
+        },
+        {
+          "id": "bio-2em-04-ex2",
+          "prompt": "Uma pessoa apresenta baixa produção de tiroxina. Qual glândula está com funcionamento reduzido e qual nutriente é essencial para a produção desse hormônio?",
+          "options": [
+            "Tireoide e iodo",
+            "Paratireoide e cálcio",
+            "Suprarrenal e sódio",
+            "Pâncreas e ferro"
+          ],
+          "answer": 0,
+          "explanation": "A tiroxina (T3 e T4) é produzida pela tireoide e precisa de iodo, obtido principalmente do sal de cozinha adicionado de iodo e de alimentos como frutos do mar. A paratireoide produz paratormônio, que controla o cálcio; as suprarrenais produzem adrenalina e cortisol; o pâncreas produz insulina e glucagon."
+        }
+      ]
     }
   ]
 }

@@ -95,6 +95,102 @@
           "explanation": "'Por conseguinte' equivale a 'como resultado', 'por isso': liga o aumento da temperatura ao sofrimento da população, indicando consequência. Para exemplificação, usaríamos 'por exemplo'; para autoridade, 'segundo a OMS'; para concessão, 'embora'."
         }
       ]
+    },
+    {
+      "id": "red-2em-03",
+      "title": "Competência 1 em foco: norma-padrão, registro formal e clareza",
+      "summary": "A Competência 1 do ENEM avalia o domínio da norma-padrão da língua escrita. Isso não significa escrever com palavras difíceis nem com frases rebuscadas: um texto claro e correto, com vocabulário adequado, é mais valorizado do que um texto confuso cheio de termos complicados. Poucos desvios leves preservam boa parte da nota; erros frequentes de concordância, pontuação, crase e ortografia podem derrubar bastante a pontuação.\n\nEm uma redação dissertativa-argumentativa, evite marcas de oralidade ('aí', 'tipo assim', 'né'), gírias, abreviações e linguagem excessivamente emocional. Cuidados que rendem pontos: revise a concordância entre sujeito e verbo; não deixe frases fragmentadas nem períodos longos demais; use vírgula corretamente, sem separar sujeito e verbo; diferencie 'mas' de 'mais', 'há' de 'a', 'onde' de 'aonde'; e faça a crase apenas diante de palavras femininas quando o verbo pede 'a' mais o artigo 'a'. Outra estratégia é preferir a ordem direta (sujeito + verbo + complemento), que facilita a compreensão. Na dúvida, a forma simples e bem revisada vence a frase ornamentada insegura.",
+      "formulas": [
+        "C1 avalia: ortografia, concordância, pontuação, crase, registro formal e clareza.",
+        "Evite oralidade, gírias, abreviações e palavras rebuscadas sem domínio.",
+        "Ordem direta: sujeito + verbo + complemento.",
+        "Pontuação: a vírgula não separa sujeito e verbo; não deixe frases soltas.",
+        "Releia em voz baixa: o que travar na leitura costuma estar errado."
+      ],
+      "examples": [
+        "Desvio: 'Fazem três anos que os alunos não tem acesso a laboratórios, aí é prejudicado demais.' Adequado: 'Há três anos os alunos não têm acesso a laboratórios, o que prejudica a aprendizagem.' Corrigiram-se concordância, oralidade ('aí') e pontuação.",
+        "Desvio: 'A falta de investimento na escolas pública afeta todos alunos.' Adequado: 'A falta de investimento nas escolas públicas afeta todos os alunos.' Concordância e regência foram ajustadas, sem precisar de palavras difíceis."
+      ],
+      "keyPoints": [
+        "A Competência 1 valoriza correção gramatical, registro formal e clareza.",
+        "Palavras difíceis não garantem nota: clareza vale mais.",
+        "Oralidades, gírias e abreviações enfraquecem o texto dissertativo.",
+        "Revisão de concordância, pontuação e crase é essencial."
+      ],
+      "exercises": [
+        {
+          "id": "red-2em-03-ex1",
+          "prompt": "Qual frase, adaptada à norma-padrão e ao registro formal, está adequada para uma redação?",
+          "options": [
+            "Aí os alunos não tem acesso à internet, né, e isso é tipo muito ruim pro estudo.",
+            "Os alunos não têm acesso adequado à internet, o que prejudica os estudos.",
+            "Os aluno não têm acesso adequado a internet, o que prejudica os estudos.",
+            "Há três anos atrás os alunos não tinha acesso adequado à internet."
+          ],
+          "answer": 1,
+          "explanation": "A alternativa B apresenta concordância correta ('têm'), crase adequada ('à internet') e registro formal. A usa oralidade ('aí', 'né', 'tipo'); C erra a concordância ('os aluno') e a crase; D traz redundância ('há... atrás') e erro de concordância ('não tinha')."
+        },
+        {
+          "id": "red-2em-03-ex2",
+          "prompt": "Assinale a alternativa em que o uso da vírgula está adequado.",
+          "options": [
+            "Os estudantes, precisam de laboratórios bem equipados.",
+            "Os estudantes precisam, de laboratórios bem equipados.",
+            "Os estudantes precisam de laboratórios bem equipados para aprender melhor.",
+            "Os estudantes precisam de laboratórios, bem equipados para aprender melhor."
+          ],
+          "answer": 2,
+          "explanation": "Em C, a frase flui sem pausa indevida entre sujeito, verbo e complemento. Em A, a vírgula separa sujeito e verbo; em B, separa verbo e complemento; em D, quebra a ligação entre 'laboratórios' e o adjetivo 'bem equipados'."
+        }
+      ]
+    },
+    {
+      "id": "red-2em-04",
+      "title": "Contra-argumentação: reconhecer o outro lado para fortalecer a tese",
+      "summary": "Um texto argumentativo ganha força quando mostra que o autor pensou nas objeções ao seu ponto de vista. Em vez de ignorar o que se opõe à tese, o estudante pode reconhecer uma posição contrária e, em seguida, refutá-la: mostrar, com razão e evidência, por que ela não invalida o que está sendo defendido. Esse movimento é chamado de contra-argumentação e ajuda a construir um raciocínio mais maduro, menos radical e mais convincente.\n\nHá duas formas comuns. Na concessão seguida de refutação, você admite uma parte verdadeira do argumento oposto ('É verdade que as redes sociais aproximam pessoas...'), mas mostra que isso não resolve o problema central ('...no entanto, a velocidade da circulação também favorece notícias falsas'). Na refutação direta, você aponta a fraqueza da objeção sem admiti-la. Para funcionar, a contra-argumentação precisa estar ligada à sua tese e ao argumento do parágrafo; não pode soar como uma ideia solta que enfraquece o próprio texto. Conectivos úteis: 'é verdade que', 'embora', 'ainda que', 'no entanto', 'por isso mesmo'. Cuidado com a contradição: você não pode defender algo e o seu contrário no mesmo parágrafo.",
+      "formulas": [
+        "Contra-argumentação = reconhecer uma objeção + mostrar por que ela não derruba a tese.",
+        "Concessão + refutação: 'É verdade que X; no entanto, Y.'",
+        "Conectivos: 'embora', 'ainda que', 'é verdade que', 'no entanto', 'por isso mesmo'.",
+        "A resposta à objeção deve reforçar seu argumento, não trocar de assunto.",
+        "Evite contradições e ataques a quem pensa diferente."
+      ],
+      "examples": [
+        "'É verdade que as redes sociais permitem que pessoas distantes se mantenham em contato. No entanto, esse benefício não anula o fato de que a velocidade de compartilhamento contribui para a disseminação de notícias falsas, pois conteúdos alarmistas costumam viralizar antes de serem checados.' Há concessão, refutação e explicação ligada à tese.",
+        "'Muitos dizem que lutar contra a desinformação é limitar a liberdade de expressão. Essa objeção confunde liberdade de expressão com liberdade de mentir: combater notícias falsas não impede opiniões divergentes, mas exige responsabilidade sobre o que se publica.' O argumento oposto é apresentado e diretamente refutado."
+      ],
+      "keyPoints": [
+        "Reconhecer e responder ao argumento contrário fortalece a argumentação.",
+        "Concessão + refutação usa 'é verdade que... no entanto...'.",
+        "A tréplica deve ficar ligada à tese e ao argumento do parágrafo.",
+        "Contra-argumentar não é ofender quem pensa diferente."
+      ],
+      "exercises": [
+        {
+          "id": "red-2em-04-ex1",
+          "prompt": "Leia: 'Embora as redes sociais facilitem o acesso à informação, elas também aceleram a circulação de notícias falsas, pois conteúdos alarmistas viralizam antes da checagem.' Qual estratégia argumentativa aparece nesse trecho?",
+          "options": [
+            "Fuga do tema, pois o texto abandona completamente o assunto.",
+            "Contra-argumentação por concessão seguida de refutação: admite um benefício das redes e mostra que ele não elimina o problema defendido.",
+            "Apenas repetição do senso comum, sem qualquer relação de oposição.",
+            "Narração de uma história com personagens e conflito."
+          ],
+          "answer": 1,
+          "explanation": "O conectivo 'embora' introduz uma concessão (as redes facilitam a informação), e a oração principal apresenta a ressalva que sustenta a tese (elas aceleram notícias falsas). Não há fuga do tema, repetição vazia nem narração."
+        },
+        {
+          "id": "red-2em-04-ex2",
+          "prompt": "Qual frase poderia iniciar, em um parágrafo de desenvolvimento, uma concessão sobre o tema da tecnologia na educação?",
+          "options": [
+            "É verdade que a tecnologia pode facilitar o acesso a materiais de estudo; no entanto, sem orientação adequada, ela também dispersa a atenção dos alunos.",
+            "Os alunos devem usar celular porque todo mundo usa e pronto.",
+            "Quem defende o uso de tecnologia na escola não entende nada de educação.",
+            "A tecnologia é boa, e por isso o Brasil deveria comprar tablets para todos os alunos, sem mais discussão."
+          ],
+          "answer": 0,
+          "explanation": "A alternativa A reconhece um ponto favorável à tecnologia e, em seguida, apresenta uma ressalva que sustenta o problema defendido, típica da concessão. B usa apelo à popularidade; C ataca pessoas; D não reconhece objeção alguma e apenas afirma."
+        }
+      ]
     }
   ]
 }

@@ -27,7 +27,12 @@
         {
           "id": "fis-7ef-01-ex1",
           "prompt": "Uma bola de 0,5 kg está apoiada numa prateleira a 2 m do chão (g = 10 m/s²). Qual é a sua energia potencial gravitacional em relação ao chão?",
-          "options": ["1 J", "2,5 J", "10 J", "20 J"],
+          "options": [
+            "1 J",
+            "2,5 J",
+            "10 J",
+            "20 J"
+          ],
           "answer": 2,
           "explanation": "Ep = m · g · h = 0,5 · 10 · 2 = 10 J. As alternativas 1 J e 2,5 J surgem de multiplicações incompletas (como 0,5 · 2 ou 0,5 · 10 ÷ 2), esquecendo a altura ou a gravidade."
         },
@@ -82,9 +87,112 @@
         {
           "id": "fis-7ef-02-ex2",
           "prompt": "O Sol aquece a Terra mesmo separado dela pelo vácuo do espaço. Qual é o processo de propagação do calor responsável?",
-          "options": ["Condução", "Convecção", "Evaporação", "Irradiação"],
+          "options": [
+            "Condução",
+            "Convecção",
+            "Evaporação",
+            "Irradiação"
+          ],
           "answer": 3,
           "explanation": "A irradiação é o único processo que não precisa de meio material: o calor chega à Terra como ondas eletromagnéticas (radiação). Condução e convecção exigem matéria, por isso não funcionam no vácuo."
+        }
+      ]
+    },
+    {
+      "id": "fis-7ef-03",
+      "title": "Mudanças de estado físico: fusão, ebulição, condensação e sublimação",
+      "summary": "As substâncias podem aparecer nos estados sólido, líquido e gasoso. No sólido, as partículas vibram em posições fixas; no líquido, ficam próximas, mas deslizam umas sobre as outras; no gás, movem-se com grande liberdade e ocupam todo o recipiente. Ao receber ou perder calor, a substância muda de estado. O gelo derrete (fusão) a 0 °C, sob pressão de 1 atm; a água ferve (ebulição) a 100 °C nessa mesma pressão. O contrário da fusão é a solidificação; o da ebulição é a condensação, como quando o vapor d'água embaça um espelho frio.\n\nHá ainda a sublimação, passagem direta do sólido para o gás, como no gelo-seco. Durante uma mudança de estado, a temperatura da substância pura permanece constante enquanto os dois estados coexistem: o calor recebido afrouxa as ligações entre as partículas, em vez de aumentar a temperatura. Por isso, ao colocar gelo na água, a mistura fica a 0 °C até o último pedaço derreter. A ebulição também depende da pressão: no alto de uma montanha, o ar é rarefeito e a água ferve abaixo de 100 °C; na panela de pressão, a pressão maior eleva a temperatura de ebulição e a comida cozinha mais rápido.",
+      "formulas": [
+        "Fusão: sólido → líquido (gelo derrete a 0 °C, a 1 atm)",
+        "Ebulição: líquido → gás (água ferve a 100 °C, a 1 atm)",
+        "Solidificação: líquido → sólido; condensação: gás → líquido",
+        "Sublimação: sólido → gás diretamente (gelo-seco, naftalina)",
+        "Durante a mudança de estado, a temperatura da substância pura fica constante"
+      ],
+      "examples": [
+        "Um copo de refrigerante com gelo fica gelado por muito tempo: o gelo está derretendo a 0 °C e absorve calor da bebida, resfriando-a. Enquanto houver gelo, a mistura tende a permanecer perto de 0 °C.",
+        "Em uma cidade a 2 000 m de altitude, a água ferve a cerca de 93 °C, pois a pressão atmosférica é menor e os alimentos demoram mais para cozinhar. Na panela de pressão, a pressão interna maior faz a água ferver acima de 100 °C, acelerando o cozimento."
+      ],
+      "keyPoints": [
+        "Sólido, líquido e gás diferem na organização e na liberdade das partículas.",
+        "Fusão (sólido → líquido), ebulição (líquido → gás), condensação (gás → líquido) e solidificação (líquido → sólido).",
+        "Sublimação: passagem direta do sólido para o gás.",
+        "Na mudança de estado de substância pura, a temperatura fica constante enquanto dura o processo.",
+        "Aumentar a pressão eleva a temperatura de ebulição; na altitude, a água ferve abaixo de 100 °C."
+      ],
+      "exercises": [
+        {
+          "id": "fis-7ef-03-ex1",
+          "prompt": "Por que, enquanto há gelo dentro de um copo de água, a temperatura da mistura tende a ficar em 0 °C?",
+          "options": [
+            "Porque o gelo impede que a água receba calor",
+            "Porque a água a 0 °C não tem calor",
+            "Porque o calor recebido é usado para derreter o gelo, mantendo a temperatura constante durante a fusão",
+            "Porque o gelo aumenta a temperatura da água"
+          ],
+          "answer": 2,
+          "explanation": "Durante a fusão de uma substância pura, a temperatura não sobe: a energia recebida serve para mudar a organização das partículas, transformando sólido em líquido. Só depois que todo o gelo derrete a água pode aquecer acima de 0 °C. Dizer que o gelo 'impede' o calor ou 'não tem calor' confunde calor com temperatura."
+        },
+        {
+          "id": "fis-7ef-03-ex2",
+          "prompt": "Qual é o nome da passagem do vapor d'água para a forma de gotículas líquidas na superfície fria de um espelho, e de qual processo ela é o contrário?",
+          "options": [
+            "Condensação, o contrário da ebulição (vaporização)",
+            "Fusão, o contrário da solidificação",
+            "Sublimação, o contrário da solidificação",
+            "Evaporação, o contrário da fusão"
+          ],
+          "answer": 0,
+          "explanation": "Do gasoso para o líquido a mudança é a condensação (também chamada liquefação), que é o processo inverso da ebulição/vaporização. No espelho frio, o vapor d'água perde calor, condensa e forma as gotículas que o embaçam."
+        }
+      ]
+    },
+    {
+      "id": "fis-7ef-04",
+      "title": "Fontes de energia: renováveis, fósseis e a matriz energética brasileira",
+      "summary": "Fonte de energia é de onde retiramos energia para gerar eletricidade, mover veículos ou aquecer casas. As renováveis se recompõem em pouco tempo na escala humana, como a energia solar, a eólica (ventos), a hidrelétrica (rios), a biomassa (bagaço de cana, lenha, biodiesel) e a geotérmica. Já as fontes não renováveis são limitadas: petróleo, gás natural, carvão mineral e urânio (usado nas usinas nucleares). Todas têm vantagens e impactos: hidrelétricas não queimam combustível, mas alagam grandes áreas; painéis solares não emitem gases, porém dependem do sol e têm custo inicial.\n\nA eletricidade, porém, não é uma fonte: é uma forma de energia que precisa ser produzida a partir de outra. No Brasil, a maior parte da eletricidade vem de usinas hidrelétricas, graças aos muitos rios, e as fontes eólica e solar crescem a cada ano. Os combustíveis fósseis ainda dominam o transporte e são responsáveis pela emissão de gases do efeito estufa, que intensificam o aquecimento global. Por isso, falar em transição energética significa ampliar as renováveis, evitar desperdício e usar a energia com mais eficiência, sem depender de uma única fonte. O setor também exige planejamento, pois sol e vento variam ao longo do dia e do ano.",
+      "formulas": [
+        "Renováveis: solar, eólica, hidráulica, biomassa e geotérmica (se recompõem em pouco tempo)",
+        "Não renováveis: petróleo, gás natural, carvão mineral e urânio (reservas limitadas)",
+        "Eletricidade não é fonte de energia: é uma forma de energia obtida a partir de outra",
+        "Usina hidrelétrica: energia potencial gravitacional da água → cinética → elétrica",
+        "1 kWh = energia consumida por um aparelho de 1 000 W funcionando por 1 h"
+      ],
+      "examples": [
+        "Uma residência tem placas solares no telhado. Durante o dia, a luz do Sol gera eletricidade para os aparelhos; o excesso pode abastecer a rede elétrica. Ao anoitecer, a casa volta a receber energia da rede ou usa baterias: por isso o sistema solar precisa ser combinado com outras fontes.",
+        "Uma usina hidrelétrica represa um rio. A água armazenada em grande altura tem energia potencial gravitacional; ao descer pelos tubos, ela vira energia cinética, gira as turbinas e o gerador produz eletricidade. Apesar de não queimar combustível, a represa alaga uma grande área e altera o ecossistema do rio."
+      ],
+      "keyPoints": [
+        "Renováveis se recompõem rápido (sol, vento, água, biomassa); fósseis e urânio são limitados.",
+        "Eletricidade é uma forma de energia, não uma fonte: vem de usinas.",
+        "Toda fonte tem impactos ambientais; não existe fonte sem custo.",
+        "No Brasil, a hidrelétrica é a maior fonte de eletricidade, com crescimento da eólica e da solar.",
+        "Queimar combustíveis fósseis libera gases do efeito estufa; eficiência e economia também ajudam a reduzir impactos."
+      ],
+      "exercises": [
+        {
+          "id": "fis-7ef-04-ex1",
+          "prompt": "Qual das alternativas abaixo apresenta apenas fontes renováveis de energia?",
+          "options": [
+            "Petróleo e gás natural",
+            "Carvão mineral e urânio",
+            "Energia solar e energia eólica",
+            "Gasolina e querosene"
+          ],
+          "answer": 2,
+          "explanation": "Sol e vento se renovam continuamente na escala de tempo humana, por isso são fontes renováveis. Petróleo, gás natural, carvão e urânio são reservas fósseis ou minerais limitadas, e gasolina e querosene são combustíveis derivados do petróleo."
+        },
+        {
+          "id": "fis-7ef-04-ex2",
+          "prompt": "Uma cidade recebe a maior parte de sua eletricidade de uma usina hidrelétrica. Em um ano de seca prolongada, o reservatório fica baixo. Qual explicação está correta?",
+          "options": [
+            "A usina deixa de produzir porque a eletricidade acaba dentro da água",
+            "Com menos água armazenada, diminui a energia potencial gravitacional disponível, e a cidade precisa acionar outras fontes, como termelétricas",
+            "A hidrelétrica passa a queimar carvão para compensar a falta de água",
+            "A seca não influencia a geração de eletricidade em hidrelétricas"
+          ],
+          "answer": 1,
+          "explanation": "A hidrelétrica converte a energia potencial gravitacional da água represada em eletricidade; menos água em altura significa menos energia disponível. Quando isso acontece, o sistema costuma acionar usinas termelétricas, mais caras e poluentes, o que pode elevar o custo da conta de luz."
         }
       ]
     }

@@ -97,6 +97,104 @@
           "explanation": "Um hash é calculado a partir da senha e não permite recuperar o texto original; para conferir o login, compara-se o hash do que foi digitado com o armazenado. A criptografia é reversível com a chave e serve para proteger dados que precisam voltar ao conteúdo original."
         }
       ]
+    },
+    {
+      "id": "tec-2em-03",
+      "title": "Código resiliente em Python: exceções, testes e depuração",
+      "summary": "Mesmo programadores experientes convivem com erros, e saber diferenciá-los ajuda a corrigir problemas mais rápido. Um **erro de sintaxe** impede o código de rodar, como um parêntese sem fechar. Uma **exceção** ocorre durante a execução, quando algo inesperado acontece, como dividir por zero (`ZeroDivisionError`) ou converter `\"abc\"` em número (`ValueError`). Já o **erro lógico** é o mais difícil: o programa funciona, mas produz um resultado errado porque a fórmula ou a condição está incorreta.\n\nPara tratar exceções previsíveis, Python oferece `try` e `except`: o trecho protegido fica dentro do `try`, e o tratamento no `except` evita que o programa pare abruptamente. Podemos ainda usar `else` para o caso de sucesso, `finally` para ações que sempre devem ocorrer e `raise` para sinalizar um erro quando uma regra é violada. Evite `except` genéricos que escondem falhas sem explicação. Outra prática essencial são os **testes automatizados**: funções que chamam o código com entradas conhecidas e comparam a saída com o resultado esperado, incluindo casos-limite como zero, negativos, listas vazias e valores inválidos.",
+      "formulas": [
+        "Erro de sintaxe impede executar; exceção interrompe a execução; erro lógico roda e dá resultado errado.",
+        "try: trecho protegido / except TipoDeErro: tratamento / else: sucesso / finally: sempre executa.",
+        "raise ValueError('mensagem') sinaliza que uma regra foi violada.",
+        "Teste automatizado: prepara a entrada, executa e compara a saída obtida com a esperada.",
+        "Casos-limite para testar: zero, negativos, vazio, valor máximo e entradas inválidas."
+      ],
+      "examples": [
+        "Conversão segura: `try: idade = int(input('Idade: '))` e `except ValueError: print('Digite um número inteiro.')`. Se a pessoa digitar letras, o programa trata o erro em vez de fechar.",
+        "Para testar uma função `raiz_quadrada(n)`, verificamos que `raiz_quadrada(9) == 3`, que `raiz_quadrada(0) == 0` e que um valor negativo provoca `ValueError`."
+      ],
+      "keyPoints": [
+        "Erro de sintaxe impede executar; exceção ocorre em execução; erro lógico gera resultado errado.",
+        "try, except, else e finally organizam o tratamento de exceções.",
+        "raise sinaliza violação de regra; evite except genéricos que silenciam falhas.",
+        "Testes automatizados comparam a saída obtida com a esperada.",
+        "Inclua casos-limite nos testes: zero, negativos, vazio e entradas inválidas."
+      ],
+      "exercises": [
+        {
+          "id": "tec-2em-03-ex1",
+          "prompt": "Ao executar `numero = int('abc')` em Python, qual exceção é gerada?",
+          "options": [
+            "ZeroDivisionError",
+            "FileNotFoundError",
+            "SyntaxError",
+            "ValueError"
+          ],
+          "answer": 3,
+          "explanation": "int() reconhece o texto 'abc' como string válida, mas não consegue convertê-la em número inteiro, o que gera ValueError. ZeroDivisionError envolve divisão por zero, FileNotFoundError trata arquivos e SyntaxError é detectado antes da execução."
+        },
+        {
+          "id": "tec-2em-03-ex2",
+          "prompt": "Qual é a melhor prática ao tratar exceções em um programa que pede a idade do usuário?",
+          "options": [
+            "Capturar qualquer erro com um except vazio e continuar como se nada tivesse acontecido.",
+            "Deixar o programa fechar sem mensagem quando houver erro.",
+            "Tratar especificamente ValueError e pedir que o valor seja digitado novamente.",
+            "Trocar a linha por int(input()) sem nenhum tratamento."
+          ],
+          "answer": 2,
+          "explanation": "Tratar o erro específico permite dar uma orientação clara ao usuário e repetir a leitura com segurança. Um except vazio esconde problemas, e deixar o programa fechar ou não tratar nada piora a experiência de quem usa."
+        }
+      ]
+    },
+    {
+      "id": "tec-2em-04",
+      "title": "Versionamento com Git: commits, branches e colaboração",
+      "summary": "Quando um projeto cresce, guardar várias cópias do arquivo como \"trabalho_final_v3\" deixa de funcionar. O **Git** é um sistema de controle de versão que registra o histórico das mudanças de um projeto por meio de **commits**. Cada commit funciona como uma fotografia do código naquele momento, acompanhada de uma mensagem que explica o que mudou. O fluxo básico envolve preparar os arquivos com `git add`, gravar a versão com `git commit -m \"mensagem clara\"` e enviar tudo para um repositório remoto com `git push`.\n\nPara desenvolver uma funcionalidade sem atrapalhar o restante do projeto, cria-se uma **branch**, uma linha independente de trabalho. Quando ela está pronta e testada, um **merge** integra as alterações à branch principal. Se duas pessoas modificarem a mesma linha do mesmo arquivo, surge um **conflito**, que precisa ser resolvido manualmente editando o arquivo e registrando um novo commit. Outro recurso importante é o `.gitignore`, que impede o envio de arquivos indesejados. Senhas, tokens e dados pessoais nunca devem ser versionados, pois permanecem no histórico mesmo depois de apagados.",
+      "formulas": [
+        "git init cria o repositório; git add prepara arquivos; git commit -m 'mensagem' grava uma versão.",
+        "Branch = linha independente de desenvolvimento; merge integra as mudanças à branch de destino.",
+        "git push envia commits ao repositório remoto; git pull traz e integra as novidades.",
+        "Conflito ocorre quando duas branches alteram a mesma linha; resolva editando, testando e commitando.",
+        "Nunca versione senhas, tokens ou dados pessoais; liste esses arquivos no .gitignore."
+      ],
+      "examples": [
+        "Para criar uma funcionalidade de busca: `git switch -c busca` cria e ativa a branch; após testar, `git add .` e `git commit -m \"Adiciona campo de busca\"` registram a versão; `git switch main` e `git merge busca` integram o trabalho.",
+        "Uma equipe percebe que um arquivo com variáveis de ambiente está prestes a ser enviado. Para evitar o vazamento, inclui `.env` no arquivo `.gitignore` antes do commit, impedindo que senhas fiquem no histórico do repositório."
+      ],
+      "keyPoints": [
+        "O Git registra versões do projeto em commits com mensagens claras.",
+        "git add prepara, git commit grava, git push envia e git pull atualiza.",
+        "Branches permitem desenvolver em paralelo e o merge integra as mudanças.",
+        "Conflitos surgem de alterações na mesma linha e são resolvidos manualmente.",
+        ".gitignore evita versionar arquivos temporários, senhas e dados pessoais."
+      ],
+      "exercises": [
+        {
+          "id": "tec-2em-04-ex1",
+          "prompt": "O que um commit representa no Git?",
+          "options": [
+            "Uma cópia permanente do sistema operacional.",
+            "Um registro das alterações preparadas, com mensagem e autor, que passa a fazer parte do histórico.",
+            "O envio automático de arquivos para a internet.",
+            "A exclusão definitiva das versões anteriores do projeto."
+          ],
+          "answer": 1,
+          "explanation": "Um commit é um registro versionado das mudanças que foram preparadas com git add, acompanhado de mensagem e autoria. Ele não envia nada para a internet por si só (isso é feito pelo push) e preserva as versões anteriores no histórico."
+        },
+        {
+          "id": "tec-2em-04-ex2",
+          "prompt": "Duas pessoas alteraram a mesma linha do mesmo arquivo em branches diferentes, e o merge acusou conflito. O que deve ser feito?",
+          "options": [
+            "Apagar o repositório e começar de novo.",
+            "Ignorar o aviso e continuar commitando; o Git escolhe a versão sozinho.",
+            "Editar o arquivo para resolver o conflito, testar o código e registrar um novo commit.",
+            "Renomear a branch para evitar o problema."
+          ],
+          "answer": 2,
+          "explanation": "O Git sinaliza o conflito quando não é possível decidir automaticamente qual alteração manter; uma pessoa precisa editá-lo, testar e concluir o merge com um commit. Ignorar o aviso, apagar o repositório ou renomear a branch não resolvem o conflito."
+        }
+      ]
     }
   ]
 }

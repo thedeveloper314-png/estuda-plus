@@ -85,6 +85,102 @@
           "explanation": "A estrutura é 'If + Present Simple, will + verbo base': 'If you study hard, you will pass the exam.' A primeira usa 'will' depois de 'if'; a terceira coloca 'will' depois do verbo; a última mistura passado na condição com 'will' no resultado."
         }
       ]
-    }
+    },
+      {
+        "id": "ing-1em-03",
+        "title": "Past Perfect: o passado antes do passado",
+        "summary": "O **Past Perfect** (passado perfeito) é formado por *had* + **particípio passado** do verbo e serve para indicar uma ação que aconteceu **antes de outra ação passada**. Verbos regulares usam *-ed* (*work → worked*); os irregulares têm particípio próprio: *go → gone, see → seen, eat → eaten, write → written, do → done, take → taken, begin → begun, break → broken, forget → forgotten*. Exemplo: *When we arrived at the station, the train had already left* (Quando chegamos à estação, o trem já tinha partido).\n\nA forma é igual para todas as pessoas: *I/you/he/she/we/they had*. Na negativa: *hadn't* + particípio (*I hadn't finished my homework when my friend called*). Na pergunta: *Had* + sujeito + particípio (*Had you ever seen the sea before that trip?*). Palavras como *already, never, ever, before, after, by the time* e *just* combinam muito com o Past Perfect. Ele aparece em histórias, biografias e notícias para mostrar a ordem dos acontecimentos: primeiro o Past Perfect, depois o Past Simple. *By the time the firefighters arrived, the fire had destroyed part of the building* = \"Quando os bombeiros chegaram, o fogo já havia destruído parte do prédio\".",
+        "formulas": [
+          "Past Perfect: had + particípio passado (I had finished / She had gone)",
+          "Negativa: hadn't + particípio; pergunta: Had + sujeito + particípio?",
+          "Ordem: Past Perfect (ação mais antiga) + Past Simple (ação mais recente)",
+          "Marcadores: already, never, ever, before, after, by the time, just",
+          "had serve para todas as pessoas (I/he/they had)"
+        ],
+        "examples": [
+          "'By the time we got to the cinema, the film had already started.' — Quando chegamos ao cinema, o filme já tinha começado.",
+          "\"I didn't have lunch because I had eaten a big breakfast.\" — Eu não almocei porque tinha comido um café da manhã reforçado."
+        ],
+        "keyPoints": [
+          "Past Perfect = had + particípio, para a ação que aconteceu primeiro.",
+          "A forma 'had' é a mesma para todas as pessoas.",
+          "Quando duas ações passadas aparecem, a mais antiga fica no Past Perfect.",
+          "Não confunda: 'had went' está errado; o particípio de go é 'gone'."
+        ],
+        "exercises": [
+          {
+            "id": "ing-1em-03-ex1",
+            "prompt": "Complete: \"She ___ the book before she watched the movie.\"",
+            "options": [
+              "read",
+              "reads",
+              "had read",
+              "has read"
+            ],
+            "answer": 2,
+            "explanation": "A leitura aconteceu antes de assistir ao filme, então usamos Past Perfect: 'had read'. 'Read' no passado simples não deixa clara a ordem dos fatos, 'reads' é presente e 'has read' é Present Perfect, que não combina com a ação passada 'watched'."
+          },
+          {
+            "id": "ing-1em-03-ex2",
+            "prompt": "Qual frase está correta?",
+            "options": [
+              "When the teacher arrived, the students had already finished the exercise.",
+              "When the teacher arrived, the students have already finished the exercise.",
+              "When the teacher arrived, the students had already finish the exercise.",
+              "When the teacher arrived, the students has already finished the exercise."
+            ],
+            "answer": 0,
+            "explanation": "A frase correta usa 'had' + particípio 'finished': 'had already finished'. As outras erram ao usar 'have/has' com uma ação no passado ('arrived') ou ao deixar o verbo na forma base 'finish' depois de 'had'."
+          }
+        ]
+      },
+      {
+        "id": "ing-1em-04",
+        "title": "Gerúndio e infinitivo: quando usar -ing ou to + verbo",
+        "summary": "Alguns verbos em inglês são seguidos de outro verbo no **gerúndio** (*-ing*), outros pedem o **infinitivo com to** e alguns aceitam as duas formas. Verbos como *enjoy, finish, mind, avoid, suggest, keep, practice* e *consider* pedem *-ing*: *I enjoy playing basketball* (Eu gosto de jogar basquete); *She finished writing the report* (Ela terminou de escrever o relatório); *Would you mind opening the window?* (Você se importaria de abrir a janela?).\n\nVerbos como *want, need, decide, hope, plan, learn, promise, agree, refuse* e *expect* pedem **to + verbo base**: *I want to learn Japanese* (Quero aprender japonês); *They decided to travel in December* (Eles decidiram viajar em dezembro); *She promised to help us* (Ela prometeu nos ajudar). Depois de preposições (*before, after, without, interested in, good at*) usa-se *-ing*: *He is good at solving problems*; *I'm interested in learning Spanish*. Alguns verbos mudam de sentido: *stop smoking* = parar de fumar, enquanto *stop to smoke* = parar o que estava fazendo para fumar; *remember locking the door* = lembrar de ter trancado a porta; *remember to lock the door* = lembrar de trancar a porta.",
+        "formulas": [
+          "enjoy/finish/mind/avoid/suggest/keep/practice + verbo-ing (I enjoy reading.)",
+          "want/need/decide/hope/plan/learn/promise/agree/refuse + to + verbo base (She wants to travel.)",
+          "Preposição + -ing: good at drawing, interested in learning, before leaving",
+          "stop + -ing = parar de fazer; stop + to = parar para fazer",
+          "remember/forget + -ing = ação já feita; + to = ação a fazer"
+        ],
+        "examples": [
+          "'I enjoy cooking, but I need to buy some ingredients first.' — Eu gosto de cozinhar, mas preciso comprar alguns ingredientes primeiro.",
+          "\"Don't forget to bring your ID. I remember putting it in my backpack.\" — Não esqueça de trazer seu documento. Eu lembro de tê-lo colocado na mochila."
+        ],
+        "keyPoints": [
+          "enjoy, finish, mind e avoid pedem verbo com -ing.",
+          "want, decide, hope, plan e learn pedem to + verbo base.",
+          "Depois de preposição (before, after, without, good at) usa-se -ing.",
+          "Com stop, remember e forget, -ing e to mudam o sentido da frase."
+        ],
+        "exercises": [
+          {
+            "id": "ing-1em-04-ex1",
+            "prompt": "Complete: \"Would you mind ___ the window? It's very hot in here.\"",
+            "options": [
+              "to open",
+              "open",
+              "opening",
+              "opened"
+            ],
+            "answer": 2,
+            "explanation": "O verbo 'mind' pede o gerúndio (-ing): 'Would you mind opening the window?'. 'To open' e 'open' não são usados depois de 'mind' nesse pedido, e 'opened' é passado."
+          },
+          {
+            "id": "ing-1em-04-ex2",
+            "prompt": "Complete: \"They decided ___ a new club at school.\"",
+            "options": [
+              "creating",
+              "to create",
+              "create",
+              "created"
+            ],
+            "answer": 1,
+            "explanation": "'Decide' é seguido de infinitivo com to: 'decided to create'. 'Creating' seria usado depois de verbos como 'enjoy' ou 'finish'; 'create' sozinho está na forma base e 'created' é passado."
+          }
+        ]
+      }
   ]
 }

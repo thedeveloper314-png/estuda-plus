@@ -26,14 +26,24 @@
         {
           "id": "mat-prevest-01-ex1",
           "prompt": "Um investimento de R$ 2.000,00 rende juros compostos de 5% ao mês durante 2 meses. Qual é o montante?",
-          "options": ["R$ 2.200,00", "R$ 2.205,00", "R$ 2.210,00", "R$ 2.100,00"],
+          "options": [
+            "R$ 2.200,00",
+            "R$ 2.205,00",
+            "R$ 2.210,00",
+            "R$ 2.100,00"
+          ],
           "answer": 1,
           "explanation": "M = C(1 + i)^t = 2000 · (1,05)² = 2000 · 1,1025 = R$ 2.205,00. Os R$ 2.200,00 correspondem a juros simples (2000 · (1 + 0,05 · 2)), e os R$ 2.100,00 a apenas 1 mês de juros."
         },
         {
           "id": "mat-prevest-01-ex2",
           "prompt": "Um celular de R$ 1.200,00 foi comprado com desconto de 15%. Qual foi o valor pago?",
-          "options": ["R$ 1.020,00", "R$ 1.180,00", "R$ 1.050,00", "R$ 980,00"],
+          "options": [
+            "R$ 1.020,00",
+            "R$ 1.180,00",
+            "R$ 1.050,00",
+            "R$ 980,00"
+          ],
           "answer": 0,
           "explanation": "Desconto de 15% → fator 0,85. Valor pago: 1200 × 0,85 = R$ 1.020,00. Outro caminho: 15% de 1200 = 180 e 1200 − 180 = 1020. Pagar R$ 1.180,00 seria um desconto de apenas R$ 20,00."
         }
@@ -64,16 +74,124 @@
         {
           "id": "mat-prevest-02-ex1",
           "prompt": "De quantas maneiras podemos escolher 3 jogadores entre 8 para formar um trio, sem que a ordem de escolha importe?",
-          "options": ["24", "112", "56", "336"],
+          "options": [
+            "24",
+            "112",
+            "56",
+            "336"
+          ],
           "answer": 2,
           "explanation": "A ordem não importa, então usamos combinação: C(8, 3) = 8!/(3! · 5!) = (8 · 7 · 6)/(3 · 2 · 1) = 336/6 = 56. O valor 336 é o arranjo A(8, 3), que contaria a mesma equipe várias vezes em ordens diferentes."
         },
         {
           "id": "mat-prevest-02-ex2",
           "prompt": "Lançando-se um dado honesto de 6 faces duas vezes, qual é a probabilidade de sair 6 nos dois lançamentos?",
-          "options": ["1/6", "1/12", "2/6", "1/36"],
+          "options": [
+            "1/6",
+            "1/12",
+            "2/6",
+            "1/36"
+          ],
           "answer": 3,
           "explanation": "Os lançamentos são independentes e cada um tem probabilidade 1/6 de dar 6. Logo P(6 e 6) = (1/6) · (1/6) = 1/36. Somar 1/6 + 1/6 = 2/6 é um erro comum, que contaria o caso (6, 6) duas vezes; a probabilidade de sair pelo menos um 6 é 1 − (5/6)² = 11/36."
+        }
+      ]
+    },
+    {
+      "id": "mat-prevest-03",
+      "title": "Interpretação de gráficos e tabelas: escalas, taxas e armadilhas",
+      "summary": "Uma grande parte das questões do ENEM não pede contas longas, mas leitura atenta de gráficos e tabelas. Antes de calcular, identifique o que cada eixo representa, a unidade de medida, a escala e o período coberto. Gráficos de linhas mostram variação ao longo do tempo; de barras, comparações entre categorias; de setores, partes de um todo, em que a soma das porcentagens é 100%; histogramas mostram a distribuição de dados agrupados. Tabelas de dupla entrada cruzam duas variáveis e exigem localizar a linha e a coluna certas.\n\nDuas armadilhas comuns são o eixo que não começa em zero, que exagera visualmente as diferenças, e a confusão entre valor absoluto e taxa percentual: um aumento de 10 para 12 é de 2 unidades, mas 20% em relação ao valor inicial. A variação percentual é (valor final − valor inicial) dividida pelo valor inicial, vezes 100. Também vale distinguir média de mediana e observar se o gráfico mostra valor acumulado ou valor do período. Estimar antes de calcular e conferir se a resposta tem ordem de grandeza compatível com o gráfico são estratégias que evitam alternativas pegadinhas.",
+      "formulas": [
+        "Variação percentual: [(V_final − V_inicial)/V_inicial] · 100%",
+        "Variação absoluta: V_final − V_inicial",
+        "Gráfico de setores: ângulo = fração × 360°; porcentagem da categoria = (valor/total) · 100%",
+        "Taxa média de variação: (V_final − V_inicial)/tempo",
+        "Razão entre duas categorias: valor A ÷ valor B (comparação de barras)"
+      ],
+      "examples": [
+        "Um gráfico mostra que o preço de um produto subiu de R$ 40,00 para R$ 46,00. A variação absoluta foi R$ 6,00 e a percentual é 6/40 × 100% = 15%. Dizer que houve aumento de 6% seria erro, pois 6 é o valor em reais, não a taxa sobre o preço inicial.",
+        "Num gráfico de setores, 25% dos entrevistados preferem o produto A. Isso corresponde a um ângulo de 0,25 · 360° = 90°. Se a pesquisa ouviu 320 pessoas, 0,25 · 320 = 80 pessoas escolheram A; e se 60 pessoas escolheram B, então B corresponde a 60/320 = 18,75%."
+      ],
+      "keyPoints": [
+        "Leia primeiro títulos, eixos, unidades e escala antes de calcular.",
+        "Variação percentual = (final − inicial)/inicial × 100%.",
+        "No gráfico de setores, 100% equivalem a 360°.",
+        "Eixo cortado em zero pode exagerar diferenças visualmente.",
+        "Diferencie valor absoluto, taxa percentual e valor acumulado."
+      ],
+      "exercises": [
+        {
+          "id": "mat-prevest-03-ex1",
+          "prompt": "Um gráfico de barras mostra o número de livros lidos por uma turma em quatro meses: janeiro 20, fevereiro 25, março 30 e abril 45. Qual foi o aumento percentual de março para abril?",
+          "options": [
+            "15%",
+            "33%",
+            "50%",
+            "67%"
+          ],
+          "answer": 2,
+          "explanation": "O aumento absoluto foi 45 − 30 = 15 livros. Dividindo pelo valor inicial (30): 15/30 = 0,5 = 50%. Os 15% vêm de confundir o valor absoluto com a porcentagem, e 33% apareceria dividindo por 45 em vez de 30, usando o valor errado como referência."
+        },
+        {
+          "id": "mat-prevest-03-ex2",
+          "prompt": "Uma tabela mostra a produção de uma fábrica: 1º bimestre 120 peças, 2º bimestre 150 peças. Se o gráfico que representa esses dados começar o eixo vertical em 100, qual é a consequência para a leitura visual?",
+          "options": [
+            "Nada muda, pois a escala vertical não influencia a comparação",
+            "A barra do 2º bimestre parece muito maior do que realmente é, pois a diferença é exagerada visualmente",
+            "O aumento percentual exibido dobra automaticamente",
+            "As barras ficam com a mesma altura"
+          ],
+          "answer": 1,
+          "explanation": "O aumento real foi de 25% (30/120), mas, com o eixo começando em 100, as barras têm alturas proporcionais a 20 e 50, dando a impressão de que a segunda é 2,5 vezes a primeira. A porcentagem correta depende apenas dos valores, não da escala, por isso o corte no eixo distorce só a leitura visual."
+        }
+      ]
+    },
+    {
+      "id": "mat-prevest-04",
+      "title": "Notação científica e ordens de grandeza no ENEM",
+      "summary": "Notação científica é uma forma de escrever números muito grandes ou muito pequenos como a · 10ⁿ, em que 1 ≤ a < 10 e n é um número inteiro. Assim, 3 000 000 = 3 · 10⁶ e 0,00045 = 4,5 · 10⁻⁴. O expoente indica quantas casas a vírgula se deslocou: à direita, expoente positivo; à esquerda, negativo. Essa representação é usada em Ciências para distâncias astronômicas, tamanhos de células e partículas, populações, taxas e grandezas como o número de Avogadro.\n\nNas operações, multiplicamos ou dividimos as partes decimais e somamos ou subtraímos os expoentes: (2 · 10³) · (3 · 10⁴) = 6 · 10⁷ e (8 · 10⁵)/(2 · 10²) = 4 · 10³. Na adição, os expoentes precisam ser igualados antes: 2 · 10³ + 3 · 10⁴ = 0,2 · 10⁴ + 3 · 10⁴ = 3,2 · 10⁴; o resultado deve voltar à forma padrão se necessário. Chamamos de ordem de grandeza a potência de 10 mais próxima do valor, útil para comparar e estimar. Estimar respostas com potências de 10 ajuda a detectar erros absurdos em contas e a comparar alternativas no ENEM.",
+      "formulas": [
+        "Notação científica: N = a · 10ⁿ, com 1 ≤ a < 10 e n inteiro",
+        "Multiplicação: (a · 10ᵐ)(b · 10ⁿ) = (a · b) · 10ᵐ⁺ⁿ",
+        "Divisão: (a · 10ᵐ)/(b · 10ⁿ) = (a/b) · 10ᵐ⁻ⁿ",
+        "Adição ou subtração: iguale os expoentes e some ou subtraia os coeficientes",
+        "Potência de potência: (a · 10ᵐ)ⁿ = aⁿ · 10ᵐ·ⁿ"
+      ],
+      "examples": [
+        "A distância média da Terra ao Sol é de cerca de 150 000 000 km. Em notação científica: 1,5 · 10⁸ km. Se um avião viajasse a 1 000 km/h, o tempo seria 1,5 · 10⁸ ÷ 10³ = 1,5 · 10⁵ horas, mais de 17 anos sem paradas, o que mostra o quanto a distância é grande.",
+        "O diâmetro de um fio de cabelo é aproximadamente 0,00007 m = 7 · 10⁻⁵ m. Um vírus tem cerca de 0,0000001 m = 1 · 10⁻⁷ m. Dividindo: (7 · 10⁻⁵)/(1 · 10⁻⁷) = 7 · 10² = 700; o fio de cabelo é cerca de 700 vezes mais espesso que o vírus."
+      ],
+      "keyPoints": [
+        "Notação científica: a · 10ⁿ, com 1 ≤ a < 10 e n inteiro.",
+        "Na multiplicação, somam-se os expoentes; na divisão, subtraem-se.",
+        "Na adição ou subtração, iguale os expoentes antes de operar.",
+        "O resultado final deve voltar à forma padrão, com 1 ≤ a < 10.",
+        "Ordem de grandeza e estimativas ajudam a comparar alternativas."
+      ],
+      "exercises": [
+        {
+          "id": "mat-prevest-04-ex1",
+          "prompt": "Qual é o resultado de (4 · 10⁻³) · (2 · 10⁵) em notação científica?",
+          "options": [
+            "8 · 10⁻⁸",
+            "8 · 10²",
+            "6 · 10²",
+            "8 · 10¹⁵"
+          ],
+          "answer": 1,
+          "explanation": "Multiplicam-se os coeficientes: 4 · 2 = 8, e somam-se os expoentes: −3 + 5 = 2. Logo o resultado é 8 · 10² = 800. O expoente −8 viria de subtrair em vez de somar, e 8 · 10¹⁵ de multiplicar os expoentes, o que só se faz em potência de potência."
+        },
+        {
+          "id": "mat-prevest-04-ex2",
+          "prompt": "A massa da Terra é aproximadamente 6 · 10²⁴ kg e a de um elétron, 9 · 10⁻³¹ kg. Quantas vezes, aproximadamente, a massa da Terra é maior que a massa de um elétron?",
+          "options": [
+            "6,7 · 10⁵⁴",
+            "6,7 · 10⁵⁵",
+            "6,7 · 10⁻⁵⁴",
+            "6,7 · 10⁻⁷"
+          ],
+          "answer": 0,
+          "explanation": "Dividindo as massas: (6 · 10²⁴)/(9 · 10⁻³¹) = (6/9) · 10²⁴⁻⁽⁻³¹⁾ ≈ 0,67 · 10⁵⁵ = 6,7 · 10⁵⁴. Os expoentes se subtraem e −(−31) vira +31. O valor 6,7 · 10⁵⁵ esquece de ajustar o coeficiente 0,67 para a forma padrão."
         }
       ]
     }

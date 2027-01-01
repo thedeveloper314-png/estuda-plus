@@ -85,6 +85,101 @@
           "explanation": "'Ao lado de' é 'next to', então 'The pharmacy is next to the bank.' 'Behind' é atrás, 'under' é embaixo e 'between' precisa de dois elementos ligados por 'and'."
         }
       ]
-    }
+    },
+      {
+        "id": "ing-8ef-03",
+        "title": "Comparativos e superlativos: comparando pessoas, lugares e coisas",
+        "summary": "Para **comparar** duas coisas usamos o **comparative**: adjetivos curtos recebem *-er* + *than* (*tall → taller than*: *Brazil is bigger than Portugal*); adjetivos longos (em geral, duas sílabas ou mais) usam *more* + adjetivo (*more expensive, more interesting*). Adjetivos terminados em consoante + *y* trocam o *y* por *-ier* (*easy → easier*); os terminados em consoante-vogal-consoante dobram a consoante (*big → bigger, hot → hotter*). Irregulares: *good → better, bad → worse, far → farther/further*.\n\nO **superlative** compara um item com todos os outros de um grupo: adjetivos curtos recebem *the* + *-est* (*the tallest, the biggest*), longos usam *the most* (*the most expensive, the most interesting*) e os irregulares são *the best, the worst, the farthest*. Exemplos: *Pico da Neblina is the highest mountain in Brazil* (O Pico da Neblina é a montanha mais alta do Brasil); *This is the best pizza in town* (Esta é a melhor pizza da cidade). Para dizer que duas coisas são iguais, usamos *as... as*: *He is as tall as his father* (Ele é tão alto quanto o pai).",
+        "formulas": [
+          "Curto: -er + than (taller than, easier than, bigger than)",
+          "Longo: more + adjetivo + than (more expensive than)",
+          "Superlativo: the + -est / the most + adjetivo (the tallest, the most popular)",
+          "Irregulares: good → better → the best; bad → worse → the worst",
+          "Igualdade: as + adjetivo + as (She is as tall as her sister.)"
+        ],
+        "examples": [
+          "'The Amazon is the biggest river in Brazil. It is bigger than the São Francisco.' — O Amazonas é o maior rio do Brasil. É maior que o São Francisco.",
+          "\"This phone is more expensive than that one, but it isn't the most expensive in the store.\" — Este celular é mais caro que aquele, mas não é o mais caro da loja."
+        ],
+        "keyPoints": [
+          "O comparativo compara dois elementos e costuma usar than.",
+          "O superlativo usa the e compara um elemento com todo o grupo.",
+          "Adjetivos longos: more / the most; curtos: -er / -est.",
+          "Não misture as duas formas: nunca 'more bigger' ou 'the most biggest'."
+        ],
+        "exercises": [
+          {
+            "id": "ing-8ef-03-ex1",
+            "prompt": "Complete: \"This is ___ restaurant in the city.\"",
+            "options": [
+              "the most good",
+              "the best",
+              "better",
+              "the better"
+            ],
+            "answer": 1,
+            "explanation": "'Good' é irregular: no superlativo vira 'the best'. 'Better' é comparativo, 'the most good' não existe em inglês e 'the better' não é usado para comparar com todo o grupo."
+          },
+          {
+            "id": "ing-8ef-03-ex2",
+            "prompt": "Complete: \"My bag is ___ than yours.\"",
+            "options": [
+              "heavier",
+              "more heavy",
+              "heaviest",
+              "the heaviest"
+            ],
+            "answer": 0,
+            "explanation": "'Heavy' termina em consoante + y, então o comparativo é 'heavier' (o y vira i e recebe -er). 'More heavy' mistura formas, 'heaviest' é superlativo e 'the heaviest' também é superlativo, que não combina com 'than'."
+          }
+        ]
+      },
+      {
+        "id": "ing-8ef-04",
+        "title": "Tecnologia e vida digital: pronomes objeto e vocabulário de internet",
+        "summary": "Quando falamos de **tecnologia**, usamos palavras como *smartphone* (celular), *laptop* (notebook), *screen* (tela), *keyboard* (teclado), *charger* (carregador), *app* (aplicativo), *website* (site), *password* (senha), *download* (baixar), *upload* (enviar), *search* (pesquisar), *scroll* (rolar a tela), *click* (clicar), *share* (compartilhar) e *log in* (entrar na conta). Exemplos: *I use my smartphone to check my messages* (Eu uso meu celular para ver minhas mensagens); *She posts photos on social media every day* (Ela publica fotos nas redes sociais todos os dias).\n\nPara evitar repetir nomes, usamos os **pronomes objeto**: *me* (me/mim), *you* (te/você), *him* (o/lhe), *her* (a/lhe), *it* (o/a), *us* (nos), *them* (os/as). Eles aparecem **depois do verbo** ou de uma preposição: *I called my friend and I invited her* (Liguei para minha amiga e a convidei); *Can you help me with this app?* (Você pode me ajudar com este aplicativo?); *Please send the file to them* (Por favor, envie o arquivo para eles). Muitos alunos confundem *him/her* (objeto) com *he/she* (sujeito): diga *I saw him* (Eu o vi), e não *I saw he*.",
+        "formulas": [
+          "Pronomes objeto: me, you, him, her, it, us, them",
+          "Posição: depois do verbo (I saw him) ou de preposição (with her, for them)",
+          "Sujeito antes do verbo (He calls me); objeto depois do verbo (I call him)",
+          "Verbos digitais: log in, download, upload, share, search, click, scroll"
+        ],
+        "examples": [
+          "'My laptop is slow, so my father is helping me fix it.' — Meu notebook está lento, então meu pai está me ajudando a consertá-lo.",
+          "'I sent the photos to my cousins and they loved them.' — Enviei as fotos para meus primos e eles as adoraram."
+        ],
+        "keyPoints": [
+          "Pronomes de objeto (me, him, her, us, them) vêm depois do verbo ou de preposição.",
+          "Não use pronome sujeito depois do verbo: I saw them (não I saw they).",
+          "it retoma coisa ou animal no singular; them retoma no plural.",
+          "Use log in para entrar na conta e log out para sair dela."
+        ],
+        "exercises": [
+          {
+            "id": "ing-8ef-04-ex1",
+            "prompt": "Complete: \"I love my new headphones. My uncle gave ___ to ___ for my birthday.\"",
+            "options": [
+              "they / I",
+              "them / me",
+              "it / me",
+              "him / my"
+            ],
+            "answer": 1,
+            "explanation": "'Headphones' está no plural, então o objeto direto é 'them'; quem recebeu o presente é quem fala, então usamos 'me': 'My uncle gave them to me.' As outras opções usam pronome sujeito, singular ou possessivo no lugar errado."
+          },
+          {
+            "id": "ing-8ef-04-ex2",
+            "prompt": "Complete: \"My sister doesn't know how to use the app. Can you help ___?\"",
+            "options": [
+              "she",
+              "hers",
+              "her",
+              "he"
+            ],
+            "answer": 2,
+            "explanation": "Aqui o pronome é objeto de 'help' e se refere a uma mulher: 'her'. 'She' é pronome sujeito, 'hers' é possessivo (dela) e 'he' é sujeito masculino."
+          }
+        ]
+      }
   ]
 }

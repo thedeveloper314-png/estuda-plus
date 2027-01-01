@@ -27,14 +27,24 @@
         {
           "id": "mat-8ef-01-ex1",
           "prompt": "Qual é o valor da expressão (3²)³ ÷ 3⁴?",
-          "options": ["3", "9", "27", "81"],
+          "options": [
+            "3",
+            "9",
+            "27",
+            "81"
+          ],
           "answer": 1,
           "explanation": "(3²)³ = 3⁶, pois multiplicamos os expoentes. Então 3⁶ ÷ 3⁴ = 3² = 9. Quem soma os expoentes em vez de multiplicá-los em (3²)³ chega a 3⁵ ÷ 3⁴ = 3, que é uma das alternativas erradas."
         },
         {
           "id": "mat-8ef-01-ex2",
           "prompt": "Uma sala quadrada tem 100 m² de área. Qual é a medida do lado dessa sala e qual seria o novo lado se a área fosse quadruplicada?",
-          "options": ["10 m e 20 m", "10 m e 40 m", "25 m e 50 m", "50 m e 100 m"],
+          "options": [
+            "10 m e 20 m",
+            "10 m e 40 m",
+            "25 m e 50 m",
+            "50 m e 100 m"
+          ],
           "answer": 0,
           "explanation": "A área do quadrado é l², logo l = √100 = 10 m. Quadruplicando a área: 4 × 100 = 400 m² e o novo lado é √400 = 20 m. O lado dobra, mas a área fica 4 vezes maior, pois a área depende do quadrado do lado."
         }
@@ -85,6 +95,103 @@
           ],
           "answer": 1,
           "explanation": "Com n = 5: S = (5 − 2) · 180° = 3 · 180° = 540°. Sendo regular, os 5 ângulos são iguais: 540° ÷ 5 = 108° cada."
+        }
+      ]
+    },
+    {
+      "id": "mat-8ef-03",
+      "title": "Produtos notáveis e fatoração algébrica",
+      "summary": "Produtos notáveis são multiplicações que aparecem com tanta frequência que vale a pena memorizar o resultado, evitando contas longas. O quadrado da soma é (a + b)² = a² + 2ab + b²; o quadrado da diferença é (a − b)² = a² − 2ab + b²; e o produto da soma pela diferença é (a + b)(a − b) = a² − b². Um erro comum é escrever (a + b)² = a² + b², esquecendo o termo do meio 2ab: (x + 3)² = x² + 6x + 9, e não x² + 9.\n\nFatorar é o caminho inverso: transformar uma soma em produto. Primeiro procuramos o fator comum em evidência, como 6x² + 9x = 3x(2x + 3); depois usamos os produtos notáveis ao contrário, reconhecendo a diferença de quadrados, x² − 16 = (x + 4)(x − 4), e o trinômio quadrado perfeito, x² + 10x + 25 = (x + 5)². Também é possível fatorar por agrupamento, como ax + ay + bx + by = (a + b)(x + y). Fatorar simplifica expressões, ajuda a resolver equações e mostra quando uma expressão algébrica é sempre positiva ou divisível por certo fator.",
+      "formulas": [
+        "(a + b)² = a² + 2ab + b²",
+        "(a − b)² = a² − 2ab + b²",
+        "(a + b)(a − b) = a² − b²",
+        "Fator comum em evidência: ax + bx = x(a + b)",
+        "Trinômio quadrado perfeito: a² ± 2ab + b² = (a ± b)²"
+      ],
+      "examples": [
+        "Calcule (x + 5)². Pela regra: x² + 2 · x · 5 + 25 = x² + 10x + 25. Conferindo pela multiplicação distributiva: (x + 5)(x + 5) = x² + 5x + 5x + 25, que dá o mesmo resultado.",
+        "Fatore x² − 9 e x² + 6x + 9. O primeiro é diferença de dois quadrados: x² − 3² = (x + 3)(x − 3). O segundo é trinômio quadrado perfeito, pois 6x = 2 · x · 3: (x + 3)². Note que os dois usam o mesmo 3, mas um tem sinal de menos e o outro, de mais."
+      ],
+      "keyPoints": [
+        "(a + b)² = a² + 2ab + b² e (a − b)² = a² − 2ab + b².",
+        "(a + b)(a − b) = a² − b² (diferença de quadrados).",
+        "Fatorar é escrever a soma como produto.",
+        "Comece sempre procurando fator comum em evidência.",
+        "No trinômio quadrado perfeito, a raiz do primeiro termo e a do último confirmam o termo do meio."
+      ],
+      "exercises": [
+        {
+          "id": "mat-8ef-03-ex1",
+          "prompt": "Qual é a forma fatorada de 4x² − 25?",
+          "options": [
+            "(2x − 5)²",
+            "(2x + 5)(2x − 5)",
+            "(2x + 5)²",
+            "(4x − 5)(x + 5)"
+          ],
+          "answer": 1,
+          "explanation": "4x² − 25 é uma diferença de quadrados: (2x)² − 5² = (2x + 5)(2x − 5). A alternativa (2x − 5)² tem o termo −20x, que não existe na expressão original. Expandindo (2x + 5)(2x − 5) = 4x² − 10x + 10x − 25 = 4x² − 25, o que confirma o resultado."
+        },
+        {
+          "id": "mat-8ef-03-ex2",
+          "prompt": "Simplificando a expressão (x + 3)² − (x + 3)(x − 3), qual é o resultado?",
+          "options": [
+            "6x + 18",
+            "6x",
+            "6x + 9",
+            "18"
+          ],
+          "answer": 0,
+          "explanation": "(x + 3)² = x² + 6x + 9 e (x + 3)(x − 3) = x² − 9. Subtraindo: (x² + 6x + 9) − (x² − 9) = 6x + 18, pois o −9 muda de sinal. Quem esquece de distribuir o sinal negativo obtém 6x e erra."
+        }
+      ]
+    },
+    {
+      "id": "mat-8ef-04",
+      "title": "Sistemas de equações do 1º grau: substituição e adição",
+      "summary": "Um sistema de duas equações do 1º grau com duas incógnitas, como x + y = 10 e x − y = 4, pede valores de x e y que satisfaçam as duas equações ao mesmo tempo. Resolver o sistema é encontrar o par (x, y) que funciona nas duas. Há dois métodos principais: na substituição, isolamos uma incógnita em uma equação e colocamos essa expressão na outra; na adição, também chamada de eliminação, somamos ou subtraímos as equações para cancelar uma incógnita, multiplicando-as por números convenientes quando necessário.\n\nGeometricamente, cada equação representa uma reta no plano cartesiano e a solução do sistema é o ponto onde elas se cruzam. Se as retas são paralelas, o sistema não tem solução; se coincidem, tem infinitas soluções. Problemas do dia a dia costumam se resolver assim: defina bem as incógnitas, monte uma equação para cada informação e resolva. Depois, responda ao que foi pedido e verifique se os valores encontrados fazem sentido dentro do contexto, como preços e quantidades que não podem ser negativos.",
+      "formulas": [
+        "Sistema: a₁x + b₁y = c₁ e a₂x + b₂y = c₂",
+        "Substituição: isole uma incógnita e substitua na outra equação",
+        "Adição: some as equações após multiplicá-las para igualar coeficientes opostos",
+        "Solução única, sem solução (retas paralelas) ou infinitas soluções (retas coincidentes)"
+      ],
+      "examples": [
+        "Resolva x + y = 10 e x − y = 4 por adição. Somando as duas: 2x = 14 → x = 7. Substituindo em x + y = 10: 7 + y = 10 → y = 3. A solução é (7, 3); conferindo: 7 + 3 = 10 e 7 − 3 = 4.",
+        "Numa lanchonete, 2 sucos e 3 salgados custam R$ 26,00, e 1 suco e 2 salgados custam R$ 16,00. Sendo s o preço do suco e g o do salgado: 2s + 3g = 26 e s + 2g = 16. Da segunda, s = 16 − 2g; substituindo: 2(16 − 2g) + 3g = 26 → 32 − 4g + 3g = 26 → g = 6 e s = 4. O suco custa R$ 4,00 e o salgado, R$ 6,00."
+      ],
+      "keyPoints": [
+        "A solução do sistema precisa satisfazer as duas equações ao mesmo tempo.",
+        "Substituição: isole uma incógnita e substitua na outra equação.",
+        "Adição: some as equações para eliminar uma incógnita.",
+        "Cada equação é uma reta; o ponto de encontro delas é a solução.",
+        "Verifique a solução nas duas equações e no contexto do problema."
+      ],
+      "exercises": [
+        {
+          "id": "mat-8ef-04-ex1",
+          "prompt": "Quantos lápis e quantas canetas há numa caixa com 20 objetos, sabendo que o número de lápis é o triplo do de canetas?",
+          "options": [
+            "12 lápis e 4 canetas",
+            "15 lápis e 5 canetas",
+            "10 lápis e 10 canetas",
+            "15 lápis e 45 canetas"
+          ],
+          "answer": 1,
+          "explanation": "Sendo c o número de canetas, l = 3c e c + 3c = 20, logo 4c = 20, c = 5 e l = 15. A alternativa 12 e 4 soma 16 objetos, e 10 e 10 não respeita a relação de o número de lápis ser o triplo do de canetas."
+        },
+        {
+          "id": "mat-8ef-04-ex2",
+          "prompt": "O sistema 2x + y = 7 e 3x − y = 8 tem solução igual a:",
+          "options": [
+            "(1, 3)",
+            "(2, 3)",
+            "(3, 1)",
+            "(3, −2)"
+          ],
+          "answer": 2,
+          "explanation": "Somando as equações, o y se cancela: 5x = 15 → x = 3. Substituindo em 2x + y = 7: 6 + y = 7 → y = 1, então a solução é (3, 1). As alternativas (1, 3) e (2, 3) não satisfazem as duas equações ao mesmo tempo."
         }
       ]
     }

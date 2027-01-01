@@ -26,7 +26,12 @@
         {
           "id": "fis-6ef-01-ex1",
           "prompt": "Uma bicicleta anda a 18 km/h. Qual é essa velocidade em metros por segundo (m/s)?",
-          "options": ["3 m/s", "5 m/s", "18 m/s", "64,8 m/s"],
+          "options": [
+            "3 m/s",
+            "5 m/s",
+            "18 m/s",
+            "64,8 m/s"
+          ],
           "answer": 1,
           "explanation": "Para converter km/h em m/s, dividimos por 3,6: 18 ÷ 3,6 = 5 m/s. Multiplicar por 3,6 (18 × 3,6 = 64,8) faria o caminho contrário, de m/s para km/h."
         },
@@ -69,7 +74,12 @@
         {
           "id": "fis-6ef-02-ex1",
           "prompt": "Para levantar um bloco de 900 N com uma alavanca ideal, um operário aplica força a 1,2 m do apoio e o bloco está a 0,4 m do apoio. Qual força ele precisa fazer?",
-          "options": ["150 N", "200 N", "300 N", "450 N"],
+          "options": [
+            "150 N",
+            "200 N",
+            "300 N",
+            "450 N"
+          ],
           "answer": 2,
           "explanation": "Pela lei da alavanca: F · 1,2 = 900 · 0,4 → F · 1,2 = 360 → F = 360/1,2 = 300 N. O braço da força aplicada é três vezes maior que o do bloco, por isso a força necessária é três vezes menor que 900 N."
         },
@@ -84,6 +94,104 @@
           ],
           "answer": 1,
           "explanation": "No plano inclinado ideal: F · 4 = 500 · 1 → F = 500/4 = 125 N. A força cai para um quarto do peso, mas a caixa é empurrada ao longo dos 4 m da rampa, e não apenas 1 m: ganha-se força, perde-se distância."
+        }
+      ]
+    },
+    {
+      "id": "fis-6ef-03",
+      "title": "O céu que observamos: dia, noite, estações do ano e fases da Lua",
+      "summary": "A Terra gira em torno do seu próprio eixo, uma linha imaginária que passa pelos polos, em cerca de 24 horas. Esse giro, chamado de rotação, faz com que diferentes partes do planeta fiquem voltadas para o Sol: enquanto é dia de um lado, é noite do outro. A Terra também percorre uma órbita ao redor do Sol, a translação, que dura cerca de 365 dias. Como o eixo terrestre é inclinado, os dois hemisférios recebem luz solar de maneira desigual ao longo do ano, dando origem às estações.\n\nA Lua é o satélite natural da Terra e não tem luz própria: vemos a parte iluminada pelo Sol. Conforme a Lua gira ao redor da Terra, a porção iluminada vista daqui muda, formando as fases: nova, crescente, cheia e minguante. Na Lua nova, ela fica entre a Terra e o Sol e não aparece à noite; na cheia, fica do lado oposto. Quando a Lua, a Terra e o Sol se alinham, ocorrem eclipses: o solar, com a Lua bloqueando a luz do Sol, e o lunar, com a Terra projetando sua sombra sobre a Lua. Eles não ocorrem todo mês porque a órbita da Lua é inclinada.",
+      "formulas": [
+        "Rotação da Terra: giro em torno do próprio eixo, cerca de 24 h — dia e noite",
+        "Translação: volta ao redor do Sol em cerca de 365 dias — origem do ano e das estações",
+        "Estações do ano: causadas pela inclinação do eixo terrestre (≈ 23,5°), não pela distância ao Sol",
+        "Fases da Lua: nova, crescente, cheia e minguante (ciclo de cerca de 29,5 dias)",
+        "Eclipse solar: a Lua entre o Sol e a Terra; eclipse lunar: a Terra entre o Sol e a Lua"
+      ],
+      "examples": [
+        "Ao amanhecer no Brasil, o Japão já está no fim do dia. Como a Terra gira de oeste para leste (cerca de 15° por hora), o Sol aparece primeiro para quem está mais a leste; por isso existem fusos horários diferentes no mundo.",
+        "No mês de junho, é verão no hemisfério norte e inverno no hemisfério sul. Isso não acontece porque a Terra está mais perto do Sol, mas porque a inclinação do eixo faz o hemisfério norte receber os raios solares mais perpendiculares nessa época."
+      ],
+      "keyPoints": [
+        "Rotação (≈ 24 h): dia e noite; translação (≈ 365 dias): ano e estações.",
+        "As estações do ano surgem da inclinação do eixo da Terra, não da distância até o Sol.",
+        "Vemos a Lua porque ela reflete a luz do Sol; suas fases mudam conforme sua posição na órbita.",
+        "Fases da Lua: nova, crescente, cheia e minguante.",
+        "Eclipse solar: Lua entre o Sol e a Terra; eclipse lunar: Terra entre o Sol e a Lua."
+      ],
+      "exercises": [
+        {
+          "id": "fis-6ef-03-ex1",
+          "prompt": "Por que as estações do ano acontecem?",
+          "options": [
+            "Porque a Terra fica mais perto do Sol no verão e mais longe no inverno",
+            "Porque o eixo de rotação da Terra é inclinado, fazendo um hemisfério receber raios solares mais diretos que o outro",
+            "Porque o Sol gira ao redor da Terra ao longo do ano",
+            "Porque a Lua bloqueia parcialmente a luz do Sol em diferentes meses"
+          ],
+          "answer": 1,
+          "explanation": "A órbita da Terra é quase circular: a distância ao Sol varia pouco e não explica as estações. O que muda é a inclinação do eixo (≈ 23,5°): quando o hemisfério norte está inclinado para o Sol, recebe raios mais perpendiculares e é verão por lá, enquanto no sul é inverno."
+        },
+        {
+          "id": "fis-6ef-03-ex2",
+          "prompt": "Uma pessoa vê a Lua cheia no céu. Nessa fase, qual é a posição da Lua em relação à Terra e ao Sol?",
+          "options": [
+            "Está entre o Sol e a Terra, com o lado escuro voltado para nós",
+            "Está do lado oposto ao Sol, e vemos seu lado iluminado por inteiro",
+            "Está colada à Terra e por isso aparece maior",
+            "Está atrás do Sol, que bloqueia sua luz"
+          ],
+          "answer": 1,
+          "explanation": "Na Lua cheia, a Lua ocupa o lado da órbita oposto ao Sol, de modo que o hemisfério iluminado fica voltado para a Terra e aparece inteiro. Na Lua nova, ela fica entre a Terra e o Sol e sua face iluminada está virada para o outro lado, por isso não a vemos."
+        }
+      ]
+    },
+    {
+      "id": "fis-6ef-04",
+      "title": "Medir é comparar: grandezas, unidades e instrumentos de medida",
+      "summary": "Medir é comparar uma grandeza com uma unidade padrão. Comprimento, massa, tempo, temperatura, volume e intensidade de corrente são exemplos de grandezas físicas. O Sistema Internacional de Unidades (SI) padroniza as unidades para que uma medida feita no Brasil seja entendida em qualquer lugar: o metro (m), o quilograma (kg), o segundo (s), o kelvin (K), o metro cúbico (m³) e o ampère (A). Para mudar de unidade usamos fatores de conversão: 1 km = 1 000 m, 1 m = 100 cm, 1 kg = 1 000 g, 1 h = 3 600 s e 1 L = 1 dm³ = 0,001 m³.\n\nCada grandeza tem seu instrumento: régua e trena medem comprimentos, balanças medem massa, cronômetros marcam o tempo, termômetros indicam a temperatura e provetas graduadas medem volumes de líquidos. Toda medida tem alguma incerteza, pois os instrumentos têm uma menor divisão e nossos sentidos podem errar. Ao ler uma régua milimetrada, por exemplo, é comum estimar mais um algarismo entre as marcas. Por isso repetimos as medidas, calculamos a média e anotamos sempre a unidade. Também é importante escolher o instrumento certo: não se mede a espessura de uma folha com uma trena.",
+      "formulas": [
+        "Grandeza = número + unidade (ex.: 2,5 m)",
+        "1 km = 1 000 m; 1 m = 100 cm; 1 cm = 10 mm",
+        "1 kg = 1 000 g; 1 h = 60 min = 3 600 s",
+        "1 L = 1 dm³ = 1 000 cm³ = 0,001 m³",
+        "Média de várias medidas: soma dos valores ÷ número de medidas"
+      ],
+      "examples": [
+        "Uma pista tem 2,5 km. Para transformar em metros: 2,5 × 1 000 = 2 500 m. Se um corredor dá 5 voltas nessa pista, percorre 5 × 2 500 = 12 500 m, ou 12,5 km.",
+        "Três estudantes medem o comprimento de uma mesa e encontram 1,20 m, 1,21 m e 1,19 m. A média é (1,20 + 1,21 + 1,19) ÷ 3 = 3,60 ÷ 3 = 1,20 m. Repetir a medida ajuda a reduzir a influência de erros de leitura."
+      ],
+      "keyPoints": [
+        "Medir é comparar uma grandeza com uma unidade padrão.",
+        "O SI padroniza as unidades: metro, quilograma, segundo, kelvin, ampère e metro cúbico.",
+        "Toda medida precisa de número e unidade.",
+        "Mudamos de unidade multiplicando ou dividindo por fatores de conversão.",
+        "Toda medida tem incerteza; repetir e calcular a média melhora o resultado."
+      ],
+      "exercises": [
+        {
+          "id": "fis-6ef-04-ex1",
+          "prompt": "Uma caixa-d'água tem capacidade de 500 L. Qual é esse volume em metros cúbicos?",
+          "options": [
+            "0,5 m³",
+            "5 m³",
+            "50 m³",
+            "500 000 m³"
+          ],
+          "answer": 0,
+          "explanation": "Como 1 L = 1 dm³ = 0,001 m³, basta multiplicar: 500 × 0,001 = 0,5 m³. Multiplicar por 1 000 (500 000) faria o caminho contrário, passar de m³ para litros."
+        },
+        {
+          "id": "fis-6ef-04-ex2",
+          "prompt": "Um estudante anotou os tempos de queda de um objeto: 1,42 s, 1,45 s e 1,43 s. Qual é a média e qual unidade deveria acompanhar o resultado?",
+          "options": [
+            "4,30 s, pois soma-se tudo",
+            "1,43 s, pois a média é (1,42 + 1,45 + 1,43) ÷ 3",
+            "1,45 s, pois vale sempre a maior medida",
+            "1,43 kg, pois massa e tempo são a mesma grandeza"
+          ],
+          "answer": 1,
+          "explanation": "Somamos as três medidas (1,42 + 1,45 + 1,43 = 4,30) e dividimos por 3: 4,30 ÷ 3 ≈ 1,43 s. A soma (4,30 s) não é média, e cada grandeza tem sua unidade: tempo se mede em segundos, não em quilogramas."
         }
       ]
     }

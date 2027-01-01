@@ -95,6 +95,100 @@
           "explanation": "O pronome 'Eles' substitui 'os jovens', retomando a referência sem repetir a expressão: isso é coesão referencial. Não há conectivo de causa entre as frases, o substantivo não foi repetido, e não há verbo elíptico (oculto pelo contexto)."
         }
       ]
+    },
+    {
+      "id": "red-1em-03",
+      "title": "Introdução dissertativa: contextualização, problema e tese",
+      "summary": "A introdução é o primeiro parágrafo de uma dissertação e, em geral, tem de três a cinco linhas. Ela precisa cumprir duas tarefas ao mesmo tempo: situar o leitor no tema e apresentar a tese, que é o ponto de vista que será defendido no texto. Uma introdução confusa costuma esconder uma tese frágil, e o corretor já percebe isso no primeiro parágrafo.\n\nUma forma eficiente de organizar o parágrafo é a sequência contextualização → apresentação do problema → tese. Na contextualização, você amplia o assunto com um dado histórico, uma referência cultural, uma definição ou uma situação atual. Depois, apresenta o problema ou recorte específico do tema. Por fim, lança a tese com clareza, antecipando os dois argumentos que serão desenvolvidos. Evite começar com 'Desde os tempos antigos...' de forma vazia, fugir do recorte ou transformar a introdução em uma lista de repertórios. As perguntas do tema ('Desafios para...', 'Caminhos para...') devem ser respondidas já nessa tese. Escreva de modo simples, direto e conectado, sem enrolação.",
+      "formulas": [
+        "Introdução = contextualização + apresentação do problema + tese.",
+        "Tese: frase que responde ao recorte do tema e aponta os argumentos.",
+        "Tamanho usual: 3 a 5 linhas, em um único parágrafo.",
+        "Evite: 'Desde os tempos antigos...', lista de repertórios e cópia dos textos motivadores."
+      ],
+      "examples": [
+        "Tema: 'Desafios para a inclusão digital de idosos no Brasil'. 'Com o envelhecimento da população brasileira, cresce também o número de serviços que migraram para o ambiente virtual (contextualização). Nesse cenário, os idosos enfrentam barreiras que dificultam o uso de ferramentas digitais (problema). A inclusão digital desse grupo é dificultada pela falta de letramento e pelo medo de golpes, o que limita o acesso a serviços públicos (tese).'",
+        "Introdução fraca: 'Desde os tempos antigos, a tecnologia faz parte da vida das pessoas. Muitos autores falam sobre isso. Por isso vou falar sobre a inclusão digital dos idosos neste texto.' O parágrafo usa um clichê, fala de forma genérica e anuncia o texto sem apresentar uma tese."
+      ],
+      "keyPoints": [
+        "A introdução situa o leitor no tema e apresenta a tese.",
+        "Sequência útil: contextualização, problema e tese.",
+        "A tese deve responder ao recorte do tema.",
+        "Evite clichês, repertório decorado e fuga do foco."
+      ],
+      "exercises": [
+        {
+          "id": "red-1em-03-ex1",
+          "prompt": "Tema: 'Desafios para a inclusão digital de idosos no Brasil'. Leia a introdução: 'Com o envelhecimento da população brasileira, cada vez mais serviços migraram para o ambiente virtual. Nesse cenário, os idosos enfrentam barreiras que dificultam o uso de ferramentas digitais. A inclusão digital desse grupo é dificultada pela falta de letramento e pelo medo de golpes, o que limita o acesso a serviços públicos.' Qual trecho corresponde à tese?",
+          "options": [
+            "Com o envelhecimento da população brasileira, cada vez mais serviços migraram para o ambiente virtual.",
+            "Nesse cenário, os idosos enfrentam barreiras que dificultam o uso de ferramentas digitais.",
+            "A inclusão digital desse grupo é dificultada pela falta de letramento e pelo medo de golpes, o que limita o acesso a serviços públicos.",
+            "Não há tese, pois o texto apenas descreve a população idosa."
+          ],
+          "answer": 2,
+          "explanation": "A tese é a frase que responde ao recorte do tema, indicando o problema e suas causas (falta de letramento e medo de golpes). A é a contextualização; B apresenta o problema de forma geral; D erra ao negar a existência da tese."
+        },
+        {
+          "id": "red-1em-03-ex2",
+          "prompt": "Qual abertura é mais adequada para uma introdução dissertativa sobre 'Caminhos para combater a desinformação no Brasil'?",
+          "options": [
+            "Desde os tempos antigos, a humanidade sempre conviveu com mentiras e boatos.",
+            "Na era das redes sociais, notícias falsas circulam mais rápido do que checagens, e isso afeta a saúde pública e a democracia.",
+            "Eu acho que toda mentira é ruim e que todos deveriam pesquisar mais antes de compartilhar.",
+            "Algumas pessoas espalham notícias falsas na internet, mas isso não é um problema real."
+          ],
+          "answer": 1,
+          "explanation": "A alternativa B contextualiza o tema com precisão, liga a desinformação a efeitos concretos e abre espaço para uma tese sustentável. A usa um clichê vazio ('desde os tempos antigos'); C usa linguagem pessoal e senso comum; D nega o tema e não permite defender uma tese."
+        }
+      ]
+    },
+    {
+      "id": "red-1em-04",
+      "title": "Textos motivadores: como usar a proposta do ENEM sem copiar",
+      "summary": "Na prova de redação do ENEM, o tema vem acompanhado de textos motivadores: pequenos trechos de notícias, leis, dados, charges ou campanhas. Eles existem para situar você no assunto e provocar reflexão, e não para serem resumidos ou copiados. Copiar trechos dos textos motivadores ou dos dados que os acompanham, sem elaboração própria, é uma das situações que podem levar à anulação da redação, assim como repetir o que o tema já diz sem articular.\n\nA leitura atenta deve responder a três perguntas. Do tema, quais são as palavras-chave e qual é o recorte ('Desafios para...', 'O impacto de...')? Dos motivadores, quais informações, dados ou ideias podem ser reformulados com suas palavras e conectados à sua tese? E, principalmente, o que o tema pergunta de verdade — qual problema deve ser discutido e enfrentado? Não use os textos como 'enfeite' no início: transforme uma informação relevante em conhecimento próprio, explicado e relacionado ao que você defende. Se não precisar citar um motivador, melhor ainda: a introdução fica mais autêntica e a redação corre menos risco de fuga do recorte.",
+      "formulas": [
+        "Texto motivador orienta o tema e fornece pistas; não é resposta pronta nem texto para copiar.",
+        "Perguntas: qual é o recorte? Que informação posso reformular? Qual problema o tema pede para discutir?",
+        "Copiar motivadores ou repetir o tema sem elaboração própria compromete a autoria e pode zerar a redação.",
+        "Transforme dados em argumento: reformule, explique e relacione à tese."
+      ],
+      "examples": [
+        "Tema: 'Desafios para o enfrentamento da desinformação no Brasil'. Um texto motivador informa que notícias falsas se espalham rápido nas redes. Uso adequado na redação: 'A rapidez com que conteúdos falsos circulam nas redes sociais, muitas vezes antes de qualquer checagem, amplia o alcance da desinformação.' A ideia do motivador foi reformulada e integrada.",
+        "Uso inadequado: copiar o parágrafo inteiro do texto motivador como se fosse introdução, sem apresentar tese. O resultado é uma redação sem opinião própria e com texto alheio, o que compromete a autoria."
+      ],
+      "keyPoints": [
+        "Textos motivadores servem para entender o tema, não para copiar.",
+        "Identifique palavras-chave e o recorte da proposta antes de escrever.",
+        "Reformule informações úteis com suas palavras e ligue-as à tese.",
+        "Repetição e cópia comprometem a autoria e podem zerar a redação."
+      ],
+      "exercises": [
+        {
+          "id": "red-1em-04-ex1",
+          "prompt": "No ENEM, os textos motivadores têm a função de:",
+          "options": [
+            "fornecer a resposta certa que deve ser repetida na redação.",
+            "substituir a necessidade de argumentos próprios.",
+            "servir de base para preencher as linhas da redação com citações.",
+            "situar o leitor no tema e orientar a discussão, sem que seus trechos sejam copiados."
+          ],
+          "answer": 3,
+          "explanation": "Os motivadores ajudam a compreender o tema e o recorte, mas a redação deve ser autoral. Repetir suas respostas (A), dispensar argumentos (B) ou copiar citações (C) contrariam as regras e comprometem a avaliação."
+        },
+        {
+          "id": "red-1em-04-ex2",
+          "prompt": "Um estudante lê um texto motivador com o dado de que milhões de brasileiros não têm acesso adequado à internet. Qual uso desse dado é mais adequado?",
+          "options": [
+            "Copiar a frase inteira do texto motivador na abertura, sem explicar nem ligar à tese.",
+            "Reformular o dado com suas palavras e explicá-lo como parte do problema defendido na tese.",
+            "Ignorar completamente o problema e escrever sobre redes sociais em geral.",
+            "Inventar um número maior para causar mais impacto no leitor."
+          ],
+          "answer": 1,
+          "explanation": "O uso adequado é reformular a informação com palavras próprias e conectá-la ao argumento, mostrando compreensão do problema. Copiar (A) compromete a autoria; ignorar o recorte (C) leva ao tangenciamento; inventar dados (D) fere a veracidade do texto."
+        }
+      ]
     }
   ]
 }

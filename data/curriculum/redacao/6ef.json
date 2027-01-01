@@ -95,6 +95,101 @@
           "explanation": "O uso de 'eu' e a referência direta às próprias lembranças ('meu verão', 'minha avó') mostram que quem narra participou do que conta: é o narrador-personagem em 1ª pessoa. Narrador-observador fica em 3ª pessoa e não participa das ações."
         }
       ]
+    },
+    {
+      "id": "red-6ef-03",
+      "title": "Texto expositivo: explicar um assunto com definição, exemplos e comparação",
+      "summary": "Expor é explicar um assunto para que outra pessoa entenda. O texto expositivo aparece na escola (um trabalho sobre vulcões), na ciência (como funciona uma vacina) e no jornal (uma reportagem sobre reciclagem). Diferente da narração, ele não conta uma história; diferente da argumentação, não precisa defender uma opinião. O objetivo é informar com clareza e ordem, fazendo o leitor compreender um conceito, um processo ou uma classificação, sem precisar de palavras complicadas.\n\nUma exposição bem feita costuma seguir três movimentos: apresentar o assunto (o que é?), desenvolver com definições, exemplos, comparações e dados (como funciona? quais são suas partes?) e concluir retomando a ideia principal. Recursos como 'isto é', 'por exemplo' e 'diferentemente de' ajudam o leitor a acompanhar o raciocínio. Evite repetir o que já foi dito e cuidado com opiniões soltas sem explicação. Antes de escrever, liste o que o leitor precisa saber e organize em blocos; depois, releia perguntando se alguém que não conhece o tema conseguiria entender.",
+      "formulas": [
+        "Exposição = informar e explicar, sem contar história nem defender opinião.",
+        "Sequência sugerida: apresentar o assunto → desenvolver com definições e exemplos → retomar a ideia principal.",
+        "Conectivos de explicação: isto é, ou seja, por exemplo, assim como, diferentemente de.",
+        "Perguntas-guia: o que é? Como funciona? Quais são suas partes ou tipos?"
+      ],
+      "examples": [
+        "'Um vulcão é uma abertura na crosta terrestre por onde saem magma, gases e cinzas. Ele pode estar ativo, adormecido ou extinto, conforme a frequência com que entra em erupção.' O trecho define o conceito e apresenta uma classificação, sem narrar nem opinar.",
+        "'A reciclagem reduz o volume de lixo nos aterros e economiza matéria-prima. Por exemplo, uma tonelada de papel reciclado poupa dezenas de árvores. Por isso, separar o lixo em casa é o primeiro passo do processo.' A ideia principal é explicada com exemplo e relação de causa."
+      ],
+      "keyPoints": [
+        "Texto expositivo explica um assunto de forma objetiva e organizada.",
+        "Definição, exemplo, comparação e classificação são recursos típicos da exposição.",
+        "Conectivos como 'isto é' e 'por exemplo' orientam a explicação.",
+        "Releia perguntando se alguém que não conhece o tema entenderia."
+      ],
+      "exercises": [
+        {
+          "id": "red-6ef-03-ex1",
+          "prompt": "Leia: 'A fotossíntese é o processo pelo qual as plantas produzem glicose a partir de água, gás carbônico e luz solar. Ela ocorre principalmente nas folhas, nos cloroplastos, e libera oxigênio para a atmosfera.' Qual característica faz desse trecho um texto expositivo?",
+          "options": [
+            "Conta uma história com personagens e conflito.",
+            "Defende uma opinião sobre a importância de preservar as árvores.",
+            "Explica um conceito com definição e informações organizadas, sem narrar nem opinar.",
+            "Descreve detalhadamente uma paisagem por meio dos cinco sentidos."
+          ],
+          "answer": 2,
+          "explanation": "O trecho define o que é fotossíntese e informa onde e como ocorre: é exposição. Não há personagens nem sequência de acontecimentos (A), nem opinião (B), nem retrato sensorial de uma cena (D)."
+        },
+        {
+          "id": "red-6ef-03-ex2",
+          "prompt": "Um estudante precisa explicar no trabalho da escola como funciona uma usina hidrelétrica. Qual abertura combina melhor com um texto expositivo?",
+          "options": [
+            "Num dia de chuva forte, meu tio olhava a represa e lembrava da infância.",
+            "A usina hidrelétrica transforma a energia da água em eletricidade e é hoje uma das principais fontes de energia do Brasil.",
+            "Na minha opinião, as usinas hidrelétricas são melhores do que qualquer outra fonte de energia.",
+            "A represa era imensa, cinzenta e assustadora, cercada de mato alto e névoa."
+          ],
+          "answer": 1,
+          "explanation": "A alternativa B apresenta o assunto e prepara uma explicação sobre seu funcionamento, sem personagens, opinião ou descrição de cena. A narra (A), C defende uma opinião e D descreve um lugar."
+        }
+      ]
+    },
+    {
+      "id": "red-6ef-04",
+      "title": "Gêneros do cotidiano: bilhete, convite e e-mail para cada situação",
+      "summary": "Escrevemos todos os dias para pessoas diferentes e com objetivos diferentes: um bilhete para quem divide a casa, um convite para a festa, uma mensagem para a professora, um e-mail para tirar uma dúvida. Cada um desses textos é um gênero do cotidiano, e cada gênero tem uma situação de uso, um destinatário e um suporte: papel na porta da geladeira, cartão impresso, tela do celular ou do computador.\n\nRepare como o tom muda conforme o destinatário e a finalidade. Para um amigo, um bilhete pode ser curto e descontraído ('Volto às seis, deixa o jantar no fogo'); para a professora, a mensagem pede saudação, clareza e despedida. O bilhete costuma trazer nome de quem escreve, data e uma mensagem objetiva. O convite informa o que vai acontecer, quando, onde e como confirmar presença. O e-mail traz assunto no campo próprio, saudação, mensagem direta e assinatura, e dispensa gírias e abreviações. Antes de escrever, pergunte: quem vai ler? O que preciso que essa pessoa saiba ou faça? Ajustar vocabulário, extensão e formalidade a essas respostas é o que se chama de adequação da linguagem.",
+      "formulas": [
+        "Gênero = situação + destinatário + finalidade + suporte.",
+        "Bilhete: curto, direto, com nome de quem escreve e data.",
+        "Convite: o quê + quando + onde + como confirmar presença.",
+        "E-mail: assunto + saudação + mensagem clara + assinatura.",
+        "Adequação: o tom muda conforme quem lê e para quê."
+      ],
+      "examples": [
+        "Bilhete na porta da geladeira: 'Ana, saí para a padaria. Volto às 8h30. Deixei a chave reserva na gaveta. Bom dia! — Rafa.' Curto, com destinatário, recado objetivo e assinatura.",
+        "E-mail para a coordenação: 'Assunto: Pedido de informações sobre o trabalho de ciências. Prezada coordenação, gostaria de saber se a apresentação pode ser em grupo. Obrigado pela atenção. Att., Lucas, turma do 6º ano.' Há assunto, saudação, pedido claro e assinatura."
+      ],
+      "keyPoints": [
+        "Cada gênero do cotidiano tem destinatário, finalidade e suporte próprios.",
+        "O tom se ajusta a quem lê: mais informal com amigos, mais formal com a escola.",
+        "Bilhete pede objetividade; convite pede data, local e confirmação; e-mail pede assunto e assinatura.",
+        "Releia para verificar nomes, datas e se o pedido está claro."
+      ],
+      "exercises": [
+        {
+          "id": "red-6ef-04-ex1",
+          "prompt": "Uma aluna precisa pedir à professora, por e-mail, uma lista dos materiais da feira de ciências. Qual alternativa apresenta o cuidado de escrita mais adequado a esse gênero?",
+          "options": [
+            "Usar abreviações e gírias para a mensagem ficar mais curta.",
+            "Escrever sem assunto e sem assinatura, pois a professora já conhece a aluna.",
+            "Informar no campo 'assunto' o tema do pedido, cumprimentar, fazer o pedido com clareza e assinar.",
+            "Enviar apenas a mensagem 'oi, manda a lista', sem identificar quem escreve."
+          ],
+          "answer": 2,
+          "explanation": "O e-mail pede assunto, saudação, clareza no pedido e assinatura para que a professora saiba quem escreve e o que está sendo solicitado. Abreviações e gírias (A), falta de assunto e assinatura (B) e mensagem sem identificação (D) não são adequadas a esse gênero."
+        },
+        {
+          "id": "red-6ef-04-ex2",
+          "prompt": "Um convite de aniversário precisa avisar aos colegas quando e onde será a festa. Qual informação não pode faltar nesse convite?",
+          "options": [
+            "O preço dos presentes que os convidados devem trazer.",
+            "A data, o horário e o local do encontro, além de como confirmar presença.",
+            "A lista completa de todos os convidados e seus telefones.",
+            "Um texto longo contando a história da vida do aniversariante."
+          ],
+          "answer": 1,
+          "explanation": "O convite deve informar com clareza o que vai acontecer, quando, onde e como confirmar presença. Preço de presentes (A) não é informação obrigatória, e listas de convidados (C) ou textos longos (D) fogem da função do convite."
+        }
+      ]
     }
   ]
 }

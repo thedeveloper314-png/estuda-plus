@@ -95,6 +95,104 @@
           "explanation": "Sofrimento que dura semanas e atrapalha a rotina merece atenção. Escutar sem julgar e incentivar a busca de um adulto de confiança e de um profissional de saúde é a atitude mais cuidadosa. Minimizar, expor ou ignorar podem agravar o sofrimento."
         }
       ]
+    },
+    {
+      "id": "soc-9ef-03",
+      "title": "Falar, ouvir e argumentar: comunicação que aproxima",
+      "summary": "Falar em público, participar de um debate ou apresentar um trabalho em grupo costuma dar frio na barriga, e isso é normal. Comunicar-se bem não é um dom reservado a poucos: é uma habilidade que se treina. Antes de falar, ajuda saber quem é o público, qual é a ideia principal e quais argumentos e exemplos a sustentam. Uma estrutura simples funciona na maioria das situações: diga o que vai defender, apresente as razões e conclua com clareza.\n\nArgumentar é diferente de brigar. Em uma discussão saudável, a pessoa discorda da ideia sem atacar quem pensou nela, usa fatos como apoio e escuta o outro com curiosidade, inclusive quando muda de opinião. Ouvir antes de responder, resumir o que a outra pessoa disse e fazer perguntas mostra respeito e melhora a conversa. Pedir feedback a alguém de confiança depois de uma apresentação também acelera o aprendizado. Praticar em voz alta, em partes pequenas, também reduz a ansiedade e dá mais segurança para se expressar na escola, em casa e na internet.",
+      "formulas": [
+        "Falar bem = clareza + preparação + respeito ao público",
+        "Estrutura simples: diga o que vai defender, apresente razões e exemplos, conclua",
+        "Argumentar é sustentar uma ideia com razões; discutir para vencer é outra coisa",
+        "Ouvir antes de responder: perguntar, resumir e reconhecer o que o outro disse bem",
+        "Segurança vem de praticar em voz alta, em partes pequenas"
+      ],
+      "examples": [
+        "Um grupo precisa apresentar um seminário. Em vez de decorar o texto inteiro na véspera, os estudantes dividem as partes, ensaiam em voz alta e combinam quem responde às perguntas.",
+        "Em um debate sobre uniforme escolar, um aluno discorda do colega. Ele resume o argumento do outro, aponta por que não concorda e traz um exemplo da própria escola, mantendo o tom calmo."
+      ],
+      "keyPoints": [
+        "Comunicar-se bem é uma habilidade que se aprende com prática.",
+        "Clareza, preparação e respeito ao público ajudam a falar melhor.",
+        "Argumentar é defender uma ideia com razões, sem atacar a pessoa.",
+        "Ouvir e resumir o que o outro disse melhora o debate.",
+        "Treinar em voz alta reduz a ansiedade de falar em público."
+      ],
+      "exercises": [
+        {
+          "id": "soc-9ef-03-ex1",
+          "prompt": "Um aluno vai apresentar um trabalho para a turma e sente o coração acelerado. Qual estratégia ajuda mais?",
+          "options": [
+            "Treinar em voz alta, dividir a apresentação em partes e respirar antes de começar.",
+            "Ler tudo direto do celular, sem preparar nada.",
+            "Prometer a si mesmo que nunca mais vai se apresentar.",
+            "Falar o mais rápido possível para acabar logo."
+          ],
+          "answer": 0,
+          "explanation": "Treinar em partes e respirar dá previsibilidade e ajuda o corpo a se acalmar, reduzindo a ansiedade. Ler sem preparo, acelerar ou evitar apresentações aumenta o medo e dificulta a compreensão do público."
+        },
+        {
+          "id": "soc-9ef-03-ex2",
+          "prompt": "Em um debate na sala, um colega defende uma ideia diferente da sua. Qual atitude demonstra comunicação respeitosa?",
+          "options": [
+            "Interromper o colega para dizer que ele está errado.",
+            "Rir do jeito do colega para desqualificar o que ele disse.",
+            "Resumir o que o colega afirmou, apresentar com calma onde discorda e trazer um exemplo ou dado.",
+            "Repetir a própria opinião mais alto até o outro desistir."
+          ],
+          "answer": 2,
+          "explanation": "Resumir o argumento do outro e responder com razões e exemplos mostra que você ouviu e sustenta sua posição sem atacar a pessoa. Interromper, rir ou gritar desviam o debate para a briga e dificultam a compreensão."
+        }
+      ]
+    },
+    {
+      "id": "soc-9ef-04",
+      "title": "Sono, movimento e alimentação: cuidar do corpo na adolescência",
+      "summary": "Na adolescência, o corpo e o cérebro passam por mudanças rápidas e precisam de cuidados básicos. O sono é um deles: é durante o sono que o corpo recupera energia e o cérebro consolida o que foi aprendido. A maioria dos adolescentes precisa de aproximadamente 8 a 10 horas por noite, mas celular, séries e horários irregulares costumam roubar essas horas. O resultado aparece como cansaço, irritação e dificuldade de concentração.\n\nMovimento e alimentação completam o cuidado. Mexer o corpo não exige ser atleta: vale caminhar, dançar, jogar bola, andar de bicicleta ou brincar. Comer em horários regulares, beber água e variar os alimentos dá energia para estudar e se sentir melhor, sem dietas restritivas nem culpa. Cuidar do corpo é saúde, não castigo. Se o cansaço for intenso ou persistente, ou se a relação com a comida e com o corpo causar sofrimento, procure um adulto de confiança e um serviço de saúde. Pequenas mudanças sustentadas por semanas valem mais do que decisões radicais de um dia.",
+      "formulas": [
+        "Dormir bem = horário regular + ambiente escuro e calmo + menos tela antes de deitar",
+        "Adolescente costuma precisar de 8 a 10 horas de sono por noite",
+        "Movimento: vale esporte, dança, caminhada, brincadeira — qualquer atividade que faça bem",
+        "Cuidar do corpo é saúde e energia, não castigo nem medida de aparência",
+        "Cansaço intenso ou persistente merece conversa com adulto de confiança e avaliação de saúde"
+      ],
+      "examples": [
+        "Um estudante dorme por volta das 2h mexendo no celular e acorda irritado, sem fixar o conteúdo da aula. Ao deixar o aparelho fora do quarto e regular o horário, passa a acordar mais disposto.",
+        "Uma aluna passa o dia sentada entre a escola e o estudo e se sente sem energia. Ela começa a caminhar por 20 minutos alguns dias da semana e a beber mais água, sem mudar tudo de uma vez."
+      ],
+      "keyPoints": [
+        "Dormir bem é essencial para a memória, o humor e a energia.",
+        "Adolescentes costumam precisar de 8 a 10 horas de sono por noite.",
+        "Movimento pode ser qualquer atividade prazerosa, não só esporte competitivo.",
+        "Comer de forma equilibrada é cuidado, não castigo.",
+        "Cansaço persistente ou sofrimento com o corpo pedem apoio."
+      ],
+      "exercises": [
+        {
+          "id": "soc-9ef-04-ex1",
+          "prompt": "Qual rotina tende a ajudar o corpo e a memória a funcionar melhor?",
+          "options": [
+            "Dormir poucas horas durante a semana e recuperar o sono no fim de semana inteiro.",
+            "Ficar sentado quase todo o dia e usar energéticos para não sentir sono.",
+            "Dormir de 8 a 10 horas por noite, em horários regulares, e praticar alguma atividade física.",
+            "Pular refeições durante o dia para render mais nos estudos."
+          ],
+          "answer": 2,
+          "explanation": "Sono regular em quantidade adequada e movimento físico sustentam energia, humor e memória. Dormir pouco durante a semana e compensar no fim de semana bagunça o ritmo do corpo; energéticos, sedentarismo e pular refeições também prejudicam o bem-estar."
+        },
+        {
+          "id": "soc-9ef-04-ex2",
+          "prompt": "Um estudante decide pular o almoço para 'ficar em forma em uma semana'. Qual é a análise mais cuidadosa dessa decisão?",
+          "options": [
+            "O corpo precisa de alimentação regular e o cuidado com a saúde não deve virar castigo; melhor conversar com um adulto e buscar orientação.",
+            "É uma estrategia eficiente, porque quanto menos comer, mais saudável a pessoa fica.",
+            "Todos os adolescentes deveriam fazer o mesmo para se preparar para a vida adulta.",
+            "O ideal é pular o almoço e compensar comendo só à noite."
+          ],
+          "answer": 0,
+          "explanation": "Pular refeições para emagrecer rápido pode reduzir a energia, prejudicar a concentração e esconder uma relação difícil com o corpo. Cuidar da alimentação é um processo de saúde, que pede orientação de um adulto e de um profissional, não um castigo."
+        }
+      ]
     }
   ]
 }

@@ -97,6 +97,102 @@
           "explanation": "A cada mês o total é multiplicado por 1,20, então após t meses vale 5.000 × (1,2)^t. Esse é um crescimento exponencial, em que o acréscimo mensal fica cada vez maior em valor absoluto. As expressões lineares somam uma quantidade fixa e não representam um aumento percentual sobre o total atual."
         }
       ]
+    },
+    {
+      "id": "tec-prevest-03",
+      "title": "Tecnologia, energia e lixo eletrônico: o custo ambiental do digital no ENEM",
+      "summary": "Por trás de cada pesquisa, vídeo ou mensagem armazenada existe uma infraestrutura que consome energia e recursos naturais. Os **data centers**, galpões cheios de servidores, precisam funcionar sem interrupção e permanecem ligados 24 horas por dia, gastando eletricidade e água para refrigeração. Somando celulares, computadores, redes e nuvem, a tecnologia responde por uma parcela crescente do consumo mundial de eletricidade. No ENEM, esse tema costuma aparecer em questões que pedem cálculo de consumo em quilowatt-hora, comparação de gráficos e análise de impactos socioambientais.\n\nOutro ponto importante é o **lixo eletrônico**, formado por aparelhos descartados como celulares, carregadores, pilhas e computadores. Esse material contém metais pesados tóxicos, como chumbo e mercúrio, e também metais valiosos, como cobre e ouro, que podem ser recuperados. A **obsolescência programada** e o lançamento frequente de novos modelos aceleram o descarte. No Brasil, a Política Nacional de Resíduos Sólidos (Lei nº 12.305/2010) prevê a responsabilidade compartilhada e a logística reversa, em que fabricantes, comerciantes e consumidores participam da coleta e da destinação adequada. Consumir de forma mais consciente e descartar nos pontos de coleta corretos reduz esses impactos.",
+      "formulas": [
+        "Consumo de energia: potência (W) × tempo (h) ÷ 1.000 = kWh.",
+        "Pegada de carbono ≈ consumo de energia × fator de emissão da matriz elétrica.",
+        "Fluxo do lixo eletrônico: consumo → obsolescência → descarte → coleta → reciclagem/recuperação ou perda em aterros.",
+        "Lei nº 12.305/2010 (Política Nacional de Resíduos Sólidos): responsabilidade compartilhada pelo ciclo de vida e logística reversa."
+      ],
+      "examples": [
+        "Um computador de 100 W usado 4 horas por dia durante 30 dias consome 100 × 4 × 30 = 12.000 Wh = 12 kWh. Se a tarifa é R$ 0,80 por kWh, o custo mensal é 12 × 0,80 = R$ 9,60.",
+        "Um celular antigo guardado na gaveta contém ouro, prata e cobre que podem ser recuperados, além de substâncias tóxicas. Levá-lo a um ponto de coleta de logística reversa evita que esses materiais contaminem o solo em um aterro comum."
+      ],
+      "keyPoints": [
+        "Data centers funcionam 24 horas e consomem eletricidade e água para refrigeração.",
+        "Consumo em kWh = potência (W) × horas ÷ 1.000.",
+        "Lixo eletrônico contém metais valiosos e substâncias tóxicas como chumbo e mercúrio.",
+        "Obsolescência programada acelera o descarte de aparelhos ainda funcionais.",
+        "A Lei nº 12.305/2010 prevê responsabilidade compartilhada e logística reversa."
+      ],
+      "exercises": [
+        {
+          "id": "tec-prevest-03-ex1",
+          "prompt": "Um monitor de 50 W fica ligado 8 horas por dia durante 30 dias. Qual é o consumo aproximado de energia nesse período?",
+          "options": [
+            "4 kWh",
+            "12 kWh",
+            "40 kWh",
+            "400 kWh"
+          ],
+          "answer": 1,
+          "explanation": "O consumo é 50 × 8 × 30 = 12.000 Wh. Como 1 kWh = 1.000 Wh, o resultado é 12 kWh. Erros comuns são esquecer de multiplicar pelos 30 dias ou dividir por 1.000 apenas uma vez antes de multiplicar tudo."
+        },
+        {
+          "id": "tec-prevest-03-ex2",
+          "prompt": "O que caracteriza a obsolescência programada?",
+          "options": [
+            "A reciclagem completa de aparelhos antigos.",
+            "A diminuição do consumo de energia dos data centers.",
+            "O uso obrigatório de energia solar em celulares.",
+            "O planejamento de produtos para durar menos ou perder apoio técnico, estimulando a troca."
+          ],
+          "answer": 3,
+          "explanation": "Na obsolescência programada, o produto é projetado ou tem seu suporte encerrado para que o consumidor substitua o aparelho antes de ele deixar de funcionar de fato. As outras alternativas descrevem práticas ambientais ou regras que não definem o conceito."
+        }
+      ]
+    },
+    {
+      "id": "tec-prevest-04",
+      "title": "Bases numéricas e lógica binária: conversões e operações no ENEM",
+      "summary": "O sistema decimal que usamos no dia a dia é posicional e tem base 10: o valor de cada algarismo depende de sua posição. Os computadores, por sua vez, trabalham com dois estados elétricos — ligado e desligado — e por isso usam a **base 2**, ou binária, em que os únicos algarismos são 0 e 1. Cada posição corresponde a uma potência de 2. Assim, o número binário 1011 vale 1×8 + 0×4 + 1×2 + 1×1 = 11 no sistema decimal. Para converter um número decimal em binário, dividimos sucessivamente por 2 e lemos os restos de baixo para cima.\n\nCom n bits é possível representar 2 elevado a n combinações diferentes; oito bits formam um byte e permitem 256 valores. Além da conversão entre bases, questões do ENEM podem cobrar operações **bit a bit**: no AND, o resultado é 1 apenas quando os dois bits são 1; no OR, quando pelo menos um é 1; no XOR, quando os bits são diferentes. Essas operações estão na base das portas lógicas e da forma como os computadores somam e comparam dados. Outras bases, como a octal e a hexadecimal, aparecem para abreviar sequências longas de bits.",
+      "formulas": [
+        "Base 2: cada algarismo vale uma potência de 2; 1011₂ = 8 + 0 + 2 + 1 = 11.",
+        "Decimal → binário: divida sucessivamente por 2 e leia os restos de baixo para cima.",
+        "Com n bits são possíveis 2 elevado a n combinações distintas; 8 bits = 1 byte = 256 valores.",
+        "Bit a bit: AND (1 só se ambos forem 1), OR (1 se ao menos um for 1), XOR (1 se forem diferentes)."
+      ],
+      "examples": [
+        "Para converter 13 em binário, dividimos por 2: 13 = 2×6 + 1; 6 = 2×3 + 0; 3 = 2×1 + 1; 1 = 2×0 + 1. Lendo os restos de baixo para cima, obtemos 1101₂.",
+        "O número 1100₂ vale 8 + 4 = 12. Se uma etiqueta passa de 4 para 8 bits, as combinações possíveis sobem de 2⁴ = 16 para 2⁸ = 256."
+      ],
+      "keyPoints": [
+        "Na base 2, cada posição vale uma potência de 2, começando por 1 da direita para a esquerda.",
+        "Para converter decimal em binário, divida por 2 e leia os restos de baixo para cima.",
+        "n bits geram 2 elevado a n combinações; 8 bits formam 1 byte (256 valores).",
+        "AND resulta 1 só com dois bits 1; OR, com pelo menos um 1; XOR, com bits diferentes.",
+        "Octal e hexadecimal abreviam sequências longas de bits."
+      ],
+      "exercises": [
+        {
+          "id": "tec-prevest-04-ex1",
+          "prompt": "Qual é a representação binária do número decimal 26?",
+          "options": [
+            "11010",
+            "10110",
+            "11001",
+            "10011"
+          ],
+          "answer": 0,
+          "explanation": "26 = 16 + 8 + 2, ou seja, 2⁴ + 2³ + 2¹, o que corresponde a 11010₂. As demais alternativas somam valores diferentes: 10110₂ = 22, 11001₂ = 25 e 10011₂ = 19."
+        },
+        {
+          "id": "tec-prevest-04-ex2",
+          "prompt": "Qual é o resultado da operação bit a bit 1011 AND 1101?",
+          "options": [
+            "1111",
+            "1001",
+            "0110",
+            "1000"
+          ],
+          "answer": 1,
+          "explanation": "No AND, cada posição só resulta em 1 quando os dois bits são 1: 1 AND 1 = 1; 0 AND 1 = 0; 1 AND 0 = 0; 1 AND 1 = 1, formando 1001. O valor 1111 seria o resultado de um OR, e 0110 corresponde a um XOR."
+        }
+      ]
     }
   ]
 }

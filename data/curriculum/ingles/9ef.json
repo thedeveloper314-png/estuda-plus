@@ -75,6 +75,101 @@
           "explanation": "'Yet' (ainda) é usado no final de frases negativas e interrogativas no Present Perfect: 'I haven't finished my homework yet.' 'Already' e 'just' ficam entre have/has e o particípio, em frases afirmativas; 'ever' é usado em perguntas."
         }
       ]
-    }
+    },
+      {
+        "id": "ing-9ef-03",
+        "title": "Used to: hábitos e estados do passado que não acontecem mais",
+        "summary": "Usamos **used to** + verbo base para falar de **hábitos ou estados que existiam no passado e que não são mais verdadeiros** no presente. Exemplo: *I used to play hide-and-seek when I was a child* (Eu costumava brincar de esconde-esconde quando era criança); *She used to live in the countryside* (Ela morava no campo — e hoje não mora mais). *Used to* serve tanto para ações repetidas (*We used to go to the beach every Sunday*) quanto para estados (*He used to be very shy*).\n\nA **negativa** é *didn't use to* + verbo base (sem o *d* em *use*): *I didn't use to like coffee* (Eu não gostava de café). Na **pergunta** usamos *Did you use to...?*: *Did you use to play any sport?* — *Yes, I did. / No, I didn't.* Também podemos usar *used to* para coisas que existiam no passado: *There used to be a bakery on this street* (Costumava haver uma padaria nesta rua). Não confunda com **be used to** + *-ing*, que significa \"estar acostumado a\": *I am used to waking up early* (Estou acostumado a acordar cedo). E lembre que **usually** fala de hábitos no presente: *I usually walk to school*.",
+        "formulas": [
+          "Afirmativa: used to + verbo base (I used to play soccer.)",
+          "Negativa: didn't use to + verbo base (She didn't use to drink coffee.)",
+          "Pergunta: Did + sujeito + use to + verbo base? (Did you use to live here?)",
+          "be used to + -ing = estar acostumado a (I'm used to studying at night.)",
+          "usually = hábito no presente; used to = hábito que não existe mais"
+        ],
+        "examples": [
+          "\"I used to be afraid of the dark, but now I'm not.\" — Eu costumava ter medo do escuro, mas agora não tenho.",
+          "'Did your grandparents use to live in another city?' — 'Yes, they used to live in Recife.' — Seus avós moravam em outra cidade? — Sim, eles moravam no Recife."
+        ],
+        "keyPoints": [
+          "used to + verbo base indica hábito ou estado do passado que acabou.",
+          "Na negativa e na pergunta, use 'use to' depois de didn't/did.",
+          "Não existe 'didn't used to': o correto é 'didn't use to'.",
+          "be used to + -ing = estar acostumado; não confunda com used to + verbo."
+        ],
+        "exercises": [
+          {
+            "id": "ing-9ef-03-ex1",
+            "prompt": "Complete: \"My father ___ long hair when he was a teenager.\"",
+            "options": [
+              "use to have",
+              "used to have",
+              "used to had",
+              "used to having"
+            ],
+            "answer": 1,
+            "explanation": "Na afirmativa, usamos 'used to' + verbo base: 'used to have'. 'Use to' só aparece depois de did/didn't; 'had' e 'having' não combinam com used to."
+          },
+          {
+            "id": "ing-9ef-03-ex2",
+            "prompt": "Qual frase está correta?",
+            "options": [
+              "I didn't used to like vegetables.",
+              "Did you used to live near the beach?",
+              "I didn't use to like vegetables.",
+              "I didn't use to liked vegetables."
+            ],
+            "answer": 2,
+            "explanation": "Depois de 'didn't' e de 'did' a forma correta é 'use to', sem -d, e o verbo principal fica na forma base: \"I didn't use to like vegetables.\" As outras opções mantêm o -d em 'used' ou colocam o verbo no passado."
+          }
+        ]
+      },
+      {
+        "id": "ing-9ef-04",
+        "title": "Em viagem: aeroporto, hotel e restaurante em inglês",
+        "summary": "Viajar exige algumas **funções comunicativas** básicas. No **aeroporto**, você pode ouvir *boarding pass* (cartão de embarque), *luggage* (bagagem), *gate* (portão), *flight* (voo), *delay* (atraso) e *security check* (controle de segurança). Para perguntar: *Where is gate 12?* (Onde fica o portão 12?); *What time does the flight board?* (A que horas o voo embarca?); *Is the flight delayed?* (O voo está atrasado?). No **hotel**, dizemos *I have a reservation for two nights* (Tenho uma reserva para duas noites); *Is breakfast included?* (O café da manhã está incluso?); *Could I have the Wi-Fi password, please?* (Poderia me dar a senha do Wi-Fi, por favor?).\n\nNo **restaurante**, pedimos com *I'd like...*, que soa mais educado que *I want*: *I'd like a cheese sandwich, please*; *Could we have the menu?* (Poderíamos ver o cardápio?); *What do you recommend?* (O que você recomenda?). Para pedir a conta: *Could we have the bill, please?* (no inglês britânico) ou *check* (no inglês americano). Para agradecer e responder a um agradecimento: *Thank you very much* — *You're welcome*. Em pedidos, *Could you...?* e *Would you...?* são mais educados do que o imperativo.",
+        "formulas": [
+          "Aeroporto: Where is gate...? / What time does the flight board? / Is the flight delayed?",
+          "Hotel: I have a reservation for... / Is breakfast included? / Could I have the Wi-Fi password?",
+          "Restaurante: I'd like (a/an)..., please. / What do you recommend? / Could we have the bill, please?",
+          "Pedidos educados: Could you...? / Would you...? + verbo base"
+        ],
+        "examples": [
+          "'Excuse me, could you tell me where gate 12 is?' — 'Sure, go straight and turn left.' — Com licença, poderia me dizer onde fica o portão 12? — Claro, siga em frente e vire à esquerda.",
+          "'Good evening. I have a reservation under the name Silva.' — 'Welcome! Your room is on the third floor.' — Boa noite. Tenho uma reserva no nome Silva. — Bem-vindo! Seu quarto fica no terceiro andar."
+        ],
+        "keyPoints": [
+          "I'd like... é a forma educada de pedir algo em hotéis e restaurantes.",
+          "Could you...? e Would you...? deixam o pedido mais educado que o imperativo.",
+          "Is breakfast included? pergunta se um benefício está incluso.",
+          "Bill (Reino Unido) e check (Estados Unidos) significam 'a conta'."
+        ],
+        "exercises": [
+          {
+            "id": "ing-9ef-04-ex1",
+            "prompt": "Você está em um restaurante e quer pedir o cardápio de forma educada. Qual frase é mais adequada?",
+            "options": [
+              "Give me the menu.",
+              "Menu now.",
+              "Could we have the menu, please?",
+              "I have the menu."
+            ],
+            "answer": 2,
+            "explanation": "'Could we have the menu, please?' é um pedido educado e natural. 'Give me the menu' soa autoritário, 'Menu now' é grosseiro e 'I have the menu' apenas afirma que você já está com o cardápio."
+          },
+          {
+            "id": "ing-9ef-04-ex2",
+            "prompt": "No check-in de um hotel, o recepcionista pergunta \"Do you have a reservation?\". Qual resposta é adequada se você reservou duas noites?",
+            "options": [
+              "Yes, I have a reservation for two nights.",
+              "Yes, I have a reservation for two hours.",
+              "No, I don't have a reservation for two nights.",
+              "Yes, I am a reservation two nights."
+            ],
+            "answer": 0,
+            "explanation": "A resposta correta confirma a reserva e informa a duração em noites ('two nights'). Falar em 'two hours' não faz sentido para uma hospedagem, a terceira opção nega a reserva e a última monta a frase sem sentido."
+          }
+        ]
+      }
   ]
 }

@@ -97,6 +97,102 @@
           "explanation": "Calculando o preço por litro: R$ 5,40/L; 7,80 ÷ 1,5 = R$ 5,20/L; 10,00 ÷ 2 = R$ 5,00/L; 16,50 ÷ 3 = R$ 5,50/L. O menor valor por litro é R$ 5,00, da garrafa de 2 litros."
         }
       ]
+    },
+    {
+      "id": "fin-8ef-03",
+      "title": "Conta bancária por dentro: saldo, extrato, tarifas e débito automático",
+      "summary": "Abrir uma conta bancária ou digital é o primeiro passo para guardar e movimentar dinheiro com segurança. Nela ficam registrados o **saldo** disponível, as entradas (depósitos, Pix recebidos, salários) e as saídas (pagamentos, compras, transferências). O **extrato** mostra cada movimentação em ordem de data e permite conferir se algum valor foi cobrado por engano. Menores de idade podem ter contas autorizadas pelos pais ou responsáveis, e é importante que eles participem de todas as decisões.\n\nAlgumas contas cobram **tarifas**, como taxa de manutenção ou por serviços extras. Muitos bancos digitais oferecem pacotes gratuitos, mas é preciso ler as condições com calma. O **débito automático** e o agendamento fazem contas serem pagas na data marcada, o que evita atrasos, porém exige saldo suficiente: sem dinheiro na conta, podem surgir cobrança de juros e multa. Outro cuidado é o limite especial (**cheque especial**), uma linha de crédito muito cara que não deve ser vista como renda extra. Conferir o extrato toda semana, guardar comprovantes e nunca compartilhar senhas são hábitos que evitam prejuízos.",
+      "formulas": [
+        "Saldo atual = saldo anterior + entradas − saídas.",
+        "Extrato: lista cronológica de todas as movimentações da conta.",
+        "Débito automático e agendamento: pagamento programado; é preciso haver saldo na data.",
+        "Tarifa bancária: valor cobrado pela prestação de serviços da conta, quando contratada."
+      ],
+      "examples": [
+        "Uma estudante tem R$ 150,00 na conta. Recebe um Pix de R$ 50,00 e paga R$ 70,00 de material escolar. O saldo fica 150 + 50 − 70 = R$ 130,00.",
+        "Um estudante agenda R$ 80,00 de internet para o dia 10, mas no dia há apenas R$ 60,00 na conta. O pagamento não é concluído e podem ser cobrados encargos. Ele precisa garantir os R$ 20,00 que faltam antes da data."
+      ],
+      "keyPoints": [
+        "Saldo é o dinheiro disponível; extrato é o histórico das movimentações.",
+        "Saldo novo = saldo anterior + entradas − saídas.",
+        "Leia as tarifas e combine com os responsáveis antes de contratar serviços.",
+        "Débito automático evita atrasos, mas depende de saldo suficiente.",
+        "Cheque especial é crédito caro, não renda extra."
+      ],
+      "exercises": [
+        {
+          "id": "fin-8ef-03-ex1",
+          "prompt": "Uma conta tinha R$ 220,00. Entraram R$ 80,00 de um trabalho e saíram R$ 135,00 de compras. Qual é o saldo final?",
+          "options": [
+            "R$ 35,00",
+            "R$ 165,00",
+            "R$ 185,00",
+            "R$ 435,00"
+          ],
+          "answer": 1,
+          "explanation": "Primeiro somam-se as entradas: 220 + 80 = R$ 300,00. Depois se subtraem as saídas: 300 − 135 = R$ 165,00. O valor R$ 35,00 viria de subtrair 220 − 185, e R$ 435,00 de somar tudo em vez de descontar."
+        },
+        {
+          "id": "fin-8ef-03-ex2",
+          "prompt": "Para que o débito automático de uma conta de luz funcione sem problemas, o que o titular deve fazer?",
+          "options": [
+            "Manter saldo suficiente na data do vencimento e conferir o extrato.",
+            "Compartilhar a senha do aplicativo com o cobrador.",
+            "Deixar o saldo zerado para não pagar tarifas.",
+            "Ignorar o aviso de pagamento e pagar tudo em dinheiro depois."
+          ],
+          "answer": 0,
+          "explanation": "O débito automático só é concluído se houver saldo suficiente na data programada; caso contrário, podem incidir juros e multa. Conferir o extrato garante que o pagamento foi feito corretamente. Compartilhar senha é um risco de segurança, e deixar o saldo zerado provoca a falha do pagamento."
+        }
+      ]
+    },
+    {
+      "id": "fin-8ef-04",
+      "title": "Compras pela internet: frete, prazo, segurança e direito de arrependimento",
+      "summary": "Comprar pela internet é prático, mas o preço que aparece na vitrine não é o único custo. É preciso somar o **frete**, verificar se há taxas extras e comparar o **preço final** com o de lojas físicas. Um produto de R$ 80,00 com frete de R$ 25,00 custa R$ 105,00. Também valem o prazo de entrega, a política de troca e a reputação da loja. Pesquisar o CNPJ, ler avaliações, preferir sites oficiais e desconfiar de preços muito abaixo do mercado são formas de evitar golpes.\n\nO **Código de Defesa do Consumidor** garante o direito de arrependimento em compras feitas fora do estabelecimento, como pela internet: o consumidor pode desistir em até 7 dias contados do recebimento do produto, sem precisar justificar o motivo, e deve receber de volta os valores pagos, incluindo o frete, conforme as regras aplicáveis. Para exercer esse direito, registre o pedido por escrito (e-mail ou chat) e guarde o comprovante. Já na entrega, confira a embalagem e o produto, guarde a nota fiscal e combine tudo com seus pais ou responsáveis, que devem aprovar a compra e cuidar dos dados do cartão.",
+      "formulas": [
+        "Custo total da compra online = preço do produto + frete + outras taxas.",
+        "Direito de arrependimento: até 7 dias após o recebimento, em compras fora do estabelecimento.",
+        "Preço final por unidade = custo total ÷ quantidade de itens.",
+        "Compare o custo total online com o custo total em loja física."
+      ],
+      "examples": [
+        "Um tênis custa R$ 120,00 na internet + R$ 20,00 de frete, totalizando R$ 140,00. Na loja física da mesma cidade, o mesmo tênis sai por R$ 135,00, então a compra física é mais vantajosa, considerando também o tempo de entrega.",
+        "Uma pessoa compra um fone pela internet e recebe o produto em 3 de março. Ela decide devolver por não gostar do modelo. O pedido de desistência deve ser feito até 10 de março (7 dias após o recebimento), por escrito, e ela deve receber o valor pago conforme as regras do Código de Defesa do Consumidor."
+      ],
+      "keyPoints": [
+        "Custo total inclui preço do produto, frete e outras taxas.",
+        "Compare o preço final com o de lojas físicas e verifique o prazo de entrega.",
+        "Direito de arrependimento: 7 dias após o recebimento em compras fora do estabelecimento.",
+        "Registre a desistência por escrito e guarde a nota fiscal e os comprovantes.",
+        "Desconfie de preços muito baixos e sempre envolva os responsáveis."
+      ],
+      "exercises": [
+        {
+          "id": "fin-8ef-04-ex1",
+          "prompt": "Um produto custa R$ 90,00 em uma loja online, com R$ 15,00 de frete. Na loja física da cidade, o mesmo produto custa R$ 118,00. Qual é a diferença de custo total entre as opções?",
+          "options": [
+            "R$ 13,00 a mais na internet.",
+            "R$ 13,00 a mais na loja física.",
+            "R$ 28,00 a mais na loja física.",
+            "Os dois custam o mesmo."
+          ],
+          "answer": 1,
+          "explanation": "O custo total online é 90 + 15 = R$ 105,00. A loja física cobra R$ 118,00, ou seja, R$ 13,00 a mais (118 − 105). Os R$ 28,00 de diferença apareceriam se o frete fosse esquecido no cálculo (118 − 90)."
+        },
+        {
+          "id": "fin-8ef-04-ex2",
+          "prompt": "Um consumidor compra uma mochila em um site e recebe o produto em 5 de abril. Ele tem direito de arrependimento. Até quando pode desistir da compra?",
+          "options": [
+            "Somente no mesmo dia do recebimento, 5 de abril.",
+            "Até 7 dias antes do recebimento do produto.",
+            "Até 12 de abril, 7 dias após o recebimento.",
+            "Não existe direito de arrependimento em compras pela internet."
+          ],
+          "answer": 2,
+          "explanation": "Em compras fora do estabelecimento, como pela internet, o Código de Defesa do Consumidor dá 7 dias contados do recebimento para desistir sem justificativa. Contando a partir de 5 de abril, o prazo termina em 12 de abril. O pedido deve ser registrado por escrito."
+        }
+      ]
     }
   ]
 }

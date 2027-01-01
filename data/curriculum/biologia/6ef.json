@@ -95,6 +95,103 @@
           "explanation": "As hemácias são células cheias de hemoglobina, proteína que se liga ao oxigênio nos pulmões e o transporta aos tecidos. Os leucócitos atuam na defesa, as plaquetas na coagulação e a digestão de lipídios depende da bile e das lipases."
         }
       ]
+    },
+    {
+      "id": "bio-6ef-03",
+      "title": "Tecidos do corpo humano: os quatro tipos básicos",
+      "summary": "No corpo humano, células semelhantes trabalham juntas e formam tecidos. Existem quatro tipos básicos. O tecido epitelial reveste o corpo e o interior de órgãos ocos, forma as glândulas e tem células bem unidas, com pouca substância entre elas; suas funções incluem proteção, absorção e secreção. A epiderme da pele é um exemplo de epitélio que protege contra atrito, perda de água e entrada de micro-organismos.\n\nO tecido conjuntivo tem células separadas por bastante matriz extracelular e inclui o tecido ósseo, a cartilagem, o sangue e o tecido adiposo. Ele sustenta, transporta substâncias e armazena energia. O tecido muscular, formado por células capazes de se contrair, divide-se em esquelético (voluntário, preso aos ossos), cardíaco (involuntário e estriado, presente no coração) e liso (involuntário e não estriado, em órgãos como estômago e vasos). O tecido nervoso forma o encéfalo, a medula espinal e os nervos: os neurônios transmitem impulsos elétricos e as células da glia dão suporte e nutrição. Um órgão, como o estômago, reúne vários tecidos ao mesmo tempo, como epitélio, músculo liso, tecido conjuntivo e nervos.",
+      "formulas": [
+        "Epitelial: células bem unidas, pouca matriz; reveste, protege, absorve e secreta",
+        "Conjuntivo: células + grande quantidade de matriz extracelular (ósseo, cartilaginoso, sanguíneo, adiposo)",
+        "Muscular: esquelético (voluntário, estriado), cardíaco (involuntário, estriado) e liso (involuntário, não estriado)",
+        "Nervoso: neurônios (impulsos) + células da glia (suporte)",
+        "Células → tecidos → órgãos → sistemas → organismo"
+      ],
+      "examples": [
+        "Ao engolir um alimento, ele é empurrado pelo tubo digestório por ondas de contração do músculo liso, a peristalse, que ocorre de forma involuntária. O revestimento interno desse tubo é um tecido epitelial que secreta muco e absorve nutrientes já digeridos.",
+        "Um corte na pele atinge a epiderme, que é epitelial, e a derme, rica em tecido conjuntivo. O sangue, também um tecido conjuntivo, leva plaquetas e células de defesa ao local. As células epiteliais se multiplicam para refazer a superfície, enquanto o conjuntivo produz fibras para fechar o ferimento."
+      ],
+      "keyPoints": [
+        "Os quatro tecidos básicos são epitelial, conjuntivo, muscular e nervoso.",
+        "O epitelial reveste e protege, com células bem unidas; o conjuntivo tem muita matriz extracelular.",
+        "O sangue, o osso, a cartilagem e o tecido adiposo são exemplos de tecido conjuntivo.",
+        "O músculo esquelético é voluntário; o cardíaco e o liso são involuntários.",
+        "Neurônios conduzem impulsos e células da glia dão suporte ao tecido nervoso."
+      ],
+      "exercises": [
+        {
+          "id": "bio-6ef-03-ex1",
+          "prompt": "O sangue é formado por hemácias, leucócitos, plaquetas e plasma. A grande quantidade de substância entre as células, o plasma, permite classificá-lo como qual tipo de tecido?",
+          "options": [
+            "Tecido epitelial",
+            "Tecido conjuntivo",
+            "Tecido muscular liso",
+            "Tecido nervoso"
+          ],
+          "answer": 1,
+          "explanation": "O sangue é um tecido conjuntivo especial: suas células ficam separadas por grande quantidade de matriz extracelular, o plasma. No epitélio, as células são bem unidas e há pouca matriz; músculo e tecido nervoso têm células especializadas em contração e em condução de impulsos."
+        },
+        {
+          "id": "bio-6ef-03-ex2",
+          "prompt": "Qual tecido é responsável por revestir a superfície da pele e o interior de órgãos ocos, apresentando células bem unidas e pouca substância entre elas?",
+          "options": [
+            "Conjuntivo adiposo",
+            "Muscular estriado esquelético",
+            "Epitelial",
+            "Cartilaginoso"
+          ],
+          "answer": 2,
+          "explanation": "O tecido epitelial cobre superfícies, reveste cavidades e forma glândulas; suas células são justapostas, com pouca matriz extracelular. O conjuntivo e a cartilagem têm bastante matriz, e o músculo esquelético é formado por fibras contráteis."
+        }
+      ]
+    },
+    {
+      "id": "bio-6ef-04",
+      "title": "Classificação dos seres vivos: da espécie aos domínios",
+      "summary": "Para estudar a enorme diversidade de seres vivos, os cientistas agrupam os organismos em categorias com base em semelhanças, parentesco evolutivo e, hoje, também em dados genéticos. As categorias taxonômicas, da maior para a menor, são: domínio, reino, filo, classe, ordem, família, gênero e espécie. Quanto mais descemos nessa hierarquia, mais semelhantes ficam os organismos. A espécie é a categoria básica: indivíduos de uma mesma espécie se reproduzem entre si e geram descendentes férteis em condições naturais.\n\nCada espécie recebe um nome científico em latim, formado pelo gênero e pela espécie, na nomenclatura binomial criada por Lineu. Exemplos: Homo sapiens e Panthera onca. O gênero começa com letra maiúscula e o nome da espécie, com minúscula; o nome deve aparecer em itálico ou sublinhado. Atualmente, os seres vivos são separados em três domínios: Bacteria, Archaea e Eukarya. Os dois primeiros reúnem procariontes; Eukarya reúne os eucariontes, tradicionalmente divididos nos reinos Protista, Fungi, Plantae e Animalia. Os vírus ficam fora dessa classificação porque não têm células nem metabolismo próprio. As classificações mudam conforme novas evidências aparecem.",
+      "formulas": [
+        "Hierarquia: domínio → reino → filo → classe → ordem → família → gênero → espécie",
+        "Nome científico: Gênero + espécie (ex.: Homo sapiens), em itálico",
+        "Três domínios: Bacteria, Archaea e Eukarya",
+        "Reinos de Eukarya: Protista, Fungi, Plantae e Animalia"
+      ],
+      "examples": [
+        "O lobo (Canis lupus) e o cachorro (Canis familiaris) pertencem ao mesmo gênero, Canis, mas a espécies diferentes. Já o gato (Felis catus) compartilha com eles categorias mais amplas, como a classe Mammalia, o filo Chordata, o reino Animalia e o domínio Eukarya. Isso indica que cão e lobo têm parentesco mais próximo entre si do que com o gato.",
+        "Ao descrever uma planta nova, o cientista compara folhas, flores, frutos e sequências de DNA com espécimes de herbários e museus. Se ela não corresponder a nenhuma espécie já descrita, recebe um nome novo em latim, seguindo as regras de nomenclatura da comunidade científica."
+      ],
+      "keyPoints": [
+        "A hierarquia vai de domínio a espécie, e categorias mais próximas reúnem organismos mais semelhantes.",
+        "Espécie é o conjunto de organismos que se reproduzem entre si e geram descendentes férteis.",
+        "O nome científico tem gênero (maiúsculo) e espécie (minúsculo), ambos em itálico.",
+        "Os três domínios são Bacteria, Archaea e Eukarya.",
+        "Os vírus não entram nos domínios porque são acelulares."
+      ],
+      "exercises": [
+        {
+          "id": "bio-6ef-04-ex1",
+          "prompt": "Dois animais pertencem à mesma família, mas a gêneros diferentes. O que isso indica?",
+          "options": [
+            "São da mesma espécie.",
+            "Compartilham um ancestral mais recente entre si do que com animais de outra família.",
+            "São obrigatoriamente da mesma ordem, mas não da mesma classe.",
+            "Não pertencem ao mesmo reino."
+          ],
+          "answer": 1,
+          "explanation": "As categorias são aninhadas: quem está na mesma família também compartilha ordem, classe, filo, reino e domínio, mas não o gênero nem a espécie. Por isso, dois gêneros de uma mesma família têm parentesco mais próximo do que organismos de famílias diferentes."
+        },
+        {
+          "id": "bio-6ef-04-ex2",
+          "prompt": "De acordo com as regras de nomenclatura científica, qual forma está correta para o nome de uma espécie?",
+          "options": [
+            "panthera onca",
+            "Panthera Onca",
+            "Panthera onca",
+            "PANTHERA ONCA"
+          ],
+          "answer": 2,
+          "explanation": "Na nomenclatura binomial, o gênero vem primeiro, com inicial maiúscula, e o epíteto da espécie vem depois, em minúscula, ambos destacados em itálico. Por isso Panthera onca é a forma correta. Escrita sem itálico, a mesma regra de maiúsculas e minúsculas continua valendo."
+        }
+      ]
     }
   ]
 }

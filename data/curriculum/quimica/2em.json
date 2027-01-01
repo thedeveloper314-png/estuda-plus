@@ -95,6 +95,104 @@
           "explanation": "O HCl é ácido forte e monoproteico, então [H⁺] = 0,01 mol/L = 10⁻² mol/L. O pH é −log(10⁻²) = 2. O valor 7 seria uma solução neutra e 12 seria básica."
         }
       ]
+    },
+    {
+      "id": "qui-2em-03",
+      "title": "Química orgânica: cadeias carbônicas e hidrocarbonetos",
+      "summary": "O carbono é tetravalente: forma quatro ligações covalentes e pode se unir a outros átomos de carbono, formando cadeias longas, ramificadas e cíclicas. Essa capacidade é chamada catenização e explica a variedade de compostos orgânicos. As cadeias podem ser abertas (acíclicas) ou fechadas (cíclicas); homogêneas, quando só há carbonos na cadeia, ou heterogêneas, quando um átomo como O, N ou S entra entre carbonos; saturadas, com apenas ligações simples, ou insaturadas, com dupla ou tripla ligação. Também podem ser normais (lineares) ou ramificadas.\n\nOs hidrocarbonetos são compostos formados apenas por carbono e hidrogênio. Os alcanos têm só ligações simples e obedecem à fórmula geral CnH2n+2, como metano (CH₄), etano (C₂H₆), propano (C₃H₈) e butano (C₄H₁₀). Os alcenos têm uma ligação dupla, CnH2n, como o eteno (C₂H₄); os alcinos têm uma ligação tripla, CnH2n−2, como o etino (C₂H₂); os cicloalcanos têm cadeia fechada saturada, CnH2n. Há ainda os aromáticos, que possuem anel benzênico, como o benzeno (C₆H₆). Na nomenclatura básica, o prefixo indica o número de carbonos (met = 1, et = 2, prop = 3, but = 4), o infixo indica o tipo de ligação (an = simples, en = dupla, in = tripla) e o final é o.",
+      "formulas": [
+        "Carbono: tetravalente, forma 4 ligações covalentes e cadeias",
+        "Alcano: CnH2n+2; alceno: CnH2n; alcino: CnH2n−2; cicloalcano: CnH2n",
+        "Metano CH₄; eteno C₂H₄; etino C₂H₂; benzeno C₆H₆",
+        "Cadeia saturada: só ligações simples; insaturada: tem dupla ou tripla",
+        "Nomenclatura: prefixo (nº de carbonos) + infixo (an, en, in) + o"
+      ],
+      "examples": [
+        "Compare o etano (C₂H₆) com o eteno (C₂H₄). Ambos têm dois carbonos, mas o etano é saturado, com apenas ligações simples, e o eteno tem uma ligação dupla entre os carbonos, sendo insaturado. Por isso o eteno é mais reativo: com a adição de H₂, a dupla ligação se rompe e ele se transforma em etano. O eteno também é a matéria-prima do polietileno, um dos plásticos mais usados.",
+        "O GLP vendido em botijões é uma mistura de propano (C₃H₈) e butano (C₄H₁₀), ambos alcanos. Eles são gases à temperatura ambiente, mas ficam líquidos dentro do botijão por causa da alta pressão. Na queima completa, formam CO₂ e água e liberam bastante energia. Como o gás de cozinha é inodoro, adiciona-se uma substância de cheiro forte para que vazamentos sejam percebidos."
+      ],
+      "keyPoints": [
+        "O carbono é tetravalente e forma cadeias abertas, fechadas, normais ou ramificadas.",
+        "Cadeias podem ser saturadas ou insaturadas e homogêneas ou heterogêneas.",
+        "Hidrocarbonetos contêm apenas carbono e hidrogênio.",
+        "Fórmulas gerais: alcano CnH2n+2, alceno CnH2n, alcino CnH2n−2 e cicloalcano CnH2n.",
+        "Os prefixos met, et, prop e but indicam 1, 2, 3 e 4 carbonos."
+      ],
+      "exercises": [
+        {
+          "id": "qui-2em-03-ex1",
+          "prompt": "Qual é a fórmula molecular de um alcano de cadeia normal com 4 átomos de carbono?",
+          "options": [
+            "C₄H₈",
+            "C₄H₁₀",
+            "C₄H₆",
+            "C₄H₄"
+          ],
+          "answer": 1,
+          "explanation": "Para alcanos, a fórmula geral é CnH2n+2. Com n = 4: C₄H(2×4+2) = C₄H₁₀, que é o butano. C₄H₈ corresponderia a um alceno ou cicloalcano, C₄H₆ a um alcino ou dieno, e C₄H₄ tem hidrogênio insuficiente para um alcano."
+        },
+        {
+          "id": "qui-2em-03-ex2",
+          "prompt": "O eteno (C₂H₄) e o etano (C₂H₆) diferem porque:",
+          "options": [
+            "O eteno tem uma ligação dupla entre carbonos e é insaturado.",
+            "O etano tem uma ligação tripla entre carbonos.",
+            "O eteno é um hidrocarboneto aromático.",
+            "O etano apresenta oxigênio na cadeia carbônica."
+          ],
+          "answer": 0,
+          "explanation": "O eteno tem dois carbonos unidos por ligação dupla, por isso tem fórmula C₂H₄ e é insaturado. O etano tem apenas ligações simples, fórmula C₂H₆, e é saturado. Nenhum dos dois é aromático, e ambos são hidrocarbonetos formados apenas por C e H, sem oxigênio."
+        }
+      ]
+    },
+    {
+      "id": "qui-2em-04",
+      "title": "Cinética química: velocidade das reações e fatores que a alteram",
+      "summary": "A cinética química estuda a velocidade das reações, ou seja, em quanto tempo os reagentes se transformam em produtos. A velocidade média pode ser medida pela variação da concentração de um reagente ou produto dividida pelo intervalo de tempo, em mol/(L·s). Para que uma reação aconteça, as partículas precisam colidir com energia suficiente e orientação adequada: é a teoria das colisões. A energia de ativação (Ea) é a energia mínima que as colisões eficazes devem ter para romper as ligações dos reagentes e formar o complexo ativado. Quanto maior a energia de ativação, mais lenta é a reação à mesma temperatura.\n\nVários fatores alteram a velocidade. Aumentar a concentração dos reagentes reúne mais partículas por volume, aumentando a frequência de colisões. Elevar a temperatura dá mais energia cinética às partículas, o que aumenta a proporção de colisões eficazes. Triturar um sólido aumenta a superfície de contato exposta ao reagente. Em gases, aumentar a pressão também aproxima as partículas. Já o catalisador oferece um caminho alternativo com menor energia de ativação, acelerando a reação sem ser consumido e sem alterar o ΔH nem a quantidade final de produto. Enzimas são catalisadores biológicos, e inibidores diminuem a velocidade.",
+      "formulas": [
+        "v = |Δ[reagente]|/Δt ou Δ[produto]/Δt, em mol/(L·s)",
+        "Colisão eficaz: energia suficiente (≥ Ea) + orientação adequada",
+        "Catalisador: reduz a energia de ativação e não é consumido",
+        "Mais concentração, mais temperatura e mais superfície de contato → reação mais rápida",
+        "Catalisador não altera ΔH nem a quantidade final de produto"
+      ],
+      "examples": [
+        "Um comprimido efervescente dissolve-se mais rápido quando é triturado e colocado em água quente. O pó tem maior superfície de contato com a água do que o comprimido inteiro, e a água quente fornece mais energia às partículas, aumentando as colisões eficazes. Ao final, porém, a quantidade total de gás carbônico liberado é a mesma: o que mudou foi a rapidez, não a quantidade de produto formado.",
+        "A água oxigenada (H₂O₂) se decompõe lentamente em água e gás oxigênio: 2 H₂O₂ → 2 H₂O + O₂. Quando se adiciona dióxido de manganês (MnO₂), a formação de bolhas fica muito mais rápida, pois o MnO₂ atua como catalisador e baixa a energia de ativação. No fim, o MnO₂ continua lá, com a mesma aparência e massa. Em feridas, a enzima catalase faz papel semelhante e produz a efervescência característica."
+      ],
+      "keyPoints": [
+        "Velocidade mede a variação de reagente ou produto por unidade de tempo.",
+        "Colisões eficazes exigem energia suficiente e orientação adequada.",
+        "Energia de ativação é a barreira energética que a reação precisa superar.",
+        "Concentração, temperatura e superfície de contato aumentam a velocidade.",
+        "Catalisador reduz a energia de ativação e não altera a quantidade final de produto."
+      ],
+      "exercises": [
+        {
+          "id": "qui-2em-04-ex1",
+          "prompt": "Para que uma batata cozinhe mais rápido em água quente, qual procedimento aumenta a velocidade da reação por causa do aumento da superfície de contato?",
+          "options": [
+            "Cozinhar a batata inteira, sem cortes.",
+            "Cortar a batata em pedaços menores.",
+            "Diminuir a temperatura da água.",
+            "Adicionar açúcar à água sem aquecer."
+          ],
+          "answer": 1,
+          "explanation": "Cortar a batata em pedaços menores aumenta a área exposta à água quente, permitindo que mais partículas do alimento entrem em contato com o reagente ao mesmo tempo. A batata inteira tem menor superfície de contato e cozinha mais devagar. Baixar a temperatura ou apenas adicionar açúcar sem aquecer diminuiriam ou não acelerariam o processo."
+        },
+        {
+          "id": "qui-2em-04-ex2",
+          "prompt": "O que um catalisador faz em uma reação química?",
+          "options": [
+            "Aumenta a quantidade de produto formado ao final da reação.",
+            "É consumido durante a reação e por isso precisa ser reposto.",
+            "Diminui a energia de ativação, aumentando a velocidade sem ser consumido.",
+            "Aumenta a energia de ativação e torna a reação mais lenta."
+          ],
+          "answer": 2,
+          "explanation": "O catalisador oferece um caminho de reação com menor energia de ativação, por isso mais colisões se tornam eficazes e a velocidade aumenta. Ele é regenerado ao final e não é consumido, além de não alterar a quantidade de produto nem o ΔH da reação. Quem aumenta a energia de ativação é o inibidor, que torna a reação mais lenta."
+        }
+      ]
     }
   ]
 }

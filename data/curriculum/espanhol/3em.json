@@ -85,6 +85,104 @@
           "explanation": "'Por eso' significa 'por isso' e liga uma causa (estudar muito) a uma consequência (aprovar). Oposição seria 'pero/sin embargo'; concessão, 'aunque'; exemplo, 'por ejemplo'."
         }
       ]
+    },
+    {
+      "id": "esp-3em-03",
+      "title": "Estilo indirecto: contar lo que otra persona dijo, preguntó u ordenó",
+      "summary": "O **estilo indirecto** serve para repetir o que alguém disse sem usar as palavras exatas. Quando o verbo introdutor está no presente (*dice que, pregunta que...*), os tempos costumam não mudar: *Ana dice: «Estoy cansada» → Ana dice que está cansada*. Quando o verbo está no passado (*dijo que, preguntó...*), os tempos mudam: o presente vira **imperfecto** (*Estoy enfermo → Dijo que estaba enfermo*), o pretérito indefinido vira **pluscuamperfecto** (*Terminé → Dijo que había terminado*) e o futuro vira **condicional** (*Vendré mañana → Dijo que vendría al día siguiente*).\n\nAs expressões de tempo e lugar também se adaptam: *hoy → ese día*, *mañana → al día siguiente*, *ayer → el día anterior*, *aquí → allí*, *este → ese*. Para perguntas, usamos *preguntar si* quando não há palavra interrogativa (*¿Vienes? → Me preguntó si venía*) e mantemos a interrogativa com *qué, dónde, cuándo*: *¿Dónde vives? → Me preguntó dónde vivía*. Para ordens e pedidos, usamos *decir que* ou *pedir que* + imperfecto de subjuntivo: *Cierra la puerta → Me dijo que cerrara la puerta*; *Ven → Me pidió que fuera*. Exemplo completo: *Luis dijo que estaba cansado y que por eso no iría a la fiesta* (Luis disse que estava cansado e que por isso não iria à festa).",
+      "formulas": [
+        "Presente: Dice que está cansada. / Dice que viene.",
+        "Passado: presente → imperfecto; indefinido → pluscuamperfecto; futuro → condicional",
+        "Tempo/lugar: hoy → ese día; mañana → al día siguiente; ayer → el día anterior; aquí → allí",
+        "Perguntas: Me preguntó si venía. / Me preguntó dónde vivía.",
+        "Ordens: Me dijo que cerrara la puerta. / Me pidió que fuera."
+      ],
+      "examples": [
+        "'Estoy muy ocupado. — ¿Qué dijo? — Dijo que estaba muy ocupado.' — Estou muito ocupado. — O que ele disse? — Disse que estava muito ocupado. O presente 'estoy' vira 'estaba' no discurso indireto passado.",
+        "'¿Vienes al cine? — Me preguntó si venía al cine.' — Você vem ao cinema? — Ele me perguntou se eu vinha ao cinema. Para perguntas de sim/não usamos 'si'."
+      ],
+      "keyPoints": [
+        "Discurso indireto passa presente → imperfecto, futuro → condicional.",
+        "Indefinido → pluscuamperfecto (había terminado).",
+        "Expressões: hoy → ese día; mañana → al día siguiente; aquí → allí.",
+        "Pergunta de sim/não: preguntó si...; com palavra interrogativa: preguntó dónde/qué...",
+        "Ordens: dijo/pidió que + imperfecto de subjuntivo (que cerrara, que fuera)."
+      ],
+      "exercises": [
+        {
+          "id": "esp-3em-03-ex1",
+          "prompt": "Transforme em estilo indireto: «Estoy muy cansado», dijo Pedro.",
+          "options": [
+            "Pedro dijo que estaba muy cansado.",
+            "Pedro dijo que está muy cansado.",
+            "Pedro dijo que estoy muy cansado.",
+            "Pedro dijo que estaría muy cansado."
+          ],
+          "answer": 0,
+          "explanation": "No discurso indireto com verbo introdutor no passado ('dijo'), o presente 'estoy' vira imperfeito 'estaba': 'Pedro dijo que estaba muy cansado'. 'Está' e 'estoy' mantêm o presente, e 'estaría' é condicional, usado para o futuro ('Estaré cansado' → 'que estaría cansado')."
+        },
+        {
+          "id": "esp-3em-03-ex2",
+          "prompt": "Transforme em estilo indireto: «¿Dónde vives?», me preguntó Ana.",
+          "options": [
+            "Ana me preguntó que dónde vivo.",
+            "Ana me preguntó si dónde vivía.",
+            "Ana me preguntó dónde vivía.",
+            "Ana me preguntó dónde vivo."
+          ],
+          "answer": 2,
+          "explanation": "Para perguntas com palavra interrogativa, não usamos 'si' nem 'que': 'Me preguntó dónde vivía'. Com o verbo no passado, o presente 'vives' vira imperfeito 'vivía'."
+        }
+      ]
+    },
+    {
+      "id": "esp-3em-04",
+      "title": "Arte, música y literatura del mundo hispánico: voces e identidad",
+      "summary": "A cultura hispânica é marcada por uma enorme **diversidad** de povos, cores e ritmos. Na **música**, o *flamenco* nasceu na Andaluzia (Espanha) e mistura canto, dança e violão; o *tango* surgiu no Rio da Prata (Argentina e Uruguai) e tem em Carlos Gardel e Astor Piazzolla grandes nomes; a *salsa* e o *bolero* vêm do Caribe; a *cumbia* é forte na Colômbia, e o *reggaetón* se espalhou pela América Latina e pelo mundo. Muitos desses ritmos foram reconhecidos como patrimônio cultural.\n\nNa **pintura**, destacam-se Pablo Picasso (Espanha, criador do cubismo e autor de *Guernica*), Frida Kahlo e Diego Rivera (México), Salvador Dalí (Espanha) e Fernando Botero (Colômbia). Na **literatura**, Miguel de Cervantes escreveu *Don Quijote de la Mancha*; no século XX, Federico García Lorca (Espanha), Pablo Neruda (Chile), Jorge Luis Borges (Argentina), Gabriel García Márquez (Colômbia, prêmio Nobel e mestre do realismo mágico) e Isabel Allende (Chile) conquistaram leitores no mundo inteiro. Para comentar obras em espanhol, use expressões como *es una obra de*, *fue escrito/pintado por*, *trata de* (trata de), *representa* (representa) e *me llama la atención* (chama minha atenção). Exemplo: *Guernica fue pintado por Picasso y representa los horrores de la guerra*.",
+      "formulas": [
+        "Música: flamenco (Andaluzia), tango (Río de la Plata), salsa y bolero (Caribe), cumbia (Colômbia)",
+        "Pintura: Picasso, Dalí (Espanha), Frida Kahlo, Diego Rivera (México), Botero (Colômbia)",
+        "Literatura: Cervantes (Don Quijote), Lorca, Neruda, Borges, García Márquez, Isabel Allende",
+        "Para comentar: es una obra de... / fue pintado por... / trata de... / representa...",
+        "Realismo mágico: García Márquez, Cien años de soledad"
+      ],
+      "examples": [
+        "'Guernica fue pintado por Picasso en 1937 y representa los horrores de la guerra.' — Guernica foi pintado por Picasso em 1937 e representa os horrores da guerra. A voz passiva 'fue + participio + por' indica o autor da obra.",
+        "'Cien años de soledad, de Gabriel García Márquez, trata de la historia de la familia Buendía en Macondo.' — Cem Anos de Solidão, de Gabriel García Márquez, trata da história da família Buendía em Macondo. 'Trata de' é uma expressão útil para resumir o tema de uma obra."
+      ],
+      "keyPoints": [
+        "Flamenco, tango, salsa, cumbia e reggaetón são ritmos do mundo hispânico.",
+        "Picasso e Dalí são espanhóis; Frida Kahlo e Diego Rivera, mexicanos.",
+        "Cervantes escreveu 'Don Quijote'; García Márquez, 'Cien años de soledad'.",
+        "'fue pintado/escrito por' indica o autor de uma obra.",
+        "'trata de' e 'representa' ajudam a comentar tema e sentido de uma obra."
+      ],
+      "exercises": [
+        {
+          "id": "esp-3em-04-ex1",
+          "prompt": "Quem pintou 'Guernica' e a que país pertencia o artista?",
+          "options": [
+            "Frida Kahlo, México.",
+            "Diego Rivera, México.",
+            "Pablo Picasso, Espanha.",
+            "Salvador Dalí, Espanha."
+          ],
+          "answer": 2,
+          "explanation": "'Guernica' foi pintado por Pablo Picasso, artista espanhol, em 1937. Frida Kahlo, Diego Rivera e Salvador Dalí também foram grandes pintores, mas não são autores dessa obra."
+        },
+        {
+          "id": "esp-3em-04-ex2",
+          "prompt": "Qual frase resume corretamente o tema de uma obra?",
+          "options": [
+            "La obra fue pintado por un escritor colombiano.",
+            "La obra trata de la historia de una familia en Macondo.",
+            "La obra representa a su autor en el museo.",
+            "La obra escribe sobre un pintor español."
+          ],
+          "answer": 1,
+          "explanation": "'Trata de' significa 'trata de' e introduz o tema da obra: 'La obra trata de la historia de una familia en Macondo'. As outras opções têm erros de concordância ou de sentido ('fue pintado' com escritor, 'representa a su autor', 'escribe sobre')."
+        }
+      ]
     }
   ]
 }

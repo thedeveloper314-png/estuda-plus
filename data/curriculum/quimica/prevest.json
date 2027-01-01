@@ -95,6 +95,104 @@
           "explanation": "No cátodo ocorre redução da água, formando H₂; no ânodo ocorre oxidação, formando O₂. A equação 2 H₂O → 2 H₂ + O₂ mostra que se formam 2 volumes de H₂ para cada 1 volume de O₂, ou seja, 2:1."
         }
       ]
+    },
+    {
+      "id": "qui-prevest-03",
+      "title": "Funções orgânicas, isomeria e reações do cotidiano",
+      "summary": "As funções orgânicas são identificadas por grupos funcionais, que são conjuntos de átomos responsáveis pelo comportamento químico da molécula. Entre as funções oxigenadas estão os álcoois (—OH ligado a carbono saturado, como o etanol), os fenóis (—OH no anel aromático), os éteres (C—O—C), os aldeídos (—CHO), as cetonas (C=O entre carbonos), os ácidos carboxílicos (—COOH, como o ácido acético do vinagre) e os ésteres (—COO—, responsáveis por aromas de frutas). Entre as nitrogenadas estão as aminas (—NH₂) e as amidas (—CONH₂, como na ureia). Gorduras e óleos são ésteres de ácidos graxos com glicerol, e as proteínas são polímeros de aminoácidos unidos por ligações peptídicas (amida).\n\nIsômeros são compostos com a mesma fórmula molecular, mas estruturas diferentes. A isomeria plana pode ser de cadeia, de posição ou de função; etanol (CH₃CH₂OH) e metoximetano (CH₃OCH₃), ambos C₂H₆O, são isômeros de função. A isomeria espacial inclui a geométrica cis-trans e a óptica, em moléculas com carbono quiral (quatro ligantes diferentes). Nas reações do cotidiano, destacam-se a fermentação alcoólica da glicose em etanol e CO₂, a esterificação entre ácido carboxílico e álcool, a saponificação de gorduras com NaOH, que produz sabão e glicerol, e a polimerização, como a união de eteno em polietileno.",
+      "formulas": [
+        "Ácido carboxílico + álcool ⇌ éster + água (esterificação)",
+        "Glicose → 2 etanol + 2 CO₂ (fermentação alcoólica)",
+        "Gordura + 3 NaOH → sabão + glicerol (saponificação)",
+        "Etanol e metoximetano (C₂H₆O): isomeria de função",
+        "Carbono quiral: quatro ligantes diferentes → isomeria óptica"
+      ],
+      "examples": [
+        "O etanol (CH₃CH₂OH) e o metoximetano (CH₃OCH₃) têm a mesma fórmula molecular, C₂H₆O, mas funções diferentes: o etanol é álcool e o metoximetano é éter. Essa diferença muda as propriedades: o etanol faz ligações de hidrogênio e é líquido a temperatura ambiente, com ponto de ebulição em torno de 78 °C, enquanto o metoximetano é um gás, pois suas moléculas interagem de forma mais fraca. Trata-se de isomeria de função.",
+        "Para fabricar sabão, aquece-se um óleo ou gordura (um triglicerídeo) com hidróxido de sódio (NaOH). Ocorre uma hidrólise em meio básico, chamada saponificação, que quebra o éster e libera glicerol e sais de ácidos graxos, que são o sabão. A molécula de sabão tem uma parte polar, que interage com a água, e uma longa parte apolar, que interage com a gordura, permitindo retirar a sujeira oleosa na lavagem."
+      ],
+      "keyPoints": [
+        "O grupo funcional define a função orgânica e influencia as propriedades da molécula.",
+        "Álcool, fenol, éter, aldeído, cetona, ácido carboxílico e éster são funções oxigenadas.",
+        "Isômeros têm a mesma fórmula molecular e arranjos diferentes; há isomeria plana e espacial.",
+        "Esterificação forma éster e água; saponificação é a hidrólise básica de gorduras e óleos.",
+        "A fermentação alcoólica transforma glicose em etanol e gás carbônico."
+      ],
+      "exercises": [
+        {
+          "id": "qui-prevest-03-ex1",
+          "prompt": "O etanol (CH₃CH₂OH) e o metoximetano (CH₃OCH₃) têm a mesma fórmula molecular, C₂H₆O. Que tipo de isomeria eles apresentam?",
+          "options": [
+            "Isomeria geométrica cis-trans.",
+            "Isomeria de posição.",
+            "Isomeria de função.",
+            "Isomeria óptica."
+          ],
+          "answer": 2,
+          "explanation": "Os dois compostos têm a mesma fórmula molecular, mas grupos funcionais diferentes: um álcool (—OH) e um éter (—O—). Por isso são isômeros de função. Não há dupla ligação para gerar cis-trans, nem carbono quiral para isomeria óptica, e não se trata de mudança de posição do mesmo grupo funcional."
+        },
+        {
+          "id": "qui-prevest-03-ex2",
+          "prompt": "Na reação entre um ácido carboxílico e um álcool, em condições adequadas, quais são os produtos orgânicos formados?",
+          "options": [
+            "Sal e água apenas.",
+            "Éster e água.",
+            "Aldeído e gás hidrogênio.",
+            "Cetona e amônia."
+          ],
+          "answer": 1,
+          "explanation": "A reação entre ácido carboxílico e álcool é a esterificação, que forma éster e água: o grupo —OH do ácido se une ao H do álcool. Sal e água resultam da reação entre ácido e base, não entre ácido e álcool. A formação de aldeído ocorre em oxidações parciais de álcoois, e amônia não aparece nessa reação."
+        }
+      ]
+    },
+    {
+      "id": "qui-prevest-04",
+      "title": "Equilíbrio químico: Kc, Kp e princípio de Le Chatelier",
+      "summary": "Muitas reações são reversíveis: os reagentes formam produtos (reação direta) e os produtos voltam a formar reagentes (reação inversa), indicado por ⇌. Quando as velocidades das duas reações se igualam em sistema fechado, tem-se o equilíbrio dinâmico: as concentrações ficam constantes, embora as reações continuem. A constante de equilíbrio em concentrações, Kc, é a razão entre as concentrações dos produtos e dos reagentes elevadas aos seus coeficientes estequiométricos. Para N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g), Kc = [NH₃]² / ([N₂] × [H₂]³).\n\nK depende da temperatura e indica a tendência: K muito maior que 1 favorece os produtos; menor que 1 favorece os reagentes. O quociente de reação Q tem a mesma expressão de K, mas em qualquer instante: se Q < K, a reação avança para a direita; se Q > K, para a esquerda; se Q = K, está em equilíbrio. Pelo princípio de Le Chatelier, uma perturbação desloca o equilíbrio no sentido de reduzir seu efeito. Adicionar reagente desloca para a direita; aumentar a pressão desloca para o lado com menos mols de gás; aumentar a temperatura desloca no sentido endotérmico. Catalisador não desloca o equilíbrio: só faz o sistema chegar mais rápido a ele.",
+      "formulas": [
+        "Kc = [produtos]^coeficientes / [reagentes]^coeficientes",
+        "Sólidos e líquidos puros não entram na expressão de K",
+        "Q < K: avança para produtos; Q > K: avança para reagentes; Q = K: equilíbrio",
+        "Aumentar a pressão desloca para o lado com menos mols de gás",
+        "Aumentar a temperatura desloca no sentido endotérmico; catalisador não desloca"
+      ],
+      "examples": [
+        "Na produção industrial de amônia pelo processo Haber-Bosch, N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g), há 4 mols de gás nos reagentes e 2 mols no produto. Por isso, aumentar a pressão desloca o equilíbrio para a direita, formando mais amônia. A reação direta é exotérmica: temperaturas muito altas deslocam o equilíbrio para a esquerda e reduzem o rendimento, mas são usadas temperaturas moderadas (cerca de 450 °C) porque aumentam a velocidade. O catalisador de ferro apenas acelera a chegada ao equilíbrio, sem alterar o rendimento final.",
+        "Em um refrigerante, o gás carbônico está dissolvido sob alta pressão: CO₂(g) ⇌ CO₂(aq). Quando a garrafa é aberta, a pressão do gás no espaço acima do líquido cai, e o equilíbrio se desloca para liberar CO₂ para a fase gasosa, formando as bolhas. Se o refrigerante esquentar antes de abrir, a solubilidade do gás diminui e mais CO₂ escapa, deixando a bebida \"choca\"."
+      ],
+      "keyPoints": [
+        "No equilíbrio dinâmico, as velocidades das reações direta e inversa se igualam.",
+        "Kc e Kp dependem da temperatura e indicam se produtos ou reagentes são favorecidos.",
+        "Comparar Q com K mostra para qual lado o sistema está avançando.",
+        "Le Chatelier: o sistema se desloca no sentido de minimizar a perturbação sofrida.",
+        "Catalisador não altera K nem o rendimento no equilíbrio, só a velocidade."
+      ],
+      "exercises": [
+        {
+          "id": "qui-prevest-04-ex1",
+          "prompt": "Para a reação N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g), qual é a expressão correta da constante de equilíbrio Kc?",
+          "options": [
+            "Kc = [NH₃]² / ([N₂] × [H₂]³)",
+            "Kc = ([N₂] × [H₂]³) / [NH₃]²",
+            "Kc = [NH₃] / ([N₂] × [H₂])",
+            "Kc = 2[NH₃] / (3[N₂] + [H₂])"
+          ],
+          "answer": 0,
+          "explanation": "Na expressão de Kc, os produtos ficam no numerador e os reagentes no denominador, cada um elevado ao seu coeficiente da equação balanceada. Assim, [NH₃] fica ao quadrado e [N₂] e [H₂] ficam elevados a 1 e 3, respectivamente. A segunda alternativa inverte a razão, e as outras duas ignoram os coeficientes ou usam uma soma sem sentido."
+        },
+        {
+          "id": "qui-prevest-04-ex2",
+          "prompt": "Considere o equilíbrio N₂O₄(g) ⇌ 2 NO₂(g), com reação direta endotérmica (ΔH > 0). O que acontece ao diminuir o volume do sistema (aumentar a pressão) a temperatura constante?",
+          "options": [
+            "O equilíbrio se desloca para a direita, formando mais NO₂.",
+            "O equilíbrio se desloca para a esquerda, formando mais N₂O₄, que ocupa menos volume.",
+            "O equilíbrio não se altera, pois a pressão não influencia reações com gases.",
+            "O valor de Kc aumenta, favorecendo os produtos."
+          ],
+          "answer": 1,
+          "explanation": "No lado dos reagentes há 1 mol de gás (N₂O₄) e no lado dos produtos há 2 mols (2 NO₂). Aumentar a pressão desloca o equilíbrio para o lado com menos mols de gás, ou seja, para a esquerda, formando mais N₂O₄. A temperatura é constante, então Kc não muda; a opção A corresponderia a uma diminuição da pressão, e a opção C ignora o efeito da pressão sobre gases."
+        }
+      ]
     }
   ]
 }

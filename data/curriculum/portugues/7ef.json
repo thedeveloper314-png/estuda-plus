@@ -95,6 +95,103 @@
           "explanation": "A propaganda quer persuadir: por isso usa o verbo no imperativo ('corra'), uma imagem inspiradora e uma mensagem emocional ligada a sonhos. A notícia é que costuma usar linguagem objetiva e pirâmide invertida; a reportagem é que aprofunda o tema com dados e versões; linguagem científica não é típica de anúncio publicitário."
         }
       ]
+    },
+    {
+      "id": "por-7ef-03",
+      "title": "Advérbios e locuções adverbiais: tempo, lugar, modo e intensidade",
+      "summary": "O advérbio é a palavra que modifica o verbo, o adjetivo ou outro advérbio, indicando uma circunstância: tempo (hoje, ontem, sempre), lugar (aqui, longe), modo (bem, depressa, calmamente), intensidade (muito, pouco, bastante), negação (não, nunca), dúvida (talvez, provavelmente) e afirmação (sim, certamente). Em 'Ela chegou ontem', 'ontem' indica quando; em 'Ele correu muito depressa', 'muito' intensifica o advérbio 'depressa'.\n\nMuitos advérbios de modo terminam em -mente e derivam de adjetivos: calmo → calmamente, feliz → felizmente. Quando há duas ou mais palavras com valor de advérbio, temos uma locução adverbial: 'à noite', 'com cuidado', 'de repente', 'aos poucos'. Os advérbios também dão precisão ao texto: comparar 'ele correu' com 'ele correu muito depressa' mostra como uma só palavra muda a intensidade da ação. Algumas palavras podem pertencer a classes diferentes conforme o contexto. Em 'A conversa foi boa', 'boa' é adjetivo, pois caracteriza o substantivo 'conversa'; em 'Ela canta bem', 'bem' modifica o verbo 'canta' e é advérbio. Na dúvida, pergunte ao verbo: quando? onde? como? com que intensidade? Se a resposta indicar uma dessas circunstâncias, a palavra ou expressão é advérbio ou locução adverbial.",
+      "formulas": [
+        "Advérbio = palavra invariável que modifica verbo, adjetivo ou outro advérbio.",
+        "Circunstâncias: tempo (hoje), lugar (aqui), modo (bem), intensidade (muito), negação (não), dúvida (talvez), afirmação (sim).",
+        "Advérbios em -mente derivam de adjetivos: calma → calmamente; feliz → felizmente.",
+        "Locução adverbial = duas ou mais palavras com valor de advérbio: 'à noite', 'com cuidado', 'de repente'.",
+        "A classe da palavra depende do contexto: 'boa' (adjetivo) x 'bem' (advérbio)."
+      ],
+      "examples": [
+        "'Ontem, o menino correu muito rapidamente até a padaria.' 'Ontem' é advérbio de tempo; 'muito' intensifica o advérbio 'rapidamente', que indica modo; 'até a padaria' é locução adverbial de lugar.",
+        "'À noite, ela estuda calmamente em casa.' 'À noite' e 'em casa' são locuções adverbiais de tempo e de lugar; 'calmamente' é advérbio de modo derivado do adjetivo 'calma'."
+      ],
+      "keyPoints": [
+        "Advérbios são invariáveis e modificam verbo, adjetivo ou advérbio.",
+        "Indicam circunstâncias: tempo, lugar, modo, intensidade, negação, dúvida e afirmação.",
+        "Muitos advérbios de modo terminam em -mente.",
+        "Locução adverbial é um conjunto de palavras com valor de advérbio.",
+        "A classe depende do contexto: uma palavra pode ser adjetivo ou advérbio."
+      ],
+      "exercises": [
+        {
+          "id": "por-7ef-03-ex1",
+          "prompt": "Na frase 'Ontem, os alunos responderam às perguntas calmamente e com atenção', os termos 'Ontem', 'calmamente' e 'com atenção' indicam, respectivamente:",
+          "options": [
+            "tempo, modo e modo (locução adverbial).",
+            "lugar, tempo e modo.",
+            "tempo, intensidade e lugar.",
+            "modo, lugar e tempo."
+          ],
+          "answer": 0,
+          "explanation": "'Ontem' indica quando (tempo); 'calmamente' indica como (modo); 'com atenção' é uma locução adverbial de modo, equivalente a 'atentamente'. Nenhum deles indica lugar, intensidade ou tempo."
+        },
+        {
+          "id": "por-7ef-03-ex2",
+          "prompt": "Em qual frase a palavra 'muito' funciona como advérbio, intensificando um adjetivo?",
+          "options": [
+            "Muitos alunos participaram da feira de ciências.",
+            "Ela falou muito durante a reunião.",
+            "A prova estava muito difícil.",
+            "O muito que ele fez não bastou."
+          ],
+          "answer": 2,
+          "explanation": "Em 'A prova estava muito difícil', 'muito' intensifica o adjetivo 'difícil' e é advérbio de intensidade. Em A, 'muitos' é pronome adjetivo indefinido que acompanha 'alunos'; em B, 'muito' é advérbio, mas modifica o verbo 'falou'; em D, 'muito' está substantivado pelo artigo 'o'."
+        }
+      ]
+    },
+    {
+      "id": "por-7ef-04",
+      "title": "Poema: verso, estrofe, rima, ritmo e figuras sonoras",
+      "summary": "Um poema se organiza em versos, que são cada linha, e em estrofes, que são os conjuntos de versos. O ritmo nasce da combinação de sílabas fortes e fracas e da repetição de sons. A rima é a semelhança sonora entre o final de versos e pode ser consoante, quando os sons coincidem a partir da vogal tônica ('coração' e 'solidão'), ou toante, quando apenas as vogais coincidem ('vento' e 'tempo'). Há poemas com versos livres, sem métrica fixa, e versos brancos, sem rima.\n\nOs poetas exploram ainda figuras sonoras: a aliteração, repetição de consoantes ('O rato roeu a roupa do rei de Roma'); a assonância, repetição de vogais; e a onomatopeia, palavra que imita um som ('toc-toc', 'bum'). O sentido do poema não está só no que dizem as palavras, mas também em como soam: a escolha dos termos, as pausas e as imagens criadas. Ler um poema em voz alta ajuda a perceber o ritmo e a musicalidade. Para interpretar, não procure uma única 'mensagem escondida': observe as emoções, as imagens e os recursos que sustentam o texto. Assim, forma e conteúdo caminham juntos.",
+      "formulas": [
+        "Verso = cada linha do poema; estrofe = conjunto de versos.",
+        "Rima consoante = sons iguais a partir da vogal tônica (coração/solidão); toante = só as vogais coincidem (vento/tempo).",
+        "Versos brancos = sem rima; versos livres = sem métrica regular.",
+        "Aliteração = repetição de consoantes; assonância = repetição de vogais; onomatopeia = imitação de som."
+      ],
+      "examples": [
+        "'O rato roeu a roupa do rei de Roma': a repetição do som de r é aliteração e cria um efeito sonoro que reforça o trava-língua.",
+        "Em 'coração / solidão', a rima é consoante, pois os sons finais coincidem; em 'vento / tempo', a rima é toante, pois só as vogais tônicas e pós-tônicas são iguais."
+      ],
+      "keyPoints": [
+        "O poema se organiza em versos e estrofes.",
+        "Rima consoante repete sons idênticos a partir da vogal tônica; toante, só as vogais.",
+        "Versos brancos não têm rima; versos livres não seguem métrica fixa.",
+        "Aliteração repete consoantes; assonância repete vogais; onomatopeia imita sons.",
+        "Ler o poema em voz alta ajuda a ouvir o ritmo e perceber seus efeitos."
+      ],
+      "exercises": [
+        {
+          "id": "por-7ef-04-ex1",
+          "prompt": "Leia o verso: 'O vento vira a vela e o barco baila no mar.' A repetição dos sons de v, b e l contribui para criar qual recurso expressivo?",
+          "options": [
+            "Onomatopeia, pois uma palavra imita um som da natureza.",
+            "Hipérbole, pois há exagero na ideia de o barco dançar.",
+            "Aliteração, pois há repetição de sons consonantais que sugere o movimento do vento e do barco.",
+            "Rima toante, pois as vogais se repetem no fim dos versos."
+          ],
+          "answer": 2,
+          "explanation": "A repetição das consoantes v, b e l (vento, vira, vela, barco, baila) é aliteração e cria a sensação de movimento. Não é onomatopeia, pois nenhuma palavra imita um som; 'baila' é metáfora do movimento, não exagero; e o trecho é de um único verso, não há fim de versos rimando."
+        },
+        {
+          "id": "por-7ef-04-ex2",
+          "prompt": "Sobre um poema formado por versos sem rima e sem número fixo de sílabas, é correto afirmar que ele apresenta:",
+          "options": [
+            "versos brancos (sem rima) e versos livres (sem métrica regular).",
+            "rimas consoantes e métrica fixa.",
+            "apenas estrofes de quatro versos, chamadas quartetos.",
+            "obrigatoriamente aliteração em todas as linhas."
+          ],
+          "answer": 0,
+          "explanation": "Versos que não rimam são chamados de brancos, e versos que não seguem uma medida fixa de sílabas são livres. Nada obriga um poema a ter rimas, métrica fixa, quartetos ou aliteração em todas as linhas."
+        }
+      ]
     }
   ]
 }

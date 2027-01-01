@@ -95,6 +95,103 @@
           "explanation": "Asas de morcegos e de aves surgiram independentemente em linhagens diferentes e têm a mesma função, por isso são órgãos análogos, resultado de convergência evolutiva. Órgãos homólogos têm a mesma origem, como o braço humano e a asa de morcego, mas não necessariamente a mesma função."
         }
       ]
+    },
+    {
+      "id": "bio-9ef-03",
+      "title": "Divisão celular: mitose e meiose",
+      "summary": "As células se originam de outras células por divisão. Antes de se dividir, a célula passa pela interfase, em que cresce e duplica o DNA na fase S. Na mitose, o DNA se condensa em cromossomos visíveis e é distribuído para que as duas células-filhas recebam o mesmo número de cromossomos da célula-mãe. A mitose tem quatro fases: prófase, metáfase, anáfase e telófase, seguidas pela citocinese. Ela atua no crescimento, na renovação de tecidos e na cicatrização e, em humanos, forma células diploides com 46 cromossomos.\n\nA meiose ocorre na formação de gametas em animais e de esporos em plantas e em alguns fungos. Tem duas divisões seguidas, após uma única duplicação do DNA, e origina quatro células com metade dos cromossomos, ou seja, 23 em humanos. Na meiose I, os cromossomos homólogos se emparelham, podem trocar trechos no crossing-over e depois se separam; na meiose II, as cromátides-irmãs se separam. O crossing-over e a distribuição independente dos cromossomos geram variabilidade genética. Erros na separação dos cromossomos, chamados de não disjunção, produzem gametas com número alterado e podem causar alterações como a síndrome de Down, ou trissomia do 21.",
+      "formulas": [
+        "Mitose: 1 célula 2n → 2 células 2n (mesmo número de cromossomos)",
+        "Meiose: 1 célula 2n → 4 células n (metade dos cromossomos)",
+        "Interfase: G1 → S (duplica o DNA) → G2",
+        "Meiose I separa cromossomos homólogos; meiose II separa cromátides-irmãs",
+        "Crossing-over (prófase I) + distribuição independente (metáfase I) → variabilidade"
+      ],
+      "examples": [
+        "Uma célula somática humana com 46 cromossomos passa por mitose. Antes, duplica o DNA, ficando temporariamente com 92 moléculas de DNA, mas ainda com 46 cromossomos. Após a citocinese, cada célula-filha recebe 46 cromossomos, iguais aos da célula-mãe.",
+        "Na espermatogênese, uma célula com 46 cromossomos duplica o DNA e passa pela meiose. No final, formam-se quatro espermatozoides com 23 cromossomos cada um. Na fecundação, a união de um espermatozoide com um ovócito restaura o número 46 no zigoto."
+      ],
+      "keyPoints": [
+        "A interfase antecede a divisão e inclui a duplicação do DNA na fase S.",
+        "A mitose conserva o número de cromossomos e forma duas células geneticamente iguais.",
+        "A meiose tem duas divisões e forma quatro células haploides.",
+        "Crossing-over e distribuição independente aumentam a variabilidade genética.",
+        "A não disjunção altera o número de cromossomos nos gametas e pode causar aneuploidias."
+      ],
+      "exercises": [
+        {
+          "id": "bio-9ef-03-ex1",
+          "prompt": "Uma célula diploide com 2n = 10 passa por meiose. Quantos cromossomos terá cada uma das quatro células-filhas?",
+          "options": [
+            "5",
+            "10",
+            "20",
+            "2,5"
+          ],
+          "answer": 0,
+          "explanation": "A meiose reduz o número de cromossomos à metade, pois são duas divisões após uma única duplicação do DNA. Assim, 2n = 10 origina quatro células com n = 5 cromossomos. Se fosse mitose, o resultado seriam duas células com 10 cromossomos."
+        },
+        {
+          "id": "bio-9ef-03-ex2",
+          "prompt": "O crossing-over, que contribui para a variabilidade genética dos gametas, ocorre em qual etapa?",
+          "options": [
+            "Anáfase da mitose",
+            "Prófase I da meiose",
+            "Telófase da mitose",
+            "Metáfase II da meiose"
+          ],
+          "answer": 1,
+          "explanation": "Na prófase I da meiose, os cromossomos homólogos se emparelham e podem trocar fragmentos entre cromátides não irmãs, formando cromossomos recombinantes. Na mitose não há emparelhamento de homólogos; na metáfase II, os cromossomos apenas se alinham para a separação das cromátides."
+        }
+      ]
+    },
+    {
+      "id": "bio-9ef-04",
+      "title": "Do DNA à proteína: transcrição, tradução e mutações",
+      "summary": "Nas células, a informação genética passa do DNA para o RNA e depois para as proteínas. Antes da divisão celular, a replicação produz duas cópias do DNA com a ajuda da DNA polimerase. Na transcrição, que ocorre no núcleo dos eucariontes, um trecho do DNA serve de molde para sintetizar RNA mensageiro (mRNA), usando uracila (U) no lugar da timina. O mRNA sai para o citoplasma e, nos ribossomos, ocorre a tradução.\n\nNa tradução, o ribossomo lê o mRNA em trincas de bases, os códons. Cada códon indica um aminoácido, seguindo o código genético, que é praticamente universal. O RNA transportador (tRNA) traz o aminoácido correspondente, pois seu anticódon é complementar ao códon. O códon AUG inicia a tradução, e UAA, UAG e UGA são códons de parada. Mutações são alterações na sequência do DNA: uma substituição pode não mudar o aminoácido (silenciosa), trocá-lo por outro ou criar um códon de parada. Inserções ou deleções de uma ou duas bases alteram o quadro de leitura. Mutações são fonte de variabilidade e podem causar doenças.",
+      "formulas": [
+        "Dogma central: DNA → (transcrição) → RNA → (tradução) → proteína",
+        "Códons no mRNA: AUG (início, metionina); UAA, UAG e UGA (parada)",
+        "No RNA, a uracila (U) substitui a timina (T); pareamento DNA–RNA: A–U e C–G",
+        "3 bases = 1 códon = 1 aminoácido"
+      ],
+      "examples": [
+        "Se um trecho de DNA molde tem a sequência TAC, o mRNA correspondente terá AUG, códon de início. O tRNA traz a metionina e a tradução começa. Se uma substituição mudar o códon GAA para GAG, que codifica o mesmo aminoácido, a mutação é silenciosa e a proteína permanece igual.",
+        "Na anemia falciforme, uma mutação substitui um par de bases no gene da hemoglobina: o códon GAG passa a GUG, e o ácido glutâmico é trocado por valina. A hemoglobina alterada, chamada HbS, faz as hemácias assumirem forma de foice. Essa única troca de aminoácido muda a função da proteína e afeta a saúde da pessoa."
+      ],
+      "keyPoints": [
+        "A transcrição produz mRNA a partir de um trecho de DNA e ocorre no núcleo dos eucariontes.",
+        "A tradução lê os códons do mRNA no ribossomo e liga aminoácidos em sequência.",
+        "O código genético é universal e tem códon de início (AUG) e códons de parada.",
+        "Mutações podem ser silenciosas ou alterar a proteína.",
+        "Inserções e deleções fora de múltiplos de três modificam o quadro de leitura."
+      ],
+      "exercises": [
+        {
+          "id": "bio-9ef-04-ex1",
+          "prompt": "Um trecho de DNA molde tem a sequência TAC. Qual é a sequência do códon correspondente no mRNA?",
+          "options": [
+            "TAC",
+            "ATG",
+            "AUG",
+            "UAC"
+          ],
+          "answer": 2,
+          "explanation": "Na transcrição, o RNA pareia T do DNA com A, A com U e C com G. Assim, TAC no molde gera AUG no mRNA, que é o códon de início e codifica metionina. TAC e ATG são sequências de DNA; UAC seria um pareamento incorreto."
+        },
+        {
+          "id": "bio-9ef-04-ex2",
+          "prompt": "Uma mutação substitui uma base, mas o aminoácido codificado permanece o mesmo. Esse tipo de mutação é chamado de:",
+          "options": [
+            "Mudança de quadro de leitura",
+            "Mutação silenciosa",
+            "Mutação sem sentido",
+            "Deleção cromossômica"
+          ],
+          "answer": 1,
+          "explanation": "Como mais de um códon pode codificar o mesmo aminoácido, a proteína não se altera nesse caso, e a mutação é silenciosa. Na mutação sem sentido surge um códon de parada prematuro; inserções ou deleções de bases alteram o quadro de leitura; deleções cromossômicas atingem grandes trechos de cromossomos."
+        }
+      ]
     }
   ]
 }

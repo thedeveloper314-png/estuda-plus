@@ -27,14 +27,24 @@
         {
           "id": "fis-2em-01-ex1",
           "prompt": "Em uma transformação isobárica a 2 × 10⁵ Pa, o volume de um gás aumenta de 0,01 m³ para 0,04 m³. Qual é o trabalho realizado pelo gás?",
-          "options": ["600 J", "2 000 J", "6 000 J", "8 000 J"],
+          "options": [
+            "600 J",
+            "2 000 J",
+            "6 000 J",
+            "8 000 J"
+          ],
           "answer": 2,
           "explanation": "W = p · ΔV = 2 × 10⁵ · (0,04 − 0,01) = 2 × 10⁵ · 0,03 = 6 000 J. O valor 8 000 J apareceria se fosse usado o volume final 0,04 m³ em vez da variação."
         },
         {
           "id": "fis-2em-01-ex2",
           "prompt": "Uma máquina térmica recebe 800 J de calor da fonte quente e rejeita 600 J para a fonte fria em cada ciclo. Qual é o rendimento da máquina?",
-          "options": ["20%", "25%", "33%", "75%"],
+          "options": [
+            "20%",
+            "25%",
+            "33%",
+            "75%"
+          ],
           "answer": 1,
           "explanation": "O trabalho útil é W = Q_Q − Q_F = 800 − 600 = 200 J. O rendimento é η = W/Q_Q = 200/800 = 0,25 = 25%. O valor 75% corresponde à fração de calor rejeitada (600/800), não ao rendimento."
         }
@@ -65,16 +75,123 @@
         {
           "id": "fis-2em-02-ex1",
           "prompt": "Uma força de 200 N é aplicada perpendicularmente sobre uma área de 0,5 m². Qual é a pressão exercida?",
-          "options": ["100 Pa", "200 Pa", "400 Pa", "1 000 Pa"],
+          "options": [
+            "100 Pa",
+            "200 Pa",
+            "400 Pa",
+            "1 000 Pa"
+          ],
           "answer": 2,
           "explanation": "p = F/A = 200/0,5 = 400 Pa. O valor 100 Pa viria de multiplicar 200 por 0,5, e 1 000 Pa de dividir a área pela força."
         },
         {
           "id": "fis-2em-02-ex2",
           "prompt": "Um corpo de volume 0,01 m³ está totalmente imerso em água (d = 1 000 kg/m³, g = 10 m/s²). Qual é o empuxo exercido sobre ele?",
-          "options": ["1 N", "10 N", "50 N", "100 N"],
+          "options": [
+            "1 N",
+            "10 N",
+            "50 N",
+            "100 N"
+          ],
           "answer": 3,
           "explanation": "E = d_fluido · V_submerso · g = 1 000 · 0,01 · 10 = 100 N. O empuxo depende da densidade do líquido, do volume submerso e de g; não depende da massa do corpo."
+        }
+      ]
+    },
+    {
+      "id": "fis-2em-03",
+      "title": "Gases ideais: transformações isotérmica, isobárica e isovolumétrica",
+      "summary": "Um gás é formado por partículas que se movem em todas as direções e colidem com as paredes do recipiente, exercendo pressão. Para um gás ideal, que tratamos como um conjunto de partículas sem interação fora das colisões, pressão (p), volume (V) e temperatura absoluta (T, em kelvin) se relacionam pela equação de estado p · V = n · R · T, em que n é o número de mols e R ≈ 8,3 J/(mol·K). A temperatura deve ser usada em kelvin: T(K) = T(°C) + 273.\n\nQuando a quantidade de gás é fixa, podemos estudar três transformações particulares. Na isotérmica (temperatura constante), p · V = constante: se o volume é comprimido à metade, a pressão dobra (lei de Boyle). Na isobárica (pressão constante), V/T = constante: aquecendo o gás, ele se expande (lei de Charles). Na isovolumétrica (volume constante), p/T = constante: aquecendo um recipiente fechado e rígido, a pressão aumenta (lei de Gay-Lussac). Em todas elas vale a lei geral dos gases: p₁V₁/T₁ = p₂V₂/T₂. Em um gráfico p × V, uma transformação isotérmica aparece como uma curva chamada isoterma.",
+      "formulas": [
+        "Equação de estado do gás ideal: p · V = n · R · T (R ≈ 8,3 J/(mol·K))",
+        "Temperatura absoluta: T(K) = T(°C) + 273",
+        "Lei geral dos gases: p₁V₁/T₁ = p₂V₂/T₂ (T em kelvin)",
+        "Isotérmica: p₁V₁ = p₂V₂; isobárica: V₁/T₁ = V₂/T₂; isovolumétrica: p₁/T₁ = p₂/T₂"
+      ],
+      "examples": [
+        "Um gás ocupa 4 L a 300 K e 1 atm. Aquecido a 600 K, mantendo a pressão constante: V₂ = V₁ · T₂/T₁ = 4 · 600/300 = 8 L. Dobrar a temperatura absoluta, a pressão constante, dobra o volume.",
+        "Uma lata fechada contém ar a 1 atm (≈ 1,0 × 10⁵ Pa) e 27 °C (300 K). Se aquecida a 127 °C (400 K) sem variar o volume: p₂ = p₁ · T₂/T₁ = 1 × 400/300 ≈ 1,33 atm. O aumento da pressão é o motivo pelo qual latas de aerossol não devem ser jogadas no fogo."
+      ],
+      "keyPoints": [
+        "Gás ideal: p · V = n · R · T; a temperatura precisa estar em kelvin.",
+        "Isotérmica (T constante): p₁V₁ = p₂V₂ (lei de Boyle).",
+        "Isobárica (p constante): V₁/T₁ = V₂/T₂ (lei de Charles).",
+        "Isovolumétrica (V constante): p₁/T₁ = p₂/T₂ (lei de Gay-Lussac).",
+        "Lei geral dos gases: p₁V₁/T₁ = p₂V₂/T₂, com T em kelvin."
+      ],
+      "exercises": [
+        {
+          "id": "fis-2em-03-ex1",
+          "prompt": "Um gás ideal ocupa 6 L sob pressão de 2 atm a 300 K. Ele é comprimido isotermicamente até 3 L. Qual é a nova pressão?",
+          "options": [
+            "1 atm",
+            "2 atm",
+            "4 atm",
+            "6 atm"
+          ],
+          "answer": 2,
+          "explanation": "Na transformação isotérmica, a temperatura é constante e p₁V₁ = p₂V₂: 2 · 6 = p₂ · 3 → p₂ = 12/3 = 4 atm. O volume caiu à metade, então a pressão dobrou. O valor 1 atm inverteria a relação, como se a pressão aumentasse com o volume."
+        },
+        {
+          "id": "fis-2em-03-ex2",
+          "prompt": "Um pneu calibrado a 27 °C com pressão de 2,0 atm é aquecido, sem variar o volume, até 127 °C. Usando a lei de Gay-Lussac, qual é a nova pressão?",
+          "options": [
+            "1,5 atm",
+            "2,0 atm",
+            "8,0 atm",
+            "2,7 atm"
+          ],
+          "answer": 3,
+          "explanation": "Como o volume não muda, p₁/T₁ = p₂/T₂, com temperaturas em kelvin: 300 K e 400 K. Assim, p₂ = 2,0 · 400/300 ≈ 2,7 atm. O valor 8,0 atm surgiria de multiplicar 2,0 por 400 sem dividir por 300, e usar as temperaturas em Celsius levaria a um resultado sem sentido."
+        }
+      ]
+    },
+    {
+      "id": "fis-2em-04",
+      "title": "Dilatação térmica: por que pontes, trilhos e líquidos mudam de tamanho",
+      "summary": "Quando um corpo é aquecido, suas partículas vibram mais e se afastam. O resultado é a dilatação térmica: o corpo aumenta de tamanho ao ser aquecido e diminui ao ser resfriado. Nos sólidos, a variação de comprimento é ΔL = L₀ · α · ΔT, em que L₀ é o comprimento inicial, α é o coeficiente de dilatação linear (em °C⁻¹ ou K⁻¹) e ΔT é a variação de temperatura. Para áreas e volumes usam-se β ≈ 2α (dilatação superficial) e γ ≈ 3α (dilatação volumétrica), com ΔV = V₀ · γ · ΔT.\n\nMateriais dilatam de modo diferente: o alumínio tem α ≈ 2,3 × 10⁻⁵ °C⁻¹, quase o dobro do aço (1,2 × 10⁻⁵ °C⁻¹). Por isso engenheiros deixam juntas de dilatação em pontes, trilhos e calçadas, evitando que a estrutura entorte ou trinque em dias quentes. Líquidos também dilatam, mas são medidos em recipientes que dilatam junto: o coeficiente real é a soma do aparente com o do recipiente. A água é uma exceção: entre 0 °C e 4 °C, ela se contrai ao ser aquecida (anomalia da água), o que ajuda a explicar por que o gelo flutua e os peixes sobrevivem sob lagos congelados.",
+      "formulas": [
+        "Dilatação linear: ΔL = L₀ · α · ΔT (α em °C⁻¹ ou K⁻¹)",
+        "Dilatação superficial: ΔA = A₀ · β · ΔT, com β ≈ 2α",
+        "Dilatação volumétrica: ΔV = V₀ · γ · ΔT, com γ ≈ 3α",
+        "Variação de temperatura: ΔT = T_final − T_inicial (uma variação em °C vale o mesmo em K)",
+        "Coeficiente real do líquido: γ_real = γ_aparente + γ_recipiente"
+      ],
+      "examples": [
+        "Um trilho de aço tem 30 m a 20 °C. Em um dia de calor, ele chega a 50 °C: ΔT = 30 °C. Com α = 1,2 × 10⁻⁵ °C⁻¹, ΔL = 30 · 1,2 × 10⁻⁵ · 30 = 0,0108 m ≈ 1,1 cm. Por isso os trilhos são assentados com pequenos espaços entre si.",
+        "Uma barra de alumínio de 2 m é aquecida de 20 °C a 120 °C (ΔT = 100 °C), com α ≈ 2,3 × 10⁻⁵ °C⁻¹: ΔL = 2 · 2,3 × 10⁻⁵ · 100 = 4,6 × 10⁻³ m = 4,6 mm. Se a barra tivesse as duas pontas presas e sem folga, essa expansão poderia gerar tensões e deformar a estrutura."
+      ],
+      "keyPoints": [
+        "Ao aquecer, as partículas se afastam mais: o corpo dilata; ao resfriar, contrai.",
+        "ΔL = L₀ · α · ΔT para sólidos; β ≈ 2α e γ ≈ 3α.",
+        "Cada material tem seu coeficiente: o alumínio dilata mais que o aço.",
+        "Juntas de dilatação em pontes, trilhos e calçadas previnem rachaduras e deformações.",
+        "Entre 0 °C e 4 °C a água se contrai ao aquecer (anomalia da água); acima de 4 °C, dilata como os outros líquidos."
+      ],
+      "exercises": [
+        {
+          "id": "fis-2em-04-ex1",
+          "prompt": "Uma barra de cobre de 5 m (α = 1,7 × 10⁻⁵ °C⁻¹) é aquecida de 10 °C a 110 °C. Qual é a dilatação linear aproximada da barra?",
+          "options": [
+            "0,85 mm",
+            "8,5 mm",
+            "85 mm",
+            "0,085 mm"
+          ],
+          "answer": 1,
+          "explanation": "ΔT = 110 − 10 = 100 °C e ΔL = L₀ · α · ΔT = 5 · 1,7 × 10⁻⁵ · 100 = 8,5 × 10⁻³ m, ou seja, 8,5 mm. O valor 0,85 mm surgiria de usar ΔT = 10 °C (esquecendo que a variação é 110 − 10 = 100 °C)."
+        },
+        {
+          "id": "fis-2em-04-ex2",
+          "prompt": "Por que viadutos e pontes costumam ter pequenos vãos ou juntas metálicas entre as lajes?",
+          "options": [
+            "Para permitir que a estrutura dilate e contraia com as variações de temperatura, sem trincar ou entortar",
+            "Para diminuir o peso do concreto sobre os pilares",
+            "Para impedir que o concreto conduza calor para o solo",
+            "Porque o concreto diminui de tamanho quando é aquecido"
+          ],
+          "answer": 0,
+          "explanation": "Em dias quentes as lajes dilatam e, em dias frios, contraem; as juntas de dilatação absorvem essa variação de comprimento. Sem essa folga, as tensões poderiam rachar ou deformar a estrutura. O concreto dilata ao ser aquecido, como a maioria dos sólidos, e as juntas não têm relação com peso ou condução de calor."
         }
       ]
     }

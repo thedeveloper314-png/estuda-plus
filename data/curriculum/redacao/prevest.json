@@ -95,6 +95,103 @@
           "explanation": "A alternativa C apresenta agente (Ministério da Educação e prefeituras), ação (oferecer cursos), meio (em centros comunitários), finalidade (facilitar o acesso a serviços públicos digitais) e detalhamento (turmas adaptadas ao ritmo dos idosos), tudo ligado ao tema. A é vaga; B atende outro público; D não constitui política pública nem apresenta meio e detalhamento."
         }
       ]
+    },
+    {
+      "id": "red-prevest-03",
+      "title": "Simulado de redação: treino cronometrado e correção por rubrica",
+      "summary": "Escrever redação só na véspera da prova não desenvolve a habilidade; o treino precisa ser frequente e deliberado. Um simulado bem feito reproduz as condições do exame: tema novo, folha de rascunho, tempo cronometrado, sem consulta e com uma única oportunidade de passar a limpo. Fazer um simulado por semana — ou no mínimo um a cada quinze dias — com cerca de uma hora de duração ajuda a medir o tempo real de planejamento, escrita e revisão.\n\nDepois de escrever, o mais importante é corrigir com critérios objetivos. Use as cinco competências do ENEM como rubrica: cada uma vale 200 pontos, avaliada em níveis de 0 a 5. Para cada nível, pergunte: minha introdução tem tese clara? Os argumentos são desenvolvidos e não apenas enumerados? O repertório está bem explicado? Os conectivos funcionam? A proposta tem os cinco elementos? Além de autocorrigir, troque redações com colegas ou peça retorno a um professor, pois leitores externos percebem problemas que o autor não vê. Ao comparar sua redação com textos nota 1000 de temas anteriores, observe a estrutura, sem decorar frases: o objetivo é imitar o raciocínio, não o texto. Registre em um caderno os erros mais recorrentes e foque em corrigi-los no próximo simulado.",
+      "formulas": [
+        "Simulado: tema novo + cerca de 60 min cronometrados + sem consulta + uma única versão a limpo.",
+        "Frequência: 1 simulado por semana (ou a cada 15 dias).",
+        "Rubrica ENEM: C1 norma; C2 tema/repertório; C3 argumentação; C4 coesão; C5 proposta — níveis 0 a 5.",
+        "Depois de corrigir, anote os erros recorrentes e metas para o próximo texto.",
+        "Compare redações nota 1000 para entender o raciocínio, sem decorar frases."
+      ],
+      "examples": [
+        "Rubrica aplicada a um parágrafo: 'C3: argumentos apresentados, mas um deles não foi desenvolvido nem ligado à tese' → nível 2 ou 3, dependendo do conjunto do texto. A anotação indica exatamente o que reescrever na próxima redação.",
+        "Diário de erros: 'Simulado 1: falta de detalhamento na proposta (C5). Simulado 2: usar dado do IBGE explicado no D1 (C2/C3). Simulado 3: revisar crase e pontuação (C1).' Metas específicas tornam o treino mais eficiente do que apenas contar quantos textos já foram escritos."
+      ],
+      "keyPoints": [
+        "Treinar redação exige constância: um simulado por semana ou a cada quinze dias.",
+        "O simulado deve imitar as condições da prova, com tempo cronometrado.",
+        "A correção por rubrica das cinco competências mostra onde melhorar.",
+        "Anote os erros recorrentes e defina metas para o próximo texto.",
+        "Estudar redações nota 1000 ajuda a entender o raciocínio, não a decorar trechos."
+      ],
+      "exercises": [
+        {
+          "id": "red-prevest-03-ex1",
+          "prompt": "Um estudante quer usar os simulados para melhorar de verdade sua redação. Qual prática é mais eficaz?",
+          "options": [
+            "Escrever dez redações no mesmo dia e nunca relê-las.",
+            "Fazer simulados cronometrados e, depois, corrigir com as cinco competências, anotando os erros recorrentes.",
+            "Decorar redações nota 1000 para reproduzi-las na prova.",
+            "Escrever sempre sobre o mesmo tema para ficar mais rápido."
+          ],
+          "answer": 1,
+          "explanation": "O treino eficaz une condições de prova e correção criteriosa, com registro dos erros para não repeti-los. Escrever sem reler (A) e repetir o mesmo tema (D) limitam o aprendizado; decorar textos (C) não desenvolve a argumentação e pode caracterizar cópia."
+        },
+        {
+          "id": "red-prevest-03-ex2",
+          "prompt": "Na rubrica do ENEM, cada uma das cinco competências vale até 200 pontos, avaliados em níveis de 0 a 5. Uma redação que recebeu 200 pontos na Competência 3 significa que:",
+          "options": [
+            "o texto não apresentou nenhum argumento.",
+            "o texto fugiu completamente do tema.",
+            "o texto não tem proposta de intervenção.",
+            "o texto apresentou argumentos bem desenvolvidos e bem relacionados à tese."
+          ],
+          "answer": 3,
+          "explanation": "A Competência 3 avalia a seleção, organização e desenvolvimento dos argumentos em defesa de um ponto de vista. Nota máxima indica argumentos claros, desenvolvidos e ligados à tese. Fuga do tema afeta a Competência 2; ausência de proposta afeta a Competência 5."
+        }
+      ]
+    },
+    {
+      "id": "red-prevest-04",
+      "title": "Tangenciamento e fuga ao tema: como não perder pontos por sair do recorte",
+      "summary": "Um dos erros mais graves na redação do ENEM é não tratar do tema proposto. Quando o texto aborda o assunto de forma ampla, mas não desenvolve o recorte pedido, ocorre o tangenciamento, que reduz a pontuação da Competência 2 e pode comprometer a proposta de intervenção. Quando o texto fala de outro assunto completamente diferente, configura-se a fuga ao tema, que zera a redação.\n\nO tangenciamento costuma aparecer de dois jeitos. No primeiro, o estudante discute o tema geral e esquece a especificidade: no tema 'Desafios para a inclusão digital de idosos no Brasil', escreve apenas sobre tecnologia na sociedade, sem tratar dos idosos. No segundo, trata do tema, mas desvia para um problema vizinho — fala de idosos e saúde, quando o foco era inclusão digital. Para evitá-lo, transforme o tema em uma pergunta-guia e confira cada parágrafo: 'este argumento responde ao recorte?'. Palavras-chave como 'idosos', 'inclusão digital' e 'Brasil' devem atravessar a introdução, o desenvolvimento e a conclusão. A proposta também precisa ser coerente com o recorte, e não resolver outro problema.",
+      "formulas": [
+        "Fuga ao tema = texto sobre outro assunto → nota zero na redação.",
+        "Tangenciamento = abordagem ampla ou vizinha, sem desenvolver o recorte do tema.",
+        "Pergunta-guia: 'este argumento responde exatamente ao que o tema pede?'",
+        "Palavras-chave do recorte devem aparecer da introdução à conclusão.",
+        "Proposta de intervenção deve resolver o problema específico do tema."
+      ],
+      "examples": [
+        "Tema: 'Desafios para a inclusão digital de idosos no Brasil'. Tangencia: 'A tecnologia avançou muito nas últimas décadas e transformou a comunicação em todo o mundo.' O texto fala de tecnologia em geral, sem mencionar idosos nem o Brasil: falta o recorte.",
+        "Adequado ao recorte: 'A inclusão digital de idosos no Brasil enfrenta, entre outros obstáculos, a falta de letramento digital e o receio de golpes virtuais, o que limita o acesso desse grupo a serviços públicos.' Aqui as palavras-chave do tema orientam o parágrafo."
+      ],
+      "keyPoints": [
+        "Fuga ao tema (outro assunto) zera a redação; tangenciamento reduz pontos na C2.",
+        "Tangenciar é tratar do assunto geral e não do recorte específico.",
+        "Use uma pergunta-guia e confira se cada parágrafo responde a ela.",
+        "As palavras-chave do recorte devem atravessar todo o texto, inclusive a proposta."
+      ],
+      "exercises": [
+        {
+          "id": "red-prevest-04-ex1",
+          "prompt": "Tema: 'Desafios para o combate à desinformação entre jovens no Brasil'. Qual trecho configura tangenciamento?",
+          "options": [
+            "Entre jovens brasileiros, a desinformação se espalha rapidamente em aplicativos de mensagem, o que exige educação midiática.",
+            "As redes sociais transformaram a comunicação no mundo todo, e a maioria das pessoas tem celular hoje em dia.",
+            "A desinformação entre jovens no Brasil é favorecida pela dificuldade de checar fontes antes de compartilhar conteúdo.",
+            "Combater a desinformação entre jovens exige investir em educação midiática nas escolas."
+          ],
+          "answer": 1,
+          "explanation": "A alternativa B fala de redes sociais e celulares em geral, sem tratar de desinformação, de jovens nem do Brasil: aborda o assunto amplo e foge do recorte. As demais mantêm as palavras-chave e discutem o problema pedido."
+        },
+        {
+          "id": "red-prevest-04-ex2",
+          "prompt": "Tema: 'Caminhos para reduzir o desperdício de alimentos no Brasil'. Qual proposta de intervenção está coerente com o recorte do tema?",
+          "options": [
+            "O governo deve ampliar a oferta de transporte público nas grandes cidades.",
+            "As escolas devem distribuir mais livros didáticos aos estudantes do ensino médio.",
+            "Supermercados e restaurantes devem doar alimentos ainda próprios para consumo a bancos de alimentos, com fiscalização sanitária, a fim de evitar perdas e reduzir a fome.",
+            "As empresas devem aumentar a produção de embalagens plásticas para conservar melhor os produtos."
+          ],
+          "answer": 2,
+          "explanation": "A alternativa C propõe uma ação ligada diretamente ao desperdício de alimentos (doação com fiscalização), com agente, meio e finalidade coerentes com o recorte. A e B tratam de outros temas (transporte e educação); D não reduz o desperdício e pode até aumentá-lo."
+        }
+      ]
     }
   ]
 }

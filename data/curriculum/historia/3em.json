@@ -98,6 +98,103 @@
           "explanation": "O apartheid foi um sistema de leis que separava racialmente a população e reservava os melhores empregos, terras e serviços aos brancos. Com o fim do regime, Nelson Mandela, líder do CNA, tornou-se o primeiro presidente negro do país em 1994."
         }
       ]
+    },
+    {
+      "id": "his-3em-03",
+      "title": "Revolução Russa de 1917 e a construção da União Soviética",
+      "summary": "No início do século XX, a Rússia era um império governado pelo czar **Nicolau II**, com economia atrasada, camponeses miseráveis e operários concentrados em poucas cidades. A derrota na guerra contra o Japão (1904–1905) e o **Domingo Sangrento** (1905), quando tropas atiraram em manifestantes, abriram um período de agitação e fizeram surgir os **sovietes**, conselhos de operários e soldados. A participação na Primeira Guerra Mundial agravou a fome e as mortes. Em fevereiro de 1917, a monarquia caiu, e um Governo Provisório de Kerensky dividiu o poder com os sovietes.\n\nEm outubro de 1917, os **bolcheviques**, liderados por **Lênin**, tomaram o poder com o lema 'Paz, Pão e Terra'. Seguiram-se decretos sobre a paz (Tratado de Brest-Litovsk, 1918) e a entrega de terras aos camponeses, além de uma guerra civil contra os 'brancos' (1918–1921). Em 1922 foi criada a **URSS**. Após a morte de Lênin, **Stálin** venceu a disputa interna e impôs os planos quinquenais de industrialização e a coletivização forçada do campo, que causou a fome de milhões, como no Holodomor (1932–1933), além de purgas e do sistema de trabalhos forçados do Gulag.",
+      "formulas": [
+        "1905: Domingo Sangrento → surgimento dos sovietes",
+        "Fevereiro de 1917: fim do czarismo; Outubro de 1917: bolcheviques de Lênin",
+        "Lemas bolcheviques: 'Paz, Pão e Terra'; Brest-Litovsk (1918) e guerra civil (1918–1921)",
+        "1922: criação da URSS; Stálin: planos quinquenais, coletivização forçada e Gulag"
+      ],
+      "examples": [
+        "Os sovietes eram assembleias de operários, soldados e camponeses que decidiam questões locais; em 1917, disputaram o poder com o Governo Provisório, sustentando a dupla estrutura de poder que os bolcheviques aproveitaram.",
+        "O Holodomor, fome devastadora na Ucrânia em 1932–1933, resultou da coletivização forçada e das metas de exportação de grãos impostas pelo governo de Stálin, matando milhões de pessoas."
+      ],
+      "keyPoints": [
+        "A Rússia czarista combinava atraso econômico, autoritarismo e forte desigualdade social.",
+        "A Revolução de Fevereiro de 1917 derrubou o czar Nicolau II.",
+        "Em outubro de 1917, os bolcheviques de Lênin tomaram o poder e iniciaram reformas radicais.",
+        "A guerra civil terminou com a vitória bolchevique e a criação da URSS em 1922.",
+        "Stálin consolidou um regime autoritário com industrialização acelerada, coletivização forçada e repressão."
+      ],
+      "exercises": [
+        {
+          "id": "his-3em-03-ex1",
+          "prompt": "A Revolução de Outubro de 1917, na Rússia, caracterizou-se por:",
+          "options": [
+            "Levar os bolcheviques, liderados por Lênin, ao poder, com o programa 'Paz, Pão e Terra'",
+            "Restaurar a monarquia do czar Nicolau II",
+            "Instaurar um governo liberal chefiado por Kerensky",
+            "Criar imediatamente a União Soviética, em 1917"
+          ],
+          "answer": 0,
+          "explanation": "Em outubro de 1917, os bolcheviques derrubaram o Governo Provisório e prometeram paz na guerra, pão para a população e terra para os camponeses. O czar já havia caído em fevereiro, Kerensky foi derrotado pelos bolcheviques e a URSS só foi criada em 1922."
+        },
+        {
+          "id": "his-3em-03-ex2",
+          "prompt": "Sobre o governo de Stálin na União Soviética, é correto afirmar que:",
+          "options": [
+            "Respeitou a democracia interna e permitiu a livre expressão de todos os partidos",
+            "Manteve a Nova Política Econômica (NEP) sem alterações até 1953",
+            "Aboliu os planos quinquenais e reduziu a produção industrial",
+            "Promoveu a industrialização acelerada e a coletivização forçada da agricultura, com forte repressão política e o Gulag"
+          ],
+          "answer": 3,
+          "explanation": "Stálin consolidou um regime autoritário que impôs planos quinquenais, estatizou a economia, forçou a coletivização das terras e perseguiu opositores, inclusive com o sistema de campos de trabalho do Gulag. A NEP foi abandonada, e o poder se concentrou nele, não em partidos plurais."
+        }
+      ]
+    },
+    {
+      "id": "his-3em-04",
+      "title": "Oriente Médio contemporâneo: imperialismo, criação de Israel e questão palestina",
+      "summary": "A configuração atual do Oriente Médio tem raízes na desagregação do **Império Otomano**, que durou até 1922 e lutou ao lado da Alemanha na Primeira Guerra Mundial. Em 1916, os acordos secretos **Sykes-Picot** dividiram esferas de influência franco-britânicas na região; em 1917, a **Declaração Balfour** prometeu apoio britânico a um 'lar nacional judeu' na Palestina, então habitada majoritariamente por árabes. Após a guerra, a Sociedade das Nações entregou à França e ao Reino Unido mandatos sobre a região, enquanto a descoberta de petróleo aumentava o interesse das potências.\n\nO movimento sionista, organizado por Theodor Herzl em 1897, incentivou a imigração judaica. Após o Holocausto, a ONU aprovou em 1947 um plano de partilha da Palestina; em **14 de maio de 1948**, Israel declarou sua independência, e a guerra com os países árabes provocou a **Nakba**, com a expulsão de cerca de 700 mil palestinos. Seguiram-se guerras (1956, 1967, 1973), as intifadas e os Acordos de Oslo (1993), que não trouxeram paz definitiva. A região também foi marcada pela revolução islâmica no Irã (1979) e pelo papel estratégico do petróleo.",
+      "formulas": [
+        "Fim do Império Otomano (1922) + Sykes-Picot (1916) + Declaração Balfour (1917)",
+        "Sionismo: Theodor Herzl, 1897; imigração judaica para a Palestina",
+        "1947: plano de partilha da ONU; 14/5/1948: independência de Israel",
+        "Nakba (1948): cerca de 700 mil palestinos expulsos; guerras de 1948, 1956, 1967 e 1973",
+        "Acordos de Oslo (1993) e Intifadas; Revolução Islâmica no Irã (1979)"
+      ],
+      "examples": [
+        "A Declaração Balfour foi uma carta do governo britânico que apoiava a criação de um 'lar nacional' para o povo judeu na Palestina, sem mencionar direitos políticos dos árabes que lá viviam.",
+        "Os Acordos de Oslo, assinados em 1993 por Yasser Arafat e Yitzhak Rabin, criaram a Autoridade Nacional Palestina, mas não resolveram questões centrais como Jerusalém, fronteiras e refugiados."
+      ],
+      "keyPoints": [
+        "O desmoronamento do Império Otomano e os interesses europeus redesenharam o Oriente Médio.",
+        "Sykes-Picot (1916) e Balfour (1917) foram decisivos para a configuração posterior da região.",
+        "Israel declarou independência em 14 de maio de 1948, após o plano de partilha da ONU de 1947.",
+        "A Nakba expulsou cerca de 700 mil palestinos e é central na memória palestina.",
+        "Guerras, intifadas e acordos não encerraram o conflito israelo-palestino."
+      ],
+      "exercises": [
+        {
+          "id": "his-3em-04-ex1",
+          "prompt": "A Declaração Balfour, de 1917, é um documento histórico importante porque:",
+          "options": [
+            "Criou oficialmente o Estado de Israel em 1948",
+            "Manifestou apoio britânico à criação de um 'lar nacional judeu' na Palestina, território então de maioria árabe",
+            "Garantiu a independência da Palestina e o fim dos mandatos europeus",
+            "Estabeleceu a nacionalização do petróleo iraniano"
+          ],
+          "answer": 1,
+          "explanation": "A Declaração Balfour foi uma carta do ministro britânico Arthur Balfour apoiando um lar nacional judeu na Palestina, sem consultar a população árabe local. A criação do Estado de Israel ocorreu em 1948, e os mandatos europeus só começaram após a Primeira Guerra."
+        },
+        {
+          "id": "his-3em-04-ex2",
+          "prompt": "O termo Nakba, associado ao conflito de 1948, refere-se:",
+          "options": [
+            "À vitória israelense na Guerra dos Seis Dias, em 1967",
+            "À assinatura dos Acordos de Oslo entre Israel e a OLP",
+            "À expulsão e fuga de cerca de 700 mil palestinos durante a guerra que se seguiu à criação de Israel",
+            "À revolução que derrubou o xá do Irã em 1979"
+          ],
+          "answer": 2,
+          "explanation": "Nakba, em árabe, significa 'catástrofe' e designa o deslocamento de centenas de milhares de palestinos durante a guerra de 1948–1949. A Guerra dos Seis Dias e Oslo são eventos posteriores, e a revolução iraniana ocorreu em 1979."
+        }
+      ]
     }
   ]
 }

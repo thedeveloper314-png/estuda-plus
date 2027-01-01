@@ -27,14 +27,24 @@
         {
           "id": "mat-6ef-01-ex1",
           "prompt": "Uma lanchonete vende 1,5 L de suco por R$ 9,00. Mantendo o mesmo preço por litro, quanto custam 0,4 L desse suco?",
-          "options": ["R$ 2,00", "R$ 2,25", "R$ 2,40", "R$ 3,60"],
+          "options": [
+            "R$ 2,00",
+            "R$ 2,25",
+            "R$ 2,40",
+            "R$ 3,60"
+          ],
           "answer": 2,
           "explanation": "O preço por litro é 9,00 ÷ 1,5 = R$ 6,00. Assim, 0,4 L custam 0,4 × 6,00 = R$ 2,40. Outro caminho: 9,00 × 0,4 ÷ 1,5 = 3,60 ÷ 1,5 = R$ 2,40. As alternativas R$ 2,00 e R$ 2,25 erram o preço unitário, e R$ 3,60 corresponde a 0,6 L."
         },
         {
           "id": "mat-6ef-01-ex2",
           "prompt": "Qual é o valor da expressão 50 − 2 × (3 + 4 × 2)?",
-          "options": ["18", "28", "32", "36"],
+          "options": [
+            "18",
+            "28",
+            "32",
+            "36"
+          ],
           "answer": 1,
           "explanation": "Dentro do parêntese, a multiplicação vem antes da adição: 4 × 2 = 8 e 3 + 8 = 11. A expressão fica 50 − 2 × 11 = 50 − 22 = 28. Quem soma 3 + 4 antes de multiplicar obtém outro valor e se esquece da ordem das operações."
         }
@@ -76,9 +86,112 @@
         {
           "id": "mat-6ef-02-ex2",
           "prompt": "Uma piscina em forma de bloco retangular tem 5 m de comprimento, 3 m de largura e 1,4 m de profundidade. Qual é o seu volume?",
-          "options": ["14,8 m³", "18,4 m³", "42 m³", "21 m³"],
+          "options": [
+            "14,8 m³",
+            "18,4 m³",
+            "42 m³",
+            "21 m³"
+          ],
           "answer": 3,
           "explanation": "V = comprimento × largura × profundidade = 5 × 3 × 1,4 = 15 × 1,4 = 21 m³ (o que equivale a 21 000 L). A soma 5 + 3 + 1,4 = 9,4 ou multiplicações parciais aparecem em parte das alternativas erradas."
+        }
+      ]
+    },
+    {
+      "id": "mat-6ef-03",
+      "title": "Frações: equivalência, comparação e operações",
+      "summary": "Uma fração representa partes de um todo dividido em partes iguais: em 3/4, o denominador 4 indica em quantas partes o inteiro foi dividido e o numerador 3 indica quantas dessas partes tomamos. Frações equivalentes representam a mesma quantidade, como 1/2 = 2/4 = 3/6; para encontrar uma equivalente basta multiplicar ou dividir numerador e denominador pelo mesmo número. Para comparar frações, o caminho mais seguro é reduzir ao mesmo denominador usando o mmc e comparar os numeradores; assim descobrimos que 2/3 é maior que 3/5, pois 10/15 > 9/15.\n\nNa adição e na subtração, só podemos somar frações que têm o mesmo denominador: 1/2 + 1/3 = 3/6 + 2/6 = 5/6. Na multiplicação, multiplicamos numerador por numerador e denominador por denominador; na divisão, conservamos a primeira fração e multiplicamos pelo inverso da segunda, pois dividir por 1/2 é o mesmo que dobrar. O resultado deve sempre ser simplificado e, quando possível, transformado em número decimal para facilitar a leitura. Frações aparecem em receitas, porcentagens, medidas e gráficos de setores, por isso dominar esses procedimentos é essencial para a vida prática e para os anos seguintes.",
+      "formulas": [
+        "Fração equivalente: a/b = (a · k)/(b · k), com k ≠ 0",
+        "Adição e subtração: a/c ± b/c = (a ± b)/c; com denominadores diferentes, use o mmc",
+        "Multiplicação: (a/b) · (c/d) = (a · c)/(b · d)",
+        "Divisão: (a/b) ÷ (c/d) = (a/b) · (d/c), com c ≠ 0",
+        "Simplificação: divida numerador e denominador pelo mesmo divisor comum"
+      ],
+      "examples": [
+        "Calcule 2/3 + 1/4. O mmc entre 3 e 4 é 12, então 2/3 = 8/12 e 1/4 = 3/12. Somando: 8/12 + 3/12 = 11/12, que não pode ser simplificada porque 11 é primo e não divide 12.",
+        "Um bolo foi cortado em 8 fatias iguais e foram servidas 6. Isso corresponde a 6/8 = 3/4 do bolo, ou 0,75, ou seja, 75% do total. Se cada fatia tem 1/8, uma pessoa que comeu 2 fatias comeu 2/8 = 1/4 do bolo, e restou 1/4."
+      ],
+      "keyPoints": [
+        "Frações equivalentes têm o mesmo valor: multiplique ou divida numerador e denominador pelo mesmo número.",
+        "Para comparar ou somar frações com denominadores diferentes, use o mmc.",
+        "Multiplicação: numerador por numerador e denominador por denominador.",
+        "Divisão: conserve a primeira fração e multiplique pelo inverso da segunda.",
+        "Sempre que possível, simplifique o resultado."
+      ],
+      "exercises": [
+        {
+          "id": "mat-6ef-03-ex1",
+          "prompt": "Qual é o resultado de 3/4 ÷ 2/5?",
+          "options": [
+            "15/8",
+            "3/10",
+            "8/15",
+            "5/6"
+          ],
+          "answer": 0,
+          "explanation": "Dividir por uma fração é multiplicar pelo seu inverso: 3/4 ÷ 2/5 = 3/4 × 5/2 = 15/8. Quem multiplica direto 3/4 × 2/5 obtém 6/20 = 3/10, que é o produto e não o quociente. O valor 8/15 aparece quando se invertem as duas frações, o que não é permitido."
+        },
+        {
+          "id": "mat-6ef-03-ex2",
+          "prompt": "Num gráfico de setores, uma turma de 40 alunos tem 15 estudantes que preferem basquete. Qual é a fração irredutível da turma que prefere basquete?",
+          "options": [
+            "3/10",
+            "3/8",
+            "5/8",
+            "35/100"
+          ],
+          "answer": 1,
+          "explanation": "A fração é 15/40; dividindo numerador e denominador por 5, obtemos 3/8, que é irredutível porque 3 e 8 não têm divisor comum maior que 1. A alternativa 3/10 corresponde a 12 alunos, e 5/8 corresponde a 25 alunos, não a 15."
+        }
+      ]
+    },
+    {
+      "id": "mat-6ef-04",
+      "title": "Múltiplos, divisores, MDC e MMC: critérios e problemas",
+      "summary": "Um número natural tem infinitos múltiplos, obtidos multiplicando-o por 1, 2, 3, e uma quantidade finita de divisores. Por exemplo, os divisores de 12 são 1, 2, 3, 4, 6 e 12, enquanto seus múltiplos são 12, 24, 36, 48. Alguns critérios de divisibilidade permitem descobrir divisores sem fazer contas longas: um número é divisível por 2 quando termina em algarismo par, por 5 quando termina em 0 ou 5, por 10 quando termina em 0, por 3 quando a soma dos algarismos é múltipla de 3 e por 9 quando essa soma é múltipla de 9.\n\nA decomposição em fatores primos, como 12 = 2² · 3 e 18 = 2 · 3², ajuda a calcular o máximo divisor comum (MDC) e o mínimo múltiplo comum (MMC). O MDC é o maior número que divide dois ou mais números ao mesmo tempo; o MMC é o menor número que é múltiplo de todos eles. Quando os números não têm fatores primos em comum, o MDC é 1 e eles são chamados de primos entre si. O MDC aparece em problemas de repartir em grupos iguais, e o MMC em situações de eventos que se repetem em ciclos diferentes, como ônibus que passam em horários distintos.",
+      "formulas": [
+        "Múltiplo de a: a · k, com k natural",
+        "MDC: produto dos fatores primos comuns de menor expoente",
+        "MMC: produto dos fatores primos comuns e não comuns de maior expoente",
+        "Para dois números: MDC(a, b) · MMC(a, b) = a · b",
+        "Divisibilidade: por 2 (final par), por 3 (soma dos algarismos), por 5 (final 0 ou 5), por 10 (final 0)"
+      ],
+      "examples": [
+        "Calcule o MDC e o MMC de 24 e 36. Fatorando: 24 = 2³ · 3 e 36 = 2² · 3². O MDC usa os fatores comuns com menor expoente: 2² · 3 = 12. O MMC usa todos os fatores com maior expoente: 2³ · 3² = 8 · 9 = 72. Conferindo: 12 · 72 = 864 = 24 · 36.",
+        "Dois ônibus passam no ponto às 7h: o A a cada 12 minutos e o B a cada 18 minutos. Eles voltam a passar juntos no MMC(12, 18) = 36 minutos, ou seja, às 7h36."
+      ],
+      "keyPoints": [
+        "Todo número é múltiplo de si mesmo e de 1; 1 é divisor de todos os números.",
+        "Os critérios de divisibilidade ajudam a encontrar divisores rapidamente.",
+        "MDC: fatores comuns de menor expoente; MMC: todos os fatores com maior expoente.",
+        "O MDC serve para repartir em partes iguais; o MMC, para saber quando eventos coincidem.",
+        "Números primos entre si têm MDC igual a 1."
+      ],
+      "exercises": [
+        {
+          "id": "mat-6ef-04-ex1",
+          "prompt": "Duas torneiras pingam em ritmos diferentes: uma a cada 8 segundos e outra a cada 12 segundos. Se as duas pingaram juntas às 10h, depois de quanto tempo pingarão juntas novamente?",
+          "options": [
+            "4 segundos",
+            "20 segundos",
+            "24 segundos",
+            "48 segundos"
+          ],
+          "answer": 2,
+          "explanation": "O MMC(8, 12) = 24, pois os múltiplos de 8 são 8, 16, 24, 32 e os de 12 são 12, 24, 36. O número 4 é o MDC, o maior intervalo que divide os dois ritmos, não o tempo até coincidirem. O 48 também é múltiplo comum, mas não é o menor."
+        },
+        {
+          "id": "mat-6ef-04-ex2",
+          "prompt": "Uma professora tem 18 lápis azuis e 24 lápis vermelhos e quer montar o maior número possível de kits iguais, sem sobrar lápis. Quantos kits ela consegue e quantos lápis de cada cor haverá em cada um?",
+          "options": [
+            "6 kits, com 3 azuis e 4 vermelhos",
+            "2 kits, com 9 azuis e 12 vermelhos",
+            "3 kits, com 6 azuis e 8 vermelhos",
+            "12 kits, com 1 azul e 2 vermelhos"
+          ],
+          "answer": 0,
+          "explanation": "O maior número de kits iguais é o MDC(18, 24) = 6, pois 18 = 2 · 3² e 24 = 2³ · 3, e o MDC = 2 · 3 = 6. Em cada kit ficam 18 ÷ 6 = 3 lápis azuis e 24 ÷ 6 = 4 vermelhos. Usar o MMC(18, 24) = 72 daria mais kits do que o total de lápis, o que é impossível."
         }
       ]
     }

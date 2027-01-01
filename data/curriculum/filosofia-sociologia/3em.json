@@ -95,6 +95,101 @@
           "explanation": "Plebiscito (consulta antes da decisão) e referendo (confirmação posterior) são instrumentos de democracia direta previstos na Constituição. Veto e medida provisória são atos do Executivo ou do processo legislativo, e mandato é exercício de representação, não consulta popular."
         }
       ]
+    },
+    {
+      "id": "fil-3em-03",
+      "title": "Ética aplicada: utilitarismo, ética do cuidado e bioética",
+      "summary": "No mundo contemporâneo, a ética deixou de ser apenas uma pergunta sobre regras gerais e passou a investigar situações concretas. O utilitarismo, corrente fundada por Jeremy Bentham e desenvolvida por John Stuart Mill, no século XIX, avalia ações e políticas por suas consequências: é correto o que produz a maior felicidade para o maior número de pessoas. Mill acrescentou que existem prazeres superiores e inferiores e que a liberdade individual é essencial, desde que não cause dano a outros.\n\nOutras correntes criticam essa conta. A ética do cuidado, proposta por Carol Gilligan e Nel Noddings, lembra que as decisões morais não envolvem só cálculos abstratos, mas relações concretas de responsabilidade e atenção ao outro. A bioética leva essas discussões para a área da saúde e das novas tecnologias: transplantes, fim de vida, diagnósticos genéticos e inteligência artificial levantam perguntas sobre autonomia, beneficência, não maleficência e justiça. Ao analisar um caso concreto, a ética aplicada procura equilibrar princípios, consequências e os direitos das pessoas envolvidas.",
+      "formulas": [
+        "Utilitarismo (Bentham, Mill): a ação correta maximiza a felicidade ou o bem-estar do maior número",
+        "Mill: liberdade individual limitada pelo princípio do dano; qualidade dos prazeres",
+        "Ética do cuidado (Gilligan, Noddings): responsabilidade e atenção nas relações concretas",
+        "Bioética: quatro princípios — autonomia, beneficência, não maleficência e justiça",
+        "Ética aplicada = reflexão moral diante de casos práticos e conflitos reais"
+      ],
+      "examples": [
+        "Um hospital tem um leito de UTI e precisa decidir quem atende primeiro. Usar critérios de urgência médica e de chance de recuperação é um raciocínio consequencialista; considerar a vontade do paciente e a igualdade de acesso acrescenta princípios da bioética e do cuidado.",
+        "No dilema do bonde, uma pessoa pode desviar um veículo para atropelar um trabalhador em vez de cinco. Quem foca no resultado escolhe desviar; quem segue a regra de não matar diretamente recusa agir. O exemplo mostra como consequências e deveres podem entrar em conflito."
+      ],
+      "keyPoints": [
+        "O utilitarismo julga ações pelas consequências para o bem-estar coletivo.",
+        "Mill defende a liberdade individual e o princípio do dano.",
+        "A ética do cuidado valoriza relações concretas e responsabilidade.",
+        "A bioética aplica princípios a dilemas de saúde e tecnologia."
+      ],
+      "exercises": [
+        {
+          "id": "fil-3em-03-ex1",
+          "prompt": "Uma prefeitura decide construir um parque que beneficiará milhares de moradores, mas desalojará cinco famílias sem indenização adequada. Um utilitarista clássico tende a avaliar a decisão:",
+          "options": [
+            "pelas intenções dos governantes, independentemente do resultado",
+            "pelas regras da tradição, que nunca devem mudar",
+            "pelo saldo total de bem-estar: se o benefício para muitos superar o prejuízo para poucos, a decisão seria considerada correta",
+            "apenas pela beleza do parque"
+          ],
+          "answer": 2,
+          "explanation": "O utilitarismo avalia ações e políticas pelas consequências agregadas, buscando o maior bem-estar para o maior número. Críticos lembram que direitos das famílias desalojadas não podem ser simplesmente sacrificados em nome da maioria."
+        },
+        {
+          "id": "fil-3em-03-ex2",
+          "prompt": "A ética do cuidado, associada a autoras como Carol Gilligan, destaca que:",
+          "options": [
+            "as decisões morais devem ignorar as relações pessoais e calcular apenas números",
+            "devemos sempre priorizar o interesse próprio",
+            "o cuidado é uma questão privada, sem relevância moral",
+            "as decisões morais envolvem responsabilidade e atenção a pessoas concretas, e não apenas cálculos abstratos"
+          ],
+          "answer": 3,
+          "explanation": "A ética do cuidado surge da crítica a teorias que tratam a moral apenas como cálculo de princípios ou regras impessoais. Ela destaca a responsabilidade por pessoas concretas e as relações de dependência e cuidado que atravessam a vida social."
+        }
+      ]
+    },
+    {
+      "id": "fil-3em-04",
+      "title": "Ética ambiental e justiça climática: o futuro do planeta",
+      "summary": "As crises ambientais do século XX, como poluição, desmatamento e mudanças climáticas, colocaram uma nova pergunta para a Filosofia: qual é a nossa responsabilidade com a natureza e com as gerações futuras? O filósofo Hans Jonas, em O Princípio da Responsabilidade (1979), argumentou que a técnica moderna nos deu um poder enorme e que precisamos de uma ética baseada na preservação da vida humana e da natureza no longo prazo. Já o norueguês Arne Næss, criador da ecologia profunda, defendia que a natureza tem valor intrínseco, e não apenas valor para os seres humanos.\n\nOutra abordagem é a justiça climática. Ela chama atenção para o fato de que as consequências das mudanças climáticas atingem de forma desigual: populações pobres, negras, indígenas e de países do Sul global, que contribuíram menos para as emissões de gases de efeito estufa, são as mais vulneráveis a secas, enchentes e ondas de calor. A ideia remete ao relatório Nosso Futuro Comum (1987), que popularizou o desenvolvimento sustentável: atender às necessidades do presente sem comprometer as gerações futuras. Debates sobre consumo, energias renováveis e transição justa mostram que a ética ambiental aparece nas escolhas de transporte, alimentação e políticas públicas.",
+      "formulas": [
+        "Hans Jonas: princípio da responsabilidade — agir preservando a vida humana e a natureza para as gerações futuras",
+        "Arne Næss: ecologia profunda — valor intrínseco da natureza, independente da utilidade para humanos",
+        "Desenvolvimento sustentável (Relatório Nosso Futuro Comum, 1987): atender às necessidades atuais sem comprometer as futuras gerações",
+        "Justiça climática: os efeitos das mudanças climáticas atingem de forma desigual os mais vulneráveis"
+      ],
+      "examples": [
+        "Quando uma empresa despeja resíduos em um rio do qual famílias ribeirinhas dependem para pescar e beber água, vemos que o dano ambiental é também um dano à saúde e à vida. Quem menos poluiu sofre mais.",
+        "Trocar o carro pela bicicleta ou pelo transporte coletivo, reduzir o desperdício de alimentos e cobrar políticas de saneamento são escolhas que conectam ética, consumo e clima."
+      ],
+      "keyPoints": [
+        "Jonas propõe uma ética da responsabilidade voltada ao futuro e às gerações vindouras.",
+        "Næss atribui valor intrínseco à natureza.",
+        "Desenvolvimento sustentável une necessidades do presente e do futuro.",
+        "Justiça climática mostra que os impactos ambientais são distribuídos de forma desigual."
+      ],
+      "exercises": [
+        {
+          "id": "fil-3em-04-ex1",
+          "prompt": "O aquecimento global afeta de modo mais severo comunidades pobres e indígenas, embora elas emitam menos gases de efeito estufa. O conceito que melhor expressa essa desigualdade é:",
+          "options": [
+            "justiça climática",
+            "darwinismo social",
+            "etnocentrismo",
+            "meritocracia"
+          ],
+          "answer": 0,
+          "explanation": "A justiça climática analisa como os impactos das mudanças climáticas recaem de forma desigual sobre grupos que menos contribuíram para o problema. Darwinismo social, etnocentrismo e meritocracia tratam de outras noções e não explicam a distribuição desigual dos danos ambientais."
+        },
+        {
+          "id": "fil-3em-04-ex2",
+          "prompt": "Para Arne Næss e a ecologia profunda, a natureza deve ser protegida porque:",
+          "options": [
+            "só tem valor quando é útil economicamente aos seres humanos",
+            "tem valor intrínseco, independente do proveito que possamos tirar dela",
+            "o ser humano é o centro de tudo e pode usá-la como quiser",
+            "o crescimento econômico é mais importante que qualquer limite ecológico"
+          ],
+          "answer": 1,
+          "explanation": "A ecologia profunda sustenta que a natureza possui valor por si mesma, e não apenas como recurso para consumo ou lucro humano. As outras alternativas expressam uma visão utilitária ou antropocêntrica, justamente o que Næss criticava."
+        }
+      ]
     }
   ]
 }

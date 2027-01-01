@@ -80,6 +80,100 @@
           "explanation": "'Dictionary' termina em consoante + y, então vira 'dictionaries'; 'box' termina em -x e recebe -es ('boxes'); 'child' tem plural irregular ('children'). Só a última opção acerta todos."
         }
       ]
-    }
+    },
+      {
+        "id": "ing-6ef-03",
+        "title": "Horas, números e datas: What time is it? e When is your birthday?",
+        "summary": "Para falar de **horas**, **números** e **datas**, começamos pelos números de 1 a 100. As dezenas são *twenty*, *thirty*, *forty*, *fifty*, *sixty*, *seventy*, *eighty* e *ninety*; para formar os números intermediários usamos hífen: *twenty-one* (21), *forty-five* (45). Para perguntar as horas dizemos *What time is it?* ou *What's the time?* (Que horas são?). Respondemos com *It's seven o'clock* (São sete horas), *It's half past seven* (São sete e meia) ou *It's a quarter past seven* / *It's a quarter to eight* (sete e quinze / oito menos quinze).\n\nOs dias da semana são *Monday, Tuesday, Wednesday, Thursday, Friday, Saturday* e *Sunday*, e os meses vão de *January* a *December*. Para perguntar sobre uma data: *When is your birthday?* (Quando é seu aniversário?) e responder *My birthday is on May 5th* (Meu aniversário é em 5 de maio). Em inglês usamos **in** para meses e anos (*in July, in 2026*) e **on** para dias e datas (*on Monday, on May 5th*). Para pedir a data de hoje: *What's the date today?* — *It's October 12th* (12 de outubro).",
+        "formulas": [
+          "Números: 21 twenty-one, 32 thirty-two, 45 forty-five, 100 one hundred",
+          "Horas: It's seven o'clock / It's half past seven / It's a quarter to eight",
+          "Dias: Monday a Sunday; meses: January a December (sempre com letra maiúscula)",
+          "Datas: When is your birthday? — It's on May 5th. / What's the date today?"
+        ],
+        "examples": [
+          "'What time is it?' — 'It's half past six. I have breakfast at seven o'clock.' — Que horas são? — São seis e meia. Eu tomo café da manhã às sete horas.",
+          "'When is your birthday?' — 'My birthday is on March 3rd. It's on a Tuesday this year.' — Quando é seu aniversário? — Meu aniversário é em 3 de março. Este ano cai numa terça-feira."
+        ],
+        "keyPoints": [
+          "Usamos It's + hora para responder a What time is it?",
+          "o'clock = hora cheia; half past = e meia; a quarter past/to = quinze depois/antes",
+          "Dias da semana e meses sempre começam com letra maiúscula em inglês.",
+          "Use on para dias e datas (on Monday, on May 5th) e in para meses e anos (in July)."
+        ],
+        "exercises": [
+          {
+            "id": "ing-6ef-03-ex1",
+            "prompt": "Que horas são na frase \"It's a quarter to nine\"?",
+            "options": [
+              "8h15",
+              "8h45",
+              "9h15",
+              "9h45"
+            ],
+            "answer": 1,
+            "explanation": "'A quarter to nine' significa quinze minutos para as nove, ou seja, 8h45. 'A quarter past nine' seria 9h15, e 8h15 seria 'a quarter past eight'. A palavra 'to' indica os minutos que faltam para a próxima hora."
+          },
+          {
+            "id": "ing-6ef-03-ex2",
+            "prompt": "Escolha a opção correta: \"My birthday is ___ October 12th, ___ 2010.\"",
+            "options": [
+              "in / on",
+              "at / in",
+              "on / in",
+              "on / at"
+            ],
+            "answer": 2,
+            "explanation": "Usamos 'on' para dias e datas completas ('on October 12th') e 'in' para anos ('in 2010'). 'In October' também existe quando só citamos o mês, mas com a data específica o correto é 'on'. 'At' é usado para horários."
+          }
+        ]
+      },
+      {
+        "id": "ing-6ef-04",
+        "title": "Cores, adjetivos e have/has: descrevendo pessoas, animais e objetos",
+        "summary": "Para **descrever** pessoas, animais e objetos, usamos **cores** (*red, blue, green, yellow, black, white, brown, gray, orange, pink*) e **adjetivos** como *tall* (alto), *short* (baixo/curto), *long* (comprido), *young* (jovem), *old* (velho), *big* (grande), *small* (pequeno), *thin* (magro/fino), *friendly* (simpático), *funny* (engraçado) e *beautiful* (bonito). Em inglês, o adjetivo vem **antes** do substantivo e não muda no plural nem no feminino: *a tall girl*, *two tall girls*, *a blue car*.\n\nPara dizer o que uma pessoa, um animal ou um objeto tem, usamos **have** com *I, you, we, they* e **has** com *he, she, it*: *I have brown eyes* (Eu tenho olhos castanhos); *She has long black hair* (Ela tem cabelo longo e preto); *It has a long tail* (Ele/Ela tem um rabo comprido). Na negativa: *I don't have a dog*; *He doesn't have a beard*. Nas perguntas: *Do you have a pet?* — *Yes, I do.*; *Does she have glasses?* — *No, she doesn't.* A ordem costuma ser tamanho + cor + substantivo: *a small brown dog*.",
+        "formulas": [
+          "Adjetivo antes do substantivo e sem plural: a red pencil / two red pencils",
+          "Ordem comum: tamanho + cor + substantivo (a small black cat)",
+          "have/has: I/You/We/They have; He/She/It has",
+          "Negativa: don't/doesn't have; pergunta: Do/Does + sujeito + have? (Does he have a bike?)"
+        ],
+        "examples": [
+          "'I have a small white dog. It has short legs and a long tail. It's very friendly.' — Eu tenho um cachorrinho branco. Ele tem pernas curtas e um rabo comprido. É muito simpático.",
+          "'Does your sister have green eyes?' — 'No, she doesn't. She has brown eyes and long black hair.' — Sua irmã tem olhos verdes? — Não. Ela tem olhos castanhos e cabelo longo e preto."
+        ],
+        "keyPoints": [
+          "Em inglês, o adjetivo vem antes do substantivo: a red pencil.",
+          "O adjetivo não varia: two tall girls (nunca 'two talls girls').",
+          "Use has com he/she/it e have com os demais sujeitos.",
+          "Com have/has, negativas e perguntas pedem do/does: Does he have a bike?"
+        ],
+        "exercises": [
+          {
+            "id": "ing-6ef-04-ex1",
+            "prompt": "Qual frase descreve corretamente uma pessoa?",
+            "options": [
+              "She have long black hair.",
+              "She has long black hair.",
+              "She has hair black long.",
+              "She has long hair blacks."
+            ],
+            "answer": 1,
+            "explanation": "'She' pede 'has', e os adjetivos vêm antes do substantivo: 'She has long black hair.' As outras opções erram a concordância de 'have' com 'she' ou colocam os adjetivos depois do substantivo."
+          },
+          {
+            "id": "ing-6ef-04-ex2",
+            "prompt": "Complete a pergunta: \"___ your brother ___ a bike?\" — \"Yes, he does.\"",
+            "options": [
+              "Do / has",
+              "Does / has",
+              "Do / have",
+              "Does / have"
+            ],
+            "answer": 3,
+            "explanation": "Com 'your brother' (ele), a pergunta começa com 'Does' e o verbo volta à forma base: 'Does your brother have a bike?'. Depois de 'does' não se usa 'has', e 'do' é usado com I/you/we/they."
+          }
+        ]
+      }
   ]
 }

@@ -95,6 +95,104 @@
           "explanation": "O que define o bullying é a repetição intencional ligada a uma relação de desequilíbrio de poder, na qual a vítima não consegue parar a situação e sofre com ela. Uma piada isolada entre amigos que riem juntos não se enquadra, e o bullying não ocorre só na internet nem depende da série dos envolvidos."
         }
       ]
+    },
+    {
+      "id": "soc-8ef-03",
+      "title": "Relações saudáveis: ciúme, controle e limites",
+      "summary": "Amizades e namoros saudáveis combinam confiança, respeito e liberdade. Cada pessoa pode ter seus amigos, suas opiniões, seus gostos e seus momentos a sós, sem precisar pedir autorização. Por isso, ciúme não é prova de amor e controle não é cuidado. Sinais de alerta aparecem quando alguém exige senhas, decide com quem o outro pode falar, fica irritado quando a resposta demora, ameaça, humilha ou tenta afastar a pessoa dos amigos e da família.\n\nTambém é importante falar de consentimento: ninguém é obrigado a fazer algo que não quer, e um 'não' precisa ser respeitado, sem insistência nem chantagem. Se uma relação machuca, não é frescura nem culpa de quem está sofrendo. O caminho é buscar apoio de um adulto de confiança, como professor, responsável ou orientador, e, se for necessário, de serviços de proteção. Limites claros protegem as duas partes e deixam o afeto mais leve. Se você perceber um amigo passando por isso, escute sem julgar e ajude-o a procurar ajuda.",
+      "formulas": [
+        "Relação saudável = confiança + respeito + liberdade para ter amigos, opiniões e espaços próprios",
+        "Ciúme não é prova de amor: controle não é cuidado",
+        "Sinais de alerta: exigir senha, mandar em quem falar, ameaçar, humilhar e isolar",
+        "Consentimento: cada pessoa pode dizer não, e o não precisa ser respeitado",
+        "Se a relação machuca: busque um adulto de confiança"
+      ],
+      "examples": [
+        "Um namorado pede a senha do celular da namorada e fica bravo quando ela conversa com amigos. Isso não é cuidado, é controle: uma relação saudável não exige acesso à vida privada do outro.",
+        "Uma estudante percebe que a amiga se afastou de todos desde que começou a namorar. Ela conversa com a amiga sem julgamento e a incentiva a contar o que está acontecendo para um adulto de confiança."
+      ],
+      "keyPoints": [
+        "Relações saudáveis envolvem confiança, respeito e liberdade.",
+        "Ciúme não é prova de amor, e controle não é cuidado.",
+        "Consentimento significa respeitar o sim e o não do outro.",
+        "Quem sofre controle não tem culpa e pode buscar ajuda.",
+        "Amigos podem apoiar ouvindo sem julgar e ajudando a procurar um adulto."
+      ],
+      "exercises": [
+        {
+          "id": "soc-8ef-03-ex1",
+          "prompt": "Qual situação é um sinal de alerta em uma amizade ou namoro?",
+          "options": [
+            "Combinar horários diferentes de estudo.",
+            "Discordar sobre um filme e continuar amigos.",
+            "Exigir a senha do celular e ficar irritado quando a outra pessoa conversa com amigos.",
+            "Comemorar junto uma conquista da outra pessoa."
+          ],
+          "answer": 2,
+          "explanation": "Exigir senha e controlar com quem a pessoa fala são atitudes de controle, não de cuidado. Combinar horários, discordar sobre um filme ou comemorar conquistas são situações comuns e saudáveis em qualquer relação."
+        },
+        {
+          "id": "soc-8ef-03-ex2",
+          "prompt": "Uma amiga confessa que está sendo controlada pelo namorado e pede para você não contar a ninguém. O que mais ajuda?",
+          "options": [
+            "Conversar com ela sem julgamento, lembrar que controle não é prova de amor e ajudá-la a procurar um adulto de confiança.",
+            "Dizer para ela aguentar, porque ciúme é sinal de amor.",
+            "Contar para toda a escola o que está acontecendo.",
+            "Enfrentar o namorado na saída da escola."
+          ],
+          "answer": 0,
+          "explanation": "Ouvir sem julgar e ajudar a amiga a buscar um adulto de confiança protege a relação de amizade e a segurança dela. Dizer para aguentar naturaliza o controle, enquanto expor o caso para todos ou enfrentar o namorado pode piorar a situação."
+        }
+      ]
+    },
+    {
+      "id": "soc-8ef-04",
+      "title": "Imagem corporal, comparação e redes sociais: gostar de si sem se comparar",
+      "summary": "Nas redes sociais, quase todo mundo mostra o melhor ângulo: a luz certa, o filtro, a pose ensaiada e só os momentos legais do dia. Já por dentro da sua vida você vê os bastidores: o cabelo bagunçado, a dúvida, o erro. Comparar seus bastidores com o palco dos outros é uma comparação injusta, que faz qualquer um se sentir insuficiente. Na adolescência, o corpo ainda está mudando e a autocrítica fica mais forte, o que torna essa armadilha ainda mais comum.\n\nGostar de si não depende de alcançar um corpo ideal, até porque esse ideal muda com o tempo e quase nunca existe na vida real. Cuidar do corpo por saúde e energia é diferente de castigá-lo por causa da aparência. Vale seguir contas que informam em vez de diminuem, reparar no que você sente depois de rolar o feed e conversar com pessoas de confiança quando a comparação apertar. Sinais como pular refeições, sentir culpa ao comer ou evitar encontros pedem apoio de um adulto e de um profissional de saúde.",
+      "formulas": [
+        "Rede social mostra o melhor ângulo e o melhor momento da vida dos outros",
+        "Comparação honesta seria comparar seu bastidor com o bastidor alheio",
+        "Corpo se cuida por saúde e bem-estar, não por castigo",
+        "Sinais de atenção: pular refeições, culpa ao comer, excesso de exercício ou afastamento dos amigos",
+        "Autoimagem se constrói com mais de uma medida: corpo não é currículo de valor"
+      ],
+      "examples": [
+        "Uma estudante passa horas olhando fotos de influenciadoras e se sente mal com o próprio corpo. Ao perceber que aquelas imagens têm filtro, ângulo e edição, ela resolve seguir perfis que trazem outras ideias de beleza e bem-estar.",
+        "Um colega começa a pular o almoço e diz que está 'em dieta para ficar bonito'. Em vez de elogiar, os amigos conversam com um professor e avisam um adulto de confiança para que ele receba orientação."
+      ],
+      "keyPoints": [
+        "Redes sociais mostram recortes editados, não a vida inteira.",
+        "Comparar-se com o palco dos outros é uma comparação injusta.",
+        "Cuidar do corpo é saúde, não castigo pela aparência.",
+        "Observe o que você sente depois de usar as redes.",
+        "Sinais de sofrimento com o corpo pedem apoio de adultos e profissionais."
+      ],
+      "exercises": [
+        {
+          "id": "soc-8ef-04-ex1",
+          "prompt": "Ao ver a foto de uma influenciadora com o corpo considerado 'perfeito', qual é a leitura mais realista?",
+          "options": [
+            "Aquela pessoa tem uma vida melhor que a minha e eu deveria me esforçar para ser igual.",
+            "Fotos em redes sociais costumam ser escolhidas e editadas e não mostram a rotina inteira da pessoa.",
+            "Se a foto recebeu muitos likes, então aquele corpo é o único certo.",
+            "Toda foto pública é mentira e ninguém deve usar redes sociais."
+          ],
+          "answer": 1,
+          "explanation": "As redes mostram recortes escolhidos, com pose, luz e edição, e escondem boa parte do cotidiano. Acreditar que aquilo é a vida inteira da pessoa ou que existe um único corpo certo alimenta comparações injustas; a questão não é proibir redes, mas interpretá-las com senso crítico."
+        },
+        {
+          "id": "soc-8ef-04-ex2",
+          "prompt": "Uma colega começou a pular refeições e a se pesar todos os dias, dizendo que quer emagrecer a qualquer custo. Qual atitude é mais cuidadosa?",
+          "options": [
+            "Elogiar a disciplina dela para incentivá-la a continuar.",
+            "Combinar com ela uma dieta parecida para vocês fazerem juntas.",
+            "Postar no grupo da turma que ela está exagerando.",
+            "Conversar com um adulto de confiança para que ela receba apoio adequado."
+          ],
+          "answer": 3,
+          "explanation": "Pular refeições e se pesar todos os dias em busca de um corpo ideal são sinais de que a relação com o corpo e a comida pode estar sofrendo, e isso pede apoio de um adulto e de um profissional de saúde. Elogiar, copiar ou expor a colega não ajuda e pode agravar o sofrimento."
+        }
+      ]
     }
   ]
 }

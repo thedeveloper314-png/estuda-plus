@@ -95,6 +95,101 @@
           "explanation": "Para Weber, a ação social tem sentido subjetivo e se orienta pela ação dos outros, podendo ser tradicional, afetiva ou racional (em relação a valores ou a fins). Ela não depende de estar em instituições específicas nem de estar prevista em lei."
         }
       ]
+    },
+    {
+      "id": "fil-2em-03",
+      "title": "Justiça, liberdade e igualdade: Rawls, Nozick e Sen",
+      "summary": "Depois da Segunda Guerra Mundial, a filosofia política voltou a discutir o que torna uma sociedade justa. John Rawls, em Uma Teoria da Justiça (1971), propôs pensar as regras sociais como se fossem escolhidas por pessoas atrás de um 'véu de ignorância': ninguém saberia se seria rico ou pobre, saudável ou doente, homem ou mulher. Segundo Rawls, nessa situação escolheríamos princípios justos: liberdades iguais para todos e tolerância às desigualdades apenas se elas beneficiassem os mais desfavorecidos, o princípio da diferença.\n\nRobert Nozick, em Anarquia, Estado e Utopia (1974), discordou: para ele, a justiça está na origem legítima da propriedade e nas trocas voluntárias, e por isso o Estado deveria ser mínimo, limitado a proteger a vida, a liberdade e a propriedade; cobrar impostos para redistribuir renda seria, em sua visão, uma forma de trabalho forçado. Outros autores ampliaram o debate. Amartya Sen, em Desenvolvimento como Liberdade (1999), defende que a justiça não se mede só pela renda, mas pelas capacidades reais de cada pessoa de fazer o que valoriza. Já comunitaristas como Michael Sandel criticam o indivíduo isolado do liberalismo e lembram que nossos valores nascem em comunidades e tradições.",
+      "formulas": [
+        "Rawls (1971): posição original e véu da ignorância; liberdades iguais + princípio da diferença",
+        "Nozick (1974): Estado mínimo, legitimidade da propriedade adquirida com justiça, crítica à redistribuição",
+        "Amartya Sen (1999): desenvolvimento como liberdade; justiça medida pelas capacidades",
+        "Comunitarismo (Sandel): críticas ao indivíduo desligado da comunidade"
+      ],
+      "examples": [
+        "Imagine que você vai dividir um bolo sem saber se vai ganhar um pedaço pequeno ou grande. Se não souber seu lugar, provavelmente escolherá cortar de forma igual, ou aceitar diferenças só se o menor pedaço ficar maior do que seria de outro jeito: é o raciocínio do véu da ignorância.",
+        "Para Nozick, se alguém ganhou dinheiro honestamente no mercado, seria errado o Estado obrigá-lo a financiar causas que ele não escolheu. Para Rawls, ao contrário, a sociedade pode exigir contribuições para melhorar a vida dos que têm menos."
+      ],
+      "keyPoints": [
+        "Rawls usa o véu da ignorância para justificar liberdades iguais e o princípio da diferença.",
+        "Nozick defende o Estado mínimo e critica a redistribuição obrigatória.",
+        "Sen amplia a ideia de justiça para as capacidades reais das pessoas.",
+        "Comunitaristas como Sandel criticam o individualismo liberal."
+      ],
+      "exercises": [
+        {
+          "id": "fil-2em-03-ex1",
+          "prompt": "Na teoria de Rawls, o 'véu de ignorância' serve para:",
+          "options": [
+            "garantir que os mais ricos escolham as leis segundo seus interesses",
+            "mostrar que a justiça é impossível de definir racionalmente",
+            "imaginar que ninguém sabe qual será sua posição na sociedade, de modo que os princípios escolhidos sejam justos para todos",
+            "provar que o Estado deve cuidar apenas da segurança privada"
+          ],
+          "answer": 2,
+          "explanation": "O véu da ignorância é um artifício para pensar a justiça com imparcialidade: sem saber que posição ocupará, a pessoa escolhe regras que protejam inclusive os mais desfavorecidos. Não serve para favorecer os ricos nem para provar que a justiça é impossível."
+        },
+        {
+          "id": "fil-2em-03-ex2",
+          "prompt": "A principal divergência de Robert Nozick em relação a Rawls está em que Nozick:",
+          "options": [
+            "defende o Estado mínimo e critica impostos redistributivos, valorizando a propriedade obtida de forma legítima e as trocas voluntárias",
+            "defende um Estado total que controla todos os meios de produção",
+            "nega a existência de qualquer direito individual",
+            "propõe abolir a propriedade privada e distribuir tudo igualmente"
+          ],
+          "answer": 0,
+          "explanation": "Nozick parte dos direitos individuais e da justiça na aquisição e nas trocas voluntárias, por isso rejeita a redistribuição obrigatória e defende o Estado mínimo. Ele não é socialista nem nega direitos individuais: sua crítica a Rawls vem justamente da defesa radical da propriedade legítima."
+        }
+      ]
+    },
+    {
+      "id": "fil-2em-04",
+      "title": "Identidades, gênero e raça: a construção social das diferenças",
+      "summary": "Identidade é a imagem que temos de nós mesmos e que os outros reconhecem em nós. Ela não nasce pronta: é construída nas relações sociais, pela família, pela escola, pela mídia e pelos grupos de que participamos. O sociólogo Stuart Hall mostrou que a identidade cultural é um processo em movimento, que muda conforme o tempo e o lugar. Já a filósofa Simone de Beauvoir, em O Segundo Sexo (1949), afirmou que 'não se nasce mulher, torna-se mulher', chamando atenção para o fato de que os papéis de gênero são aprendidos socialmente, e não determinados apenas pela biologia.\n\nO conceito de gênero, desenvolvido por Judith Butler, distingue o corpo biológico das normas e expectativas culturais sobre o que é ser homem ou mulher. Butler mostrou que o gênero é performativo, isto é, é produzido por atos e discursos repetidos. Nas relações raciais, Gilberto Freyre, em Casa-Grande & Senzala (1933), valorizou a miscigenação, mas é criticado por idealizar uma harmonia racial que a realidade desmente. Florestan Fernandes e Lélia Gonzalez mostraram como o racismo estrutura desigualdades e hierarquias no Brasil. Kimberlé Crenshaw cunhou a ideia de interseccionalidade: raça, gênero e classe se cruzam e produzem experiências específicas de opressão ou privilégio.",
+      "formulas": [
+        "Identidade = construção social em processo, formada nas relações com os outros (Stuart Hall)",
+        "Beauvoir (1949): 'não se nasce mulher, torna-se mulher' — gênero como construção social",
+        "Butler: gênero performativo, produzido por atos e discursos repetidos",
+        "Interseccionalidade (Kimberlé Crenshaw): raça, gênero e classe se cruzam nas desigualdades",
+        "Racismo estrutural: hierarquias raciais enraizadas nas instituições e na história"
+      ],
+      "examples": [
+        "Uma criança aprende cedo quais brinquedos e roupas são considerados de menino ou de menina. Ao crescer, pode questionar esses padrões; a Sociologia mostra que essas regras mudam conforme a cultura e a época.",
+        "Uma mulher negra e pobre enfrenta barreiras que não se explicam só pelo gênero nem só pela raça. A interseccionalidade ajuda a enxergar como essas desigualdades se somam no acesso ao emprego e à escola."
+      ],
+      "keyPoints": [
+        "A identidade é construída socialmente, não fixa desde o nascimento.",
+        "Gênero é uma construção cultural e histórica, diferente do sexo biológico.",
+        "Butler descreve o gênero como performativo.",
+        "A interseccionalidade analisa como raça, gênero e classe se combinam."
+      ],
+      "exercises": [
+        {
+          "id": "fil-2em-04-ex1",
+          "prompt": "A frase de Simone de Beauvoir 'não se nasce mulher, torna-se mulher' é usada para explicar que:",
+          "options": [
+            "as diferenças entre homens e mulheres são definidas apenas pela biologia",
+            "os papéis atribuídos a mulheres e homens são aprendidos socialmente e variam ao longo da história",
+            "a mulher deve ocupar apenas funções domésticas",
+            "o gênero é um dado natural que não muda em nenhuma cultura"
+          ],
+          "answer": 1,
+          "explanation": "Beauvoir chama atenção para o fato de que o que se espera de uma mulher é aprendido em sociedade, e não uma consequência automática do corpo. A frase não defende funções domésticas nem redução do gênero à biologia."
+        },
+        {
+          "id": "fil-2em-04-ex2",
+          "prompt": "O conceito de interseccionalidade, cunhado por Kimberlé Crenshaw, propõe que:",
+          "options": [
+            "as desigualdades de raça, gênero e classe devem ser analisadas separadamente, sem relação entre si",
+            "o racismo não existe em países com leis de igualdade",
+            "a identidade de cada pessoa se resume à classe social",
+            "raça, gênero e classe se cruzam e produzem formas específicas de desigualdade e privilégio"
+          ],
+          "answer": 3,
+          "explanation": "A interseccionalidade mostra que os marcadores sociais não atuam isoladamente: as experiências de uma mulher negra, por exemplo, combinam raça e gênero de modo que não se explica pela soma das partes. Não significa abandonar a análise das desigualdades nem reduzir a identidade à classe."
+        }
+      ]
     }
   ]
 }

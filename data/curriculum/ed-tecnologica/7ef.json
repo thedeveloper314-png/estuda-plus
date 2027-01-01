@@ -97,6 +97,103 @@
           "explanation": "O ENQUANTO repete o bloco enquanto a condição 'senha incorreta' for verdadeira, testando-a antes de cada tentativa. Uma sequência ou decisão simples executaria a pergunta apenas uma vez."
         }
       ]
+    },
+    {
+      "id": "tec-7ef-03",
+      "title": "Algoritmos de busca e ordenação: como o computador encontra e organiza informações",
+      "summary": "Encontrar e organizar informações são tarefas comuns na computação. A **busca linear** percorre uma lista item por item, da primeira até a última posição, até encontrar o valor procurado ou chegar ao fim. Ela funciona em qualquer lista, mas fica lenta quando há muitos dados. Já a **busca binária** é muito mais rápida, porém só funciona em listas ordenadas: o algoritmo observa o elemento do meio, compara com o valor procurado e descarta metade da lista a cada passo. Em mil itens, são necessárias no máximo cerca de dez comparações, porque 2 elevado a 10 é 1.024.\n\n**Ordenar** significa colocar os elementos em uma ordem, como números crescentes ou palavras em ordem alfabética, por meio de comparações e trocas de posição. Os métodos mais simples, como a **ordenação por bolha** e a **ordenação por seleção**, comparam pares vizinhos ou procuram o menor elemento para colocá-lo no lugar certo. Eles são fáceis de entender, mas fazem muitas comparações em listas grandes. Compreender busca e ordenação ajuda a perceber que dois algoritmos podem resolver o mesmo problema com esforços muito diferentes — e que organizar os dados antes pode economizar muito tempo depois.",
+      "formulas": [
+        "Busca linear: compara item por item até encontrar o valor ou chegar ao fim da lista.",
+        "Busca binária: em lista ordenada, examina o meio e descarta metade das possibilidades a cada passo.",
+        "Ordenar = comparar e trocar elementos até que fiquem na ordem desejada.",
+        "Busca binária em 1.000 itens gasta no máximo cerca de 10 comparações, pois 2^10 = 1.024."
+      ],
+      "examples": [
+        "Para adivinhar um número entre 1 e 100, você pergunta primeiro se ele é maior ou menor que 50, depois 25, 75 e assim por diante. A cada resposta, metade das possibilidades é descartada, exatamente como na busca binária.",
+        "Na ordenação por seleção com as cartas [5, 2, 9, 1], o algoritmo procura o menor valor (1) e o coloca na primeira posição; depois repete com o restante, até chegar a [1, 2, 5, 9]."
+      ],
+      "keyPoints": [
+        "A busca linear funciona em qualquer lista, mas percorre item por item.",
+        "A busca binária exige lista ordenada e descarta metade das opções a cada passo.",
+        "Ordenar é comparar e trocar elementos até alcançar a ordem desejada.",
+        "Em 1.000 elementos, a busca binária faz no máximo cerca de 10 comparações.",
+        "Algoritmos diferentes resolvem o mesmo problema com eficiência muito diferente."
+      ],
+      "exercises": [
+        {
+          "id": "tec-7ef-03-ex1",
+          "prompt": "Uma lista ordenada tem 1.024 itens. Qual é o número máximo aproximado de comparações feitas pela busca binária para encontrar um valor?",
+          "options": [
+            "2 comparações",
+            "512 comparações",
+            "1.024 comparações",
+            "10 comparações"
+          ],
+          "answer": 3,
+          "explanation": "Cada comparação descarta metade dos itens restantes, então o número de passos é o expoente de 2 que atinge 1.024, ou seja, 10. Fazer 512 ou 1.024 comparações seria próprio de uma busca linear, que não aproveita a ordenação."
+        },
+        {
+          "id": "tec-7ef-03-ex2",
+          "prompt": "Qual característica é obrigatória para que a busca binária funcione corretamente?",
+          "options": [
+            "A lista estar ordenada.",
+            "A lista conter apenas números.",
+            "A lista ter menos de dez itens.",
+            "O valor procurado estar na primeira posição."
+          ],
+          "answer": 0,
+          "explanation": "A busca binária decide para qual metade ir comparando com o elemento do meio, o que só é válido se a lista estiver ordenada. O tamanho, o tipo de dado e a posição inicial do valor não são exigências do método."
+        }
+      ]
+    },
+    {
+      "id": "tec-7ef-04",
+      "title": "Lógica booleana: operadores E, OU, NÃO e tabelas-verdade",
+      "summary": "Na computação, muitas decisões dependem de valores que só podem ser **verdadeiros** ou **falsos**. Esses valores são chamados de booleanos e podem ser combinados por operadores lógicos: **E** (AND), **OU** (OR) e **NÃO** (NOT). A conjunção **E** só é verdadeira quando as duas partes são verdadeiras; a disjunção **OU** só é falsa quando as duas partes são falsas; e a negação **NÃO** inverte o valor lógico de uma afirmação. Uma **tabela-verdade** lista todas as combinações possíveis e o resultado de cada uma, ajudando a evitar erros de interpretação.\n\nEsses operadores aparecem o tempo todo na tecnologia. Nas condições de um programa, escrevemos `idade >= 12 E tem_ingresso` para exigir que os dois critérios sejam atendidos. Nos filtros de uma pesquisa, usar **E** restringe os resultados — por exemplo, \"jogo E gratuito E educativo\" —, enquanto **OU** amplia as possibilidades. A ordem de avaliação importa: primeiro resolvemos o **NÃO**, depois o **E** e por último o **OU**; parênteses alteram essa ordem. Dentro dos computadores, circuitos chamados portas lógicas aplicam essas mesmas regras para tomar decisões e processar informações.",
+      "formulas": [
+        "Conjunção (E / AND): verdadeira somente quando as duas proposições são verdadeiras.",
+        "Disjunção (OU / OR): falsa somente quando as duas proposições são falsas.",
+        "Negação (NÃO / NOT): inverte o valor lógico da proposição.",
+        "Ordem de avaliação: NÃO primeiro, depois E, por último OU; parênteses mudam a ordem.",
+        "Com n proposições, a tabela-verdade tem 2 elevado a n linhas."
+      ],
+      "examples": [
+        "Em uma pesquisa de jogos, \"gratuito E educativo\" exige que os resultados atendam às duas condições ao mesmo tempo. Já \"gratuito OU educativo\" inclui jogos que tenham pelo menos uma das características, ampliando os resultados.",
+        "A condição (idade >= 12) E (autorizado OU acompanhado) só é verdadeira quando a idade é suficiente e, além disso, a pessoa está autorizada ou acompanhada por um adulto."
+      ],
+      "keyPoints": [
+        "Proposições lógicas assumem apenas dois valores: verdadeiro ou falso.",
+        "E só é verdadeiro com duas partes verdadeiras; OU só é falso com duas partes falsas.",
+        "NÃO inverte o valor lógico de uma proposição.",
+        "Ordem: NÃO antes de E, e E antes de OU; parênteses têm prioridade.",
+        "Nos filtros, E restringe os resultados e OU amplia as possibilidades."
+      ],
+      "exercises": [
+        {
+          "id": "tec-7ef-04-ex1",
+          "prompt": "Qual é o único caso em que a expressão (A E B) é verdadeira?",
+          "options": [
+            "A verdadeira e B falsa.",
+            "A falsa e B verdadeira.",
+            "A e B verdadeiras.",
+            "A e B falsas."
+          ],
+          "answer": 2,
+          "explanation": "O operador E exige que as duas proposições sejam verdadeiras ao mesmo tempo. Se apenas uma delas for verdadeira, ou se ambas forem falsas, o resultado é falso."
+        },
+        {
+          "id": "tec-7ef-04-ex2",
+          "prompt": "Se A é verdadeiro e B é falso, qual é o valor lógico da expressão (NÃO A OU B)?",
+          "options": [
+            "Verdadeiro.",
+            "Falso.",
+            "Verdadeiro apenas se A também fosse falso.",
+            "Não é possível determinar sem conhecer o conteúdo de A e B."
+          ],
+          "answer": 1,
+          "explanation": "Como A é verdadeiro, NÃO A é falso; e B também é falso. A disjunção OU só é verdadeira se pelo menos uma das partes for verdadeira, então o resultado é falso. Basta o valor lógico das proposições, não o significado delas."
+        }
+      ]
     }
   ]
 }

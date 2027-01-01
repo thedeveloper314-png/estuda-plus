@@ -95,6 +95,104 @@
           "explanation": "Líquidos imiscíveis separam-se por decantação: o mais denso fica embaixo e o outro em cima; depois se abre a torneira ou se usa um funil de separação. Não é preciso ferver os líquidos, como na destilação, nem há sólidos para filtrar ou peneirar."
         }
       ]
+    },
+    {
+      "id": "qui-6ef-03",
+      "title": "Mudanças de estado físico e o comportamento das partículas",
+      "summary": "Sólidos, líquidos e gases diferem no arranjo das partículas. No sólido, elas ficam muito próximas e vibram em posições fixas, por isso a forma e o volume são constantes. No líquido, deslizam umas sobre as outras: o volume é fixo, mas a forma acompanha o recipiente. No gás, estão bem afastadas e se movem rapidamente, ocupando todo o espaço disponível. As mudanças de estado têm nomes próprios: fusão (sólido para líquido), solidificação (líquido para sólido), vaporização (líquido para gás), condensação ou liquefação (gás para líquido) e sublimação (sólido para gás diretamente).\n\nA vaporização pode ser lenta, a evaporação, que acontece na superfície em qualquer temperatura, ou rápida, a ebulição, com bolhas em todo o líquido. Durante o aquecimento, a temperatura fica constante enquanto durar a mudança de estado, pois o calor recebido é usado para afastar as partículas, não para esquentá-las mais. A massa se conserva em qualquer mudança de estado, mas o volume pode variar. Ao nível do mar, a água funde a 0 °C e ferve a 100 °C; em locais altos, a menor pressão faz a água ferver abaixo de 100 °C. Já a sublimação aparece na naftalina e no gelo-seco.",
+      "formulas": [
+        "Sólido: forma e volume fixos; líquido: volume fixo; gás: ocupa todo o recipiente",
+        "Fusão: sólido → líquido; solidificação: líquido → sólido",
+        "Vaporização: evaporação (lenta) ou ebulição (com bolhas)",
+        "Sublimação: sólido → gás, diretamente",
+        "Na água ao nível do mar: fusão a 0 °C e ebulição a 100 °C"
+      ],
+      "examples": [
+        "Um copo com gelo retirado do congelador a −10 °C e deixado sobre a mesa derrete. O gelo absorve calor do ambiente até atingir 0 °C e, durante a fusão, essa temperatura não sobe: o calor recebido serve para desorganizar as partículas. No fim, a massa de água líquida é igual à massa de gelo que derreteu.",
+        "Uma roupa molhada seca no varal mesmo em um dia fresco, bem abaixo de 100 °C. Isso é evaporação: as partículas mais energéticas da superfície da água escapam para o ar aos poucos. Vento e sol aceleram a secagem, mas não há bolhas no tecido, então não se trata de ebulição."
+      ],
+      "keyPoints": [
+        "Estados físicos diferem no arranjo e no movimento das partículas.",
+        "Nas mudanças de estado a massa se conserva, mas o volume pode variar.",
+        "Durante a fusão ou a ebulição a temperatura permanece constante.",
+        "A pressão altera os pontos de fusão e de ebulição.",
+        "Evaporação é lenta e ocorre na superfície; ebulição ocorre com bolhas em todo o líquido."
+      ],
+      "exercises": [
+        {
+          "id": "qui-6ef-03-ex1",
+          "prompt": "Ao retirar cubos de gelo do congelador e deixá-los em um copo na mesa, eles derretem. O que acontece com as partículas de água durante a fusão?",
+          "options": [
+            "Continuam presas nas mesmas posições, apenas ficando mais frias.",
+            "Absorvem energia e passam a se mover com mais liberdade, mantendo a massa total.",
+            "São destruídas e transformadas em ar.",
+            "Perdem calor espontaneamente para o ambiente."
+          ],
+          "answer": 1,
+          "explanation": "Na fusão, o gelo absorve calor do ambiente e as partículas que vibravam em posições fixas passam a deslizar umas sobre as outras, formando o líquido. A matéria não é destruída nem criada, então a massa se conserva. Dizer que o gelo perde calor espontaneamente contraria o sentido do fluxo de energia, que vai do ambiente mais quente para o gelo."
+        },
+        {
+          "id": "qui-6ef-03-ex2",
+          "prompt": "Em uma panela com água fervendo ao nível do mar, a temperatura permanece perto de 100 °C mesmo com o fogo alto. Qual é a melhor explicação?",
+          "options": [
+            "O calor extra é usado para transformar o líquido em vapor, e não para aumentar a temperatura.",
+            "O fogo não consegue aquecer a água depois que ela começa a ferver.",
+            "A água perde massa e, por isso, a temperatura cai.",
+            "A pressão dentro da panela fica igual a zero."
+          ],
+          "answer": 0,
+          "explanation": "Enquanto a ebulição acontece, a energia recebida é consumida na passagem do líquido para o gás, afastando as partículas, e a temperatura fica no patamar de ebulição. Se o fogo for desligado, a ebulição para, portanto o fogo continua fornecendo energia. A pressão dentro da panela não é zero: ela está aberta para o ar, à pressão atmosférica."
+        }
+      ]
+    },
+    {
+      "id": "qui-6ef-04",
+      "title": "Materiais do cotidiano: propriedades, origem e descarte",
+      "summary": "Os materiais que usamos têm propriedades diferentes porque são formados por partículas diferentes. Metais como ferro, alumínio e cobre têm brilho, conduzem bem eletricidade e calor, são duros, maleáveis e dúcteis. Vidro e cerâmica são rígidos, quebradiços e isolantes. Plásticos e borrachas são leves, moldáveis e também isolantes. Madeira e papel, feitos principalmente de celulose, são isolantes e queimam com facilidade. Dureza, condutibilidade, magnetismo, solubilidade e maleabilidade ajudam a escolher o material certo para cada função.\n\nOs materiais podem ser naturais, como madeira, algodão e couro, ou fabricados pela indústria a partir de recursos da natureza, como plásticos derivados do petróleo, aço e vidro. Depois do uso, o descarte importa: reduzir o consumo e reutilizar vêm antes de reciclar. A reciclagem exige separar os materiais na coleta seletiva (papel, plástico, vidro e metal), e nem todo material é reciclado na cidade. Pilhas, lâmpadas e eletrônicos contêm metais pesados e precisam de pontos de entrega especiais, pois não podem ir para o lixo comum.",
+      "formulas": [
+        "Metais: brilho, condutibilidade elétrica e térmica, maleabilidade e ductilidade",
+        "Plásticos e borrachas: leves, moldáveis e isolantes",
+        "Dureza, condutibilidade, magnetismo e solubilidade são propriedades dos materiais",
+        "Ordem de prioridade: reduzir → reutilizar → reciclar",
+        "Coleta seletiva: papel, plástico, vidro e metal"
+      ],
+      "examples": [
+        "Uma panela tem o corpo de alumínio e o cabo de plástico ou madeira. O alumínio conduz bem o calor e aquece os alimentos; o cabo é isolante térmico e protege a mão de quem segura. A escolha de cada material depende da propriedade necessária para a função.",
+        "Em uma cooperativa de reciclagem, um ímã ajuda a separar latas de aço das latas de alumínio. O aço é atraído pelo ímã, e o alumínio não. Depois, o alumínio é prensado e vendido para a indústria, que gasta menos energia ao reciclá-lo do que ao produzi-lo a partir do minério."
+      ],
+      "keyPoints": [
+        "Cada material é escolhido pela combinação de propriedades que apresenta.",
+        "Metais conduzem calor e eletricidade; plásticos, vidro e madeira são isolantes.",
+        "Materiais naturais são extraídos do ambiente; sintéticos são fabricados pela indústria.",
+        "Reduzir e reutilizar vêm antes de reciclar.",
+        "Pilhas, lâmpadas e eletrônicos exigem descarte especial por causa dos metais pesados."
+      ],
+      "exercises": [
+        {
+          "id": "qui-6ef-04-ex1",
+          "prompt": "Para fabricar o cabo de uma panela que não deve esquentar a mão de quem cozinha, qual propriedade é mais importante?",
+          "options": [
+            "Alta condutibilidade térmica.",
+            "Magnetismo forte.",
+            "Baixa condutibilidade térmica.",
+            "Alta solubilidade em água."
+          ],
+          "answer": 2,
+          "explanation": "O cabo precisa dificultar a passagem do calor do corpo quente da panela para a mão, por isso deve ser um isolante térmico, com baixa condutibilidade. Alta condutibilidade térmica é a propriedade do alumínio do corpo da panela, que justamente deve aquecer. Magnetismo e solubilidade não ajudam a impedir a condução de calor."
+        },
+        {
+          "id": "qui-6ef-04-ex2",
+          "prompt": "Ao separar latas usadas, uma pessoa aproxima um ímã e observa que só as latas de aço são atraídas. Qual propriedade explica essa separação?",
+          "options": [
+            "A densidade maior do alumínio.",
+            "O magnetismo do aço, que não está presente no alumínio.",
+            "A condutibilidade elétrica dos dois metais.",
+            "O ponto de fusão elevado do aço."
+          ],
+          "answer": 1,
+          "explanation": "O aço contém ferro e é atraído por um ímã, enquanto o alumínio não é magnético. Densidade, condutibilidade elétrica e ponto de fusão não explicam por que apenas um dos materiais é puxado pelo ímã. Por isso a imantação é útil para separar esses metais antes da reciclagem."
+        }
+      ]
     }
   ]
 }

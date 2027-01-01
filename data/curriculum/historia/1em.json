@@ -87,6 +87,102 @@
           "explanation": "A Peste Negra (1347–1351) matou milhões de pessoas na Europa, provocando escassez de mão de obra e conflitos entre camponeses e senhores. As Cruzadas foram dos séculos XI a XIII, a Revolução Francesa é de 1789 e a Queda de Constantinopla ocorreu em 1453."
         }
       ]
+    },
+    {
+      "id": "his-1em-03",
+      "title": "Revolução Inglesa: Parlamento, guerra civil e monarquia constitucional",
+      "summary": "No século XVII, a Inglaterra viveu uma das primeiras grandes revoluções da Era Moderna. Com a morte de Elizabeth I, em 1603, a dinastia dos **Stuart** assumiu o trono. Jaime I e seu filho **Carlos I** defendiam o direito divino dos reis e tentaram governar sem o Parlamento, criando impostos sem autorização dele. O confronto entre o rei e o Parlamento, dominado por proprietários e puritanos, levou à **guerra civil** (1642–1649). O exército parlamentarista, reorganizado como **New Model Army** e liderado por **Oliver Cromwell**, derrotou o rei, que foi executado em 1649 — fato inédito na Europa.\n\nA monarquia foi substituída pela República (Commonwealth), e depois Cromwell governou como Lorde Protetor até 1658. Em 1660, a monarquia foi restaurada com Carlos II, mas as tensões continuaram sob Jaime II. Em 1688, a **Revolução Gloriosa** levou ao trono Guilherme de Orange e Maria, com pouco derramamento de sangue, e em 1689 o **Bill of Rights** limitou os poderes do rei, afirmou a soberania do Parlamento e garantiu eleições livres e liberdades individuais. O pensador John Locke defendeu essas ideias. Nasceu ali uma **monarquia constitucional**, embora o voto continuasse restrito a poucos.",
+      "formulas": [
+        "Stuart (1603) × Parlamento: disputa sobre impostos e direito divino",
+        "Guerra civil (1642–1649) → execução de Carlos I → República e Protetorado de Cromwell",
+        "Restauração (1660) → Revolução Gloriosa (1688) → Bill of Rights (1689)",
+        "Bill of Rights: limites ao rei + soberania do Parlamento + eleições e liberdades"
+      ],
+      "examples": [
+        "Em 1628, o Parlamento obrigou Carlos I a aceitar a Petição de Direito, que proibia impostos sem consentimento parlamentar e prisões arbitrárias; o rei logo descumpriu o acordo.",
+        "O Bill of Rights (1689) estabeleceu que o rei não podia suspender leis nem criar impostos sem o Parlamento, princípio que influenciou as constituições liberais dos séculos seguintes."
+      ],
+      "keyPoints": [
+        "No século XVII, os reis Stuart entraram em conflito com o Parlamento por causa de impostos e religião.",
+        "A guerra civil (1642–1649) terminou com a execução de Carlos I e a República liderada por Cromwell.",
+        "A monarquia foi restaurada em 1660, mas o conflito continuou.",
+        "A Revolução Gloriosa (1688) e o Bill of Rights (1689) criaram uma monarquia constitucional.",
+        "O Parlamento ganhou soberania, mas o direito de voto continuou restrito a uma minoria."
+      ],
+      "exercises": [
+        {
+          "id": "his-1em-03-ex1",
+          "prompt": "O Bill of Rights, aprovado na Inglaterra em 1689, foi importante porque:",
+          "options": [
+            "Restaurou o direito divino dos reis e a cobrança de impostos sem o Parlamento",
+            "Instituiu o sufrágio universal, com voto para todos os homens e mulheres",
+            "Limitou os poderes do monarca e afirmou a soberania do Parlamento, lançando bases da monarquia constitucional",
+            "Aboliu o Parlamento e criou a República de Cromwell"
+          ],
+          "answer": 2,
+          "explanation": "O Bill of Rights proibiu o rei de suspender leis ou criar impostos sem o consentimento do Parlamento e garantiu eleições livres e liberdades individuais. Foi um marco da monarquia constitucional, mas o voto continuou restrito a proprietários, e a República de Cromwell havia terminado em 1660."
+        },
+        {
+          "id": "his-1em-03-ex2",
+          "prompt": "A guerra civil inglesa (1642–1649) opôs:",
+          "options": [
+            "A Inglaterra e a França na disputa pelo controle da América",
+            "Carlos I e suas forças contra o exército do Parlamento, liderado por Cromwell",
+            "Católicos e protestantes na Irlanda, sem relação com o rei inglês",
+            "A dinastia Tudor e os Stuart, após a morte de Elizabeth I"
+          ],
+          "answer": 1,
+          "explanation": "A guerra civil resultou do choque entre Carlos I, defensor do direito divino, e o Parlamento, que resistia aos impostos e às medidas religiosas do rei. O exército parlamentarista, a New Model Army, venceu sob o comando de Cromwell, e o rei foi executado em 1649."
+        }
+      ]
+    },
+    {
+      "id": "his-1em-04",
+      "title": "Mercantilismo e o sistema colonial atlântico",
+      "summary": "Entre os séculos XV e XVIII, os Estados europeus adotaram um conjunto de práticas econômicas conhecido como **mercantilismo**. Não havia um único modelo: Portugal e Espanha valorizavam a acumulação de metais preciosos (metalismo), a França de Colbert incentivava manufaturas e exportações, e a Inglaterra combinava comércio, navegação e companhias privilegiadas, como a Companhia das Índias Orientais. Em comum, havia a busca de **balança comercial favorável**, isto é, exportar mais do que importar, e o uso do poder do Estado para proteger e ampliar os negócios nacionais.\n\nNas colônias, esse sistema se organizou pelo **pacto colonial** (exclusivo metropolitano): a metrópole comprava matérias-primas baratas e vendia produtos manufaturados e pessoas escravizadas, proibindo o comércio com outras nações. O **comércio triangular** ligava Europa, África e América, levando manufaturas à África, pessoas escravizadas para as Américas e açúcar, tabaco e algodão à Europa. Os lucros desse comércio alimentaram a acumulação de capital que ajudaria a financiar a industrialização inglesa. No fim do século XVIII, o contrabando e as críticas liberais, como as de Adam Smith, e as independências coloniais abalaram esse sistema.",
+      "formulas": [
+        "Mercantilismo: metalismo + balança comercial favorável + intervenção do Estado + companhias de comércio",
+        "Pacto colonial (exclusivo metropolitano): colônia só negocia com a metrópole",
+        "Comércio triangular: manufaturas europeias → África; escravizados → América; açúcar e matérias-primas → Europa",
+        "Crítica liberal: Adam Smith, 'A Riqueza das Nações' (1776), defendia livre comércio"
+      ],
+      "examples": [
+        "Pelo pacto colonial, um produtor de açúcar no Brasil só podia vender sua produção a Portugal e comprar mercadorias de comerciantes portugueses; quem negociasse com ingleses ou holandeses praticava contrabando.",
+        "No comércio triangular, um navio inglês partia com tecidos e armas para a África, trocava-os por pessoas escravizadas, vendia-as na América e retornava com açúcar e tabaco, obtendo lucro em cada etapa."
+      ],
+      "keyPoints": [
+        "O mercantilismo foi um conjunto variado de práticas econômicas dos Estados absolutistas, não uma teoria única.",
+        "Suas metas incluíam acumular metais, manter balança comercial favorável e proteger a produção nacional.",
+        "O pacto colonial obrigava as colônias a comerciar apenas com sua metrópole.",
+        "O comércio triangular ligou Europa, África e América e gerou grandes lucros com a escravidão.",
+        "No fim do século XVIII, o contrabando, o liberalismo e as independências enfraqueceram o sistema colonial."
+      ],
+      "exercises": [
+        {
+          "id": "his-1em-04-ex1",
+          "prompt": "No contexto do Antigo Regime, o pacto colonial, ou exclusivo metropolitano, significava que:",
+          "options": [
+            "As colônias podiam comercializar livremente com qualquer país europeu",
+            "As colônias deviam comerciar exclusivamente com sua metrópole, vendendo matérias-primas e comprando produtos manufaturados",
+            "Os colonos participavam igualmente das decisões econômicas da metrópole",
+            "A metrópole proibia qualquer exploração de trabalho escravo nas colônias"
+          ],
+          "answer": 1,
+          "explanation": "O pacto colonial reservava à metrópole o papel de intermediária do comércio, garantindo matérias-primas baratas e mercado consumidor para seus produtos. O comércio com outras nações era considerado contrabando, e a escravidão foi amplamente usada nas colônias."
+        },
+        {
+          "id": "his-1em-04-ex2",
+          "prompt": "O chamado comércio triangular, típico do sistema colonial atlântico, envolvia:",
+          "options": [
+            "Rotas marítimas que ligavam Europa, África e América, trocando manufaturas por pessoas escravizadas e estas por produtos coloniais",
+            "O comércio direto entre Portugal e o Japão no século XIV",
+            "A troca de especiarias entre Veneza e o Império Bizantino",
+            "Um acordo entre França, Inglaterra e Estados Unidos no século XX"
+          ],
+          "answer": 0,
+          "explanation": "O comércio triangular percorria três continentes: manufaturas europeias iam para a África, pessoas escravizadas eram levadas à América e produtos coloniais, como açúcar e tabaco, voltavam à Europa. Foi um dos pilares econômicos do sistema colonial e da acumulação de capital europeia."
+        }
+      ]
     }
   ]
 }

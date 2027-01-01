@@ -102,6 +102,104 @@
           "explanation": "Desde 2010, o IDH do PNUD usa: (1) Saúde — expectativa de vida ao nascer; (2) Educação — anos de estudo esperados (crianças) e médios (adultos); (3) Renda — Renda Nacional Bruta per capita (PPP). A média geométrica penaliza desequilíbrios entre dimensões. O antigo IDH usava alfabetização e PIB pc."
         }
       ]
+    },
+    {
+      "id": "geo-prevest-03",
+      "title": "Geografia da saúde: determinantes socioambientais, saneamento e pandemias",
+      "summary": "A **geografia da saúde** estuda como as doenças e os serviços de saúde se distribuem pelo espaço e como fatores sociais e ambientais influenciam essa distribuição. Renda, escolaridade, moradia, saneamento básico, alimentação, trabalho e qualidade do ar e da água são **determinantes sociais da saúde**: populações mais pobres e com pior infraestrutura adoecem mais e vivem menos. É importante distinguir **endemia** (doença constante em uma área, como a malária na Amazônia), **epidemia** (aumento acima do esperado de casos, como surtos de dengue) e **pandemia** (disseminação global, como a covid-19).\n\nO espaço geográfico ajuda a explicar várias doenças. Vetores como o mosquito Aedes aegypti proliferam em cidades com abastecimento irregular de água, criadouros e calor; enchentes favorecem a leptospirose; a falta de esgoto facilita doenças diarreicas; a poluição do ar agrava problemas respiratórios. O Brasil vive uma **transição epidemiológica** com dupla carga: doenças infecciosas e negligenciadas convivem com crônicas, como diabetes e hipertensão. O **SUS** (Lei 8.080/1990) é universal e descentralizado, e a prevenção exige vigilância em saúde, saneamento e políticas intersetoriais, considerando a relação entre saúde humana, animal e ambiental.",
+      "formulas": [
+        "Determinantes da saúde: renda, educação, moradia, saneamento, alimentação, trabalho, ar e água",
+        "Endemia (constante em uma área) × epidemia (surto acima do esperado) × pandemia (escala global)",
+        "Brasil: transição epidemiológica com dupla carga — doenças infecciosas/negligenciadas e crônicas",
+        "Saneamento é saúde: esgoto e água tratada reduzem diarreias e cólera; enchentes favorecem leptospirose",
+        "SUS (Lei 8.080/1990): universal, integral, descentralizado e com participação social; vigilância em saúde e abordagem One Health"
+      ],
+      "examples": [
+        "O Aedes aegypti, transmissor da dengue, zika e chikungunya, deposita seus ovos em água limpa parada. Em bairros sem abastecimento regular, moradores armazenam água em caixas e tambores mal tampados, criando criadouros e aumentando os surtos no verão.",
+        "A pandemia de covid-19 mostrou como a mobilidade global e as desigualdades locais se combinam: o vírus chegou rapidamente a todos os continentes, mas a letalidade foi maior onde faltavam leitos, acesso à saúde e condições de isolamento. Vacinação e vigilância genômica tornaram-se temas geopolíticos."
+      ],
+      "keyPoints": [
+        "A geografia da saúde relaciona distribuição de doenças e serviços com condições sociais e ambientais.",
+        "Endemia, epidemia e pandemia descrevem escalas diferentes de ocorrência de uma doença.",
+        "Saneamento, moradia e renda são determinantes centrais da saúde da população.",
+        "O Brasil enfrenta dupla carga de doenças infecciosas e crônicas.",
+        "O SUS é universal e descentralizado; prevenção exige vigilância, saneamento e abordagem One Health."
+      ],
+      "exercises": [
+        {
+          "id": "geo-prevest-03-ex1",
+          "prompt": "A leptospirose torna-se mais frequente após enchentes porque:",
+          "options": [
+            "O mosquito transmissor se reproduz apenas em água de enchente",
+            "A água parada aumenta a produção de vitamina D na pele",
+            "A urina de ratos contaminada se mistura à água da inundação e penetra pela pele e mucosas",
+            "O calor das enchentes mata as bactérias benéficas do corpo humano"
+          ],
+          "answer": 2,
+          "explanation": "A bactéria Leptospira vive nos rins de roedores e é eliminada na urina. Durante enchentes, a água contaminada mistura-se à lama e entra no corpo por pequenas feridas ou mucosas. Evitar contato com água de inundação e usar botas e luvas são medidas de proteção."
+        },
+        {
+          "id": "geo-prevest-03-ex2",
+          "prompt": "Sobre o Sistema Único de Saúde (SUS), é correto afirmar que:",
+          "options": [
+            "Atende apenas trabalhadores que contribuem com a previdência",
+            "É universal e descentralizado, com gestão compartilhada entre União, estados e municípios e participação social",
+            "Foi criado pela Constituição de 1988 apenas para atendimentos de emergência",
+            "Prioriza exclusivamente a medicina privada e os planos de saúde"
+          ],
+          "answer": 1,
+          "explanation": "A Constituição de 1988 e a Lei 8.080/1990 criaram o SUS como sistema universal, integral e gratuito, com gestão descentralizada (União, estados e municípios) e controle social por meio dos conselhos e conferências de saúde. Ele não se restringe a trabalhadores contribuintes nem a emergências."
+        }
+      ]
+    },
+    {
+      "id": "geo-prevest-04",
+      "title": "Colonialismo, imperialismo e descolonização: a formação do espaço mundial",
+      "summary": "Entre os séculos XV e XVI, a **expansão marítima** europeia ligou continentes e inaugurou o **colonialismo mercantilista**: Espanha e Portugal dividiram áreas de influência pelo Tratado de Tordesilhas (1494) e exploraram a América, a África e a Ásia em busca de especiarias, metais preciosos e produtos tropicais. Nas Américas, implantaram a plantation, a escravidão e a extração de prata e ouro; na África, o tráfico de escravizados desorganizou sociedades; na Ásia, o domínio europeu combinou entrepostos comerciais e controle de rotas.\n\nNo século XIX, a industrialização estimulou o **imperialismo**: as potências europeias buscaram matérias-primas, mercados consumidores e áreas de influência. A Conferência de Berlim (1884–1885) partilhou a África com fronteiras artificiais, enquanto potências como Reino Unido, França, Bélgica e Alemanha ampliaram seus impérios e os Estados Unidos e o Japão emergiram como novas forças. Após a Segunda Guerra Mundial, o **processo de descolonização** levou à independência da Índia (1947), da Argélia (1962) e de Angola e Moçambique (1975), entre outros países. Seus legados incluem dependência econômica, conflitos fronteiriços e o conceito de **neocolonialismo**.",
+      "formulas": [
+        "Expansão marítima (séc. XV–XVI): Tordesilhas (1494), busca de especiarias e metais preciosos",
+        "Colonialismo mercantilista: plantation, escravidão, exclusivo comercial e extração de recursos",
+        "Imperialismo (séc. XIX): busca de matérias-primas, mercados e áreas de influência; Conferência de Berlim (1884–1885)",
+        "Descolonização (pós-1945): Índia (1947), Argélia (1962), Angola e Moçambique (1975); Conferência de Bandung (1955)",
+        "Legados: fronteiras artificiais, dependência econômica, subdesenvolvimento, neocolonialismo e conflitos"
+      ],
+      "examples": [
+        "A Índia conquistou a independência do Reino Unido em 1947, após décadas de resistência liderada por Gandhi e pelo Congresso Nacional Indiano. A partilha do território criou Índia e Paquistão e provocou milhões de deslocados e violência entre comunidades.",
+        "Angola e Moçambique tornaram-se independentes de Portugal em 1975, depois de guerras de libertação. Os novos países herdaram economias voltadas à exportação de matérias-primas e enfrentaram longas guerras civis alimentadas por disputas internas e interesses externos."
+      ],
+      "keyPoints": [
+        "A expansão marítima e o mercantilismo integraram o mundo sob domínio europeu.",
+        "O imperialismo do século XIX foi impulsionado pela industrialização e partilhou a África na Conferência de Berlim.",
+        "A descolonização após 1945 criou novos Estados na Ásia e na África, mas manteve dependências econômicas.",
+        "Fronteiras artificiais e economias baseadas em commodities ajudam a explicar conflitos atuais.",
+        "O neocolonialismo descreve a continuidade da dependência econômica após a independência política."
+      ],
+      "exercises": [
+        {
+          "id": "geo-prevest-04-ex1",
+          "prompt": "A Conferência de Berlim (1884–1885) teve como consequência para a África:",
+          "options": [
+            "A criação de uma federação democrática de Estados africanos",
+            "A partilha do continente entre potências europeias, com fronteiras definidas sem respeitar povos e territórios históricos",
+            "O fim imediato do tráfico de escravizados em todo o mundo",
+            "A industrialização autônoma e acelerada de todo o continente"
+          ],
+          "answer": 1,
+          "explanation": "Na Conferência de Berlim, as potências europeias estabeleceram regras para a ocupação da África e dividiram o território com base em seus interesses, ignorando limites étnicos e históricos. Essas fronteiras artificiais deixaram tensões que persistem até hoje."
+        },
+        {
+          "id": "geo-prevest-04-ex2",
+          "prompt": "O termo neocolonialismo é usado para descrever:",
+          "options": [
+            "A volta da escravidão nas colônias europeias no século XXI",
+            "A independência política acompanhada de autonomia tecnológica e financeira",
+            "Situações em que países continuam economicamente dependentes de antigas metrópoles, por meio de comércio desigual, dívidas e investimentos",
+            "A criação de impérios coloniais na Antiguidade, como o romano"
+          ],
+          "answer": 2,
+          "explanation": "O neocolonialismo ocorre quando a independência política não vem acompanhada de autonomia econômica: antigos territórios seguem exportando matérias-primas e importando produtos industrializados, além de dependerem de empréstimos e investimentos externos. É uma relação de dominação indireta, diferente do colonialismo clássico."
+        }
+      ]
     }
   ]
 }

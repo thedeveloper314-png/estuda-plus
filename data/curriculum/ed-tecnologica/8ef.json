@@ -97,6 +97,102 @@
           "explanation": "O cifrão antes da coluna e da linha ($E$1) cria uma referência absoluta, que não muda ao copiar a fórmula para baixo. Sem o cifrão, E1 passaria a E2, E3 e assim por diante."
         }
       ]
+    },
+    {
+      "id": "tec-8ef-03",
+      "title": "Acessibilidade digital: tecnologia para todas as pessoas",
+      "summary": "Acessibilidade digital é o conjunto de práticas que garante que todas as pessoas consigam perceber, entender, navegar e usar sites, aplicativos e documentos, incluindo quem tem deficiência visual, auditiva, física ou intelectual. Na prática, isso aparece em detalhes simples: descrever imagens com texto alternativo, escolher cores com bom contraste, oferecer legendas e transcrições em vídeos, permitir a navegação pelo teclado e usar títulos e listas organizados. Leitores de tela, por exemplo, dependem de uma estrutura bem marcada para anunciar o conteúdo na ordem correta.\n\nAs diretrizes internacionais de acessibilidade, conhecidas pela sigla WCAG, organizam essas recomendações em quatro princípios: perceptível, operável, compreensível e robusto. No Brasil, a Lei Brasileira de Inclusão (Lei nº 13.146/2015) também trata do acesso à informação e à comunicação. Um ponto importante é que a acessibilidade beneficia todo mundo: legendas ajudam quem assiste em local barulhento, e textos claros facilitam a leitura de qualquer pessoa. Ao criar um trabalho, uma apresentação ou uma página, pensar em quem pode ter dificuldades não é favor, e sim parte de um bom projeto.",
+      "formulas": [
+        "Acessibilidade: garantir que todas as pessoas consigam perceber, entender, navegar e operar a tecnologia.",
+        "Princípios WCAG: perceptível, operável, compreensível e robusto.",
+        "Imagem informativa precisa de texto alternativo; vídeo precisa de legenda e, se possível, audiodescrição.",
+        "Lei Brasileira de Inclusão (Lei nº 13.146/2015): garante acessibilidade também no ambiente digital."
+      ],
+      "examples": [
+        "Ao publicar o gráfico de livros lidos por turma na página da escola, um estudante escreve no atributo alt uma descrição objetiva, como \"Gráfico de barras com o número de livros lidos por turma\".",
+        "Um vídeo de aula recebe legenda e transcrição, permitindo que pessoas surdas acompanhem o conteúdo e que qualquer aluno reveja a explicação em um local silencioso."
+      ],
+      "keyPoints": [
+        "Acessibilidade garante que todas as pessoas usem a tecnologia, com ou sem deficiência.",
+        "Imagens informativas precisam de texto alternativo; vídeos precisam de legenda e transcrição.",
+        "Contraste, tamanho de fonte e navegação por teclado facilitam o uso.",
+        "A WCAG organiza a acessibilidade em perceptível, operável, compreensível e robusto.",
+        "A Lei Brasileira de Inclusão (nº 13.146/2015) apoia o acesso à informação e à comunicação."
+      ],
+      "exercises": [
+        {
+          "id": "tec-8ef-03-ex1",
+          "prompt": "Uma professora vai publicar no site da escola um gráfico sobre o consumo de água. Qual atitude atende a boas práticas de acessibilidade?",
+          "options": [
+            "Usar cores parecidas para todas as barras.",
+            "Inserir a imagem sem descrição, pois o visual já explica tudo.",
+            "Escrever um texto alternativo com os dados principais do gráfico.",
+            "Colocar o gráfico em um formato que não aceita leitura de tela."
+          ],
+          "answer": 2,
+          "explanation": "O texto alternativo permite que leitores de tela e pessoas com baixa visão acessem a informação principal do gráfico. Cores sem contraste e ausência de descrição dificultam a compreensão de quem não enxerga a imagem."
+        },
+        {
+          "id": "tec-8ef-03-ex2",
+          "prompt": "Além de legendas em vídeos, qual recurso ajuda principalmente pessoas com deficiência visual a compreender uma imagem publicada em um site?",
+          "options": [
+            "Texto alternativo descritivo.",
+            "Fonte decorativa maior.",
+            "Animação piscando.",
+            "Fundo com mais cores."
+          ],
+          "answer": 0,
+          "explanation": "O texto alternativo é lido por leitores de tela e descreve o conteúdo da imagem. Fonte decorativa, animações piscando e excesso de cores não informam o que a imagem mostra e ainda podem atrapalhar pessoas com sensibilidade visual."
+        }
+      ]
+    },
+    {
+      "id": "tec-8ef-04",
+      "title": "Robótica educacional: sensores, atuadores e loops de controle",
+      "summary": "Robótica educacional é a área que constrói máquinas capazes de perceber o ambiente e agir de acordo com ele. Todo robô simples segue o mesmo esquema: **sensores** captam informações, como luz, distância, temperatura, toque ou umidade; uma **placa controladora** executa o programa e toma decisões; e **atuadores** transformam os comandos em ação, movimentando motores, acendendo LEDs ou emitindo sons. Sensores são, portanto, entradas; atuadores são saídas; e o programa é o processamento que liga um ao outro.\n\nO funcionamento geral costuma seguir um **loop de controle**: ler o sensor, comparar o valor com um limite e acionar o atuador adequado, repetindo o ciclo continuamente. Um carrinho que segue uma linha, por exemplo, verifica se o sensor ainda detecta o traço escuro; se não detecta, ajusta a direção das rodas. Para que o comportamento seja previsível, é importante testar cada parte separadamente, conferir as ligações elétricas, cuidar da bateria e evitar curtos-circuitos. Simuladores e maquetes permitem experimentar o algoritmo antes de montar o robô físico, economizando componentes e tempo.",
+      "formulas": [
+        "Robô: sensores (entrada) → controlador (processamento) → atuadores (saída).",
+        "Loop de controle: ler o sensor → comparar com um limite → decidir → acionar o atuador → repetir.",
+        "SE distância < 20 cm ENTÃO parar e dar ré SENÃO seguir em frente.",
+        "Sensores convertem grandezas do ambiente em sinais elétricos; atuadores convertem comandos em movimento, luz ou som."
+      ],
+      "examples": [
+        "Em uma horta automatizada, um sensor de umidade mede o solo. Se a leitura ficar abaixo de um limite, o programa liga a bomba por alguns segundos e depois desliga, evitando desperdício de água.",
+        "Um robô seguidor de linha usa dois sensores de luz apontados para o chão: quando um deles deixa de detectar a faixa escura, o controlador reduz a velocidade de uma roda para corrigir o rumo."
+      ],
+      "keyPoints": [
+        "Robôs combinam sensores (entrada), controlador (processamento) e atuadores (saída).",
+        "O loop de controle lê o sensor, compara com um limite, decide e aciona.",
+        "Sensores convertem grandezas do ambiente em sinais elétricos.",
+        "Motores, servos, LEDs e buzzers são exemplos de atuadores.",
+        "Testar por partes e cuidar da alimentação evita danos aos componentes."
+      ],
+      "exercises": [
+        {
+          "id": "tec-8ef-04-ex1",
+          "prompt": "Em um projeto de robótica com sensor de umidade do solo e bomba d'água, qual componente atua como ATUADOR?",
+          "options": [
+            "Sensor de umidade",
+            "Placa controladora",
+            "Bomba d'água",
+            "Bateria"
+          ],
+          "answer": 2,
+          "explanation": "A bomba é o atuador porque transforma o comando do controlador em uma ação no mundo físico: bombear água. O sensor é a entrada, a placa processa as informações e a bateria apenas fornece energia."
+        },
+        {
+          "id": "tec-8ef-04-ex2",
+          "prompt": "Um robô com sensor ultrassônico deve parar quando um obstáculo estiver a menos de 20 cm. Qual trecho de pseudocódigo descreve corretamente essa regra?",
+          "options": [
+            "SE distancia < 20 ENTÃO parar SENÃO seguir",
+            "SE distancia > 20 ENTÃO parar SENÃO seguir",
+            "ENQUANTO distancia > 20: parar",
+            "distancia = 20; seguir sempre"
+          ],
+          "answer": 0,
+          "explanation": "A condição distancia < 20 identifica corretamente a proximidade perigosa e manda parar; caso contrário, o robô segue. Inverter o sinal da comparação faria o robô parar quando o caminho está livre e seguir quando há obstáculo."
+        }
+      ]
     }
   ]
 }

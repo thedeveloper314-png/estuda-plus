@@ -85,6 +85,104 @@
           "explanation": "O imperativo negativo de 'tú' é 'no' + presente de subjuntivo: 'No comas la fruta.' (Não coma a fruta). 'No comes' é presente do indicativo negado e 'no comer' é infinitivo."
         }
       ]
+    },
+    {
+      "id": "esp-2em-03",
+      "title": "Oraciones condicionales: si llueve, me quedo; si pudiera, viajaría",
+      "summary": "As **orações condicionais** expressam uma condição para que algo aconteça. No **primeiro tipo** (real ou provável), usamos *si + presente de indicativo* + presente, futuro ou imperativo: *Si llueve, me quedo en casa* (Se chove, fico em casa); *Si tienes tiempo, ven con nosotros* (Se você tiver tempo, venha conosco); *Si estudias, aprobarás* (Se estudar, você vai passar). O presente também pode indicar futuro nesse tipo de frase: *Si termino temprano, voy al cine*.\n\nNo **segundo tipo** (hipotético, pouco provável ou contrário à realidade), usamos *si + imperfecto de subjuntivo* + condicional simple: *Si tuviera dinero, viajaría por el mundo* (Se eu tivesse dinheiro, viajaria pelo mundo); *Si fuera tú, hablaría con ella* (Se eu fosse você, falaria com ela); *Si pudiéramos, iríamos a la playa*. As formas do imperfecto de subjuntivo são *-ara/-iera*: *hablara, comiera, viviera, tuviera, pudiera, fuera, hiciera, dijera*. Regra de ouro: nunca use *si + condicional* nem *si + futuro* — não existe *Si tendría* nem *Si lloverá*. Para conselhos, *Si yo fuera tú...* é uma fórmula muito útil.",
+      "formulas": [
+        "Tipo 1 (real): Si + presente de indicativo, + presente / futuro / imperativo",
+        "Si llueve, me quedo. / Si estudias, aprobarás. / Si tienes tiempo, ven.",
+        "Tipo 2 (hipotético): Si + imperfecto de subjuntivo, + condicional simple",
+        "Si tuviera dinero, viajaría. / Si fuera tú, hablaría con ella.",
+        "Imperfecto de subjuntivo: -ara (hablara) / -iera (comiera, viviera); tuviera, pudiera, fuera, hiciera"
+      ],
+      "examples": [
+        "'Si mañana hace sol, iremos a la playa.' — Se amanhã fizer sol, iremos à praia. A condição é real: 'si + presente', e a consequência pode ir no futuro.",
+        "'Si tuviera más tiempo, aprendería a tocar la guitarra.' — Se eu tivesse mais tempo, aprenderia a tocar violão. Hipótese pouco provável: 'si + imperfecto de subjuntivo' + condicional."
+      ],
+      "keyPoints": [
+        "Condição real: si + presente → presente, futuro ou imperativo.",
+        "Hipótese: si + imperfecto de subjuntivo (-ara/-iera) → condicional (-ía).",
+        "Nunca use condicional nem futuro imediatamente depois de 'si'.",
+        "Si fuera tú... / Si tuviera... são muito usados para dar conselhos e hipóteses.",
+        "Si + presente pode ter valor de futuro: Si termino temprano, voy contigo."
+      ],
+      "exercises": [
+        {
+          "id": "esp-2em-03-ex1",
+          "prompt": "Complete: 'Si ___ (tener) más dinero, ___ (viajar) a España.'",
+          "options": [
+            "tengo / viajaría",
+            "tendría / viajaba",
+            "tuviera / viajaría",
+            "tuviera / viajará"
+          ],
+          "answer": 2,
+          "explanation": "A frase é uma hipótese: usamos 'si + imperfecto de subjuntivo' ('tuviera') + condicional simples ('viajaría'). 'Tendría' não pode vir depois de 'si', 'tengo' seria condição real e 'viajará' é futuro."
+        },
+        {
+          "id": "esp-2em-03-ex2",
+          "prompt": "Qual frase está correta?",
+          "options": [
+            "Si estudiarás, aprobarás.",
+            "Si llueve, me quedo en casa.",
+            "Si tendría tiempo, iría al gimnasio.",
+            "Si fuera tú, hablo con ella."
+          ],
+          "answer": 1,
+          "explanation": "'Si llueve, me quedo en casa' segue a estrutura real: si + presente, + presente. As outras opções erram porque usam futuro ou condicional depois de 'si' ('estudiarás', 'tendría') ou misturam 'fuera' (hipótese) com 'hablo' (presente)."
+        }
+      ]
+    },
+    {
+      "id": "esp-2em-04",
+      "title": "Fiestas y tradiciones del mundo hispánico: celebrar y contar culturas",
+      "summary": "O mundo hispânico tem **fiestas y tradiciones** muito variadas. Na Espanha, destacam-se as *Fallas de Valencia* (em março, com monumentos de papelão que são queimados), a *Feria de Abril* de Sevilha, os *Sanfermines* de Pamplona (em julho) e o *Carnaval de Cádiz*. Na América Latina, o *Día de los Muertos* no México (1 e 2 de novembro) é uma festa em que as famílias lembram seus mortos com altares, flores e comidas típicas; o *Carnaval de Barranquilla* (Colômbia) e o *de Oruro* (Bolívia) são patrimônios culturais; o *Inti Raymi*, no Peru, celebra o sol em junho.\n\nHá também datas comemorativas ligadas à independência: o *16 de septiembre* no México, o *18 de septiembre* no Chile e o *28 de julio* no Peru. O *12 de octubre* é o *Día de la Hispanidad*. Costumes do dia a dia fazem parte da cultura: *la sobremesa* (conversar à mesa depois de comer), *las tapas*, *el mate* (bebida típica da Argentina, Uruguai e Paraguai), *la siesta* e o *flamenco*. Para falar de festas, use *se celebra*, *tiene lugar*, *la gente baila* e *se reúnen*. Exemplo: *En México, el Día de los Muertos se celebra en noviembre y las familias adornan los altares con flores*.",
+      "formulas": [
+        "Fiestas de España: Fallas (Valencia), Feria de Abril (Sevilla), Sanfermines (Pamplona), Carnaval (Cádiz)",
+        "América: Día de los Muertos (México, 1–2 de noviembre), Inti Raymi (Peru, junio), Carnavales de Barranquilla y Oruro",
+        "Fiestas patrias: México (16 de septiembre), Chile (18 de septiembre), Peru (28 de julio)",
+        "12 de octubre: Día de la Hispanidad / Día de la Raza",
+        "Tradiciones: la sobremesa, las tapas, el mate, la siesta, el flamenco"
+      ],
+      "examples": [
+        "'En México, el Día de los Muertos se celebra el 1 y el 2 de noviembre.' — No México, o Dia dos Mortos é celebrado em 1º e 2 de novembro. 'Se celebra' é uma forma impessoal muito usada para falar de festas.",
+        "'El 18 de septiembre, los chilenos celebran sus Fiestas Patrias con música y bailes típicos.' — Em 18 de setembro, os chilenos celebram suas Festas Pátrias com música e danças típicas. Em espanhol, os meses vão com letra minúscula."
+      ],
+      "keyPoints": [
+        "Día de los Muertos (México, 1–2 de novembro) e Inti Raymi (Peru, junho) são festas importantes.",
+        "Fallas, Feria de Abril e Sanfermines acontecem na Espanha.",
+        "Fiestas patrias: México 16/9; Chile 18/9; Peru 28/7.",
+        "12 de octubre: Día de la Hispanidad em todo o mundo hispânico.",
+        "Costumes: la sobremesa, las tapas, el mate, la siesta, el flamenco."
+      ],
+      "exercises": [
+        {
+          "id": "esp-2em-04-ex1",
+          "prompt": "Em qual país e em qual data se celebra o 'Día de los Muertos' com altares e flores para os mortos?",
+          "options": [
+            "México, em 1 e 2 de novembro.",
+            "Peru, em 28 de julho.",
+            "Chile, em 18 de setembro.",
+            "Espanha, em março."
+          ],
+          "answer": 0,
+          "explanation": "O 'Día de los Muertos' é celebrado no México nos dias 1 e 2 de novembro. As outras datas correspondem ao Peru (Fiestas Patrias), ao Chile (Fiestas Patrias) e às Fallas de Valência, na Espanha."
+        },
+        {
+          "id": "esp-2em-04-ex2",
+          "prompt": "Qual frase está correta sobre uma festa hispânica?",
+          "options": [
+            "El Día de los Muertos se celebran en noviembre en México.",
+            "El Día de los Muertos celebrar en noviembre en México.",
+            "El Día de los Muertos es celebra en noviembre en México.",
+            "El Día de los Muertos se celebra en noviembre en México."
+          ],
+          "answer": 3,
+          "explanation": "A forma correta é 'se celebra', com o verbo no singular, porque concorda com 'el Día de los Muertos'. 'Se celebran' está no plural e 'celebrar' e 'es celebra' são formas inadequadas nessa estrutura."
+        }
+      ]
     }
   ]
 }

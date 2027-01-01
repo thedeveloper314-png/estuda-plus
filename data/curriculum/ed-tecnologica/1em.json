@@ -97,6 +97,103 @@
           "explanation": "A soma das idades é 12 + 14 + 14 + 15 + 20 = 75. Dividindo pela quantidade de participantes, 75 ÷ 5 = 15 anos. A moda é 14 e a mediana também é 14, mas a média é 15."
         }
       ]
+    },
+    {
+      "id": "tec-1em-03",
+      "title": "Arrays, objetos e JSON em JavaScript: organizando coleções de dados",
+      "summary": "Com JavaScript, é comum precisar guardar vários valores ao mesmo tempo. Para isso existem os **arrays**, listas ordenadas em que cada item é acessado por um índice que começa em 0. Em `let notas = [8, 6, 10];`, `notas[0]` vale 8, `notas.length` é 3 e `notas.push(9)` acrescenta um item ao final. Para percorrer a lista, usamos laços como `for...of`, e métodos funcionais como `map`, `filter` e `reduce` permitem transformar, selecionar e resumir valores sem alterar o array original.\n\nJá os **objetos** representam entidades com várias características, usando pares de chave e valor: `{ nome: \"Ana\", nota: 8 }`. O acesso pode ser feito por ponto (`aluno.nome`) ou por colchetes (`aluno[\"nome\"]`). É muito comum criar arrays de objetos, como uma lista de estudantes, e filtrar aqueles com nota maior ou igual a 7. Para trocar dados entre programas e servidores, usa-se o **JSON**, um formato em texto com aspas duplas nas chaves e nos textos. `JSON.stringify(objeto)` gera texto a partir de um objeto, e `JSON.parse(texto)` faz o caminho inverso.",
+      "formulas": [
+        "Array: lista ordenada acessada por índice (começa em 0); arr.length informa o tamanho.",
+        "Objeto: pares chave: valor acessados por obj.chave ou obj['chave'].",
+        "map transforma, filter seleciona e reduce resume — sem alterar o array original.",
+        "JSON: texto com chaves e strings entre aspas duplas; JSON.parse(texto) vira objeto, JSON.stringify(objeto) vira texto."
+      ],
+      "examples": [
+        "Lista de alunos em um array de objetos: `const alunos = [{ nome: 'Ana', nota: 8 }, { nome: 'Bia', nota: 5 }];`. Assim, `alunos[0].nome` devolve 'Ana' e `alunos.length` devolve 2.",
+        "Para selecionar os aprovados: `const aprovados = alunos.filter(a => a.nota >= 7);`. O resultado é um novo array só com os objetos que satisfazem a condição, e `aprovados.map(a => a.nome)` devolve apenas os nomes."
+      ],
+      "keyPoints": [
+        "Arrays guardam listas ordenadas e são acessados por índice a partir do 0.",
+        "Objetos guardam pares chave-valor e são acessados por ponto ou colchetes.",
+        "map transforma, filter seleciona e reduce resume sem modificar o array original.",
+        "JSON é um formato de texto com aspas duplas nas chaves e nos valores textuais.",
+        "JSON.parse converte texto em objeto; JSON.stringify faz o contrário."
+      ],
+      "exercises": [
+        {
+          "id": "tec-1em-03-ex1",
+          "prompt": "Considere `const cores = ['azul', 'verde', 'vermelho'];`. Qual expressão devolve o valor 'vermelho'?",
+          "options": [
+            "cores[0]",
+            "cores[1]",
+            "cores[2]",
+            "cores.length"
+          ],
+          "answer": 2,
+          "explanation": "Os índices de um array começam em 0, então 'azul' está em cores[0], 'verde' em cores[1] e 'vermelho' em cores[2]. cores.length vale 3, que é o tamanho do array, não um elemento."
+        },
+        {
+          "id": "tec-1em-03-ex2",
+          "prompt": "Um servidor envia o texto `{\"nome\":\"Lia\",\"idade\":14}`. Qual comando transforma esse texto em um objeto JavaScript utilizável?",
+          "options": [
+            "JSON.stringify(texto)",
+            "JSON.parse(texto)",
+            "texto.toString()",
+            "JSON.object(texto)"
+          ],
+          "answer": 1,
+          "explanation": "JSON.parse lê uma string no formato JSON e devolve o objeto JavaScript correspondente. JSON.stringify faz o processo inverso, e JSON.object não existe na linguagem."
+        }
+      ]
+    },
+    {
+      "id": "tec-1em-04",
+      "title": "Desenvolvimento web: HTML semântico, CSS responsivo e acessibilidade",
+      "summary": "Uma página web é construída com três camadas: **HTML**, que organiza o conteúdo e a estrutura; **CSS**, que define aparência, cores, espaçamentos e layout; e **JavaScript**, que adiciona comportamento e interatividade. O HTML moderno usa **tags semânticas**, como `header`, `nav`, `main`, `section`, `article` e `footer`, para que navegadores e leitores de tela entendam a função de cada área. Também são essenciais atributos como `alt` nas imagens, `lang=\"pt-BR\"` no documento e a associação entre `label` e `input` nos formulários.\n\nO CSS seleciona elementos por tag, classe (`.destaque`) ou identificador (`#menu`) e trabalha com o modelo de caixa: conteúdo, `padding`, `border` e `margin`. Ferramentas como Flexbox e Grid distribuem os elementos, e as **media queries** adaptam o layout ao tamanho da tela, preferencialmente partindo do celular para telas maiores. Para que a página seja acessível e agradável, verifique contraste de cores, tamanho legível de fonte, foco visível para navegação por teclado e imagens com descrição. Um bom site começa pela estrutura e pelo conteúdo; o visual deve ajudar a entender, não competir com a informação.",
+      "formulas": [
+        "HTML estrutura, CSS estiliza e JavaScript dá comportamento à página.",
+        "Tags semânticas: header, nav, main, section, article, aside e footer.",
+        "Seletor CSS: tag, .classe ou #id; modelo de caixa = conteúdo + padding + border + margin.",
+        "Imagem: <img src='foto.jpg' alt='descrição'>; campo: <label for='nome'> ligado a <input id='nome'>.",
+        "Layout responsivo: meta viewport, unidades flexíveis e media queries."
+      ],
+      "examples": [
+        "Estrutura semântica: `<header><h1>Clube de Ciências</h1></header>`, `<nav>` com os links do menu, `<main>` com o conteúdo principal e `<footer>` com os créditos. Cada área fica identificada por sua função.",
+        "Para adaptar o layout, uma regra CSS pode aplicar `display: flex` a uma seção e usar `@media (max-width: 600px)` para empilhar os itens em telas pequenas."
+      ],
+      "keyPoints": [
+        "HTML cuida da estrutura, CSS da apresentação e JavaScript do comportamento.",
+        "Tags semânticas descrevem o papel de cada área da página.",
+        "O modelo de caixa soma conteúdo, padding, borda e margem.",
+        "Media queries e unidades flexíveis adaptam o layout ao tamanho da tela.",
+        "alt em imagens, label em campos e foco visível melhoram a acessibilidade."
+      ],
+      "exercises": [
+        {
+          "id": "tec-1em-04-ex1",
+          "prompt": "Qual tag HTML é mais adequada para envolver o menu principal de navegação de um site?",
+          "options": [
+            "<nav>",
+            "<footer>",
+            "<img>",
+            "<strong>"
+          ],
+          "answer": 0,
+          "explanation": "A tag <nav> indica uma região de navegação, com links para outras páginas ou seções. <footer> marca o rodapé, <img> insere imagem e <strong> dá ênfase a um texto."
+        },
+        {
+          "id": "tec-1em-04-ex2",
+          "prompt": "Em um formulário, qual prática de acessibilidade ajuda o leitor de tela a identificar o campo \"Nome\"?",
+          "options": [
+            "Usar apenas o atributo placeholder, sem rótulo visível.",
+            "Deixar o campo sem texto e com borda invisível.",
+            "Repetir o mesmo campo várias vezes na página.",
+            "Associar o campo a um elemento <label for=\"nome\"> e usar <input id=\"nome\">."
+          ],
+          "answer": 3,
+          "explanation": "O label ligado ao input pelo par for/id cria um rótulo que leitores de tela anunciam e que também amplia a área clicável. Apenas o placeholder pode desaparecer ao digitar e não substitui um rótulo permanente."
+        }
+      ]
     }
   ]
 }

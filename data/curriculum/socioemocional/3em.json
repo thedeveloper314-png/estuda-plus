@@ -95,6 +95,104 @@
           "explanation": "Sofrimento que dura semanas e interfere na rotina merece atenção profissional. Falar com um adulto de confiança e buscar o serviço de saúde ou o CVV (188, gratuito, 24 horas) é a atitude de cuidado. Esconder, abandonar os estudos ou estudar de madrugada tendem a piorar a situação."
         }
       ]
+    },
+    {
+      "id": "soc-3em-03",
+      "title": "Primeiro emprego e estágio: currículo, entrevista e postura profissional",
+      "summary": "Para muitos estudantes do 3º ano, o primeiro emprego, a aprendizagem ou o estágio chegam junto com o fim do Ensino Médio. O currículo é o primeiro passo: curto, claro e verdadeiro, com formação, experiências reais, cursos e habilidades. Projetos escolares, trabalho voluntário e atividades em grupo também contam. Na entrevista, chegar no horário, pesquisar sobre a empresa, responder com exemplos e fazer perguntas mostra interesse. O nervosismo é comum e diminui com preparação.\n\nDepois de contratado, a postura profissional se constrói todos os dias: pontualidade, responsabilidade, respeito aos colegas, honestidade e disposição para aprender com feedback. Pedir ajuda quando não sabe é melhor do que fingir. É importante conhecer seus direitos: o estágio é regulado pela Lei nº 11.788/2008 e não deve atrapalhar os estudos; a aprendizagem combina trabalho e curso. Desconfie de qualquer vaga que peça pagamento antecipado e conte a um adulto de confiança. Trabalhar é também aprender a se cuidar. Receber críticas sem se ofender é uma competência que se leva para toda a carreira.",
+      "formulas": [
+        "Currículo = contato + formação + experiências reais (inclui projetos e voluntariado) + habilidades",
+        "Entrevista: pesquisar a empresa + chegar antes + responder com exemplos + fazer perguntas",
+        "Postura profissional = pontualidade + responsabilidade + respeito + disposição para aprender",
+        "Não existe vaga legítima que cobre taxa de inscrição ou material antecipado",
+        "Estágio (Lei nº 11.788/2008) e aprendizagem devem ser compatíveis com os estudos"
+      ],
+      "examples": [
+        "Um estudante não tem emprego anterior, mas participou de um projeto de robótica e de um mutirão de doações. Essas experiências entram no currículo e rendem bons exemplos para a entrevista.",
+        "Na entrevista perguntam sobre um ponto fraco. Em vez de dizer 'sou perfeccionista', ele responde que às vezes se organiza mal com prazos e tem usado uma lista semanal para melhorar."
+      ],
+      "keyPoints": [
+        "O currículo deve ser curto, claro e verdadeiro.",
+        "Projetos escolares e voluntariado contam como experiência.",
+        "Preparação e exemplos concretos ajudam na entrevista.",
+        "Pontualidade, respeito e aprender com feedback fortalecem a postura profissional.",
+        "Vaga que cobra pagamento antecipado é sinal de golpe."
+      ],
+      "exercises": [
+        {
+          "id": "soc-3em-03-ex1",
+          "prompt": "Em um processo seletivo para jovem aprendiz, qual atitude causa a melhor impressão?",
+          "options": [
+            "Inventar experiências que nunca teve para parecer mais preparado.",
+            "Chegar atrasado para mostrar que é descontraído.",
+            "Chegar no horário, pesquisar sobre a empresa e dar exemplos concretos de projetos, cursos e trabalhos em grupo.",
+            "Responder a todas as perguntas em uma palavra para ser breve."
+          ],
+          "answer": 2,
+          "explanation": "Pontualidade, informação sobre a empresa e exemplos reais mostram interesse e responsabilidade. Inventar experiências pode ser descoberto na entrevista, e atraso ou respostas monossilábicas dificultam a avaliação do candidato."
+        },
+        {
+          "id": "soc-3em-03-ex2",
+          "prompt": "Uma vaga de emprego exige pagamento de uma 'taxa de cadastro' antes da entrevista. O que fazer?",
+          "options": [
+            "Desconfiar e não pagar: cobrança antecipada é sinal de golpe, e vale contar a um adulto de confiança.",
+            "Pagar rápido para não perder a oportunidade.",
+            "Enviar os dados bancários de um responsável para garantir a vaga.",
+            "Divulgar a vaga para os colegas, pois deve ser legítima."
+          ],
+          "answer": 0,
+          "explanation": "Processos seletivos legítimos não cobram taxa para cadastrar currículo ou participar de entrevista. Pagar, enviar dados bancários ou divulgar a vaga coloca você e outras pessoas em risco de golpe."
+        }
+      ]
+    },
+    {
+      "id": "soc-3em-04",
+      "title": "Voto e cidadania: participar das decisões que afetam todos",
+      "summary": "Em uma democracia, as decisões coletivas são tomadas por representantes escolhidos pela população, e o voto é uma das formas de participar. No Brasil, votar é facultativo a partir dos 16 anos e obrigatório dos 18 aos 70, segundo a Constituição. Mas cidadania vai muito além da eleição: envolve acompanhar o que está sendo decidido, entender propostas, participar da escola e da comunidade, fiscalizar e cobrar de quem foi eleito.\n\nPara decidir com consciência, vale checar informações em fontes confiáveis, comparar propostas e avaliar se elas são possíveis, quem financia as campanhas e qual é o histórico de quem se candidata. Memes, vídeos explosivos e pesquisas sem origem não substituem informação verificada. O voto é pessoal e secreto, e pessoas que pensam diferente podem conversar com respeito. Participar também é discordar sem agressão, defender causas com argumentos e acompanhar as decisões depois da eleição. Acompanhar promessas e cobrar resultados de quem foi eleito também faz parte de votar com responsabilidade.",
+      "formulas": [
+        "Voto no Brasil: facultativo a partir dos 16 anos e obrigatório dos 18 aos 70 (Constituição Federal, art. 14)",
+        "Cidadania vai além do voto: informar-se, participar, fiscalizar e cobrar",
+        "Para avaliar propostas: o que diz? é possível? quem financia? qual o histórico de quem propõe?",
+        "Checar: desconfie de conteúdo bombástico sem fonte e de números sem origem",
+        "Voto é pessoal e secreto; opinião diferente se debate com respeito"
+      ],
+      "examples": [
+        "Um estudante completa 16 anos em ano de eleição e decide tirar o título para votar. Ele pesquisa os candidatos, lê propostas e conversa com pessoas de opiniões diferentes antes de decidir.",
+        "No grupo da escola circula uma enquete dizendo que 'todo mundo vai votar em branco'. Em vez de seguir a maioria sem pensar, os alunos checam a origem da enquete e discutem o que o voto em branco significa."
+      ],
+      "keyPoints": [
+        "O voto é facultativo a partir dos 16 anos e obrigatório dos 18 aos 70.",
+        "Cidadania inclui informar-se, participar e fiscalizar.",
+        "Propostas devem ser avaliadas com informação verificada.",
+        "O voto é pessoal e secreto.",
+        "Discordâncias políticas podem ser tratadas com respeito e argumentos."
+      ],
+      "exercises": [
+        {
+          "id": "soc-3em-04-ex1",
+          "prompt": "Uma estudante completa 16 anos em um ano de eleição. De acordo com a Constituição brasileira, ela:",
+          "options": [
+            "só poderá votar aos 18 anos, quando o voto se torna obrigatório.",
+            "pode votar, se quiser, pois o voto é facultativo a partir dos 16 anos.",
+            "é obrigada a votar, como todos os brasileiros maiores de 16 anos.",
+            "não pode votar nem participar de debates políticos."
+          ],
+          "answer": 1,
+          "explanation": "A Constituição garante o voto facultativo a partir dos 16 anos e o torna obrigatório dos 18 aos 70. Participar de debates e acompanhar propostas, aliás, é possível em qualquer idade."
+        },
+        {
+          "id": "soc-3em-04-ex2",
+          "prompt": "Qual atitude mostra cidadania ativa também fora do período eleitoral?",
+          "options": [
+            "Só se interessar por política quando chega a época de votar.",
+            "Repetir opiniões de influenciadores sem verificar as informações.",
+            "Evitar qualquer conversa com quem pensa diferente.",
+            "Participar do grêmio, acompanhar decisões da escola e cobrar melhorias de forma respeitosa."
+          ],
+          "answer": 3,
+          "explanation": "Cidadania é participar de forma contínua, inclusive na escola e na comunidade, acompanhando e cobrando decisões. Interessar-se só na eleição, repetir opiniões sem checar ou evitar quem pensa diferente enfraquece a participação democrática."
+        }
+      ]
     }
   ]
 }

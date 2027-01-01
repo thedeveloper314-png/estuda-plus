@@ -92,6 +92,102 @@
           "explanation": "O Poder Moderador era exclusivo do imperador e permitia que ele nomeasse ministros, dissolvesse a Câmara e interferisse no Judiciário, o que tornava o regime centralizado. A Lei Áurea, de 1888, trata da abolição da escravidão."
         }
       ]
+    },
+    {
+      "id": "his-8ef-03",
+      "title": "Independência dos Estados Unidos: colônias, revolução e república federal",
+      "summary": "No século XVIII, a costa leste da América do Norte abrigava **treze colônias** inglesas com economias diferentes: ao norte, comércio, manufaturas e pequenas propriedades; ao sul, grandes plantations de tabaco, arroz e algodão, sustentadas pelo trabalho escravizado de africanos. Após a **Guerra dos Sete Anos** (1756–1763), a Inglaterra aumentou os impostos sobre as colônias para pagar suas dívidas, como a Lei do Selo (1765) e os impostos sobre o chá, provocando protestos como a Festa do Chá de Boston (1773).\n\nEm 1775 começou a guerra, e, em **4 de julho de 1776**, o Segundo Congresso Continental aprovou a **Declaração de Independência**, redigida por Thomas Jefferson, que retomava ideias de John Locke ao afirmar que todos os homens tinham direito à vida, à liberdade e à busca da felicidade. Com apoio da França, os colonos venceram e firmaram o Tratado de Paris (1783). A **Constituição de 1787** criou uma república federal com separação de poderes e, em 1791, a Bill of Rights garantiu liberdades individuais. Apesar do discurso de igualdade, a escravidão foi mantida, e mulheres, indígenas e negros ficaram em grande parte excluídos da cidadania.",
+      "formulas": [
+        "Treze Colônias: Norte comercial/manufatureiro + Sul de plantations escravistas",
+        "Guerra dos Sete Anos (1756–1763) → novos impostos → protestos coloniais",
+        "4 de julho de 1776: Declaração de Independência (Jefferson; Locke)",
+        "1787: Constituição federal com separação de poderes; 1791: Bill of Rights"
+      ],
+      "examples": [
+        "Montesquieu e Locke influenciaram a Declaração de 1776 e a Constituição de 1787: a separação entre Executivo, Legislativo e Judiciário foi criada para evitar a concentração de poder.",
+        "A Festa do Chá de Boston, em 1773, em que colonos jogaram cargas de chá inglês no mar, foi um protesto contra impostos considerados injustos, pois as colônias não tinham representantes no Parlamento britânico."
+      ],
+      "keyPoints": [
+        "As treze colônias tinham economias distintas; no Sul predominava a plantation escravista.",
+        "Os impostos ingleses após a Guerra dos Sete Anos provocaram protestos e levaram à guerra em 1775.",
+        "A Declaração de Independência foi aprovada em 4 de julho de 1776.",
+        "A Constituição de 1787 criou uma república federal com separação dos poderes.",
+        "A escravidão e a exclusão de mulheres, negros e indígenas contradisseram o ideal de igualdade."
+      ],
+      "exercises": [
+        {
+          "id": "his-8ef-03-ex1",
+          "prompt": "A Declaração de Independência dos Estados Unidos, de 1776, afirmava que todos os homens têm direito à vida, à liberdade e à busca da felicidade. Essa formulação foi influenciada principalmente por:",
+          "options": [
+            "Ideias iluministas, sobretudo de John Locke, sobre direitos naturais",
+            "As teorias do absolutismo de direito divino",
+            "O mercantilismo defendido pelos reis da França",
+            "A Carta Magna inglesa de 1215, assinada por João Sem-Terra"
+          ],
+          "answer": 0,
+          "explanation": "Jefferson retomou a ideia de Locke de que os governos existem para proteger direitos naturais, como vida, liberdade e propriedade. O absolutismo de direito divino e o mercantilismo eram criticados pelos revolucionários, e a Carta Magna é medieval, muito anterior a essas ideias."
+        },
+        {
+          "id": "his-8ef-03-ex2",
+          "prompt": "Sobre a Constituição dos Estados Unidos, aprovada em 1787, é correto afirmar que:",
+          "options": [
+            "Criou uma monarquia constitucional com Poder Moderador",
+            "Aboliu imediatamente a escravidão em todas as colônias",
+            "Estabeleceu uma república federal com separação entre Executivo, Legislativo e Judiciário",
+            "Negou a criação de um governo nacional e manteve apenas a Confederação"
+          ],
+          "answer": 2,
+          "explanation": "A Constituição de 1787 substituiu a Confederação por uma federação com governo nacional dividido em três poderes, inspirada em Montesquieu. Ela não criou monarquia nem aboliu a escravidão, que continuou existindo até a Guerra de Secessão."
+        }
+      ]
+    },
+    {
+      "id": "his-8ef-04",
+      "title": "Revolução Haitiana e independências na América Latina",
+      "summary": "No início do século XIX, as colônias da América Latina aproveitaram a crise das monarquias europeias, agravada pelas guerras napoleônicas, para romper com Portugal e Espanha. O caso mais radical foi **São Domingos**, no lado francês da ilha de Hispaniola, a colônia mais lucrativa do mundo graças ao açúcar e ao café produzidos por pessoas escravizadas. Em 1791, os escravizados se revoltaram sob liderança de **Toussaint Louverture**; após anos de guerra e da derrota das tropas de Napoleão, foi proclamada, em **1º de janeiro de 1804**, a independência do **Haiti**, primeira república negra do mundo.\n\nNa América espanhola, as elites criollas, descendentes de espanhóis nascidos na América, lideraram as guerras de independência: **Simón Bolívar** atuou no norte da América do Sul e **José de San Martín** no sul, enquanto o México se tornou independente em 1821. O Brasil separou-se de Portugal em 1822, mantendo a monarquia e a escravidão. Após as independências, os novos países enfrentaram fragmentação, disputas entre caudilhos, dependência econômica da Inglaterra e forte exclusão de indígenas, negros e mulheres, que continuaram sem plenos direitos.",
+      "formulas": [
+        "Haiti (1804): primeira república negra, nascida de revolta de escravizados (1791)",
+        "Bolívar (América do Norte espanhola) e San Martín (América do Sul)",
+        "México independente em 1821; Brasil em 1822, mantendo monarquia e escravidão",
+        "Pós-independência: fragmentação, caudilhismo, dependência inglesa e exclusão social"
+      ],
+      "examples": [
+        "O Haiti pagou caro pela independência: a França exigiu, em 1825, uma enorme indenização em troca do reconhecimento, endividando o país por mais de um século.",
+        "A Revolução Haitiana assustou as elites escravistas das Américas, que passaram a temer revoltas semelhantes e reforçaram o controle sobre os escravizados."
+      ],
+      "keyPoints": [
+        "A Revolução Haitiana começou em 1791 com a revolta de pessoas escravizadas e terminou com a independência em 1804.",
+        "Toussaint Louverture foi seu principal líder inicial; o Haiti foi a primeira república negra.",
+        "Bolívar e San Martín lideraram as independências da América espanhola.",
+        "As independências foram conduzidas por elites criollas e mantiveram a exclusão de grande parte da população.",
+        "Os novos países enfrentaram divisão interna, caudilhismo e dependência econômica."
+      ],
+      "exercises": [
+        {
+          "id": "his-8ef-04-ex1",
+          "prompt": "A independência do Haiti, proclamada em 1804, teve como característica marcante o fato de:",
+          "options": [
+            "Ter sido conduzida pela elite criolla, sem participação de escravizados",
+            "Ter resultado de uma revolta de pessoas escravizadas, que aboliu a escravidão e criou a primeira república negra",
+            "Ter mantido o Haiti como colônia francesa até o século XX",
+            "Ter sido apoiada por Napoleão Bonaparte, que enviou tropas em defesa dos rebeldes"
+          ],
+          "answer": 1,
+          "explanation": "A revolta iniciada em 1791 foi organizada por pessoas escravizadas e libertas que lutaram pela liberdade e pela independência. Napoleão tentou retomar o controle e restaurar a escravidão, mas foi derrotado, e o Haiti se tornou a primeira república negra em 1804."
+        },
+        {
+          "id": "his-8ef-04-ex2",
+          "prompt": "Sobre as independências da América espanhola no início do século XIX, é correto afirmar que:",
+          "options": [
+            "Foram lideradas por indígenas e escravizados, que assumiram o poder em todos os países",
+            "Ocorreram sem qualquer relação com a situação política da Europa",
+            "Foram conduzidas por elites criollas, com destaque para Bolívar e San Martín, e mantiveram a exclusão social da maioria",
+            "Resultaram na unificação de toda a América espanhola em um único país"
+          ],
+          "answer": 2,
+          "explanation": "Os criollos, filhos de espanhóis nascidos na América, lideraram o processo, aproveitando a invasão de Napoleão à Espanha em 1808. Após a independência, os países se fragmentaram e indígenas, africanos e mulheres continuaram excluídos dos direitos políticos."
+        }
+      ]
     }
   ]
 }

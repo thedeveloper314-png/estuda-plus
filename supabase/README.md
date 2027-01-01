@@ -27,7 +27,7 @@ window.CATIVO_CONFIG = {
   tutorEndpoint: "https://SEU-PROJETO.supabase.co/functions/v1/cativo-ia",
   tutorDemoFallback: true,
   siteName: "Estuda+",
-  edition: "VOL. 03"
+  edition: "VOL. 04"
 };
 ```
 

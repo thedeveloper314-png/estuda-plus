@@ -95,6 +95,103 @@
           "explanation": "O Romantismo valoriza emoção, imaginação, nacionalismo e idealização, com autores como José de Alencar (prosa), Castro Alves (poesia social) e Álvares de Azevedo (ultrarromantismo). As alternativas A e B descrevem, respectivamente, o Naturalismo e o Realismo; a D representa o Parnasianismo."
         }
       ]
+    },
+    {
+      "id": "por-2em-03",
+      "title": "Pontuação: vírgula, ponto e vírgula, dois-pontos e travessão",
+      "summary": "A pontuação organiza o texto, marca pausas e, mais do que isso, indica relações de sentido. A vírgula, por exemplo, não serve para 'respirar': ela separa termos que não devem ficar juntos, e sua presença ou ausência pode mudar o sentido. Em geral, não se separa com vírgula o sujeito de seu verbo nem o verbo de seu complemento: 'Os alunos da turma entregaram os trabalhos'. Usa-se vírgula para isolar o aposto explicativo ('Brasília, a capital federal, fica no Centro-Oeste'), o vocativo ('Maria, venha aqui'), o adjunto adverbial antecipado ('No fim de semana, viajamos') e as orações coordenadas assindéticas ('Cheguei, vi, venci').\n\nTambém se usa vírgula antes de 'mas', 'porém' e 'portanto' entre orações coordenadas e para isolar expressões explicativas ('isto é', 'ou seja', 'aliás'). O ponto e vírgula separa itens de enumeração longa ou orações que já têm vírgulas. Os dois-pontos anunciam uma explicação, uma enumeração ou uma fala; o travessão marca a fala do personagem no diálogo ou isola um trecho explicativo; as reticências indicam suspensão do pensamento ou hesitação. Na prova, teste: tire a vírgula e veja se a frase continua clara e com o sentido pretendido.",
+      "formulas": [
+        "Não se usa vírgula entre sujeito e verbo nem entre verbo e complemento.",
+        "Vírgula: aposto explicativo, vocativo, adjunto adverbial antecipado, enumeração e coordenadas assindéticas.",
+        "Antes de mas/porém/portanto (coordenadas) e em expressões explicativas (isto é, ou seja, aliás).",
+        "Dois-pontos anunciam explicação, enumeração ou fala; ponto e vírgula separa itens ou orações longas; travessão marca fala ou comentário.",
+        "Reticências: suspensão do pensamento, hesitação ou ideia subentendida."
+      ],
+      "examples": [
+        "'Os alunos que estudaram com dedicação foram aprovados.' Sem vírgulas, a oração 'que estudaram com dedicação' é restritiva: apenas os alunos estudiosos foram aprovados. Com vírgulas ('Os alunos, que estudaram com dedicação, foram aprovados'), a oração passa a ser explicativa: todos os alunos foram aprovados, pois todos estudaram.",
+        "'Comprei frutas: maçãs, bananas e uvas.' Os dois-pontos anunciam a enumeração que vem a seguir; as vírgulas separam os itens da lista e o 'e' marca o último elemento."
+      ],
+      "keyPoints": [
+        "Vírgula não é pausa para respirar: é marca de função sintática e de sentido.",
+        "Não se separam sujeito e verbo, nem verbo e complemento.",
+        "Usa-se vírgula em aposto, vocativo, adjunto antecipado, enumerações e coordenadas assindéticas.",
+        "Dois-pontos anunciam explicação, enumeração ou fala; travessão introduz a fala ou isola comentário.",
+        "Ponto e vírgula separa itens longos ou orações já pontuadas por vírgulas."
+      ],
+      "exercises": [
+        {
+          "id": "por-2em-03-ex1",
+          "prompt": "Assinale a alternativa em que a pontuação está de acordo com a norma culta.",
+          "options": [
+            "Os alunos do terceiro ano, apresentaram seus projetos ontem.",
+            "Os alunos do terceiro ano apresentaram, seus projetos ontem.",
+            "Os alunos do terceiro ano apresentaram seus projetos ontem.",
+            "Os alunos, do terceiro ano apresentaram seus projetos ontem."
+          ],
+          "answer": 2,
+          "explanation": "Sujeito ('Os alunos do terceiro ano'), verbo ('apresentaram') e complemento ('seus projetos') não podem ser separados por vírgula. Em A e D, a vírgula separa o sujeito do verbo; em B, separa o verbo do complemento. Em C, a frase está bem pontuada."
+        },
+        {
+          "id": "por-2em-03-ex2",
+          "prompt": "Em 'O professor, que é muito exigente, corrigiu todas as provas', as vírgulas foram usadas para:",
+          "options": [
+            "separar o sujeito de seu complemento.",
+            "isolar uma oração subordinativa adjetiva explicativa, que acrescenta informação sobre o professor.",
+            "indicar uma pergunta direta feita ao leitor.",
+            "marcar uma fala de personagem em texto narrativo."
+          ],
+          "answer": 1,
+          "explanation": "Com as vírgulas, 'que é muito exigente' é uma oração adjetiva explicativa: pressupõe que há um único professor e acrescenta um comentário sobre ele. Sem as vírgulas, a oração seria restritiva e indicaria que apenas o professor exigente corrigiu as provas. Não se separam sujeito e complemento com vírgulas, e não há pergunta nem diálogo."
+        }
+      ]
+    },
+    {
+      "id": "por-2em-04",
+      "title": "Parnasianismo, Simbolismo e Pré-Modernismo: do culto à forma à consciência do Brasil",
+      "summary": "Depois do Realismo e do Naturalismo, a literatura brasileira seguiu dois caminhos diferentes. O Parnasianismo, com Olavo Bilac, Raimundo Correia e Alberto de Oliveira, defendia a 'arte pela arte': o poema deve ser trabalhado como uma joia, com forma perfeita, rimas ricas, vocabulário culto e sonetos bem construídos. Temas como a beleza, a paisagem e a mitologia greco-latina aparecem em versos descritivos e objetivos, sem sentimentalismo.\n\nJá o Simbolismo, representado por Cruz e Sousa e Alphonsus de Guimaraens, aposta no oposto: valoriza o subjetivo, o mistério e o inconsciente. A poesia simbolista usa a musicalidade, as sinestesias (mistura de sensações dos sentidos) e uma linguagem vaga e sugestiva, com temas como a morte, o sonho e a espiritualidade. No início do século XX, o Pré-Modernismo não foi uma escola com regras comuns, mas um conjunto de obras que já questionavam a República e a realidade brasileira: Euclides da Cunha retrata a Guerra de Canudos em 'Os Sertões'; Lima Barreto denuncia a desigualdade e o preconceito; Monteiro Lobato critica o atraso do país com o Jeca Tatu; Augusto dos Anjos mistura ciência e pessimismo. Esses autores prepararam o caminho para a Semana de Arte Moderna de 1922.",
+      "formulas": [
+        "Parnasianismo: 'arte pela arte', forma perfeita, soneto, rimas ricas e vocabulário culto; Olavo Bilac.",
+        "Simbolismo: subjetividade, mistério, musicalidade, sinestesia; Cruz e Sousa e Alphonsus de Guimaraens.",
+        "Pré-Modernismo: não é escola com regras fixas; mistura tendências e critica a realidade brasileira.",
+        "Obras-chave: 'Os Sertões' (Euclides da Cunha), 'Triste Fim de Policarpo Quaresma' (Lima Barreto), 'Urupês' (Monteiro Lobato)."
+      ],
+      "examples": [
+        "'Profissão de fé', de Olavo Bilac, compara o trabalho do poeta ao do ourives que lapida uma joia: essa busca pela forma perfeita e pelo verso bem acabado é a marca parnasiana da 'arte pela arte'.",
+        "Em 'Os Sertões', Euclides da Cunha denuncia o abandono do sertão e mostra a Guerra de Canudos com linguagem científica e ao mesmo tempo literária: é um bom exemplo de como o Pré-Modernismo colocou o Brasil real no centro da obra."
+      ],
+      "keyPoints": [
+        "Parnasianismo: forma perfeita, objetividade, soneto e 'arte pela arte' (Bilac, Raimundo Correia, Alberto de Oliveira).",
+        "Simbolismo: subjetividade, musicalidade, sinestesia e mistério (Cruz e Sousa, Alphonsus de Guimaraens).",
+        "Pré-Modernismo: não é uma escola; reúne autores que questionam o Brasil real.",
+        "Euclides da Cunha, Lima Barreto, Monteiro Lobato e Augusto dos Anjos são os principais pré-modernistas.",
+        "Essas tendências prepararam a Semana de Arte Moderna de 1922."
+      ],
+      "exercises": [
+        {
+          "id": "por-2em-04-ex1",
+          "prompt": "Qual característica abaixo é típica do Simbolismo?",
+          "options": [
+            "Valorização da forma perfeita, do soneto e do vocabulário culto, com objetividade descritiva.",
+            "Uso de sinestesias, musicalidade e linguagem sugestiva para expressar o mistério e a subjetividade.",
+            "Crítica direta aos problemas sociais do Brasil republicano, com linguagem jornalística.",
+            "Exaltação do índio como herói nacional e idealização da mulher."
+          ],
+          "answer": 1,
+          "explanation": "O Simbolismo busca captar o que está além da aparência por meio da música das palavras, das sinestesias e de imagens vagas, como em Cruz e Sousa. A descreve o Parnasianismo; C, o Pré-Modernismo; D, o Romantismo."
+        },
+        {
+          "id": "por-2em-04-ex2",
+          "prompt": "Sobre o Pré-Modernismo, é correto afirmar que:",
+          "options": [
+            "foi uma escola literária organizada em torno de um manifesto e de regras rígidas de métrica.",
+            "retomou os ideais parnasianos de 'arte pela arte' e ignorou os problemas brasileiros.",
+            "reuniu obras e autores diversos que, sem formar uma escola, já questionavam a República e retratavam o Brasil real.",
+            "teve como único representante Olavo Bilac e se limitou à poesia lírica."
+          ],
+          "answer": 2,
+          "explanation": "O Pré-Modernismo não foi uma escola com manifesto ou regras comuns: é um nome dado a obras de autores diferentes, como Euclides da Cunha, Lima Barreto, Monteiro Lobato e Augusto dos Anjos, que já criticavam a República e o Brasil real. Por isso, A, B e D estão incorretas."
+        }
+      ]
     }
   ]
 }

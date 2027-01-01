@@ -39,7 +39,12 @@
         {
           "id": "mat-9ef-01-ex2",
           "prompt": "As raízes da equação x² − 7x + 10 = 0 são:",
-          "options": ["−2 e −5", "1 e 10", "−1 e 10", "2 e 5"],
+          "options": [
+            "−2 e −5",
+            "1 e 10",
+            "−1 e 10",
+            "2 e 5"
+          ],
           "answer": 3,
           "explanation": "Calculando Δ = (−7)² − 4 · 1 · 10 = 49 − 40 = 9, temos x = (7 ± 3)/2, ou seja, x = 5 ou x = 2. Conferindo: soma 2 + 5 = 7 e produto 2 · 5 = 10. As alternativas com 1 e 10 ou com sinais negativos não satisfazem a soma e o produto."
         }
@@ -70,16 +75,123 @@
         {
           "id": "mat-9ef-02-ex1",
           "prompt": "Uma tela retangular tem 50 cm de diagonal e 30 cm de largura. Qual é a altura dessa tela?",
-          "options": ["20 cm", "35 cm", "40 cm", "45 cm"],
+          "options": [
+            "20 cm",
+            "35 cm",
+            "40 cm",
+            "45 cm"
+          ],
           "answer": 2,
           "explanation": "A diagonal é a hipotenusa: 50² = 30² + h² → 2500 = 900 + h² → h² = 1600 → h = 40 cm. O triângulo 30-40-50 é um múltiplo do terno 3-4-5 (fator 10)."
         },
         {
           "id": "mat-9ef-02-ex2",
           "prompt": "Um terreno retangular tem 12 m por 5 m. Qual é o comprimento da diagonal desse terreno?",
-          "options": ["13 m", "17 m", "15 m", "12,5 m"],
+          "options": [
+            "13 m",
+            "17 m",
+            "15 m",
+            "12,5 m"
+          ],
           "answer": 0,
           "explanation": "A diagonal é a hipotenusa de um triângulo retângulo de catetos 12 m e 5 m: d = √(12² + 5²) = √(144 + 25) = √169 = 13 m. Somar 12 + 5 = 17 não funciona, porque a diagonal não é a soma dos lados."
+        }
+      ]
+    },
+    {
+      "id": "mat-9ef-03",
+      "title": "Semelhança de triângulos e Teorema de Tales",
+      "summary": "Dois triângulos são semelhantes quando têm os três ângulos correspondentes iguais e os lados correspondentes proporcionais. A razão entre lados homólogos é a razão de semelhança k: se um triângulo tem lados 3, 4 e 5 e outro semelhante tem perímetro 24, como o perímetro do primeiro é 12, então k = 24/12 = 2 e os lados do segundo medem 6, 8 e 10. As áreas ficam na razão k², ou seja, multiplicam-se por 4. Para provar semelhança, basta verificar dois ângulos iguais (caso AA), pois o terceiro também será igual.\n\nO Teorema de Tales diz que um feixe de retas paralelas corta duas ou mais transversais em segmentos proporcionais: se três retas paralelas determinam segmentos de 3 cm e 5 cm numa transversal e 6 cm e x na outra, então 3/5 = 6/x, o que dá x = 10 cm. Esse resultado fundamenta a semelhança e aparece em muitas situações: calcular a altura de um prédio pela sombra, medir a largura de um rio ou ampliar mapas. Em problemas com figuras, identifique os ângulos iguais e escreva as proporções sempre emparelhando os lados que se correspondem, do menor com o menor, do maior com o maior.",
+      "formulas": [
+        "Semelhança: AB/A'B' = BC/B'C' = AC/A'C' = k (razão de semelhança)",
+        "Casos de semelhança: AA (dois ângulos), LAL (dois lados proporcionais e ângulo entre eles) e LLL (três lados proporcionais)",
+        "Razão entre perímetros: k; razão entre áreas: k²",
+        "Teorema de Tales: a/b = c/d para os segmentos determinados por paralelas nas transversais"
+      ],
+      "examples": [
+        "Uma árvore projeta sombra de 4 m, e uma estaca vertical de 1,5 m projeta sombra de 0,6 m no mesmo instante. Os triângulos formados são semelhantes, pois têm o ângulo do sol e o ângulo reto iguais: h/4 = 1,5/0,6 → 0,6h = 6 → h = 10 m.",
+        "No triângulo ABC, uma reta paralela a BC corta AB em D e AC em E, com AD = 4 cm, DB = 6 cm e AE = 5 cm. Pelo Teorema de Tales: AD/DB = AE/EC → 4/6 = 5/EC → 4 · EC = 30 → EC = 7,5 cm."
+      ],
+      "keyPoints": [
+        "Triângulos semelhantes têm ângulos iguais e lados proporcionais.",
+        "A razão entre perímetros é k; entre áreas, k².",
+        "Dois ângulos iguais já garantem semelhança (caso AA).",
+        "Teorema de Tales: retas paralelas cortam transversais em segmentos proporcionais.",
+        "Emparelhe sempre os lados correspondentes ao montar a proporção."
+      ],
+      "exercises": [
+        {
+          "id": "mat-9ef-03-ex1",
+          "prompt": "Dois triângulos são semelhantes. O menor tem lados 6 cm, 8 cm e 10 cm, e o maior tem perímetro 48 cm. Qual é o perímetro do menor e a medida do lado do maior correspondente ao lado de 10 cm?",
+          "options": [
+            "Perímetro 24 cm e lado 20 cm",
+            "Perímetro 24 cm e lado 16 cm",
+            "Perímetro 12 cm e lado 20 cm",
+            "Perímetro 24 cm e lado 40 cm"
+          ],
+          "answer": 0,
+          "explanation": "O perímetro do menor é 6 + 8 + 10 = 24 cm. A razão de semelhança é k = 48/24 = 2, então o lado correspondente ao de 10 cm mede 10 · 2 = 20 cm. A alternativa 40 cm confunde a razão entre perímetros com a razão entre áreas (k² = 4)."
+        },
+        {
+          "id": "mat-9ef-03-ex2",
+          "prompt": "Três retas paralelas cortam duas transversais. Na primeira, os segmentos medem 2 cm e 5 cm; na segunda, o segmento correspondente ao de 2 cm mede 3 cm. Quanto mede o outro segmento da segunda transversal?",
+          "options": [
+            "5 cm",
+            "6 cm",
+            "7,5 cm",
+            "10 cm"
+          ],
+          "answer": 2,
+          "explanation": "Pelo Teorema de Tales, os segmentos são proporcionais: 2/5 = 3/x → 2x = 15 → x = 7,5 cm. O valor 6 cm viria de 2/3 = 5/x, que inverte os pares e emparelha lados errados; 10 cm não mantém a razão 2/5 entre os segmentos."
+        }
+      ]
+    },
+    {
+      "id": "mat-9ef-04",
+      "title": "Circunferência e círculo: comprimento, área e setor circular",
+      "summary": "A circunferência é o contorno redondo, e o círculo é a região interna mais o contorno. O comprimento da circunferência é C = 2πr, ou πd, pois o diâmetro d = 2r, e a área do círculo é A = πr². Usamos π ≈ 3,14 ou, quando queremos valor exato, deixamos π na resposta. Dobrar o raio dobra o comprimento, porque C é proporcional a r, mas multiplica a área por 4, porque A é proporcional a r², fato que muitas provas exploram.\n\nUma parte do círculo limitada por dois raios e um arco é um setor circular. Sua área e seu comprimento de arco são proporcionais ao ângulo central: se 360° correspondem ao círculo inteiro, um setor de ângulo α, em graus, tem área A = (α/360°) · πr² e arco l = (α/360°) · 2πr. A coroa circular, região entre dois círculos concêntricos, tem área igual à diferença entre as áreas: πR² − πr². Essas fórmulas aparecem em pizzas, rodas, relógios e objetos de design, e combinam bem com porcentagem e com o cálculo de π.",
+      "formulas": [
+        "Comprimento da circunferência: C = 2πr = πd",
+        "Área do círculo: A = πr²",
+        "Comprimento de um arco: l = (α/360°) · 2πr",
+        "Área do setor circular: A = (α/360°) · πr²",
+        "Coroa circular: A = π(R² − r²)"
+      ],
+      "examples": [
+        "Uma pizza tem raio 20 cm. Seu contorno mede C = 2 · π · 20 = 40π ≈ 125,6 cm, e sua área é A = π · 20² = 400π ≈ 1 256 cm². Se a pizza for cortada em 8 fatias iguais, cada uma é um setor de 360° ÷ 8 = 45°, com área 400π/8 = 50π ≈ 157 cm².",
+        "Uma pista circular tem raio de 50 m. Quantos metros uma pessoa percorre em 4 voltas? C = 2π · 50 = 100π ≈ 314 m; em 4 voltas, 4 · 314 = 1 256 m. A área interna da pista é A = π · 50² = 2 500π ≈ 7 850 m²."
+      ],
+      "keyPoints": [
+        "C = 2πr = πd e A = πr².",
+        "Se o raio dobra, o comprimento dobra, mas a área quadruplica.",
+        "O setor circular é uma fração do círculo dada por α/360°.",
+        "Arco: l = (α/360°) · 2πr; setor: A = (α/360°) · πr².",
+        "A coroa circular é a diferença entre as áreas dos círculos maior e menor."
+      ],
+      "exercises": [
+        {
+          "id": "mat-9ef-04-ex1",
+          "prompt": "Uma roda de bicicleta tem 60 cm de diâmetro. Usando π ≈ 3,14, quantos metros ela percorre em 10 voltas completas?",
+          "options": [
+            "18,84 m",
+            "1,884 m",
+            "37,68 m",
+            "188,4 m"
+          ],
+          "answer": 0,
+          "explanation": "Cada volta mede C = πd ≈ 3,14 · 60 = 188,4 cm. Em 10 voltas: 1 884 cm, ou 18,84 m, dividindo por 100. A alternativa 1,884 m erra ao dividir por 1 000, e 188,4 m confunde o valor de uma volta em centímetros com metros."
+        },
+        {
+          "id": "mat-9ef-04-ex2",
+          "prompt": "Qual é a área aproximada de um setor circular de 60° de raio 6 cm? (use π ≈ 3,14)",
+          "options": [
+            "113,04 cm²",
+            "56,52 cm²",
+            "18,84 cm²",
+            "37,68 cm²"
+          ],
+          "answer": 2,
+          "explanation": "A área do círculo todo é π · 6² = 36π ≈ 113,04 cm². O setor de 60° é 60/360 = 1/6 disso: 113,04 ÷ 6 = 18,84 cm². A alternativa 113,04 cm² é a área do círculo inteiro, e 56,52 cm² corresponde a um setor de 180°."
         }
       ]
     }

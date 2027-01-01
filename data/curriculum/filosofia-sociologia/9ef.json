@@ -95,6 +95,100 @@
           "explanation": "A colonização com grandes propriedades e a escravidão, abolida em 1888 sem reparação, deixaram milhões de pessoas sem terra, renda ou escola, origem de desigualdades que se prolongam. O Brasil teve leis trabalhistas a partir de 1930 e recebeu imigrantes; e a terra nunca foi distribuída de forma igualitária."
         }
       ]
+    },
+    {
+      "id": "fil-9ef-03",
+      "title": "Estética: o que é a beleza e o que é arte?",
+      "summary": "Estética é o ramo da Filosofia que estuda a arte, o belo e a experiência do gosto. Os gregos antigos já perguntavam o que torna algo belo. Platão ligava a beleza ao mundo das Ideias, do qual as coisas belas seriam apenas cópias imperfeitas. Aristóteles valorizava a ordem e a proporção, e via a tragédia como forma de provocar emoções e ensinar sobre a vida. Na modernidade, Kant defendeu que o julgamento do belo é desinteressado: dizemos que uma paisagem é bela quando ela nos agrada sem que precisemos possuí-la.\n\nA arte, porém, não é só beleza. No século XX, o artista Marcel Duchamp questionou o que faz um objeto ser arte ao apresentar um urinol comprado em loja como obra, e outros movimentos ampliaram o conceito para performances e instalações. Hoje a estética discute também a relação entre arte, mercado e crítica social. Estética não é uma lista de regras do que é bonito, mas um convite a perguntar por que certas obras nos tocam, quem define o que é arte e como o contexto histórico muda nosso olhar.",
+      "formulas": [
+        "Estética = ramo da Filosofia que estuda o belo, a arte e o gosto",
+        "Platão: a beleza sensível é cópia da Ideia de Beleza",
+        "Kant: o juízo de gosto é desinteressado — prazer sem posse nem utilidade",
+        "Arte = produção humana de sentido, que não se reduz ao belo; o contexto histórico define o que é arte"
+      ],
+      "examples": [
+        "Uma pessoa acha bela uma música clássica, outra prefere funk ou rap. Para Kant, o gosto não se prova como uma conta matemática: ele depende do sentimento de prazer de cada um.",
+        "Duchamp apresentou Fonte (1917), um urinol comum assinado com pseudônimo, como obra de arte. A obra critica a ideia de que arte precisa ser feita à mão ou ser bonita."
+      ],
+      "keyPoints": [
+        "Estética estuda o belo, a arte e o gosto.",
+        "Platão ligava o belo ao mundo das Ideias; Kant, ao prazer desinteressado.",
+        "Arte não se reduz à beleza e pode questionar o próprio conceito de arte.",
+        "O que é considerado arte muda conforme a época e o contexto."
+      ],
+      "exercises": [
+        {
+          "id": "fil-9ef-03-ex1",
+          "prompt": "Para Kant, quando dizemos que uma paisagem é bela, o prazer que sentimos é desinteressado porque:",
+          "options": [
+            "depende do preço da paisagem no mercado",
+            "não surge do desejo de possuir ou usar a coisa, mas da simples contemplação agradável",
+            "é uma forma de provar cientificamente a existência de Deus",
+            "só pode ser sentido por artistas profissionais"
+          ],
+          "answer": 1,
+          "explanation": "Para Kant, o juízo de gosto é desinteressado porque não está ligado à utilidade nem à posse do objeto: contemplamos a paisagem e sentimos prazer sem precisar comprá-la ou usá-la. Preço e profissão não definem esse sentimento."
+        },
+        {
+          "id": "fil-9ef-03-ex2",
+          "prompt": "A obra Fonte (1917), de Marcel Duchamp, um urinol comum apresentado como arte, é usada na filosofia para mostrar que:",
+          "options": [
+            "toda obra de arte precisa ser bonita e feita à mão",
+            "a arte só existiu na Grécia antiga",
+            "o conceito de arte pode ser questionado e depende de regras e convenções de um campo, e não apenas da beleza do objeto",
+            "objetos do cotidiano nunca podem entrar em um museu"
+          ],
+          "answer": 2,
+          "explanation": "Ao levar um objeto industrial para o espaço da arte, Duchamp deslocou a pergunta sobre o que é arte: ela não depende apenas de beleza ou habilidade manual, mas do contexto e das convenções que reconhecem algo como obra. Justamente por isso objetos cotidianos passaram a integrar exposições."
+        }
+      ]
+    },
+    {
+      "id": "fil-9ef-04",
+      "title": "Educação e sociedade: escola, meritocracia e transformação",
+      "summary": "A escola não é apenas um lugar de aprender matérias: é uma instituição social que transmite valores, hábitos e modos de ver o mundo. Para o sociólogo Émile Durkheim, a educação é o processo pelo qual a sociedade prepara as novas gerações para viver segundo suas normas e ideais. Já o educador Paulo Freire (1921-1997) criticava a educação bancária, em que o professor deposita informações e o aluno só memoriza, e propunha uma educação dialógica, em que professor e estudantes aprendem juntos e leem o mundo para transformá-lo.\n\nOutros autores mostram que a escola também reproduz desigualdades. O sociólogo Pierre Bourdieu (1930-2002) observou que alunos de famílias com mais acesso a livros, viagens e conversas cultas chegam à escola com um capital cultural maior, que o próprio sistema tende a valorizar. Isso não significa que o esforço individual não importe, mas que a ideia de meritocracia pura ignora as condições desiguais de partida. Reconhecer essas diferenças ajuda a escola a criar apoios, como bolsas, reforço e valorização de saberes populares, para que estudar seja de fato uma oportunidade para todos.",
+      "formulas": [
+        "Durkheim: educação como socialização das novas gerações nos valores e normas da sociedade",
+        "Paulo Freire: crítica à educação bancária e defesa da educação dialógica e libertadora",
+        "Bourdieu: capital cultural — saberes e práticas valorizados que a família transmite",
+        "Meritocracia: a ideia de que o sucesso depende apenas do esforço e do mérito individual"
+      ],
+      "examples": [
+        "Um estudante que cresceu ouvindo histórias, frequentando bibliotecas e viajando tem mais repertório para interpretar textos na escola do que outro que nunca teve acesso a livros em casa. É o capital cultural de que falava Bourdieu.",
+        "Em uma aula em que o professor traz um problema do bairro e os alunos investigam e propõem soluções, a turma deixa de só receber conteúdo e passa a construir conhecimento. É a educação dialógica de Paulo Freire."
+      ],
+      "keyPoints": [
+        "A escola transmite conteúdos, normas e valores: é uma instituição social.",
+        "Durkheim via a educação como socialização das novas gerações.",
+        "Paulo Freire criticava a educação bancária e propunha o diálogo como método.",
+        "Bourdieu mostrou que o capital cultural das famílias influencia o desempenho escolar."
+      ],
+      "exercises": [
+        {
+          "id": "fil-9ef-04-ex1",
+          "prompt": "Para Bourdieu, o conceito de capital cultural ajuda a explicar por que:",
+          "options": [
+            "todos os alunos têm exatamente as mesmas chances, independentemente da família",
+            "o esforço individual nunca influencia o resultado escolar",
+            "alunos de famílias com mais acesso a livros, museus e conversas cultas chegam à escola com repertório valorizado por ela, o que favorece seu desempenho",
+            "a escola é o único lugar onde o conhecimento é produzido no mundo"
+          ],
+          "answer": 2,
+          "explanation": "Capital cultural é o conjunto de saberes, gostos e práticas que a família transmite e que a escola costuma valorizar. Bourdieu não nega o esforço individual, mas mostra que as condições de partida são desiguais."
+        },
+        {
+          "id": "fil-9ef-04-ex2",
+          "prompt": "Paulo Freire criticava a educação bancária porque, segundo ele:",
+          "options": [
+            "o professor transmite conteúdos prontos e o aluno apenas memoriza, sem participar ativamente da construção do saber",
+            "os alunos deveriam decorar mais para passarem nas provas",
+            "a escola não deveria ensinar a ler e escrever",
+            "o ensino deveria ser apenas técnico e profissionalizante"
+          ],
+          "answer": 0,
+          "explanation": "Na educação bancária, o conhecimento é tratado como depósito: o professor fala e o aluno guarda sem questionar. Freire propõe substituir isso pelo diálogo, em que educador e educandos investigam juntos a realidade."
+        }
+      ]
     }
   ]
 }

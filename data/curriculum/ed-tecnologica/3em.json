@@ -97,6 +97,104 @@
           "explanation": "Modelos generativos podem criar referências falsas com aparência convincente. A verificação em catálogos, bibliotecas e bases confiáveis garante que a fonte existe, é pertinente ao tema e pode ser consultada pelo leitor."
         }
       ]
+    },
+    {
+      "id": "tec-3em-03",
+      "title": "Segurança de aplicações web: injeção de SQL, XSS e boas práticas",
+      "summary": "Desenvolver um site ou aplicativo exige pensar como alguém mal-intencionado poderia abusar dele. O princípio central é simples: **nunca confie na entrada do usuário**. Validações feitas no navegador podem ser contornadas, por isso a verificação precisa acontecer no servidor. A falha de **injeção de SQL** acontece quando um formulário mal tratado permite que o texto digitado vire parte de um comando no banco de dados. A defesa é usar consultas parametrizadas, em que o código e os dados seguem separados, além de limitar as permissões do próprio banco.\n\nOutra falha comum é o **XSS** (cross-site scripting), que ocorre quando conteúdo enviado por usuários — como um comentário — é exibido como HTML ou script em vez de texto puro, permitindo o roubo de dados de sessão. Para prevenir, é preciso escapar a saída e evitar inserir dados externos diretamente em locais como `innerHTML`. Também importam proteção contra **CSRF**, senhas armazenadas apenas com hash e salt, cookies seguros, autenticação em dois fatores e o **princípio do menor privilégio**. Testes de segurança só devem ser feitos em sistemas próprios ou com autorização explícita.",
+      "formulas": [
+        "Nunca confie na entrada do usuário: valide no servidor, escape na saída e use consultas parametrizadas.",
+        "Injeção de SQL: entrada mal tratada vira comando; consultas parametrizadas separam código e dados.",
+        "XSS: script malicioso injetado na página; previna escapando caracteres e evitando innerHTML com dados externos.",
+        "Autenticação verifica quem o usuário é; autorização define o que ele pode fazer.",
+        "Princípio do menor privilégio: cada usuário e processo recebe só as permissões necessárias."
+      ],
+      "examples": [
+        "Consulta parametrizada em Python com SQLite: `cursor.execute('SELECT * FROM usuarios WHERE email = ? AND senha_hash = ?', (email, hash_senha))`. Os valores são enviados separadamente ao banco, então um email malicioso não altera a consulta.",
+        "Ao exibir um comentário enviado por um usuário, o servidor escapa os caracteres `<` e `>` (ou usa um mecanismo de templates que faz isso automaticamente), impedindo que uma tag `<script>` seja executada no navegador de outras pessoas."
+      ],
+      "keyPoints": [
+        "Nunca confie na entrada do usuário; valide no servidor e escape na saída.",
+        "Consultas parametrizadas separam código e dados e previnem injeção de SQL.",
+        "XSS ocorre quando dados externos viram HTML ou script executável na página.",
+        "Autenticação verifica quem é o usuário; autorização define o que ele pode fazer.",
+        "Senhas devem usar hash com salt; aplique o princípio do menor privilégio."
+      ],
+      "exercises": [
+        {
+          "id": "tec-3em-03-ex1",
+          "prompt": "Um formulário de login monta a consulta assim: \"SELECT * FROM usuarios WHERE email = '\" + email + \"'\". Qual é o risco principal e a correção adequada?",
+          "options": [
+            "XSS; basta trocar aspas simples por aspas duplas.",
+            "Injeção de SQL; usar consulta parametrizada com ? e passar o email separadamente.",
+            "Lentidão; criar um índice na tabela usuarios.",
+            "Vazamento de dados; guardar o email em um cookie."
+          ],
+          "answer": 1,
+          "explanation": "Concatenar a entrada na consulta permite que o usuário digite trechos de SQL que mudam o comando executado. Consultas parametrizadas enviam o valor separadamente do código SQL, neutralizando esse risco; cookies e índices não corrigem a falha."
+        },
+        {
+          "id": "tec-3em-03-ex2",
+          "prompt": "Uma aplicação exibe comentários de usuários com `elemento.innerHTML = comentario`. Qual falha isso pode facilitar?",
+          "options": [
+            "Injeção de SQL no banco de dados.",
+            "Ataque de força bruta na senha.",
+            "XSS, pois um script escondido no comentário pode ser executado no navegador.",
+            "Apenas perda de formatação visual, sem riscos de segurança."
+          ],
+          "answer": 2,
+          "explanation": "innerHTML interpreta o texto como HTML, então um comentário contendo script pode ser executado na página de quem a visita. Para evitar, insira o comentário como texto puro ou escape os caracteres especiais; injeção de SQL ocorre no banco, não na renderização da página."
+        }
+      ]
+    },
+    {
+      "id": "tec-3em-04",
+      "title": "Do problema ao produto: protótipos, MVP, testes de usabilidade e publicação",
+      "summary": "Transformar uma ideia em produto digital exige mais do que programar: é preciso entender um problema real e planejar o caminho até a solução. O processo começa com a definição do público e das necessidades, que se transformam em **requisitos** claros e critérios de aceitação — condições observáveis que indicam quando uma funcionalidade está pronta. Em seguida vêm os rascunhos e **protótipos**, como croquis de tela e fluxos de navegação, que permitem discutir a ideia antes de investir tempo em código.\n\nPara validar a proposta sem gastar recursos demais, desenvolve-se um **MVP** (produto mínimo viável): a menor versão funcional que resolve o problema central e permite aprender com o uso real. Depois, observa-se pessoas usando o produto em **testes de usabilidade**, sem explicar o caminho, e anotam-se as dificuldades. Com o retorno, o time repete o ciclo de melhorar, testar e publicar. Antes do lançamento, vale revisar acessibilidade, desempenho, segurança, privacidade — coletando o mínimo de dados necessários — e criar um plano de manutenção, pois um produto digital continua evoluindo depois de publicado.",
+      "formulas": [
+        "Etapas: entender o problema → definir requisitos → prototipar → construir MVP → testar com usuários → publicar → medir e melhorar.",
+        "MVP: menor versão funcional que resolve o problema central e permite aprender com o uso real.",
+        "Critérios de aceitação: condições observáveis que indicam quando uma funcionalidade está pronta.",
+        "Teste de usabilidade: observar pessoas reais cumprindo tarefas, sem explicar o caminho para elas.",
+        "Checklist de publicação: conteúdo revisado, acessibilidade, desempenho, privacidade e plano de manutenção."
+      ],
+      "examples": [
+        "Um grupo quer criar um aplicativo de caronas escolares. Como MVP, entrega apenas um formulário que registra linha, horário e ponto de encontro, em vez de um app completo com mapas e pagamentos, e verifica se as famílias realmente usam a solução.",
+        "Em um teste de usabilidade, cinco estudantes tentam agendar uma monitoria sem receber instruções. Se três não encontram o botão \"Confirmar\", o time anota o problema, ajusta o rótulo e a posição do botão e refaz o teste."
+      ],
+      "keyPoints": [
+        "Produto digital nasce de um problema real e de requisitos claros.",
+        "Protótipos e rascunhos validam a ideia antes do código.",
+        "MVP é a menor versão funcional capaz de gerar aprendizado com uso real.",
+        "Testes de usabilidade observam pessoas reais sem entregar o caminho.",
+        "Publicar exige revisar acessibilidade, segurança, privacidade, desempenho e manutenção."
+      ],
+      "exercises": [
+        {
+          "id": "tec-3em-04-ex1",
+          "prompt": "Um time precisa decidir se vale investir em um aplicativo de organização de estudos. Qual estratégia é um MVP adequado?",
+          "options": [
+            "Desenvolver todas as funções imaginadas antes de mostrar a qualquer pessoa.",
+            "Criar uma versão simples com o essencial (cadastrar matérias e tarefas) e testá-la com estudantes.",
+            "Construir apenas a tela de login e nunca liberar o cadastro.",
+            "Comprar anúncios antes de existir qualquer produto."
+          ],
+          "answer": 1,
+          "explanation": "O MVP entrega o mínimo que já resolve o problema central e permite aprender com o uso real antes de investir em recursos extras. Fazer tudo antes de testar atrasa o aprendizado, e uma tela de login sem função ou anúncios sem produto não validam a ideia."
+        },
+        {
+          "id": "tec-3em-04-ex2",
+          "prompt": "Durante um teste de usabilidade, qual procedimento produz informação mais útil?",
+          "options": [
+            "Entregar o passo a passo pronto para a pessoa apenas confirmar que ficou bom.",
+            "Testar somente com quem programou o site.",
+            "Observar a pessoa tentando realizar tarefas reais, registrar onde ela trava e depois ouvir sua opinião.",
+            "Evitar fazer perguntas para não deixar os participantes nervosos."
+          ],
+          "answer": 2,
+          "explanation": "O teste de usabilidade revela dificuldades quando a pessoa tenta cumprir tarefas sozinha, e registrar onde ela trava permite corrigir o produto. Entregar o roteiro esconde os problemas, e testar só com a equipe não representa quem vai usar."
+        }
+      ]
     }
   ]
 }

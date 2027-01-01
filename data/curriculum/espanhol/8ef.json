@@ -85,6 +85,103 @@
           "explanation": "O verbo reflexivo 'despertarse' pede o pronome 'me' com 'yo' e a terminação '-o' (me despierto). Sem o pronome, 'yo despierto' significa 'eu desperto (alguém)'; 'se' é para ele/ela/você; e 'despierta' é a forma de él/ella/usted."
         }
       ]
+    },
+    {
+      "id": "esp-8ef-03",
+      "title": "La comida y el restaurante: alimentos, menú y expresiones para pedir",
+      "summary": "Para falar de **alimentos** em espanhol, começamos pelo básico: *el pan* (o pão), *el queso* (o queijo), *los huevos* (os ovos), *la carne* (a carne), *el pollo* (o frango), *el pescado* (o peixe), *el arroz* (o arroz), *la ensalada* (a salada), *la verdura* (os legumes), *la fruta* (a fruta), *la manzana* (a maçã), *el plátano* (a banana), *la naranja* (a laranja), *la leche* (o leite) e *el agua* (a água). No restaurante também aparecem *el menú* ou *la carta* (o cardápio), *el plato* (o prato), *el vaso* (o copo), *la botella* (a garrafa) e *la cuenta* (a conta).\n\nAs comidas do dia são *el desayuno* (café da manhã), *el almuerzo* ou *la comida* (almoço), *la merienda* (lanche da tarde) e *la cena* (jantar). Para pedir, use fórmulas educadas: *¿Qué va a tomar? — Para mí, de primero, una sopa; de segundo, pollo con arroz*; *¿Me trae la cuenta, por favor?*; *Está delicioso*; *¡Buen provecho!* (Bom apetite!). Para expressar fome ou sede: *Tengo hambre* e *Tengo sed*. Alguns pratos típicos do mundo hispânico são a *paella* (Espanha), os *tacos* (México), as *arepas* (Venezuela e Colômbia) e o *ceviche* (Peru).",
+      "formulas": [
+        "Alimentos: el pan, el queso, la carne, el pollo, el pescado, el arroz, la ensalada, la fruta, la leche",
+        "En el restaurante: el menú/la carta, el plato, el vaso, la cuenta, el camarero",
+        "Para pedir: ¿Qué va a tomar? / Para mí, de primero... / ¿Me trae la cuenta, por favor?",
+        "Tengo hambre / Tengo sed / Está delicioso / ¡Buen provecho!"
+      ],
+      "examples": [
+        "'¿Qué va a tomar? — Para mí, una ensalada y una botella de agua, por favor.' — O que vai pedir? — Para mim, uma salada e uma garrafa de água, por favor. 'Para mí' serve para dizer o que cada pessoa quer.",
+        "'Todo está delicioso. ¿Me trae la cuenta, por favor?' — Está tudo delicioso. Pode me trazer a conta, por favor? 'Me trae' é uma forma educada de pedir."
+      ],
+      "keyPoints": [
+        "Alimentos básicos: el pan, el queso, los huevos, la carne, el pollo, el pescado, el arroz.",
+        "Refeições: el desayuno, el almuerzo/la comida, la merienda, la cena.",
+        "Para pedir: ¿Qué va a tomar? / Para mí... / ¿Me trae la cuenta?",
+        "Fome e sede usam 'tener': Tengo hambre. / Tengo sed.",
+        "'el menú' ou 'la carta' = cardápio; 'la cuenta' = a conta."
+      ],
+      "exercises": [
+        {
+          "id": "esp-8ef-03-ex1",
+          "prompt": "No restaurante, qual frase pede a conta de forma educada?",
+          "options": [
+            "¡Buen provecho!",
+            "Tengo mucha hambre.",
+            "¿Me trae la cuenta, por favor?",
+            "Para mí, de primero, una sopa."
+          ],
+          "answer": 2,
+          "explanation": "'¿Me trae la cuenta, por favor?' significa 'Pode me trazer a conta, por favor?'. 'Buen provecho' é um desejo de bom apetite, 'Tengo hambre' fala de fome e a última opção serve para fazer o pedido."
+        },
+        {
+          "id": "esp-8ef-03-ex2",
+          "prompt": "Complete: 'Para mí, de primero ___ ensalada y de segundo ___ pollo con arroz.'",
+          "options": [
+            "una / un",
+            "un / una",
+            "unas / un",
+            "una / una"
+          ],
+          "answer": 0,
+          "explanation": "'Ensalada' é feminino singular e pede 'una'; 'pollo' é masculino singular e pede 'un'. Por isso a combinação correta é 'una ensalada' e 'un pollo con arroz'."
+        }
+      ]
+    },
+    {
+      "id": "esp-8ef-04",
+      "title": "Comparativos y superlativos: comparar personas, lugares y cosas",
+      "summary": "Os **comparativos** servem para comparar qualidades, quantidades e ações. Usamos *más + adjetivo + que* (*Mi hermana es más alta que yo*), *menos + adjetivo + que* (*Este libro es menos caro que el otro*), *tan + adjetivo + como* (*Mi cuarto es tan grande como el tuyo*). Para substantivos: *más/menos + sustantivo + que* (*Tengo más libros que mi compañero*) e *tanto/a/os/as + sustantivo + como* (*Tengo tantos amigos como tú*).\n\nAlguns adjetivos têm formas **irregulares**: *bueno → mejor* (melhor), *malo → peor* (pior), *grande → mayor* (maior, quando se trata de idade ou importância), *pequeño → menor* (menor). Exemplos: *Mi hermano mayor es mejor estudiante que yo, pero juega peor al fútbol*. O **superlativo relativo** é *el/la/los/las + más/menos + adjetivo (+ de)*: *El Everest es la montaña más alta del mundo*; *Es el mejor alumno de la clase*. O **superlativo absoluto** pode ser *muy + adjetivo* (*muy alto*) ou *-ísimo/-ísima* (*altísimo, buenísimo, facilísimo*). Observe: *mayor* e *menor* são para idade; *más grande* e *más pequeño* são para tamanho.",
+      "formulas": [
+        "más/menos + adjetivo + que: Ana es más alta que Luis.",
+        "tan + adjetivo + como: Mi cuarto es tan grande como el tuyo.",
+        "tanto/a/os/as + substantivo + como: Tengo tantos libros como ella.",
+        "Irregulares: mejor, peor, mayor, menor",
+        "Superlativo: el/la más... de...; muy + adj.; -ísimo/-ísima (altísimo, facilísimo)"
+      ],
+      "examples": [
+        "'Mi ciudad es más pequeña que Madrid, pero es tan bonita como ella.' — Minha cidade é menor que Madri, mas é tão bonita quanto ela. Usamos 'más... que' para diferença e 'tan... como' para igualdade.",
+        "'Frida Kahlo es una de las pintoras más famosas de México.' — Frida Kahlo é uma das pintoras mais famosas do México. O superlativo relativo vai com artigo + 'más' + adjetivo + 'de'."
+      ],
+      "keyPoints": [
+        "más... que / menos... que = superioridade e inferioridade; tan... como = igualdade.",
+        "tanto/a/os/as + substantivo + como = mesma quantidade.",
+        "Irregulares: bueno → mejor; malo → peor; grande → mayor; pequeño → menor.",
+        "Superlativo relativo: el/la/los/las + más/menos + adjetivo + de.",
+        "Superlativo absoluto: muy + adjetivo ou -ísimo/-ísima (altísimo)."
+      ],
+      "exercises": [
+        {
+          "id": "esp-8ef-04-ex1",
+          "prompt": "Complete: 'Mi mochila es ___ pesada ___ la tuya: las dos pesan lo mismo.'",
+          "options": [
+            "más / que",
+            "tan / como",
+            "menos / que",
+            "tanto / como"
+          ],
+          "answer": 1,
+          "explanation": "Como as duas mochilas pesam o mesmo, a comparação é de igualdade: 'tan + adjetivo + como' → 'tan pesada como'. 'Más... que' e 'menos... que' indicariam diferença, e 'tanto... como' só se usa com substantivos."
+        },
+        {
+          "id": "esp-8ef-04-ex2",
+          "prompt": "Qual é a forma correta para completar 'Es el ___ estudiante de la clase' com o sentido de 'o melhor aluno'?",
+          "options": [
+            "más bueno",
+            "buenísimo",
+            "muy bueno",
+            "mejor"
+          ],
+          "answer": 3,
+          "explanation": "Com o sentido de 'o melhor', o superlativo relativo de 'bueno' é 'mejor': 'Es el mejor estudiante de la clase'. 'Buenísimo' e 'muy bueno' são superlativos absolutos e não combinam com 'el ... de la clase'."
+        }
+      ]
     }
   ]
 }

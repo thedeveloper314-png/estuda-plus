@@ -1193,11 +1193,18 @@
   });
 
   /* ---------------- Aviso de armazenamento local ---------------- */
-  if (state.cookieAccepted) $("#cookieBar")?.classList.add("hidden");
+  function syncCookieBar() {
+    const bar = $("#cookieBar");
+    if (!bar) return;
+    const show = !state.cookieAccepted;
+    bar.classList.toggle("hidden", !show);
+    document.body.classList.toggle("cookie-visible", show);
+  }
+  syncCookieBar();
   $("#cookieAccept")?.addEventListener("click", () => {
     state.cookieAccepted = true;
     save();
-    $("#cookieBar")?.classList.add("hidden");
+    syncCookieBar();
   });
 
   /* ---------------- Barra de progresso de leitura ---------------- */
@@ -1233,8 +1240,7 @@
     ensureView(currentView);
     window.dispatchEvent(new CustomEvent("cativo:view", { detail: { name: currentView, afterRenderAll: true } }));
     $("#themeToggle").setAttribute("aria-label", state.theme === "dark" ? "Ativar modo claro" : "Ativar modo escuro");
-    if (state.cookieAccepted) $("#cookieBar")?.classList.add("hidden");
-    else $("#cookieBar")?.classList.remove("hidden");
+    syncCookieBar();
   }
 
   /* ---------------- Ano escolar, conta e pontes para os módulos Cativo ---------------- */
@@ -1363,7 +1369,7 @@
       $("#resumoSearch").value = "";
       showView("resumos", { focus: true });
     },
-    renderAll, renderSubjects,
+    renderAll, renderStats, renderSubjects,
     completeModule: (moduleId) => { if (window.CativoUI && CativoUI.completeModule) CativoUI.completeModule(moduleId); },
   };
 

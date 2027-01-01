@@ -95,6 +95,104 @@
           "explanation": "A eletronegatividade aumenta ao longo do período e diminui ao descer no grupo. O flúor está no 2º período e no grupo 17, à direita e acima dos demais elementos citados, sendo o mais eletronegativo (4,0 na escala de Pauling)."
         }
       ]
+    },
+    {
+      "id": "qui-1em-03",
+      "title": "Fórmulas químicas, massa molecular e composição percentual",
+      "summary": "As fórmulas químicas informam quais elementos e quantos átomos formam uma substância. A fórmula molecular mostra o número real de átomos de cada elemento, como H₂O₂. A fórmula mínima indica apenas a menor proporção inteira entre os átomos; no caso do H₂O₂, é HO. A massa molecular é a soma das massas atômicas dos átomos da fórmula, em u. Assim, a água (H₂O) tem massa molecular 2 × 1 + 16 = 18 u; o gás carbônico (CO₂), 12 + 2 × 16 = 44 u; e o ácido sulfúrico (H₂SO₄), 98 u.\n\nA composição percentual indica a fração da massa total que cabe a cada elemento. Calcula-se dividindo a massa do elemento na fórmula pela massa molecular e multiplicando por 100. Na água, o hidrogênio corresponde a 2/18 × 100 ≈ 11,1% e o oxigênio a 16/18 × 100 ≈ 88,9%. No caminho inverso, dividem-se as porcentagens pelas massas atômicas para obter a proporção em mols, reduzida a números inteiros, que dá a fórmula mínima. Se a massa molecular for conhecida, a razão entre ela e a massa da fórmula mínima dá o fator multiplicador. Para a glicose, CH₂O (30 u) com massa molecular 180 u leva a C₆H₁₂O₆.",
+      "formulas": [
+        "Massa molecular = soma das massas atômicas dos átomos da fórmula",
+        "% do elemento = (massa do elemento na fórmula / massa molecular) × 100",
+        "Fórmula mínima: menor proporção inteira entre os átomos",
+        "Fator = massa molecular / massa da fórmula mínima",
+        "Exemplos: H₂O = 18 u; CO₂ = 44 u; H₂SO₄ = 98 u"
+      ],
+      "examples": [
+        "Na água, H₂O, a massa molecular é 18 u. O hidrogênio contribui com 2 u, ou seja, 2/18 × 100 ≈ 11,1% da massa; o oxigênio contribui com 16 u, isto é, 16/18 × 100 ≈ 88,9%. Em uma amostra de 90 g de água pura há aproximadamente 10 g de hidrogênio e 80 g de oxigênio, na proporção de massa 1 para 8.",
+        "Um composto apresenta 40% de carbono, 6,7% de hidrogênio e 53,3% de oxigênio em massa. Dividindo pelas massas atômicas (C = 12, H = 1, O = 16): C = 3,33 mol; H = 6,7 mol; O = 3,33 mol. Dividindo pelo menor valor, a proporção é 1 : 2 : 1, então a fórmula mínima é CH₂O, com massa 30 u. Se a massa molecular real for 180 u, o fator é 180/30 = 6 e a fórmula molecular é C₆H₁₂O₆, a glicose."
+      ],
+      "keyPoints": [
+        "A fórmula molecular indica o número real de átomos; a mínima, a menor proporção inteira.",
+        "A massa molecular é a soma das massas atômicas dos átomos da fórmula, em u.",
+        "A massa molar em g/mol tem o mesmo valor numérico da massa molecular em u.",
+        "A composição percentual relaciona a massa de cada elemento com a massa total da fórmula.",
+        "Para achar a fórmula mínima, converta porcentagens em mols e divida pelo menor valor."
+      ],
+      "exercises": [
+        {
+          "id": "qui-1em-03-ex1",
+          "prompt": "Qual é a porcentagem em massa de hidrogênio na água, H₂O? (massas atômicas: H = 1 u; O = 16 u)",
+          "options": [
+            "5,6%",
+            "11,1%",
+            "33,3%",
+            "88,9%"
+          ],
+          "answer": 1,
+          "explanation": "A massa molecular da água é 2 × 1 + 16 = 18 u. O hidrogênio contribui com 2 u, então a porcentagem é (2/18) × 100 ≈ 11,1%. O valor 88,9% corresponde ao oxigênio, e 33,3% apareceria se alguém dividisse 2 por 6 ou usasse uma proporção errada."
+        },
+        {
+          "id": "qui-1em-03-ex2",
+          "prompt": "Um composto tem fórmula mínima CH₂O e massa molecular 60 u. Qual é sua fórmula molecular? (C = 12 u; H = 1 u; O = 16 u)",
+          "options": [
+            "CH₂O",
+            "C₆H₁₂O₆",
+            "C₂H₄O₂",
+            "C₄H₈O₄"
+          ],
+          "answer": 2,
+          "explanation": "A massa da fórmula mínima CH₂O é 12 + 2 × 1 + 16 = 30 u. Dividindo a massa molecular pela massa da fórmula mínima: 60/30 = 2. Logo, todos os índices devem ser multiplicados por 2, resultando em C₂H₄O₂. CH₂O seria a própria fórmula mínima, C₆H₁₂O₆ tem massa 180 u e C₄H₈O₄ tem massa 120 u."
+        }
+      ]
+    },
+    {
+      "id": "qui-1em-04",
+      "title": "Radioatividade: emissões, meia-vida e aplicações",
+      "summary": "Alguns núcleos atômicos são instáveis e emitem radiação para se transformar em núcleos mais estáveis. Esse fenômeno é a radioatividade, natural (urânio, carbono-14) ou artificial. As emissões mais comuns são alfa, beta e gama. A partícula alfa (α) tem 2 prótons e 2 nêutrons, carga +2, ioniza a matéria e é pouco penetrante, sendo barrada por papel. A partícula beta (β) é um elétron ejetado do núcleo quando um nêutron vira próton; tem carga −1, penetra mais e é freada pelo alumínio. A radiação gama (γ) é eletromagnética, de alta energia, sem carga e muito penetrante, exigindo chumbo ou concreto como blindagem.\n\nNa emissão alfa, o número de massa A diminui 4 e o número atômico Z diminui 2; na beta, A permanece e Z aumenta 1; na gama, A e Z não mudam. A meia-vida é o tempo para metade dos núcleos radioativos de uma amostra decair; após n meias-vidas, resta 1/2ⁿ da massa inicial. O carbono-14 tem meia-vida de cerca de 5.730 anos e data madeira, tecidos e fósseis. Na medicina, radioisótopos servem em exames de imagem, radioterapia e esterilização. Como as radiações ionizantes podem danificar o DNA, exigem proteção, tempo curto, distância e descarte adequado.",
+      "formulas": [
+        "Alfa (α): 2 prótons + 2 nêutrons; carga +2; baixo poder de penetração",
+        "Beta (β): elétron nuclear; carga −1; penetração média (blindagem: alumínio)",
+        "Gama (γ): radiação eletromagnética; alta penetração (blindagem: chumbo)",
+        "Meia-vida: após n meias-vidas, resta m/2ⁿ da amostra",
+        "Carbono-14: meia-vida de aproximadamente 5.730 anos"
+      ],
+      "examples": [
+        "O iodo-131, usado em exames e tratamentos da tireoide, tem meia-vida de cerca de 8 dias. Uma amostra de 80 mg desse isótopo terá 40 mg após 8 dias, 20 mg após 16 dias, 10 mg após 24 dias e 5 mg após 32 dias. A cada meia-vida, a massa cai pela metade, mas o tempo de meia-vida não depende da quantidade inicial.",
+        "Enquanto um ser vivo está vivo, ele troca carbono com o ambiente e mantém uma proporção estável de carbono-14 em seus tecidos. Quando morre, a troca para e o carbono-14 vai diminuindo, sem ser reposto. Medindo quanto restou desse isótopo em um pedaço de madeira antiga ou em um osso, os cientistas estimam a idade do material. O método não serve para rochas muito antigas, porque, após dezenas de milhares de anos, sobra muito pouco carbono-14."
+      ],
+      "keyPoints": [
+        "Emissões alfa, beta e gama diferem em massa, carga e poder de penetração.",
+        "Alfa reduz A em 4 e Z em 2; beta mantém A e aumenta Z em 1; gama não altera A nem Z.",
+        "Meia-vida é o tempo para metade dos núcleos radioativos decair.",
+        "Carbono-14 data materiais orgânicos com até dezenas de milhares de anos.",
+        "Radiações ionizantes têm aplicações médicas e industriais, mas exigem proteção e descarte adequado."
+      ],
+      "exercises": [
+        {
+          "id": "qui-1em-04-ex1",
+          "prompt": "O carbono-14 tem meia-vida de aproximadamente 5.730 anos. Uma amostra de madeira antiga ainda tem 25% do carbono-14 original. Qual é a idade aproximada da amostra?",
+          "options": [
+            "2.865 anos",
+            "5.730 anos",
+            "11.460 anos",
+            "17.190 anos"
+          ],
+          "answer": 2,
+          "explanation": "25% corresponde a 1/4, que é (1/2)². Isso significa que se passaram duas meias-vidas: a primeira deixou 50% e a segunda deixou 25%. Logo, a idade é 2 × 5.730 = 11.460 anos. Uma meia-vida deixaria 50%, e três meias-vidas deixariam 12,5%."
+        },
+        {
+          "id": "qui-1em-04-ex2",
+          "prompt": "Ao emitir uma partícula alfa, o núcleo de um átomo:",
+          "options": [
+            "Mantém o mesmo número de massa e o mesmo número atômico.",
+            "Perde 4 unidades de número de massa e 2 de número atômico.",
+            "Ganha 1 próton e mantém o número de massa.",
+            "Perde apenas energia, sem mudar de elemento."
+          ],
+          "answer": 1,
+          "explanation": "A partícula alfa é formada por 2 prótons e 2 nêutrons, portanto carrega 4 unidades de massa e 2 de carga positiva. Ao perdê-la, o núcleo tem A reduzido em 4 e Z reduzido em 2, transformando-se em outro elemento. Quem ganha 1 próton mantendo A é a emissão beta, e a emissão gama é a que só libera energia."
+        }
+      ]
     }
   ]
 }
