@@ -1,10 +1,12 @@
 # Cativo Estudos — backend opcional (Supabase)
 
-O site funciona **sem backend** em modo de demonstração local. Para ter contas reais,
-sincronização entre aparelhos e Cativo IA com IA de verdade, um adulto responsável
-precisa criar um projeto gratuito no [Supabase](https://supabase.com) e seguir os passos
-abaixo. **Nunca** grave chaves secretas (`service_role`, chave de IA, senha do banco)
-em arquivos do site.
+O site já está conectado ao projeto Supabase **`estuda-plus`** (organização `Estuda+`,
+região São Paulo `sa-east-1`): contas reais, sincronização de progresso, histórico do
+tutor, cronogramas e feedback estão ativos. Sem `supabaseUrl`/`supabaseAnonKey` em
+`js/config.js`, o app volta sozinho ao modo de demonstração local. Para recriar o backend
+ou ativar o Cativo IA com IA de verdade, um adulto responsável deve seguir os passos
+abaixo. **Nunca** grave chaves secretas (`sb_secret_…`, `service_role`, chave de IA ou
+senha do banco) em arquivos do site.
 
 ## 1. Criar o projeto e as tabelas
 1. Crie um projeto no Supabase (região mais próxima, ex.: São Paulo).
@@ -17,13 +19,12 @@ em arquivos do site.
    *Redirect URLs* (confirmação de e-mail e recuperação de senha).
 
 ## 2. Ligar o site ao Supabase
-Em **Project Settings → API**, copie a **Project URL** e a **anon public key** e
-preencha `js/config.js`:
+Em **Project Settings → API Keys**, copie a **Project URL** (`https://SEU-PROJETO.supabase.co`) e a **Publishable key** (`sb_publishable_…`; a antiga `anon public` também funciona) e preencha `js/config.js`:
 
 ```js
 window.CATIVO_CONFIG = {
   supabaseUrl: "https://SEU-PROJETO.supabase.co",
-  supabaseAnonKey: "SUA_ANON_KEY_PUBLICA",
+  supabaseAnonKey: "sb_publishable_SUA_CHAVE_PUBLICA",
   tutorEndpoint: "https://SEU-PROJETO.supabase.co/functions/v1/cativo-ia",
   tutorDemoFallback: true,
   siteName: "Estuda+",
@@ -31,8 +32,11 @@ window.CATIVO_CONFIG = {
 };
 ```
 
-A `anon key` é pública por design (a segurança vem do RLS). Troque `CACHE` em `sw.js`
-sempre que alterar qualquer asset do site.
+A chave publishable/anon é pública por design (a segurança vem do RLS). **Nunca** use a
+`sb_secret_…`/`service_role` no site. Em **Authentication → Sign In / Providers → Email**,
+**Confirm email** pode ficar desligado para o cadastro entrar direto (sem depender do
+e-mail de confirmação, que tem limite baixo no SMTP padrão do Supabase). Troque `CACHE`
+em `sw.js` e o `?v=` dos assets em `index.html` sempre que alterar qualquer asset do site.
 
 ## 3. Cativo IA com IA real (Edge Function)
 A função `supabase/functions/cativo-ia/index.ts` valida o login do estudante e conversa

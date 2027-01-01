@@ -4,7 +4,7 @@
 
   const BASE = "data/curriculum/";
   // Versão do cache: fura caches antigos do service worker e do navegador.
-  const ASSET_V = "9";
+  const ASSET_V = "10";
   const cache = new Map();
   const inflight = new Map();
   let manifest = null;

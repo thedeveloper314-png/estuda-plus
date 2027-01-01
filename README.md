@@ -36,7 +36,7 @@ Aplicação web estática em português (pt-BR), sem backend, sem dependências 
 - **Caderno**: notas com salvamento automático e busca.
 - **Progresso**: atividade dos últimos 28 dias, desempenho por matéria, backup/importação JSON.
 - **Busca global**: procura em resumos, baralhos, quizzes e notas.
-- **SEO/PWA**: meta tags, Open Graph, JSON-LD, `sitemap.xml`, `robots.txt`, `manifest.json`, service worker (`estuda-plus-v9`).
+- **SEO/PWA**: meta tags, Open Graph, JSON-LD, `sitemap.xml`, `robots.txt`, `manifest.json`, service worker (`estuda-plus-v10`).
 
 ## Visualizar localmente
 
@@ -63,12 +63,13 @@ Depois abra <http://127.0.0.1:8765/>.
 2. Em *Sitemaps*, envie `sitemap.xml`.
 3. Em *Inspeção de URL*, solicite a indexação da página inicial.
 
-## Backend (Supabase) — pronto para conectar
+## Backend (Supabase) — conectado
 
-- `supabase/schema.sql`: tabelas `profiles`, `progress`, `chat_history`, `schedules`, `feedback` com RLS (own-user), trigger `handle_new_user`, grants.
-- `supabase/functions/cativo-ia/index.ts`: Edge Function Deno (proxy IA, verifica JWT via `/auth/v1/user`, prompts por modo, CORS, secrets `AI_API_KEY`/`AI_API_URL`/`AI_MODEL`/`ALLOWED_ORIGIN`).
+- Projeto Supabase: `estuda-plus` (org `Estuda+`, região São Paulo `sa-east-1`), tabelas `profiles`, `progress`, `chat_history`, `schedules`, `feedback` com RLS (own-user), trigger `handle_new_user` e grants aplicados via `supabase/schema.sql`.
+- Auth: e-mail + senha com cadastro entrando direto (confirmação de e-mail desativada neste projeto); Site URL e Redirect URL configurados para `https://thedeveloper314-png.github.io/estuda-plus/`.
+- `js/config.js`: já preenchido com a Project URL e a chave pública `sb_publishable_…` (segura para o navegador; a segurança vem do RLS). `tutorEndpoint` fica vazio até a Edge Function ser publicada.
+- `supabase/functions/cativo-ia/index.ts`: Edge Function Deno (proxy IA, verifica JWT via `/auth/v1/user`, prompts por modo, CORS, secrets `AI_API_KEY`/`AI_API_URL`/`AI_MODEL`/`ALLOWED_ORIGIN`) — opcional, ainda não publicada.
 - `supabase/README.md`: passos de setup e tabela de comportamento demo vs. real.
-- Configuração no front: `js/config.js` (preencher `supabaseUrl`, `supabaseAnonKey` e `tutorEndpoint` quando o responsável criar o projeto).
 
 ## Arquivos
 
@@ -77,7 +78,7 @@ Depois abra <http://127.0.0.1:8765/>.
 | `index.html` | Estrutura, SEO, JSON-LD, FAQ, metadados, views (incl. `#view-trilhas`), modais (auth, feedback), Cativo IA FAB/drawer |
 | `styles.css` | Design editorial responsivo (Papel & Tinta Vol. 04): tokens, temas claro/escuro, acessibilidade, mobile-first, reduced-motion e print |
 | `app.js` | Lógica principal: navegação, estado, `CativoApp` bridge, auth listener, migração prefs/legado, `cativo:remote-progress`, eventos `cativo:view`/`cativo:year-change`/`cativo:open-trilha`, `renderStats` com contagens de módulos |
-| `js/config.js` | Configuração pública (URL e anon key do Supabase, endpoint do Cativo IA, nome e edição) |
+| `js/config.js` | Configuração pública (URL e chave publishable do Supabase, endpoint do Cativo IA, nome e edição) |
 | `js/subjects.js` | 14 matérias: ids, rótulos, cores (claro/escuro), helper de contraste AA, mapeamento `programacao`→`ed-tecnologica` |
 | `js/auth.js` | `CativoAuth`: Supabase Auth via REST + modo demo local (`demo-<hash>-<len>`, sem senha real), `onAuthChange`, recuperação de senha |
 | `js/progress-store.js` | `CativoProgressStore`: cache por usuário `cativo_progress_v1_<uid>` + sincronização Supabase `progress`, merge remoto-mais-novo, evento `cativo:remote-progress` |
@@ -90,7 +91,7 @@ Depois abra <http://127.0.0.1:8765/>.
 | `data/content-*.js` | Biblioteca (resumos, baralhos de flashcards e quizzes): arquivos base + `-a-plus`/`-b-plus`/`-geral-plus` + `content-extra-a/b/c.js` (espanhol, ed. financeira, socioemocional, redação, filosofia-sociologia, português, inglês) |
 | `fonts/` | Fontes `.woff2` auto-hospedadas e licenças OFL |
 | `sitemap.xml`, `robots.txt` | Indexação (lastmod `2026-12-30`) |
-| `manifest.json`, `sw.js`, `favicon.svg` | PWA / offline / ícone (SW cache `estuda-plus-v9`, precache dos assets) |
+| `manifest.json`, `sw.js`, `favicon.svg` | PWA / offline / ícone (SW cache `estuda-plus-v10`, precache dos assets) |
 | `supabase/schema.sql`, `supabase/functions/cativo-ia/index.ts`, `supabase/README.md` | Assets de backend prontos para deploy |
 | `set-domain.ps1` | Script auxiliar (não versionado, mantido intacto) |
 | `.tmp/validate-curriculum.js`, `.tmp/test-browser.js` | Scripts de validação e teste (não versionados) |
