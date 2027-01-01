@@ -36,7 +36,7 @@ Aplicação web estática em português (pt-BR), sem backend, sem dependências 
 - **Caderno**: notas com salvamento automático e busca.
 - **Progresso**: atividade dos últimos 28 dias, desempenho por matéria, backup/importação JSON.
 - **Busca global**: procura em resumos, baralhos, quizzes e notas.
-- **SEO/PWA**: meta tags, Open Graph, JSON-LD, `sitemap.xml`, `robots.txt`, `manifest.json`, service worker (`estuda-plus-v8`).
+- **SEO/PWA**: meta tags, Open Graph, JSON-LD, `sitemap.xml`, `robots.txt`, `manifest.json`, service worker (`estuda-plus-v9`).
 
 ## Visualizar localmente
 
@@ -90,7 +90,7 @@ Depois abra <http://127.0.0.1:8765/>.
 | `data/content-*.js` | Biblioteca (resumos, baralhos de flashcards e quizzes): arquivos base + `-a-plus`/`-b-plus`/`-geral-plus` + `content-extra-a/b/c.js` (espanhol, ed. financeira, socioemocional, redação, filosofia-sociologia, português, inglês) |
 | `fonts/` | Fontes `.woff2` auto-hospedadas e licenças OFL |
 | `sitemap.xml`, `robots.txt` | Indexação (lastmod `2026-12-30`) |
-| `manifest.json`, `sw.js`, `favicon.svg` | PWA / offline / ícone (SW cache `estuda-plus-v8`, precache dos assets) |
+| `manifest.json`, `sw.js`, `favicon.svg` | PWA / offline / ícone (SW cache `estuda-plus-v9`, precache dos assets) |
 | `supabase/schema.sql`, `supabase/functions/cativo-ia/index.ts`, `supabase/README.md` | Assets de backend prontos para deploy |
 | `set-domain.ps1` | Script auxiliar (não versionado, mantido intacto) |
 | `.tmp/validate-curriculum.js`, `.tmp/test-browser.js` | Scripts de validação e teste (não versionados) |

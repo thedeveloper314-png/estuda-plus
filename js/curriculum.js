@@ -3,6 +3,8 @@
   "use strict";
 
   const BASE = "data/curriculum/";
+  // Versão do cache: fura caches antigos do service worker e do navegador.
+  const ASSET_V = "9";
   const cache = new Map();
   const inflight = new Map();
   let manifest = null;
@@ -17,7 +19,7 @@
   function loadManifest() {
     if (manifest) return Promise.resolve(manifest);
     if (!manifestPromise) {
-      manifestPromise = fetchJson(BASE + "manifest.json")
+      manifestPromise = fetchJson(BASE + "manifest.json?v=" + ASSET_V)
         .then((data) => { manifest = data; return data; })
         .catch((err) => { manifestPromise = null; throw err; });
     }
@@ -28,7 +30,7 @@
     const key = `${subjectId}:${year}`;
     if (cache.has(key)) return cache.get(key);
     if (inflight.has(key)) return inflight.get(key);
-    const p = fetchJson(`${BASE}${encodeURIComponent(subjectId)}/${encodeURIComponent(year)}.json`)
+    const p = fetchJson(`${BASE}${encodeURIComponent(subjectId)}/${encodeURIComponent(year)}.json?v=${ASSET_V}`)
       .then((data) => {
         cache.set(key, data);
         inflight.delete(key);

@@ -1,4 +1,4 @@
-const CACHE = "estuda-plus-v8";
+const CACHE = "estuda-plus-v9";
 const ASSETS = [
   "./", "./index.html", "./styles.css", "./app.js", "./favicon.svg", "./og-image.png", "./manifest.json",
   "./js/config.js", "./js/auth.js", "./js/progress-store.js", "./js/curriculum.js", "./js/subjects.js",
@@ -22,15 +22,27 @@ const ASSETS = [
 ];
 
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
+  // cache: "reload" ignora o cache HTTP do navegador e garante arquivos novos no precache.
+  const fresh = ASSETS.map((a) => new Request(new URL(a, self.location).href, { cache: "reload" }));
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(fresh)).then(() => self.skipWaiting()));
 });
 
 self.addEventListener("activate", (e) => {
-  e.waitUntil(
-    caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
-      .then(() => self.clients.claim())
-  );
+  e.waitUntil((async () => {
+    const keys = await caches.keys();
+    const oldKeys = keys.filter((k) => k !== CACHE);
+    await Promise.all(oldKeys.map((k) => caches.delete(k)));
+    await self.clients.claim();
+    // Numa atualização, recarrega as abas abertas para largarem a versão antiga em cache.
+    // O reload fica fora do waitUntil para não segurar a ativação do service worker.
+    if (oldKeys.length) {
+      setTimeout(() => {
+        self.clients.matchAll({ type: "window", includeUncontrolled: true }).then((list) => {
+          list.forEach((client) => { client.navigate(client.url).catch(() => {}); });
+        }).catch(() => {});
+      }, 200);
+    }
+  })());
 });
 
 self.addEventListener("message", (e) => {
@@ -43,10 +55,9 @@ self.addEventListener("fetch", (e) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
-  // HTML: network-first para receber atualizações, com fallback offline.
+  // HTML: network-first (revalidando) para receber atualizações, com fallback offline.
   if (req.mode === "navigate") {
-    // O waitUntil é registrado de forma síncrona no listener; o clone é feito uma única vez.
-    const network = fetch(req).then((res) => ({ res, copy: res.ok ? res.clone() : null }));
+    const network = fetch(req, { cache: "no-cache" }).then((res) => ({ res, copy: res.ok ? res.clone() : null }));
     const refresh = network.then(({ copy }) => copy ? caches.open(CACHE).then((c) => c.put("./index.html", copy)) : undefined);
     e.waitUntil(refresh.catch(() => {}));
     e.respondWith(
@@ -56,11 +67,11 @@ self.addEventListener("fetch", (e) => {
     return;
   }
 
-  // Assets estáticos: cache-first com revalidação em segundo plano.
-  const network = fetch(req).then((res) => ({ res, copy: res.ok ? res.clone() : null }));
+  // Assets estáticos: cache-first (ignorando ?v= nas URLs) com revalidação em segundo plano.
+  const network = fetch(req, { cache: "no-cache" }).then((res) => ({ res, copy: res.ok ? res.clone() : null }));
   const refresh = network.then(({ copy }) => copy ? caches.open(CACHE).then((c) => c.put(req, copy)) : undefined);
   e.waitUntil(refresh.catch(() => {}));
   e.respondWith(
-    caches.match(req).then((hit) => hit || network.then(({ res }) => res).catch(() => Response.error()))
+    caches.match(req, { ignoreSearch: true }).then((hit) => hit || network.then(({ res }) => res).catch(() => Response.error()))
   );
 });
