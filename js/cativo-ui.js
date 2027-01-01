@@ -565,7 +565,7 @@
       ? `<div class="visitor-inline-note"><strong>Modo visitante:</strong> este progresso não está sendo salvo. <button class="link-btn" type="button" data-open-auth="1">Entrar ou criar conta</button> para guardar módulos, acertos e cronogramas.</div>`
       : "";
     host.innerHTML = `${note}
-      <p class="muted small"><strong>${doneModules}</strong> de <strong>${totalModules}</strong> módulos concluídos em ${esc(App.getYearLabel())} · <strong>${chatCount}</strong> ${chatCount === 1 ? "mensagem" : "mensagens"} no Cativo IA · <strong>${schedCount}</strong> ${schedCount === 1 ? "cronograma salvo" : "cronogramas salvos"}</p>
+      <p class="muted small"><strong>${doneModules}</strong> de <strong>${totalModules}</strong> módulos concluídos em ${esc(App.getYearLabel())} · <strong>${chatCount}</strong> ${chatCount === 1 ? "mensagem" : "mensagens"} no Nilo · <strong>${schedCount}</strong> ${schedCount === 1 ? "cronograma salvo" : "cronogramas salvos"}</p>
       <div class="progress-table">${rows}</div>`;
     host.querySelectorAll("[data-open-auth]").forEach((b) => b.addEventListener("click", () => {
       const m = $("authModal");

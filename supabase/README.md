@@ -4,8 +4,8 @@ O site já está conectado ao projeto Supabase **`estuda-plus`** (organização 
 região São Paulo `sa-east-1`): contas reais, sincronização de progresso, histórico do
 tutor, cronogramas e feedback estão ativos. Sem `supabaseUrl`/`supabaseAnonKey` em
 `js/config.js`, o app volta sozinho ao modo de demonstração local. Para recriar o backend
-ou ativar o Cativo IA com IA de verdade, um adulto responsável deve seguir os passos
-abaixo. **Nunca** grave chaves secretas (`sb_secret_…`, `service_role`, chave de IA ou
+ou trocar o provedor de IA do Nilo por um com chave própria, um adulto responsável deve
+seguir os passos abaixo. **Nunca** grave chaves secretas (`sb_secret_…`, `service_role`, chave de IA ou
 senha do banco) em arquivos do site.
 
 ## 1. Criar o projeto e as tabelas
@@ -25,7 +25,7 @@ Em **Project Settings → API Keys**, copie a **Project URL** (`https://SEU-PROJ
 window.CATIVO_CONFIG = {
   supabaseUrl: "https://SEU-PROJETO.supabase.co",
   supabaseAnonKey: "sb_publishable_SUA_CHAVE_PUBLICA",
-  tutorEndpoint: "https://SEU-PROJETO.supabase.co/functions/v1/cativo-ia",
+  tutorEndpoint: "https://SEU-PROJETO.supabase.co/functions/v1/nilo",
   tutorDemoFallback: true,
   siteName: "Estuda+",
   edition: "VOL. 04"
@@ -38,29 +38,38 @@ A chave publishable/anon é pública por design (a segurança vem do RLS). **Nun
 e-mail de confirmação, que tem limite baixo no SMTP padrão do Supabase). Troque `CACHE`
 em `sw.js` e o `?v=` dos assets em `index.html` sempre que alterar qualquer asset do site.
 
-## 3. Cativo IA com IA real (Edge Function)
-A função `supabase/functions/cativo-ia/index.ts` valida o login do estudante e conversa
-com um provedor compatível com `/chat/completions` (OpenAI, OpenRouter, Groq etc.).
-A chave fica apenas nos secrets do Supabase.
+## 3. Nilo com IA real (Edge Function)
+A função `supabase/functions/nilo/index.ts` já está publicada em
+`https://wpbadhneaodwatylwsce.supabase.co/functions/v1/nilo`. Ela valida o login do
+estudante em `/auth/v1/user`, aplica um limite de mensagens por minuto e responde em
+português usando os prompts dos 3 modos (Professor, Auxiliador e Organizador).
 
-Com a [CLI do Supabase](https://supabase.com/docs/guides/cli) instalada e logada:
+- **Sem chave (padrão atual):** usa o provedor público gratuito Pollinations
+  (`https://text.pollinations.ai/openai`, modelo `openai`). É IA de verdade, mas pode
+  ficar lenta ou instável em horários de pico; nesse caso o site cai nas respostas
+  guiadas locais.
+- **Com chave (recomendado quando houver conta):** configure `AI_API_KEY` nos secrets
+  para usar qualquer provedor compatível com `/chat/completions` (OpenAI, Groq,
+  OpenRouter etc.). A chave fica apenas no Supabase, nunca no site.
+
+Pode ser publicada pelo painel (**Edge Functions → Deploy a new function → Via Editor**,
+colando o `index.ts`) ou pela [CLI do Supabase](https://supabase.com/docs/guides/cli):
 
 ```powershell
 supabase link --project-ref SEU_REF
 supabase secrets set AI_API_KEY="SUA_CHAVE_SECRETA" AI_MODEL="gpt-4o-mini"
 supabase secrets set ALLOWED_ORIGIN="https://thedeveloper314-png.github.io"
-supabase functions deploy cativo-ia --no-verify-jwt
+supabase functions deploy nilo --no-verify-jwt
 ```
 
-`--no-verify-jwt` é necessário porque o navegador envia o JWT do usuário diretamente e a
-própria função faz a verificação em `/auth/v1/user` antes de responder. Sem
-`AI_API_KEY`, a função responde `ai_not_configured` e o site continua no modo
-demonstração com respostas guiadas locais.
+`--no-verify-jwt` é recomendado porque o navegador envia o JWT do usuário diretamente e a
+própria função faz a verificação em `/auth/v1/user` antes de responder.
 
-Alternativa opcional: `AI_API_URL` aponta para outro endpoint compatível.
+Alternativa opcional: `AI_API_URL` aponta para outro endpoint compatível com chave, e
+`AI_FREE_URL`/`AI_FREE_MODEL` trocam o provedor gratuito sem chave.
 
 ## 4. Como o app se comporta
-| Situação | Conta | Progresso | Cativo IA | Feedback |
+| Situação | Conta | Progresso | Nilo | Feedback |
 |---|---|---|---|---|
 | Sem Supabase em `js/config.js` | Conta local de demonstração (só neste navegador, sem senha real) | Salvo só neste navegador, apenas logado | Respostas guiadas locais | Guardado neste aparelho |
 | Com Supabase, visitante | — | Não é salvo em lugar nenhum | Consulta bloqueada até entrar | Enviado para `feedback` |
@@ -68,10 +77,10 @@ Alternativa opcional: `AI_API_URL` aponta para outro endpoint compatível.
 | Legado do Estuda+ Vol. 02 | Importado uma vez no primeiro login | `estuda_plus_v1` → conta | — | — |
 
 ## 5. Verificação rápida
-- Crie uma conta de teste, confirme o e-mail e entre.
+- Crie uma conta de teste e entre (com **Confirm email** desligado, o cadastro entra direto).
 - Abra as **Trilhas**, responda um exercício, conclua um módulo e recarregue a página:
   o progresso deve permanecer.
 - Saia da conta e confira que o banner de visitante aparece e nada novo é salvo.
 - Envie um feedback e veja a linha em **Table Editor → feedback**.
-- Se a Edge Function estiver configurada, peça uma explicação no Cativo IA e confira a
+- Se a Edge Function estiver configurada, peça uma explicação no Nilo e confira a
   resposta; se não estiver, deve aparecer o aviso de modo demonstração.

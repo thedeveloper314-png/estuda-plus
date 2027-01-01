@@ -1,4 +1,4 @@
-/* Cativo IA — tutor multifuncional (Professor, Auxiliador e Organizador). */
+/* Nilo — tutor multifuncional (Professor, Auxiliador e Organizador). */
 (function () {
   "use strict";
 
@@ -164,7 +164,7 @@
         connectors.length < 3 ? "• Use conectivos variados no início dos parágrafos (Além disso, Dessa forma, Diante disso, Portanto)." : "• Amplie a variedade dos conectivos para não repetir os mesmos.",
         hasProposal ? `• Proposta de intervenção: agentes identificados (${[...new Set(proposalSignals)].slice(0, 3).join(", ")}). Confira se há ação, meio/modo, finalidade e detalhamento.` : "• Faltam elementos da proposta de intervenção: agente + ação + meio/modo + finalidade + detalhamento.",
       ].join("\n"));
-      lines.push("**Próximo passo**\nReescreva um parágrafo por vez aplicando uma melhoria. Se o Cativo IA estiver conectado ao backend, o tutor faz a correção detalhada por competência; aqui, a análise é local e serve como roteiro.");
+      lines.push("**Próximo passo**\nReescreva um parágrafo por vez aplicando uma melhoria. Se o Nilo estiver conectado ao backend, o tutor faz a correção detalhada por competência; aqui, a análise é local e serve como roteiro.");
       return lines.join("\n\n");
     }
 
@@ -278,7 +278,13 @@
         history: history.slice(-10).map((m) => ({ role: m.role, content: m.content }))
       })
     });
-    if (!res.ok) throw new Error("http-" + res.status);
+    if (!res.ok) {
+      let detail = "";
+      try { const err = await res.json(); detail = err && err.message ? String(err.message) : ""; } catch (e) { /* corpo não-JSON */ }
+      const error = new Error("http-" + res.status);
+      error.detail = detail;
+      throw error;
+    }
     const data = await res.json();
     if (!data || typeof data.reply !== "string" || !data.reply.trim()) throw new Error("empty");
     return data.reply.trim();
@@ -295,7 +301,7 @@
       status.classList.add("demo");
       status.innerHTML = `<span aria-hidden="true">●</span> Modo demonstração: respostas guiadas locais. Conecte a Edge Function para usar IA real.`;
     } else {
-      status.innerHTML = `<span aria-hidden="true">●</span> Cativo IA conectado${logged() ? "" : " — entre na conta para usar e salvar o histórico"}.`;
+      status.innerHTML = `<span aria-hidden="true">●</span> Nilo conectado${logged() ? "" : " — entre na conta para usar e salvar o histórico"}.`;
     }
     if (!logged()) {
       status.classList.add("visitor");
@@ -303,7 +309,7 @@
     } else if (user() && user().demo) {
       note.textContent = "Conta local de demonstração: histórico e cronogramas ficam salvos apenas neste navegador.";
     } else {
-      note.textContent = "Histórico salvo na sua conta. O Cativo IA pode errar: confira sempre com o material e o professor.";
+      note.textContent = "Histórico salvo na sua conta. O Nilo pode errar: confira sempre com o material e o professor.";
     }
   }
 
@@ -314,12 +320,12 @@
   function renderMessages() {
     const box = el("tutorMessages");
     const history = App.getState().chatHistory || [];
-    const welcome = `<div class="cativo-msg assistant welcome"><span class="cativo-msg-role">Cativo IA · ${MODES[mode].label}</span><div class="cativo-msg-body"><p>Olá! Sou o <strong>Cativo IA</strong>. ${MODES[mode].intro}</p><p>Estou adaptado ao <strong>${App.esc(App.getYearLabel())}</strong>.</p></div></div>`;
+    const welcome = `<div class="cativo-msg assistant welcome"><span class="cativo-msg-role">Nilo · ${MODES[mode].label}</span><div class="cativo-msg-body"><p>Olá! Sou o <strong>Nilo</strong>. ${MODES[mode].intro}</p><p>Estou adaptado ao <strong>${App.esc(App.getYearLabel())}</strong>.</p></div></div>`;
     if (!history.length) {
       box.innerHTML = welcome;
     } else {
       box.innerHTML = history.map((m) => `<div class="cativo-msg ${m.role === "user" ? "user" : "assistant"}">
-        <span class="cativo-msg-role">${m.role === "user" ? "Você" : `Cativo IA · ${MODES[m.mode]?.label || "Professor"}`}</span>
+        <span class="cativo-msg-role">${m.role === "user" ? "Você" : `Nilo · ${MODES[m.mode]?.label || "Professor"}`}</span>
         <div class="cativo-msg-body">${App.rich(m.content)}</div>
       </div>`).join("");
     }
@@ -405,7 +411,8 @@
           reply = await remoteReply(message, historyBefore);
         } catch (err) {
           if (cfg.tutorDemoFallback === false) throw err;
-          reply = `Não consegui falar com o Cativo IA agora (${err.message === "login-needed" ? "entre na conta" : "conexão"}). Respondendo em modo demonstração:\n\n` + await demoReply(message);
+          const why = err.message === "login-needed" ? "entre na sua conta" : (err.detail || "verifique sua conexão");
+          reply = `Não consegui falar com o Nilo agora (${why}). Respondendo em modo local:\n\n` + await demoReply(message);
         }
       } else {
         reply = await demoReply(message);
@@ -440,7 +447,7 @@
     el("tutorClear").addEventListener("click", () => {
       const st = App.getState();
       if (!st.chatHistory.length) return;
-      if (!confirm("Limpar a conversa com o Cativo IA?")) return;
+      if (!confirm("Limpar a conversa com o Nilo?")) return;
       st.chatHistory = [];
       App.save();
       renderMessages();

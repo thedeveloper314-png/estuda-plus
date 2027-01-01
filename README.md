@@ -21,7 +21,7 @@ Aplicação web estática em português (pt-BR), sem backend, sem dependências 
 ### Núcleo
 - **Seletor de ano** (topbar + sidebar): `6ef`·`7ef`·`8ef`·`9ef`·`1em`·`2em`·`3em`·`prevest` — filtra módulos, trilhas e estatísticas.
 - **Trilhas de Estudo** (`#view-trilhas`): grade de módulos por matéria, expansíveis, com barra de progresso, exercícios integrados, gabarito comentado e XP.
-- **Cativo IA** (FAB flutuante + drawer): 3 modos — **Professor** (explica conceitos, resolve exercícios), **Auxiliador** (revisa redação/resumos, estudo guiado), **Organizador** (gera cronograma, metas, técnicas). Histórico salvo apenas logado; modo demo guiado sem chaves.
+- **Nilo** (FAB flutuante + drawer): tutor com IA de verdade via Edge Function `/functions/v1/nilo` quando logado — 3 modos: **Professor** (explica conceitos, resolve exercícios), **Auxiliador** (revisa redação/resumos, estudo guiado), **Organizador** (gera cronograma, metas, técnicas). Visitantes e quedas de conexão usam respostas guiadas locais; histórico salvo só logado.
 - **Contas & Progresso**: cadastro/login via Supabase Auth (e-mail/senha) — modo demo local (`demo-<hash>`) sem chaves configuradas. Visitantes exploram livremente; banner avisa que o progresso não persiste. Logados: progresso (módulos, exercícios, chat IA, cronograma) sincronizado em `cativo_progress_v1_<uid>` + Supabase `progress` (RLS).
 - **Feedback** (menu lateral/rodapé): categoria, 1–5 estrelas, texto → Supabase `feedback` (insert anônimo) ou fila local.
 - **Importação legada**: progresso `estuda_plus_v1` migrado uma vez no primeiro login (`prefs.legacyClaimed`).
@@ -36,7 +36,7 @@ Aplicação web estática em português (pt-BR), sem backend, sem dependências 
 - **Caderno**: notas com salvamento automático e busca.
 - **Progresso**: atividade dos últimos 28 dias, desempenho por matéria, backup/importação JSON.
 - **Busca global**: procura em resumos, baralhos, quizzes e notas.
-- **SEO/PWA**: meta tags, Open Graph, JSON-LD, `sitemap.xml`, `robots.txt`, `manifest.json`, service worker (`estuda-plus-v10`).
+- **SEO/PWA**: meta tags, Open Graph, JSON-LD, `sitemap.xml`, `robots.txt`, `manifest.json`, service worker (`estuda-plus-v11`).
 
 ## Visualizar localmente
 
@@ -67,23 +67,23 @@ Depois abra <http://127.0.0.1:8765/>.
 
 - Projeto Supabase: `estuda-plus` (org `Estuda+`, região São Paulo `sa-east-1`), tabelas `profiles`, `progress`, `chat_history`, `schedules`, `feedback` com RLS (own-user), trigger `handle_new_user` e grants aplicados via `supabase/schema.sql`.
 - Auth: e-mail + senha com cadastro entrando direto (confirmação de e-mail desativada neste projeto); Site URL e Redirect URL configurados para `https://thedeveloper314-png.github.io/estuda-plus/`.
-- `js/config.js`: já preenchido com a Project URL e a chave pública `sb_publishable_…` (segura para o navegador; a segurança vem do RLS). `tutorEndpoint` fica vazio até a Edge Function ser publicada.
-- `supabase/functions/cativo-ia/index.ts`: Edge Function Deno (proxy IA, verifica JWT via `/auth/v1/user`, prompts por modo, CORS, secrets `AI_API_KEY`/`AI_API_URL`/`AI_MODEL`/`ALLOWED_ORIGIN`) — opcional, ainda não publicada.
+- `js/config.js`: já preenchido com a Project URL, a chave pública `sb_publishable_…` (segura para o navegador; a segurança vem do RLS) e o `tutorEndpoint` do Nilo.
+- `supabase/functions/nilo/index.ts`: Edge Function Deno **publicada** (`/functions/v1/nilo`). Valida o login em `/auth/v1/user`, aplica limite por usuário e usa por padrão o provedor público gratuito Pollinations (sem chave); se `AI_API_KEY` estiver configurada nos secrets, usa qualquer provedor compatível com `/chat/completions` (OpenAI, Groq, OpenRouter etc.). Secrets opcionais: `AI_API_KEY`, `AI_API_URL`, `AI_MODEL`, `ALLOWED_ORIGIN`.
 - `supabase/README.md`: passos de setup e tabela de comportamento demo vs. real.
 
 ## Arquivos
 
 | Arquivo | Função |
 |---|---|
-| `index.html` | Estrutura, SEO, JSON-LD, FAQ, metadados, views (incl. `#view-trilhas`), modais (auth, feedback), Cativo IA FAB/drawer |
+| `index.html` | Estrutura, SEO, JSON-LD, FAQ, metadados, views (incl. `#view-trilhas`), modais (auth, feedback), Nilo FAB/drawer |
 | `styles.css` | Design editorial responsivo (Papel & Tinta Vol. 04): tokens, temas claro/escuro, acessibilidade, mobile-first, reduced-motion e print |
 | `app.js` | Lógica principal: navegação, estado, `CativoApp` bridge, auth listener, migração prefs/legado, `cativo:remote-progress`, eventos `cativo:view`/`cativo:year-change`/`cativo:open-trilha`, `renderStats` com contagens de módulos |
-| `js/config.js` | Configuração pública (URL e chave publishable do Supabase, endpoint do Cativo IA, nome e edição) |
+| `js/config.js` | Configuração pública (URL e chave publishable do Supabase, endpoint do Nilo, nome e edição) |
 | `js/subjects.js` | 14 matérias: ids, rótulos, cores (claro/escuro), helper de contraste AA, mapeamento `programacao`→`ed-tecnologica` |
 | `js/auth.js` | `CativoAuth`: Supabase Auth via REST + modo demo local (`demo-<hash>-<len>`, sem senha real), `onAuthChange`, recuperação de senha |
 | `js/progress-store.js` | `CativoProgressStore`: cache por usuário `cativo_progress_v1_<uid>` + sincronização Supabase `progress`, merge remoto-mais-novo, evento `cativo:remote-progress` |
 | `js/curriculum.js` | `CativoCurriculum`: carrega `manifest.json`, `getModulesForYear()`, `getModule()`, `getYearsForSubject()`, `getSubjectProgress()`, filtros dinâmicos por ano |
-| `js/tutor.js` | `CativoTutor`: 3 modos (professor/auxiliador/organizador), chamada à Edge Function `/functions/v1/cativo-ia`, fallback demo guiado, histórico salvo só logado |
+| `js/tutor.js` | `CativoTutor`: 3 modos (professor/auxiliador/organizador), chamada à Edge Function `/functions/v1/nilo` (IA real), fallback guiado local, histórico salvo só logado |
 | `js/feedback.js` | `CativoFeedback`: modal, validação (categoria + estrelas + texto), envio Supabase `feedback` (anônimo) ou fila local `cativo_feedback_queue` |
 | `js/cativo-ui.js` | `CativoUI`: trilhas (grade, módulos, exercícios, gabarito), modais de conta e feedback, atualização de ano/conta/notas, toasts |
 | `data/curriculum/` | 14 pastas × 8 anos = **112 JSONs** (ex.: `matematica/1em.json`), 4 módulos por matéria/ano, exercícios com 4 opções, `answer` 0–3, gabarito comentado |
@@ -91,7 +91,7 @@ Depois abra <http://127.0.0.1:8765/>.
 | `data/content-*.js` | Biblioteca (resumos, baralhos de flashcards e quizzes): arquivos base + `-a-plus`/`-b-plus`/`-geral-plus` + `content-extra-a/b/c.js` (espanhol, ed. financeira, socioemocional, redação, filosofia-sociologia, português, inglês) |
 | `fonts/` | Fontes `.woff2` auto-hospedadas e licenças OFL |
 | `sitemap.xml`, `robots.txt` | Indexação (lastmod `2026-12-30`) |
-| `manifest.json`, `sw.js`, `favicon.svg` | PWA / offline / ícone (SW cache `estuda-plus-v10`, precache dos assets) |
-| `supabase/schema.sql`, `supabase/functions/cativo-ia/index.ts`, `supabase/README.md` | Assets de backend prontos para deploy |
+| `manifest.json`, `sw.js`, `favicon.svg` | PWA / offline / ícone (SW cache `estuda-plus-v11`, precache dos assets) |
+| `supabase/schema.sql`, `supabase/functions/nilo/index.ts`, `supabase/README.md` | Backend Supabase (schema aplicado e Edge Function do Nilo) e guia de setup |
 | `set-domain.ps1` | Script auxiliar (não versionado, mantido intacto) |
 | `.tmp/validate-curriculum.js`, `.tmp/test-browser.js` | Scripts de validação e teste (não versionados) |
