@@ -9,8 +9,8 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "theme_color": "#f4f1ea",
-  "background_color": "#f4f1ea",
+  "theme_color": "#f3f6fd",
+  "background_color": "#f3f6fd",
   "icons": [
     { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
     { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }

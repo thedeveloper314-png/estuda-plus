@@ -480,7 +480,7 @@
   function applyTheme() {
     document.documentElement.dataset.theme = state.theme;
     const dark = state.theme === "dark";
-    $("#themeColorMeta").content = dark ? "#0c0c0b" : "#f4f1ea";
+    $("#themeColorMeta").content = dark ? "#080e22" : "#f3f6fd";
     $("#themeToggle").textContent = dark ? "☀️ Modo claro" : "🌙 Modo escuro";
     $("#themeToggle").setAttribute("aria-label", dark ? "Ativar modo claro" : "Ativar modo escuro");
   }

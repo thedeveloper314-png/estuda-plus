@@ -1,4 +1,4 @@
-const CACHE = "estuda-plus-v12";
+const CACHE = "estuda-plus-v13";
 const ASSETS = [
   "./", "./index.html", "./styles.css", "./app.js", "./favicon.svg", "./og-image.png", "./manifest.json",
   "./js/config.js", "./js/auth.js", "./js/progress-store.js", "./js/curriculum.js", "./js/subjects.js",
@@ -9,10 +9,8 @@ const ASSETS = [
   "./data/content-humanas-a-plus.js", "./data/content-humanas-b-plus.js",
   "./data/content-geral-plus.js",
   "./data/content-extra-a.js", "./data/content-extra-b.js", "./data/content-extra-c.js",
-  "./fonts/instrument-serif-normal-400-latin.woff2",
-  "./fonts/instrument-serif-normal-400-latin-ext.woff2",
-  "./fonts/instrument-serif-italic-400-latin.woff2",
-  "./fonts/instrument-serif-italic-400-latin-ext.woff2",
+  "./fonts/bricolage-grotesque-normal-400-800-latin.woff2",
+  "./fonts/bricolage-grotesque-normal-400-800-latin-ext.woff2",
   "./fonts/manrope-normal-400-800-latin.woff2",
   "./fonts/manrope-normal-400-800-latin-ext.woff2",
   "./fonts/ibm-plex-mono-normal-400-latin.woff2",

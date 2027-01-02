@@ -2,7 +2,7 @@
 
 **Site ao vivo:** https://thedeveloper314-png.github.io/kleen-academy/
 
-Aplicação web estática em português (pt-BR), sem backend, sem dependências e sem etapa de build: funciona offline e guarda o progresso no `localStorage` do navegador (visitantes) ou sincronizado com Supabase (logados). Identidade editorial em preto e branco, com tipografia de revista (Instrument Serif, Manrope e IBM Plex Mono auto-hospedadas), temas claro e escuro, layout mobile-first, acessibilidade e respeito a `prefers-reduced-motion`.
+Aplicação web estática em português (pt-BR), sem backend, sem dependências e sem etapa de build: funciona offline e guarda o progresso no `localStorage` do navegador (visitantes) ou sincronizado com Supabase (logados). Identidade "Caderno vivo": azul-cobalto e coral, cartões macios, cantos arredondados, fundo pontilhado de caderno e tipografia amigável (Bricolage Grotesque, Manrope e IBM Plex Mono auto-hospedadas), temas claro e escuro, layout mobile-first, acessibilidade e respeito a `prefers-reduced-motion`.
 
 ## Acervo (Vol. 04 — Kleen Academy)
 
@@ -36,7 +36,7 @@ Aplicação web estática em português (pt-BR), sem backend, sem dependências 
 - **Caderno**: notas com salvamento automático e busca.
 - **Progresso**: atividade dos últimos 28 dias, desempenho por matéria, backup/importação JSON.
 - **Busca global**: procura em resumos, baralhos, quizzes e notas.
-- **SEO/PWA**: meta tags, Open Graph, JSON-LD, `sitemap.xml`, `robots.txt`, `manifest.json`, service worker (`estuda-plus-v12`).
+- **SEO/PWA**: meta tags, Open Graph, JSON-LD, `sitemap.xml`, `robots.txt`, `manifest.json`, service worker (`estuda-plus-v13`).
 
 ## Visualizar localmente
 
@@ -76,7 +76,7 @@ Depois abra <http://127.0.0.1:8765/>.
 | Arquivo | Função |
 |---|---|
 | `index.html` | Estrutura, SEO, JSON-LD, FAQ, metadados, views (incl. `#view-trilhas`), modais (auth, feedback), Nilo FAB/drawer |
-| `styles.css` | Design editorial responsivo (Papel & Tinta Vol. 04): tokens, temas claro/escuro, acessibilidade, mobile-first, reduced-motion e print |
+| `styles.css` | Design "Caderno vivo" responsivo (Vol. 04): tokens cobalto/coral, temas claro/escuro, acessibilidade, mobile-first, reduced-motion e print |
 | `app.js` | Lógica principal: navegação, estado, `CativoApp` bridge, auth listener, migração prefs/legado, `cativo:remote-progress`, eventos `cativo:view`/`cativo:year-change`/`cativo:open-trilha`, `renderStats` com contagens de módulos |
 | `js/config.js` | Configuração pública (URL e chave publishable do Supabase, endpoint do Nilo, nome e edição) |
 | `js/subjects.js` | 14 matérias: ids, rótulos, cores (claro/escuro), helper de contraste AA, mapeamento `programacao`→`ed-tecnologica` |
@@ -89,9 +89,9 @@ Depois abra <http://127.0.0.1:8765/>.
 | `data/curriculum/` | 14 pastas × 8 anos = **112 JSONs** (ex.: `matematica/1em.json`), 4 módulos por matéria/ano, exercícios com 4 opções, `answer` 0–3, gabarito comentado |
 | `data/curriculum/manifest.json` | Índice gerado: 448 módulos, 896 exercícios, contagens por matéria/ano |
 | `data/content-*.js` | Biblioteca (resumos, baralhos de flashcards e quizzes): arquivos base + `-a-plus`/`-b-plus`/`-geral-plus` + `content-extra-a/b/c.js` (espanhol, ed. financeira, socioemocional, redação, filosofia-sociologia, português, inglês) |
-| `fonts/` | Fontes `.woff2` auto-hospedadas e licenças OFL |
+| `fonts/` | Fontes `.woff2` auto-hospedadas (Bricolage Grotesque, Manrope, IBM Plex Mono) e licenças OFL |
 | `sitemap.xml`, `robots.txt` | Indexação (lastmod `2027-01-01`) |
-| `manifest.json`, `sw.js`, `favicon.svg` | PWA / offline / ícone (SW cache `estuda-plus-v12`, precache dos assets) |
+| `manifest.json`, `sw.js`, `favicon.svg` | PWA / offline / ícone (SW cache `estuda-plus-v13`, precache dos assets) |
 | `supabase/schema.sql`, `supabase/functions/nilo/index.ts`, `supabase/README.md` | Backend Supabase (schema aplicado e Edge Function do Nilo) e guia de setup |
 | `set-domain.ps1` | Script auxiliar (não versionado, mantido intacto) |
 | `.tmp/validate-curriculum.js`, `.tmp/test-browser.js` | Scripts de validação e teste (não versionados) |
