@@ -1,5 +1,5 @@
 -- ============================================================
--- Cativo Estudos / Estuda+ — estrutura do Supabase (Postgres)
+-- Kleen Academy — estrutura do Supabase (Postgres)
 -- Rode este arquivo uma vez no SQL Editor do seu projeto Supabase.
 -- O progresso só pode ser lido/gravado pelo próprio usuário (RLS).
 -- ============================================================
@@ -17,7 +17,7 @@ create table if not exists public.progress (
   updated_at timestamptz not null default now()
 );
 
--- 3) Histórico de conversas com o Cativo IA
+-- 3) Histórico de conversas com o Nilo (tutor IA)
 create table if not exists public.chat_history (
   id uuid primary key default gen_random_uuid(),
   user_id uuid not null references auth.users(id) on delete cascade,

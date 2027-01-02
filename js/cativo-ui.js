@@ -1,4 +1,4 @@
-/* Cativo Estudos — interface: ano escolar, conta, trilhas, progresso de módulos e feedback. */
+/* Kleen Academy — interface: ano escolar, conta, trilhas, progresso de módulos e feedback. */
 (function () {
   "use strict";
 
@@ -102,11 +102,11 @@
     if (user) {
       loggedOut.hidden = true;
       box.classList.remove("hidden");
-      $("authUserEmail").textContent = user.email || "Conta Cativo";
+      $("authUserEmail").textContent = user.email || "Conta Kleen Academy";
       $("authUserMode").textContent = user.demo
         ? "Conta local de demonstração — os dados ficam apenas neste navegador."
         : "Conta conectada ao Supabase — progresso, cronogramas e histórico sincronizados.";
-      title.textContent = "Sua conta Cativo.";
+      title.textContent = "Sua conta Kleen Academy.";
     } else {
       loggedOut.hidden = false;
       box.classList.add("hidden");

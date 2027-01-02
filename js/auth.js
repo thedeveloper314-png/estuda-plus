@@ -1,4 +1,4 @@
-/* Cativo Estudos — autenticação (Supabase Auth via REST) com modo local de demonstração. */
+/* Kleen Academy — autenticação (Supabase Auth via REST) com modo local de demonstração. */
 (function () {
   "use strict";
 

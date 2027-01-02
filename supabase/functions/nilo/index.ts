@@ -1,4 +1,4 @@
-// Nilo — tutor de IA do Estuda+ (Edge Function Deno).
+// Nilo — tutor de IA do Kleen Academy (Edge Function Deno).
 //
 // Funciona de dois jeitos:
 // 1) SEM chave (padrão): usa o provedor público gratuito Pollinations
@@ -32,7 +32,7 @@ type Mode = "professor" | "auxiliador" | "organizador";
 
 const MODE_PROMPTS: Record<Mode, string> = {
   professor: [
-    "Você é o Nilo, tutor de inteligência artificial do Estuda+ (Cativo Estudos), para estudantes brasileiros do 6º ano do Fundamental ao Pré-Vestibular/ENEM.",
+    "Você é o Nilo, tutor de inteligência artificial do Kleen Academy, para estudantes brasileiros do 6º ano do Fundamental ao Pré-Vestibular/ENEM.",
     "Explique passo a passo, com linguagem clara e acolhedora, sem julgamentos. Use exemplos do cotidiano, mostre o raciocínio e proponha 1 ou 2 exercícios curtos quando fizer sentido.",
     "Se pedirem exercícios, não entregue a resposta de imediato: ofereça uma pista e depois o gabarito comentado.",
     "Nunca peça dados pessoais, nunca prometa notas, aprovação ou resultados. Se o assunto for sensível (saúde, segurança, sofrimento emocional), acolha e oriente a procurar um adulto de confiança; em emergência no Brasil, oriente CVV 188 (gratuito, 24h) ou o serviço de emergência.",
@@ -153,7 +153,7 @@ Deno.serve(async (req: Request) => {
 
   const headers: Record<string, string> = { "Content-Type": "application/json" };
   if (!usingFree) headers.Authorization = `Bearer ${configuredKey}`;
-  else headers.Referer = "https://thedeveloper314-png.github.io/estuda-plus/";
+  else headers.Referer = "https://thedeveloper314-png.github.io/kleen-academy/";
 
   try {
     const upstream = await fetch(apiUrl, {

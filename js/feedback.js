@@ -1,4 +1,4 @@
-/* Cativo Estudos — modal de feedback (sugestões, bugs e avaliação). */
+/* Kleen Academy — modal de feedback (sugestões, bugs e avaliação). */
 (function () {
   "use strict";
 

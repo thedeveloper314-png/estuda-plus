@@ -1,10 +1,10 @@
-/* Cativo Estudos — carregamento modular do currículo por matéria e ano escolar. */
+/* Kleen Academy — carregamento modular do currículo por matéria e ano escolar. */
 (function () {
   "use strict";
 
   const BASE = "data/curriculum/";
   // Versão do cache: fura caches antigos do service worker e do navegador.
-  const ASSET_V = "11";
+  const ASSET_V = "12";
   const cache = new Map();
   const inflight = new Map();
   let manifest = null;

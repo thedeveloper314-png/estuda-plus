@@ -1,4 +1,4 @@
-/* Cativo Estudos — persistência de progresso por usuário (cache local + Supabase). */
+/* Kleen Academy — persistência de progresso por usuário (cache local + Supabase). */
 (function () {
   "use strict";
 

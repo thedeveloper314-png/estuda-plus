@@ -1,4 +1,4 @@
-/* Nilo — tutor multifuncional (Professor, Auxiliador e Organizador). */
+/* Nilo — tutor multifuncional do Kleen Academy (Professor, Auxiliador e Organizador). */
 (function () {
   "use strict";
 

@@ -1,4 +1,4 @@
-/* Cativo Estudos — grade curricular oficial, anos escolares e cores acessíveis. */
+/* Kleen Academy — grade curricular oficial, anos escolares e cores acessíveis. */
 (function () {
   "use strict";
 
@@ -13,7 +13,7 @@
     { id: "prevest", label: "Pré-Vestibular / ENEM", short: "ENEM", stage: "Pré-Vestibular" }
   ];
 
-  // Ordem oficial definida para o Cativo Estudos.
+  // Ordem oficial definida para o Kleen Academy.
   const SUBJECTS = [
     { id: "matematica", name: "Matemática", icon: "📐", color: "#FACC15", colorDark: "#EAB308", description: "Números, álgebra, geometria, funções, estatística e probabilidade." },
     { id: "fisica", name: "Física", icon: "⚛️", color: "#2DD4BF", colorDark: "#14B8A6", description: "Movimento, forças, energia, ondas, eletricidade e física moderna." },

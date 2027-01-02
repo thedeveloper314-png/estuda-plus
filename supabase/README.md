@@ -1,7 +1,7 @@
-# Cativo Estudos — backend opcional (Supabase)
+# Kleen Academy — backend opcional (Supabase)
 
-O site já está conectado ao projeto Supabase **`estuda-plus`** (organização `Estuda+`,
-região São Paulo `sa-east-1`): contas reais, sincronização de progresso, histórico do
+O site (Kleen Academy) já está conectado ao projeto Supabase **`estuda-plus`** (nome
+interno criado antes da renomeação; região São Paulo `sa-east-1`): contas reais, sincronização de progresso, histórico do
 tutor, cronogramas e feedback estão ativos. Sem `supabaseUrl`/`supabaseAnonKey` em
 `js/config.js`, o app volta sozinho ao modo de demonstração local. Para recriar o backend
 ou trocar o provedor de IA do Nilo por um com chave própria, um adulto responsável deve
@@ -15,7 +15,7 @@ senha do banco) em arquivos do site.
    (cada conta só enxerga os próprios dados; feedback aceita envio de visitantes).
 3. Em **Authentication → Providers**, mantenha **Email** ativo. Em
    **Authentication → URL Configuration**, use como Site URL
-   `https://thedeveloper314-png.github.io/estuda-plus/` e adicione essa URL em
+   `https://thedeveloper314-png.github.io/kleen-academy/` e adicione essa URL em
    *Redirect URLs* (confirmação de e-mail e recuperação de senha).
 
 ## 2. Ligar o site ao Supabase
@@ -27,7 +27,7 @@ window.CATIVO_CONFIG = {
   supabaseAnonKey: "sb_publishable_SUA_CHAVE_PUBLICA",
   tutorEndpoint: "https://SEU-PROJETO.supabase.co/functions/v1/nilo",
   tutorDemoFallback: true,
-  siteName: "Estuda+",
+  siteName: "Kleen Academy",
   edition: "VOL. 04"
 };
 ```
@@ -74,7 +74,7 @@ Alternativa opcional: `AI_API_URL` aponta para outro endpoint compatível com ch
 | Sem Supabase em `js/config.js` | Conta local de demonstração (só neste navegador, sem senha real) | Salvo só neste navegador, apenas logado | Respostas guiadas locais | Guardado neste aparelho |
 | Com Supabase, visitante | — | Não é salvo em lugar nenhum | Consulta bloqueada até entrar | Enviado para `feedback` |
 | Com Supabase, logado | Conta real (e-mail + senha) | `progress` + cache local | Edge Function com IA real (ou fallback guiado) | Enviado para `feedback` com vínculo |
-| Legado do Estuda+ Vol. 02 | Importado uma vez no primeiro login | `estuda_plus_v1` → conta | — | — |
+| Legado do Estuda+ Vol. 02 (chave antiga) | Importado uma vez no primeiro login | `estuda_plus_v1` → conta | — | — |
 
 ## 5. Verificação rápida
 - Crie uma conta de teste e entre (com **Confirm email** desligado, o cadastro entra direto).

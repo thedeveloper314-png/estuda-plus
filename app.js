@@ -401,16 +401,16 @@
 
   /* ---------------- Navegação ---------------- */
   const VIEW_TITLES = {
-    painel: "Estuda+ — Formando a próxima geração de quem estuda com propósito",
-    trilhas: "Trilhas por ano — Estuda+",
-    resumos: "Resumos — Estuda+",
-    flashcards: "Flashcards — Estuda+",
-    quiz: "Quiz — Estuda+",
-    pomodoro: "Pomodoro — Estuda+",
-    planner: "Planejador — Estuda+",
-    caderno: "Caderno — Estuda+",
-    progresso: "Progresso — Estuda+",
-    busca: "Resultados da busca — Estuda+",
+    painel: "Kleen Academy — Formando a próxima geração de quem estuda com propósito",
+    trilhas: "Trilhas por ano — Kleen Academy",
+    resumos: "Resumos — Kleen Academy",
+    flashcards: "Flashcards — Kleen Academy",
+    quiz: "Quiz — Kleen Academy",
+    pomodoro: "Pomodoro — Kleen Academy",
+    planner: "Planejador — Kleen Academy",
+    caderno: "Caderno — Kleen Academy",
+    progresso: "Progresso — Kleen Academy",
+    busca: "Resultados da busca — Kleen Academy",
   };
   const renderedViews = new Set();
   let currentView = "painel";
@@ -1127,7 +1127,7 @@
     const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
-    a.href = url; a.download = `estuda-plus-backup-${todayKey()}.json`;
+    a.href = url; a.download = `kleen-academy-backup-${todayKey()}.json`;
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
     toast("Backup exportado");

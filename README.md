@@ -1,10 +1,10 @@
-# Estuda+ — Cativo Estudos (Vol. 04)
+# Kleen Academy (Vol. 04)
 
-**Site ao vivo:** https://thedeveloper314-png.github.io/estuda-plus/
+**Site ao vivo:** https://thedeveloper314-png.github.io/kleen-academy/
 
 Aplicação web estática em português (pt-BR), sem backend, sem dependências e sem etapa de build: funciona offline e guarda o progresso no `localStorage` do navegador (visitantes) ou sincronizado com Supabase (logados). Identidade editorial em preto e branco, com tipografia de revista (Instrument Serif, Manrope e IBM Plex Mono auto-hospedadas), temas claro e escuro, layout mobile-first, acessibilidade e respeito a `prefers-reduced-motion`.
 
-## Acervo (Vol. 04 — Cativo Estudos)
+## Acervo (Vol. 04 — Kleen Academy)
 
 - **14 matérias com currículo BNCC-alinhado (112 combinações matéria × ano):**
   - Exatas: **Matemática** `#FACC15`, **Física** `#2DD4BF`, **Química** `#06B6D4`
@@ -36,7 +36,7 @@ Aplicação web estática em português (pt-BR), sem backend, sem dependências 
 - **Caderno**: notas com salvamento automático e busca.
 - **Progresso**: atividade dos últimos 28 dias, desempenho por matéria, backup/importação JSON.
 - **Busca global**: procura em resumos, baralhos, quizzes e notas.
-- **SEO/PWA**: meta tags, Open Graph, JSON-LD, `sitemap.xml`, `robots.txt`, `manifest.json`, service worker (`estuda-plus-v11`).
+- **SEO/PWA**: meta tags, Open Graph, JSON-LD, `sitemap.xml`, `robots.txt`, `manifest.json`, service worker (`estuda-plus-v12`).
 
 ## Visualizar localmente
 
@@ -51,10 +51,10 @@ Depois abra <http://127.0.0.1:8765/>.
 
 ## Publicação
 
-- **Produção:** GitHub Pages no repositório `thedeveloper314-png/estuda-plus`, branch `main`, publicado em <https://thedeveloper314-png.github.io/estuda-plus/>.
+- **Produção:** GitHub Pages no repositório `thedeveloper314-png/kleen-academy`, branch `main`, publicado em <https://thedeveloper314-png.github.io/kleen-academy/>.
 - Alterações locais só vão ao ar com publicação explícita. Nunca grave tokens, senhas ou credenciais em arquivos do projeto.
 - Ao alterar qualquer asset, incremente `CACHE` em `sw.js` para que os visitantes recebam a versão nova.
-- **Domínio canônico:** `https://thedeveloper314-png.github.io/estuda-plus/` (presente em `index.html`, `sitemap.xml`, `robots.txt`, `manifest.json` e `sw.js`).
+- **Domínio canônico:** `https://thedeveloper314-png.github.io/kleen-academy/` (presente em `index.html`, `sitemap.xml`, `robots.txt` e `manifest.json`; o `sw.js` usa caminhos relativos).
 - **Arquivos de verificação do Google:** não remover `google1912a18c4429b10b.html`, `google27757a31194cb1bb.html` nem `ae827f3c60415b9d.txt`.
 
 ### Search Console (manual, com a conta do responsável)
@@ -65,8 +65,8 @@ Depois abra <http://127.0.0.1:8765/>.
 
 ## Backend (Supabase) — conectado
 
-- Projeto Supabase: `estuda-plus` (org `Estuda+`, região São Paulo `sa-east-1`), tabelas `profiles`, `progress`, `chat_history`, `schedules`, `feedback` com RLS (own-user), trigger `handle_new_user` e grants aplicados via `supabase/schema.sql`.
-- Auth: e-mail + senha com cadastro entrando direto (confirmação de e-mail desativada neste projeto); Site URL e Redirect URL configurados para `https://thedeveloper314-png.github.io/estuda-plus/`.
+- Projeto Supabase: `estuda-plus` (nome interno criado antes da renomeação; região São Paulo `sa-east-1`), tabelas `profiles`, `progress`, `chat_history`, `schedules`, `feedback` com RLS (own-user), trigger `handle_new_user` e grants aplicados via `supabase/schema.sql`.
+- Auth: e-mail + senha com cadastro entrando direto (confirmação de e-mail desativada neste projeto); Site URL e Redirect URL configurados para `https://thedeveloper314-png.github.io/kleen-academy/`.
 - `js/config.js`: já preenchido com a Project URL, a chave pública `sb_publishable_…` (segura para o navegador; a segurança vem do RLS) e o `tutorEndpoint` do Nilo.
 - `supabase/functions/nilo/index.ts`: Edge Function Deno **publicada** (`/functions/v1/nilo`). Valida o login em `/auth/v1/user`, aplica limite por usuário e usa por padrão o provedor público gratuito Pollinations (sem chave); se `AI_API_KEY` estiver configurada nos secrets, usa qualquer provedor compatível com `/chat/completions` (OpenAI, Groq, OpenRouter etc.). Secrets opcionais: `AI_API_KEY`, `AI_API_URL`, `AI_MODEL`, `ALLOWED_ORIGIN`.
 - `supabase/README.md`: passos de setup e tabela de comportamento demo vs. real.
@@ -82,7 +82,7 @@ Depois abra <http://127.0.0.1:8765/>.
 | `js/subjects.js` | 14 matérias: ids, rótulos, cores (claro/escuro), helper de contraste AA, mapeamento `programacao`→`ed-tecnologica` |
 | `js/auth.js` | `CativoAuth`: Supabase Auth via REST + modo demo local (`demo-<hash>-<len>`, sem senha real), `onAuthChange`, recuperação de senha |
 | `js/progress-store.js` | `CativoProgressStore`: cache por usuário `cativo_progress_v1_<uid>` + sincronização Supabase `progress`, merge remoto-mais-novo, evento `cativo:remote-progress` |
-| `js/curriculum.js` | `CativoCurriculum`: carrega `manifest.json`, `getModulesForYear()`, `getModule()`, `getYearsForSubject()`, `getSubjectProgress()`, filtros dinâmicos por ano |
+| `js/curriculum.js` | `CativoCurriculum`: carrega `manifest.json` e expõe `loadManifest()`, `getSubjectYear()`, `getYearData()`, `countFor()`, `totalModules()`, `findModule()`, filtros dinâmicos por ano |
 | `js/tutor.js` | `CativoTutor`: 3 modos (professor/auxiliador/organizador), chamada à Edge Function `/functions/v1/nilo` (IA real), fallback guiado local, histórico salvo só logado |
 | `js/feedback.js` | `CativoFeedback`: modal, validação (categoria + estrelas + texto), envio Supabase `feedback` (anônimo) ou fila local `cativo_feedback_queue` |
 | `js/cativo-ui.js` | `CativoUI`: trilhas (grade, módulos, exercícios, gabarito), modais de conta e feedback, atualização de ano/conta/notas, toasts |
@@ -90,8 +90,8 @@ Depois abra <http://127.0.0.1:8765/>.
 | `data/curriculum/manifest.json` | Índice gerado: 448 módulos, 896 exercícios, contagens por matéria/ano |
 | `data/content-*.js` | Biblioteca (resumos, baralhos de flashcards e quizzes): arquivos base + `-a-plus`/`-b-plus`/`-geral-plus` + `content-extra-a/b/c.js` (espanhol, ed. financeira, socioemocional, redação, filosofia-sociologia, português, inglês) |
 | `fonts/` | Fontes `.woff2` auto-hospedadas e licenças OFL |
-| `sitemap.xml`, `robots.txt` | Indexação (lastmod `2026-12-30`) |
-| `manifest.json`, `sw.js`, `favicon.svg` | PWA / offline / ícone (SW cache `estuda-plus-v11`, precache dos assets) |
+| `sitemap.xml`, `robots.txt` | Indexação (lastmod `2027-01-01`) |
+| `manifest.json`, `sw.js`, `favicon.svg` | PWA / offline / ícone (SW cache `estuda-plus-v12`, precache dos assets) |
 | `supabase/schema.sql`, `supabase/functions/nilo/index.ts`, `supabase/README.md` | Backend Supabase (schema aplicado e Edge Function do Nilo) e guia de setup |
 | `set-domain.ps1` | Script auxiliar (não versionado, mantido intacto) |
 | `.tmp/validate-curriculum.js`, `.tmp/test-browser.js` | Scripts de validação e teste (não versionados) |
